@@ -23,48 +23,60 @@
             loadWidth="1920"
             loadHeight="1080" />
 
-        <!-- Top Overhang Header with Channel Badge, Hub Tabs, and Live Pill -->
-        <Group id="headerGroup" translation="[96, 36]">
-            <Rectangle width="144" height="54" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="138" height="48" color="#EBE01E" />
+        <!-- Top Overhang Navigation Bar with Clear Pill Tabs -->
+        <Rectangle
+            id="headerBarBg"
+            width="1920"
+            height="117"
+            color="#161428D8" />
+        <Rectangle
+            id="headerDivider"
+            translation="[0, 114]"
+            width="1920"
+            height="3"
+            color="#3B2C60" />
+
+        <Group id="headerGroup" translation="[96, 24]">
+            <Rectangle width="138" height="75" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="132" height="69" color="#EBE01E" />
             <Label
-                width="144"
-                height="54"
+                width="138"
+                height="75"
                 text="CH 62"
                 color="#16161E"
                 font="font:MediumBoldSystemFont"
                 horizAlign="center"
                 vertAlign="center" />
 
-            <!-- Top Hub Navigation Tabs -->
+            <!-- Top Main Menu Tabs -->
             <MarkupGrid
                 id="hubGrid"
-                translation="[174, 3]"
+                translation="[159, 0]"
                 itemComponentName="HubTabItem"
                 numColumns="5"
                 numRows="1"
-                itemSize="[246, 51]"
+                itemSize="[264, 75]"
                 itemSpacing="[12, 0]"
                 drawFocusFeedback="false"
                 vertFocusAnimationStyle="fixedFocus" />
 
             <Rectangle
                 id="statusPillBorder"
-                translation="[1512, 6]"
-                width="216"
-                height="42"
+                translation="[1545, 12]"
+                width="183"
+                height="51"
                 color="#18A8E4" />
             <Rectangle
                 id="statusPillBg"
-                translation="[1515, 9]"
-                width="210"
-                height="36"
+                translation="[1548, 15]"
+                width="177"
+                height="45"
                 color="#201638" />
             <Label
                 id="statusPillLabel"
-                translation="[1512, 6]"
-                width="216"
-                height="42"
+                translation="[1545, 12]"
+                width="183"
+                height="51"
                 text="ON DEMAND"
                 color="#EBE01E"
                 font="font:SmallestBoldSystemFont"
@@ -73,7 +85,7 @@
         </Group>
 
         <!-- Transparent Breadcrumb & Position Indicator -->
-        <Group id="breadcrumbGroup" translation="[96, 108]">
+        <Group id="breadcrumbGroup" translation="[96, 123]">
             <Label
                 id="breadcrumbLabel"
                 width="1152"
@@ -95,15 +107,15 @@
         </Group>
 
         <!-- Featured / Focused Item Spotlight -->
-        <Group id="spotlightGroup" translation="[96, 147]">
-            <Rectangle width="1728" height="294" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="1722" height="288" color="#22163AE0" />
-            <Rectangle width="9" height="294" color="#EBE01E" />
+        <Group id="spotlightGroup" translation="[96, 165]">
+            <Rectangle width="1728" height="282" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="1722" height="276" color="#22163AE0" />
+            <Rectangle width="9" height="282" color="#EBE01E" />
 
             <Label
                 id="featuredMetaLabel"
-                translation="[39, 24]"
-                width="1104"
+                translation="[39, 18]"
+                width="1170"
                 height="27"
                 text="CHANNEL 62"
                 color="#EBE01E"
@@ -111,8 +123,8 @@
 
             <Label
                 id="featuredTitleLabel"
-                translation="[39, 60]"
-                width="1104"
+                translation="[39, 51]"
+                width="1170"
                 height="96"
                 text="Loading Channel 62..."
                 color="#EBEBEB"
@@ -123,8 +135,8 @@
 
             <Label
                 id="featuredDescLabel"
-                translation="[39, 165]"
-                width="1104"
+                translation="[39, 153]"
+                width="1170"
                 height="78"
                 text=""
                 color="#D4CCE4"
@@ -135,32 +147,32 @@
 
             <Label
                 id="featuredHintLabel"
-                translation="[39, 252]"
-                width="1104"
+                translation="[39, 240]"
+                width="1170"
                 height="27"
-                text="PRESS OK TO WATCH   •   ↑ FOR SECTIONS"
+                text="PRESS OK TO WATCH   •   ▲ FOR MAIN MENU"
                 color="#24D4E6"
                 font="font:SmallestBoldSystemFont" />
 
-            <!-- Double-bevel Cyan/Yellow frame on Spotlight Poster (492x276) -->
+            <!-- Double-bevel Cyan/Yellow frame on Spotlight Poster (468x264) -->
             <Rectangle
-                translation="[1194, 3]"
-                width="504"
-                height="288"
+                translation="[1245, 3]"
+                width="480"
+                height="276"
                 color="#18A8E4" />
             <Rectangle
-                translation="[1197, 6]"
-                width="498"
-                height="282"
+                translation="[1248, 6]"
+                width="474"
+                height="270"
                 color="#EBE01E" />
             <Poster
                 id="featuredPoster"
-                translation="[1200, 9]"
-                width="492"
-                height="276"
+                translation="[1251, 9]"
+                width="468"
+                height="264"
                 loadDisplayMode="scaleToZoom"
-                loadWidth="492"
-                loadHeight="276" />
+                loadWidth="468"
+                loadHeight="264" />
         </Group>
 
         <!-- Nested Playlist / Language Rails -->

@@ -188,7 +188,7 @@ sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     totalInRow = rowNode <> invalid ? rowNode.getChildCount() : 1
 
     m.breadcrumbLabel.text = secTitle + "  ›  " + rowTitle
-    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr()
+    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr() + "   •   ▲ MENU"
 
     categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : rowTitle
     if item.languageLabel <> invalid and item.languageLabel <> ""

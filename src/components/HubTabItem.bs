@@ -8,7 +8,7 @@ end sub
 sub onTabContentChanged()
     item = m.top.itemContent
     if item = invalid then return
-    m.tabLabel.text = UCase(item.title)
+    m.tabLabel.text = item.title
     refreshAppearance()
 end sub
 
@@ -30,15 +30,16 @@ sub refreshAppearance()
         m.activeBar.color = "#18A8E4"
     else if isActive
         m.tabBorder.visible = true
-        m.tabBorder.color = "#4A3678"
+        m.tabBorder.color = "#18A8E4"
         m.tabBg.color = "#2D1E4D"
         m.tabLabel.color = "#EBE01E"
         m.activeBar.visible = true
         m.activeBar.color = "#EBE01E"
     else
-        m.tabBorder.visible = false
+        m.tabBorder.visible = true
+        m.tabBorder.color = "#4A3875"
         m.tabBg.color = "#201638"
-        m.tabLabel.color = "#D4CCE4"
+        m.tabLabel.color = "#E0DCF0"
         m.activeBar.visible = false
     end if
 end sub

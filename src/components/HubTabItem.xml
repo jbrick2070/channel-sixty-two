@@ -7,18 +7,18 @@
     </interface>
 
     <children>
-        <Rectangle id="tabBorder" width="246" height="51" color="#18A8E4" visible="false" />
-        <Rectangle id="tabBg" translation="[3, 3]" width="240" height="45" color="#22163A" />
+        <Rectangle id="tabBorder" width="264" height="75" color="#4A3875" visible="true" />
+        <Rectangle id="tabBg" translation="[3, 3]" width="258" height="69" color="#201638" />
         <Label
             id="tabLabel"
             translation="[6, 3]"
-            width="234"
-            height="42"
-            color="#D4CCE4"
-            font="font:SmallestBoldSystemFont"
+            width="252"
+            height="63"
+            color="#E0DCF0"
+            font="font:SmallBoldSystemFont"
             horizAlign="center"
             vertAlign="center"
             ellipsizeOnTruncation="true" />
-        <Rectangle id="activeBar" translation="[12, 45]" width="222" height="6" color="#EBE01E" visible="false" />
+        <Rectangle id="activeBar" translation="[15, 66]" width="234" height="6" color="#EBE01E" visible="false" />
     </children>
 </component>
