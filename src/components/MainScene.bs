@@ -187,23 +187,23 @@ sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     rowTitle = rowNode <> invalid ? UCase(rowNode.title) : "LINEUP"
     totalInRow = rowNode <> invalid ? rowNode.getChildCount() : 1
 
-    m.breadcrumbLabel.text = secTitle + "  ›  " + rowTitle
-    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr() + "   •   ▲ MENU"
+    m.breadcrumbLabel.text = secTitle + "  >  " + rowTitle
+    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr() + "   -   UP: MENU"
 
     categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : rowTitle
     if item.languageLabel <> invalid and item.languageLabel <> ""
-        categoryText = categoryText + "   •   " + UCase(item.languageLabel)
+        categoryText = categoryText + "   -   " + UCase(item.languageLabel)
     end if
 
     if item.live = true
-        m.featuredMetaLabel.text = categoryText + "   •   LIVE STREAM"
+        m.featuredMetaLabel.text = categoryText + "   -   LIVE STREAM"
         m.featuredMetaLabel.color = "#EB4848"
     else if item.durationLabel <> invalid and item.durationLabel <> ""
-        m.featuredMetaLabel.text = categoryText + "   •   " + item.durationLabel
-        m.featuredMetaLabel.color = "#EBE01E"
+        m.featuredMetaLabel.text = categoryText + "   -   " + item.durationLabel
+        m.featuredMetaLabel.color = "#EB7820"
     else
         m.featuredMetaLabel.text = categoryText
-        m.featuredMetaLabel.color = "#EBE01E"
+        m.featuredMetaLabel.color = "#EB7820"
     end if
 
     m.featuredTitleLabel.text = item.title

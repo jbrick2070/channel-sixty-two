@@ -231,13 +231,13 @@
         },
         {
           "id": "shakespeare-zh",
-          "title": "Shakespeare \u2014 \u4e2d\u6587 (Chinese)",
+          "title": "Shakespeare \u2014 Mandarin Chinese",
           "items": [
             {
               "id": "shakespeare-zh-bronze-cannons",
-              "title": "\u94dc\u70ae\u4e0e\u4ea1\u7075\u7684\u9884\u8b66 (Bronze Cannons & Ghosts)",
+              "title": "Bronze Cannons & Ghosts (Chinese Shakespeare)",
               "category": "SHAKESPEARE",
-              "language": "\u4e2d\u6587",
+              "language": "Mandarin",
               "description": "Chinese Shakespeare radio drama adapted from the classic Zhu Shenghao translation.",
               "mediaType": "episode",
               "streamFormat": "hls",
@@ -250,13 +250,13 @@
         },
         {
           "id": "shakespeare-pa",
-          "title": "Shakespeare \u2014 \u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40 (Punjabi)",
+          "title": "Shakespeare \u2014 Punjabi",
           "items": [
             {
               "id": "shakespeare-pa-scifi",
               "title": "Shakespeare Sci-Fi Radio (Punjabi Edition)",
               "category": "SHAKESPEARE",
-              "language": "\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40",
+              "language": "Punjabi",
               "description": "Punjabi-language Shakespeare sci-fi radio theater staging.",
               "mediaType": "episode",
               "streamFormat": "hls",
@@ -369,9 +369,9 @@
             },
             {
               "id": "world-ja-assassin-corpse",
-              "title": "[JA] Assassin Corpse (\u65e5\u672c\u8a9e\u30e9\u30b8\u30aa\u30c9\u30e9\u30de)",
+              "title": "[JA] Assassin Corpse (Japanese Radio Drama)",
               "category": "WORLD RADIO",
-              "language": "\u65e5\u672c\u8a9e",
+              "language": "Japanese",
               "description": "Japanese-language 1080p audio-visual suspense radio drama.",
               "mediaType": "episode",
               "streamFormat": "hls",
@@ -382,9 +382,9 @@
             },
             {
               "id": "world-zh-rainbow-gift",
-              "title": "[ZH] Rainbow Gift (\u4e2d\u6587\u5e7f\u64ad\u5267)",
+              "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
               "category": "WORLD RADIO",
-              "language": "\u4e2d\u6587",
+              "language": "Mandarin",
               "description": "Mandarin-language mystery radio drama in 1080p.",
               "mediaType": "episode",
               "streamFormat": "hls",

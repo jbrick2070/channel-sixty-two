@@ -354,7 +354,7 @@ class Channel62StudioApp:
         ttk.Combobox(
             meta_grid,
             textvariable=self.add_lang_var,
-            values=["English", "Français", "Español", "日本語", "中文", "हिन्दी", "Italiano", "Português", "ਪੰਜਾਬੀ", "Visual"],
+            values=["English", "Français", "Español", "Italiano", "Português", "Mandarin", "Japanese", "Punjabi", "Hindi", "Visual"],
         ).grid(row=1, column=1, sticky="ew", padx=(8, 0), pady=(3, 8))
         ttk.Entry(meta_grid, textvariable=self.add_duration_var).grid(row=1, column=2, sticky="ew", padx=(8, 0), pady=(3, 8))
 
@@ -423,7 +423,7 @@ class Channel62StudioApp:
             sub,
             textvariable=self.otr_lang_var,
             width=12,
-            values=["English", "Français", "Español", "日本語", "中文", "हिन्दी", "Italiano", "Português", "ਪੰਜਾਬੀ"],
+            values=["English", "Français", "Español", "Italiano", "Português", "Mandarin", "Japanese", "Punjabi", "Hindi"],
         ).pack(side="right")
 
         self._refresh_target_dropdowns()

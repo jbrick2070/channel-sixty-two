@@ -110,7 +110,7 @@
         <Group id="spotlightGroup" translation="[96, 165]">
             <Rectangle width="1728" height="282" color="#18A8E4" />
             <Rectangle translation="[3, 3]" width="1722" height="276" color="#22163AE0" />
-            <Rectangle width="9" height="282" color="#EBE01E" />
+            <Rectangle width="9" height="282" color="#EB7820" />
 
             <Label
                 id="featuredMetaLabel"
@@ -118,7 +118,7 @@
                 width="1170"
                 height="27"
                 text="CHANNEL 62"
-                color="#EBE01E"
+                color="#EB7820"
                 font="font:SmallestBoldSystemFont" />
 
             <Label
@@ -150,7 +150,7 @@
                 translation="[39, 240]"
                 width="1170"
                 height="27"
-                text="PRESS OK TO WATCH   •   ▲ FOR MAIN MENU"
+                text="PRESS OK TO WATCH   -   UP FOR MAIN MENU"
                 color="#24D4E6"
                 font="font:SmallestBoldSystemFont" />
 
@@ -175,7 +175,7 @@
                 loadHeight="264" />
         </Group>
 
-        <!-- Nested Playlist / Language Rails -->
+        <!-- Nested Playlist / Language Rails (Orange selection contrast) -->
         <RowList
             id="rowList"
             translation="[96, 468]"
@@ -188,8 +188,8 @@
             showRowLabel="[true]"
             showRowCounter="[true]"
             rowLabelOffset="[[0, 12]]"
-            rowLabelColor="#EBE01E"
-            focusBitmapBlendColor="#EBE01E"
+            rowLabelColor="#EBEBEB"
+            focusBitmapBlendColor="#EB7820"
             drawFocusFeedback="true"
             vertFocusAnimationStyle="floatingFocus"
             rowFocusAnimationStyle="floatingFocus" />

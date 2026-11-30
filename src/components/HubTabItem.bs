@@ -30,7 +30,7 @@ sub refreshAppearance()
         m.activeBar.color = "#18A8E4"
     else if isActive
         m.tabBorder.visible = true
-        m.tabBorder.color = "#18A8E4"
+        m.tabBorder.color = "#EBE01E"
         m.tabBg.color = "#2D1E4D"
         m.tabLabel.color = "#EBE01E"
         m.activeBar.visible = true
