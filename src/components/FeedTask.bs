@@ -6,18 +6,20 @@ end sub
 
 sub fetchRemoteFeed()
     url = m.top.feedUrl
-    if url = invalid or url = "" then return
+    if url = invalid or url = ""
+        m.top.feedDone = true
+        return
+    end if
 
     xfer = CreateObject("roUrlTransfer")
     xfer.SetCertificatesFile("common:/certs/ca-bundle.crt")
-    xfer.InitClientCertificates()
     xfer.SetUrl(url)
 
     port = CreateObject("roMessagePort")
     xfer.SetMessagePort(port)
 
     if xfer.AsyncGetToString()
-        msg = wait(3500, port)
+        msg = wait(5000, port)
         if type(msg) = "roUrlEvent" and msg.GetResponseCode() = 200
             rawBody = msg.GetString()
             parsedRoot = ch62.parseFeedJson(rawBody)
@@ -26,4 +28,5 @@ sub fetchRemoteFeed()
             end if
         end if
     end if
+    m.top.feedDone = true
 end sub

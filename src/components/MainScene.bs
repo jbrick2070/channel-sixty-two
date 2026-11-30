@@ -1,6 +1,7 @@
 import "pkg:/source/feedParser.bs"
 
 sub init()
+    m.bgPoster = m.top.findNode("bgPoster")
     m.hubGrid = m.top.findNode("hubGrid")
     m.statusPillBg = m.top.findNode("statusPillBg")
     m.statusPillLabel = m.top.findNode("statusPillLabel")
@@ -15,13 +16,28 @@ sub init()
     m.errorOverlay = m.top.findNode("errorOverlay")
     m.errorMessageLabel = m.top.findNode("errorMessageLabel")
 
+    devInfo = CreateObject("roDeviceInfo")
+    uiRes = devInfo.GetUIResolution()
+    if uiRes <> invalid and uiRes.width <> invalid and uiRes.height <> invalid
+        m.bgPoster.loadWidth = uiRes.width
+        m.bgPoster.loadHeight = uiRes.height
+    else
+        m.bgPoster.loadWidth = 1280
+        m.bgPoster.loadHeight = 720
+    end if
+    m.bgPoster.uri = "pkg:/images/ui_bg_fhd.jpg"
+
     m.feedRoot = invalid
     m.activeSectionIndex = 0
     m.activeRowIndex = 0
     m.activeColIndex = 0
     m.launchBeaconSent = false
+    m.remoteFeedDone = false
     m.pendingDeepLink = invalid
     m.lastFeaturedPosterUri = ""
+    m.currentPlayingId = ""
+    m.currentPlayingIsLive = false
+    m.bookmarkSection = CreateObject("roRegistrySection", "Channel62Bookmarks")
 
     m.hubGrid.observeField("itemFocused", "onHubTabFocused")
     m.hubGrid.observeField("itemSelected", "onHubTabSelected")
@@ -36,11 +52,16 @@ sub loadBundledFeed()
     rawJson = ReadAsciiFile("pkg:/data/feed.json")
     localRoot = ch62.parseFeedJson(rawJson)
     if localRoot <> invalid
-        applyFeed(localRoot)
         if localRoot.remoteFeedUrl <> invalid and localRoot.remoteFeedUrl <> ""
+            m.remoteFeedDone = false
+            applyFeed(localRoot)
             startRemoteFeedRefresh(localRoot.remoteFeedUrl)
+        else
+            m.remoteFeedDone = true
+            applyFeed(localRoot)
         end if
     else
+        m.remoteFeedDone = true
         m.featuredTitleLabel.text = "Channel 62"
         m.featuredDescLabel.text = "No catalog items found in feed.json."
         sendLaunchBeaconOnce()
@@ -51,6 +72,7 @@ sub startRemoteFeedRefresh(remoteUrl as String)
     m.feedTask = CreateObject("roSGNode", "FeedTask")
     m.feedTask.feedUrl = remoteUrl
     m.feedTask.observeField("feedRoot", "onRemoteFeedLoaded")
+    m.feedTask.observeField("feedDone", "onRemoteFeedDone")
     m.feedTask.control = "RUN"
 end sub
 
@@ -58,8 +80,19 @@ sub onRemoteFeedLoaded()
     if m.feedTask = invalid then return
     remoteRoot = m.feedTask.feedRoot
     if remoteRoot <> invalid
+        m.remoteFeedDone = true
         applyFeed(remoteRoot)
     end if
+end sub
+
+sub onRemoteFeedDone()
+    m.remoteFeedDone = true
+    if m.pendingDeepLink <> invalid
+        pending = m.pendingDeepLink
+        m.pendingDeepLink = invalid
+        processDeepLink(pending)
+    end if
+    sendLaunchBeaconOnce()
 end sub
 
 sub applyFeed(feedRoot as Object)
@@ -70,8 +103,8 @@ sub applyFeed(feedRoot as Object)
         m.statusPillLabel.color = "#EBEBEB"
         m.statusPillLabel.text = "ON AIR  •  LIVE"
     else
-        m.statusPillBg.color = "#201638"
-        m.statusPillLabel.color = "#EBE01E"
+        m.statusPillBg.color = "#1D1634"
+        m.statusPillLabel.color = "#24D4E6"
         m.statusPillLabel.text = "ON DEMAND"
     end if
 
@@ -242,6 +275,25 @@ sub startPlayback(item as Object)
     playContent.streamFormat = item.streamFormat <> "" ? item.streamFormat : "mp4"
     playContent.live = (item.live = true)
 
+    if item.sdBifUrl <> invalid and item.sdBifUrl <> ""
+        playContent.sdBifUrl = item.sdBifUrl
+    end if
+    if item.hdBifUrl <> invalid and item.hdBifUrl <> ""
+        playContent.hdBifUrl = item.hdBifUrl
+    end if
+    if item.fhdBifUrl <> invalid and item.fhdBifUrl <> ""
+        playContent.fhdBifUrl = item.fhdBifUrl
+    end if
+
+    if not playContent.live
+        savedPos = loadBookmark(item.id)
+        if savedPos > 10
+            playContent.playStart = savedPos
+        end if
+    end if
+
+    m.currentPlayingId = item.id
+    m.currentPlayingIsLive = playContent.live
     m.errorOverlay.visible = false
     m.videoPlayer.content = playContent
     m.videoPlayer.visible = true
@@ -250,9 +302,12 @@ sub startPlayback(item as Object)
 end sub
 
 sub stopPlayback()
+    saveCurrentBookmark(false)
     m.videoPlayer.control = "stop"
     m.videoPlayer.visible = false
     m.videoPlayer.content = invalid
+    m.currentPlayingId = ""
+    m.currentPlayingIsLive = false
     if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
         m.featuredPoster.uri = m.lastFeaturedPosterUri
     end if
@@ -261,7 +316,12 @@ end sub
 
 sub onVideoStateChanged()
     state = m.videoPlayer.state
-    if state = "finished"
+    if state = "playing"
+        sendLaunchBeaconOnce()
+    else if state = "paused"
+        saveCurrentBookmark(false)
+    else if state = "finished"
+        saveCurrentBookmark(true)
         playNextInRow()
     else if state = "error"
         errorMsg = m.videoPlayer.errorMsg
@@ -270,6 +330,29 @@ sub onVideoStateChanged()
         end if
         stopPlayback()
         showPlaybackError(errorMsg)
+    end if
+end sub
+
+function loadBookmark(contentId as String) as Integer
+    if m.bookmarkSection = invalid or contentId = "" then return 0
+    if not m.bookmarkSection.Exists(contentId) then return 0
+    raw = m.bookmarkSection.Read(contentId)
+    if raw = invalid or raw = "" then return 0
+    return Val(raw)
+end function
+
+sub saveCurrentBookmark(completed as Boolean)
+    if m.bookmarkSection = invalid or m.currentPlayingId = "" or m.currentPlayingIsLive then return
+    playPos = Int(m.videoPlayer.position)
+    playDur = Int(m.videoPlayer.duration)
+    if completed or (playDur > 30 and playPos >= playDur - 15)
+        if m.bookmarkSection.Exists(m.currentPlayingId)
+            m.bookmarkSection.Delete(m.currentPlayingId)
+            m.bookmarkSection.Flush()
+        end if
+    else if playPos > 10
+        m.bookmarkSection.Write(m.currentPlayingId, playPos.ToStr())
+        m.bookmarkSection.Flush()
     end if
 end sub
 
@@ -324,9 +407,18 @@ sub processDeepLink(node as Object)
         m.hubGrid.jumpToItem = match.secIndex
         m.rowList.jumpToRowItem = [match.rowIndex, match.colIndex]
         playItemAt(match.secIndex, match.rowIndex, match.colIndex)
+        print "Channel 62: deep link playing contentId: "; targetId
+    else if not m.remoteFeedDone
+        m.pendingDeepLink = node
+        print "Channel 62: deferring deep link until remote feed loads: "; targetId
+        return
     else
-        print "Channel 62: deep link contentId not found: "; targetId
-        stopPlayback()
+        print "Channel 62: deep link contentId not found (fallback to Home): "; targetId
+        if m.videoPlayer.visible
+            stopPlayback()
+        else
+            m.rowList.setFocus(true)
+        end if
     end if
     sendLaunchBeaconOnce()
 end sub
@@ -400,6 +492,13 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
         if key = "down"
             m.rowList.setFocus(true)
             return true
+        else if key = "back"
+            if m.activeSectionIndex > 0
+                m.hubGrid.jumpToItem = 0
+                selectSection(0, true)
+                return true
+            end if
+            return false
         end if
         return false
     end if
@@ -412,9 +511,13 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
             return true
         end if
     else if key = "back"
-        m.hubGrid.jumpToItem = m.activeSectionIndex
-        m.hubGrid.setFocus(true)
-        return true
+        if m.activeSectionIndex > 0
+            m.hubGrid.jumpToItem = 0
+            selectSection(0, true)
+            return true
+        end if
+        ' Criterion 4.3: Back on Home screen exits cleanly to Roku Home
+        return false
     else if key = "play"
         focused = m.rowList.rowItemFocused
         if focused <> invalid and focused.Count() >= 2

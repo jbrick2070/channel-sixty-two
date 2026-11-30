@@ -17,8 +17,7 @@
             color="#E0DCF0"
             font="font:SmallBoldSystemFont"
             horizAlign="center"
-            vertAlign="center"
-            ellipsizeOnTruncation="true" />
+            vertAlign="center" />
         <Rectangle id="activeBar" translation="[15, 66]" width="234" height="6" color="#EBE01E" visible="false" />
     </children>
 </component>

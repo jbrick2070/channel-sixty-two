@@ -53,8 +53,7 @@
             color="#EBEBEB"
             font="font:SmallBoldSystemFont"
             wrap="true"
-            maxLines="2"
-            ellipsizeOnTruncation="true" />
+            maxLines="2" />
 
         <!-- Orange 4-sided Focus Frame on Bottom Carousel Cards -->
         <Rectangle id="focusTop" width="384" height="6" color="#EB7820" visible="false" />

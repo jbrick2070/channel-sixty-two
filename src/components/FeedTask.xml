@@ -4,5 +4,6 @@
     <interface>
         <field id="feedUrl" type="string" />
         <field id="feedRoot" type="node" alwaysNotify="true" />
+        <field id="feedDone" type="boolean" value="false" alwaysNotify="true" />
     </interface>
 </component>

@@ -77,7 +77,8 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
               "durationLabel": "20:51",
-              "isLive": false
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif"
             },
             {
               "id": "golden-gate-glide",
@@ -346,7 +347,8 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/thumbnail.jpg",
               "durationLabel": "15:16",
-              "isLive": false
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/otr-buck-rogers-1939.bif"
             }
           ]
         },
@@ -455,7 +457,8 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
               "durationLabel": "20:51",
-              "isLive": false
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif"
             },
             {
               "id": "art-singapore-streets",
@@ -701,7 +704,8 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/thumbnail.jpg",
               "durationLabel": "21:13",
-              "isLive": false
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/art-night-bike-la.bif"
             }
           ]
         }

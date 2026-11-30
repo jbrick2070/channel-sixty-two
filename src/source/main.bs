@@ -32,7 +32,10 @@ sub showChannelScreen(args as Dynamic)
     if memoryMonitor.EnableMemoryWarningEvent(true)
         print "Channel 62: roAppMemoryMonitor enabled"
     else
-        print "Channel 62: roAppMemoryMonitor unavailable on this hardware"
+        print "Channel 62: roAppMemoryMonitor unavailable; enabling roDeviceInfo low-memory fallback"
+        devInfo = CreateObject("roDeviceInfo")
+        devInfo.SetMessagePort(port)
+        devInfo.EnableLowGeneralMemoryEvent(true)
     end if
 
     while true
@@ -52,10 +55,15 @@ sub showChannelScreen(args as Dynamic)
                     scene.deepLinkNode = createDeepLinkNode(info.contentId.ToStr(), deepMediaType)
                 end if
             end if
-        else if msgType = "roAppMemoryMonitorEvent"
+        else if msgType = "roAppMemoryNotificationEvent"
             limitPercent = memoryMonitor.GetMemoryLimitPercent()
             print "Channel 62: memory warning threshold reached at "; limitPercent; "%"
             scene.memoryWarningPercent = limitPercent
+        else if msgType = "roDeviceInfoEvent"
+            if msg.IsLowGeneralMemory()
+                print "Channel 62: roDeviceInfo low general memory warning"
+                scene.memoryWarningPercent = 90
+            end if
         end if
     end while
 

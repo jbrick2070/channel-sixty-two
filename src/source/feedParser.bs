@@ -64,6 +64,13 @@ namespace ch62
                                 itemNode.hdPosterUrl = posterUrl
                                 itemNode.fhdPosterUrl = posterUrl
 
+                                if itemEntry.bifUrl <> invalid and itemEntry.bifUrl.ToStr() <> ""
+                                    bif = itemEntry.bifUrl.ToStr()
+                                    itemNode.sdBifUrl = bif
+                                    itemNode.hdBifUrl = bif
+                                    itemNode.fhdBifUrl = bif
+                                end if
+
                                 categoryLabel = itemEntry.category <> invalid ? itemEntry.category.ToStr() : rowNode.title
                                 durationLabel = itemEntry.durationLabel <> invalid ? itemEntry.durationLabel.ToStr() : ""
                                 mediaType = itemEntry.mediaType <> invalid ? itemEntry.mediaType.ToStr() : "short-form"

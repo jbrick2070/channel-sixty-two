@@ -13,15 +13,12 @@
             height="1080"
             color="#221636" />
 
-        <!-- Channel 62 Test-Card Broadcast Backdrop -->
+        <!-- Channel 62 Test-Card Broadcast Backdrop (sized dynamically to UI resolution) -->
         <Poster
             id="bgPoster"
             width="1920"
             height="1080"
-            uri="pkg:/images/ui_bg_fhd.jpg"
-            loadDisplayMode="scaleToFill"
-            loadWidth="1920"
-            loadHeight="1080" />
+            loadDisplayMode="scaleToFill" />
 
         <!-- Top Overhang Navigation Bar with Clear Pill Tabs -->
         <Rectangle
@@ -37,13 +34,14 @@
             color="#3B2C60" />
 
         <Group id="headerGroup" translation="[96, 24]">
+            <!-- Non-interactive brand emblem (static dark/cyan, never yellow) -->
             <Rectangle width="138" height="75" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="132" height="69" color="#EBE01E" />
+            <Rectangle translation="[3, 3]" width="132" height="69" color="#1D1634" />
             <Label
                 width="138"
                 height="75"
                 text="CH 62"
-                color="#16161E"
+                color="#EBEBEB"
                 font="font:MediumBoldSystemFont"
                 horizAlign="center"
                 vertAlign="center" />
@@ -65,20 +63,20 @@
                 translation="[1545, 12]"
                 width="183"
                 height="51"
-                color="#18A8E4" />
+                color="#3B2C60" />
             <Rectangle
                 id="statusPillBg"
                 translation="[1548, 15]"
                 width="177"
                 height="45"
-                color="#201638" />
+                color="#1D1634" />
             <Label
                 id="statusPillLabel"
                 translation="[1545, 12]"
                 width="183"
                 height="51"
                 text="ON DEMAND"
-                color="#EBE01E"
+                color="#24D4E6"
                 font="font:SmallestBoldSystemFont"
                 horizAlign="center"
                 vertAlign="center" />
@@ -130,8 +128,7 @@
                 color="#EBEBEB"
                 font="font:LargeBoldSystemFont"
                 wrap="true"
-                maxLines="2"
-                ellipsizeOnTruncation="true" />
+                maxLines="2" />
 
             <Label
                 id="featuredDescLabel"
@@ -142,8 +139,7 @@
                 color="#D4CCE4"
                 font="font:SmallSystemFont"
                 wrap="true"
-                maxLines="3"
-                ellipsizeOnTruncation="true" />
+                maxLines="3" />
 
             <Label
                 id="featuredHintLabel"
