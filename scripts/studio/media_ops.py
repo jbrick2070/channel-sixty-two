@@ -1,0 +1,389 @@
+"""Backend media, feed, GitHub Pages, and Roku operations for Channel 62 Studio."""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import shutil
+import subprocess
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from typing import Callable
+
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+DOCS_DIR = ROOT_DIR / "docs"
+DOCS_FEED_PATH = DOCS_DIR / "feed.json"
+DOCS_MEDIA_DIR = DOCS_DIR / "media"
+DEFAULT_TESTCARD = ROOT_DIR / "assets" / "source" / "channel62-testcard.jpg"
+ENV_PATH = ROOT_DIR / ".env"
+PAGES_BASE = "https://jbrick2070.github.io/channel-sixty-two"
+GITHUB_SOFT_FILE_MB = 48.0
+GITHUB_HARD_FILE_MB = 95.0
+
+LogFn = Callable[[str], None]
+
+
+def slugify(value: str) -> str:
+    cleaned = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+    return cleaned[:48] or "channel62-item"
+
+
+def format_duration(seconds: float) -> str:
+    total = max(0, round(seconds))
+    hours, rem = divmod(total, 3600)
+    mins, secs = divmod(rem, 60)
+    if hours > 0:
+        return f"{hours}:{mins:02d}:{secs:02d}"
+    return f"{mins}:{secs:02d}"
+
+
+def load_feed() -> dict:
+    return json.loads(DOCS_FEED_PATH.read_text(encoding="utf-8"))
+
+
+def save_feed(feed: dict) -> None:
+    DOCS_FEED_PATH.write_text(f"{json.dumps(feed, indent=2)}\n", encoding="utf-8")
+
+
+def get_docs_media_stats() -> tuple[int, float]:
+    if not DOCS_MEDIA_DIR.exists():
+        return 0, 0.0
+    files = [p for p in DOCS_MEDIA_DIR.iterdir() if p.is_file()]
+    total_bytes = sum(p.stat().st_size for p in files)
+    return len(files), total_bytes / (1024 * 1024)
+
+
+def load_roku_host() -> str:
+    if ENV_PATH.exists():
+        for raw_line in ENV_PATH.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if line.startswith("ROKU_HOST="):
+                return line.split("=", 1)[1].strip().strip('"').strip("'")
+    return os.environ.get("ROKU_HOST", "192.168.26.140").strip()
+
+
+def probe_duration_seconds(media_path: Path) -> float:
+    out = subprocess.check_output(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=noprint_wrappers=1:nokey=1",
+            str(media_path),
+        ],
+        text=True,
+        creationflags=_no_window_flag(),
+    ).strip()
+    return float(out or 0.0)
+
+
+def _no_window_flag() -> int:
+    return getattr(subprocess, "CREATE_NO_WINDOW", 0)
+
+
+def run_logged_command(cmd: list[str], cwd: Path, log: LogFn) -> int:
+    proc = subprocess.Popen(
+        cmd,
+        cwd=str(cwd),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        creationflags=_no_window_flag(),
+    )
+    assert proc.stdout is not None
+    for line in proc.stdout:
+        stripped = line.rstrip()
+        if stripped:
+            log(stripped)
+    return proc.wait()
+
+
+def extract_thumbnail(video_path: Path, out_jpg: Path, at_seconds: float = 8.0) -> None:
+    dur = probe_duration_seconds(video_path)
+    seek = min(at_seconds, max(0.5, dur * 0.2)) if dur > 1.0 else 0.0
+    cmd = [
+        "ffmpeg",
+        "-y",
+        "-ss",
+        f"{seek:.2f}",
+        "-i",
+        str(video_path),
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-vf",
+        "scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:(ow-iw)/2:(oh-ih)/2:color=#16161E",
+        str(out_jpg),
+    ]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=_no_window_flag())
+
+
+def encode_video_to_docs(
+    src_video: Path,
+    slug: str,
+    log: LogFn,
+    custom_poster: Path | None = None,
+) -> tuple[str, str, str, float]:
+    DOCS_MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+    out_mp4 = DOCS_MEDIA_DIR / f"{slug}.mp4"
+    out_jpg = DOCS_MEDIA_DIR / f"{slug}.jpg"
+
+    log(f"Encoding video -> docs/media/{slug}.mp4 ...")
+    rc = run_logged_command(
+        [
+            "ffmpeg",
+            "-y",
+            "-i",
+            str(src_video),
+            "-c:v",
+            "libx264",
+            "-profile:v",
+            "high",
+            "-level",
+            "4.0",
+            "-pix_fmt",
+            "yuv420p",
+            "-crf",
+            "23",
+            "-maxrate",
+            "1350k",
+            "-bufsize",
+            "2700k",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "128k",
+            "-movflags",
+            "+faststart",
+            str(out_mp4),
+        ],
+        ROOT_DIR,
+        log,
+    )
+    if rc != 0:
+        raise RuntimeError(f"FFmpeg exited with code {rc}")
+
+    if custom_poster and custom_poster.exists():
+        _save_resized_poster(custom_poster, out_jpg)
+    else:
+        extract_thumbnail(out_mp4, out_jpg)
+
+    dur_label = format_duration(probe_duration_seconds(out_mp4))
+    size_mb = out_mp4.stat().st_size / (1024 * 1024)
+    return (
+        f"{PAGES_BASE}/media/{slug}.mp4",
+        f"{PAGES_BASE}/media/{slug}.jpg",
+        dur_label,
+        size_mb,
+    )
+
+
+def build_audio_plus_art_mp4(
+    src_audio: Path,
+    slug: str,
+    log: LogFn,
+    cover_image: Path | None = None,
+) -> tuple[str, str, str, float]:
+    DOCS_MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+    art = cover_image if (cover_image and cover_image.exists()) else DEFAULT_TESTCARD
+    if not art.exists():
+        raise FileNotFoundError(f"Cover art not found: {art}")
+
+    out_mp4 = DOCS_MEDIA_DIR / f"{slug}.mp4"
+    out_jpg = DOCS_MEDIA_DIR / f"{slug}.jpg"
+
+    log(f"Building Old-Time Radio MP4 from {src_audio.name} + {art.name} ...")
+    rc = run_logged_command(
+        [
+            "ffmpeg",
+            "-y",
+            "-loop",
+            "1",
+            "-framerate",
+            "12",
+            "-i",
+            str(art),
+            "-i",
+            str(src_audio),
+            "-vf",
+            "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2:color=#16161E,format=yuv420p",
+            "-c:v",
+            "libx264",
+            "-tune",
+            "stillimage",
+            "-profile:v",
+            "high",
+            "-level",
+            "4.0",
+            "-g",
+            "48",
+            "-crf",
+            "26",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "96k",
+            "-shortest",
+            "-movflags",
+            "+faststart",
+            str(out_mp4),
+        ],
+        ROOT_DIR,
+        log,
+    )
+    if rc != 0:
+        raise RuntimeError(f"FFmpeg audio+art build exited with code {rc}")
+
+    _save_resized_poster(art, out_jpg)
+    dur_label = format_duration(probe_duration_seconds(out_mp4))
+    size_mb = out_mp4.stat().st_size / (1024 * 1024)
+    return (
+        f"{PAGES_BASE}/media/{slug}.mp4",
+        f"{PAGES_BASE}/media/{slug}.jpg",
+        dur_label,
+        size_mb,
+    )
+
+
+def _save_resized_poster(src_image: Path, out_jpg: Path) -> None:
+    from PIL import Image, ImageOps
+
+    img = Image.open(src_image).convert("RGB")
+    fitted = ImageOps.fit(img, (640, 360), method=Image.Resampling.LANCZOS)
+    fitted.save(out_jpg, format="JPEG", quality=90)
+
+
+def upsert_feed_item(feed: dict, row_id: str, item: dict, prepend: bool = True) -> dict:
+    row = next((r for r in feed.get("rows", []) if r.get("id") == row_id), None)
+    if row is None:
+        raise ValueError(f"Unknown row id: {row_id}")
+    items = row.setdefault("items", [])
+    for idx, existing in enumerate(items):
+        if existing.get("id") == item.get("id"):
+            items[idx] = item
+            return feed
+    if prepend:
+        items.insert(0, item)
+    else:
+        items.append(item)
+    return feed
+
+
+def update_live_channel_config(
+    feed: dict,
+    live_active: bool,
+    hls_url: str,
+    title: str,
+    description: str,
+) -> dict:
+    feed.setdefault("channel", {})["liveActive"] = live_active
+    live_row = next((r for r in feed.get("rows", []) if r.get("id") == "live"), None)
+    if live_row is None:
+        return feed
+
+    items = live_row.setdefault("items", [])
+    live_slot = next((it for it in items if it.get("id") == "ch62-live-slot"), None)
+    if live_slot is None:
+        live_slot = {
+            "id": "ch62-live-slot",
+            "category": "ON AIR / LIVE",
+            "mediaType": "live",
+            "posterUrl": "pkg:/images/poster_live.jpg",
+        }
+        items.append(live_slot)
+
+    live_slot["title"] = title.strip() or "Studio Livestream"
+    live_slot["description"] = description.strip() or "Live Channel 62 studio broadcast."
+    if live_active and hls_url.strip():
+        live_slot["streamFormat"] = "hls"
+        live_slot["streamUrl"] = hls_url.strip()
+        live_slot["durationLabel"] = "LIVE"
+        live_slot["isLive"] = True
+        # Move live slot to top of Featured & Live while on air
+        items.remove(live_slot)
+        items.insert(0, live_slot)
+    else:
+        live_slot["streamFormat"] = "mp4"
+        live_slot["streamUrl"] = "pkg:/media/channel62_id.mp4"
+        live_slot["durationLabel"] = "STANDBY"
+        live_slot["isLive"] = False
+        if hls_url.strip():
+            live_slot["savedLiveUrl"] = hls_url.strip()
+    return feed
+
+
+def publish_docs_to_github(commit_message: str, log: LogFn) -> None:
+    log("Staging docs/ changes...")
+    rc = run_logged_command(["git", "add", "docs"], ROOT_DIR, log)
+    if rc != 0:
+        raise RuntimeError("git add docs failed")
+
+    status = subprocess.check_output(
+        ["git", "status", "--porcelain", "docs"],
+        cwd=str(ROOT_DIR),
+        text=True,
+        creationflags=_no_window_flag(),
+    ).strip()
+
+    if not status:
+        log("No changes inside docs/ to commit.")
+        return
+
+    rc = run_logged_command(["git", "commit", "-m", commit_message], ROOT_DIR, log)
+    if rc != 0:
+        raise RuntimeError("git commit failed")
+
+    rc = run_logged_command(["git", "push", "origin", "main"], ROOT_DIR, log)
+    if rc != 0:
+        raise RuntimeError("git push origin main failed")
+    log("Pushed docs/ to GitHub. GitHub Pages workflow will refresh feed.json shortly.")
+
+
+def deploy_to_roku(log: LogFn) -> None:
+    node_bin = shutil.which("node") or "node"
+    rc = run_logged_command([node_bin, "scripts/deploy.mjs"], ROOT_DIR, log)
+    if rc != 0:
+        raise RuntimeError(f"Roku deploy exited with code {rc}")
+
+
+def query_roku_status(host: str) -> dict[str, str]:
+    info: dict[str, str] = {"host": host, "reachable": "no", "activeApp": "-", "model": "-", "ecpMode": "-"}
+    try:
+        with urllib.request.urlopen(f"http://{host}:8060/query/device-info", timeout=3) as resp:
+            xml_text = resp.read().decode("utf-8", errors="replace")
+            info["reachable"] = "yes"
+            info["model"] = _extract_xml_tag(xml_text, "model-name") or "Roku"
+            info["osVersion"] = _extract_xml_tag(xml_text, "software-version") or "-"
+            info["ecpMode"] = _extract_xml_tag(xml_text, "ecp-setting-mode") or "-"
+        with urllib.request.urlopen(f"http://{host}:8060/query/active-app", timeout=3) as resp:
+            app_xml = resp.read().decode("utf-8", errors="replace")
+            info["activeApp"] = _extract_xml_tag(app_xml, "app") or "Home"
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        info["error"] = str(exc)
+    return info
+
+
+def check_pages_feed() -> tuple[int, str]:
+    url = f"{PAGES_BASE}/feed.json?nocache={int(time.time())}"
+    try:
+        with urllib.request.urlopen(url, timeout=5) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            count = sum(len(r.get("items", [])) for r in data.get("rows", []))
+            live = bool(data.get("channel", {}).get("liveActive"))
+            return resp.status, f"{count} items live ({'ON AIR' if live else 'ON DEMAND'})"
+    except Exception as exc:
+        return 0, str(exc)
+
+
+def _extract_xml_tag(xml_text: str, tag: str) -> str:
+    match = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", xml_text, re.DOTALL)
+    return match.group(1).strip() if match else ""

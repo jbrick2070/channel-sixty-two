@@ -40,6 +40,15 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
    npm run deeplink -- input ch62-station-id short-form
    ```
 
+## Channel 62 Studio (Desktop App)
+
+Double-click [Channel62-Studio.cmd](file:///d:/channel-sixty-two/Channel62-Studio.cmd) or run `npm run studio` to open the standalone Windows desktop app (**Channel 62 Studio**) for:
+- Reordering, editing, or deleting items in your channel rows with thumbnail previews
+- Encoding local videos or adding external HTTPS / Cloudflare R2 / HLS URLs
+- Building Old-Time Radio MP4s from audio + cover art
+- Flipping the **ON AIR LIVE** switch for `.m3u8` livestreams
+- One-click publishing `docs/` to GitHub Pages and sideloading builds to your Roku
+
 ## Updating Content Without Rebuilding the App
 
 Enable **GitHub Pages** on `docs/` (or point `remoteFeedUrl` in `src/data/feed.json` to your CDN/object storage). Whenever you add H.264/AAC `.mp4` videos, `.m3u8` HLS livestreams, and `640×360` poster images to `docs/feed.json`, the channel picks up the changes automatically on launch.

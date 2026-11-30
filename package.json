@@ -10,7 +10,8 @@
     "deploy": "node scripts/deploy.mjs",
     "deeplink": "node scripts/test-deeplink.mjs",
     "assets": "python scripts/generate_assets.py",
-    "add-video": "node scripts/add-video.mjs"
+    "add-video": "node scripts/add-video.mjs",
+    "studio": "pythonw scripts/studio/app.py"
   },
   "repository": {
     "type": "git",
