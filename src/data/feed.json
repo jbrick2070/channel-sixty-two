@@ -1,92 +1,146 @@
 {
   "channel": {
     "name": "Channel 62",
-    "tagline": "OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE",
+    "tagline": "SHAKESPEARE  •  OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE",
     "liveActive": false,
     "remoteFeedUrl": "https://jbrick2070.github.io/channel-sixty-two/feed.json"
   },
-  "rows": [
+  "sections": [
     {
-      "id": "live",
-      "title": "Live & On Now",
-      "items": [
+      "id": "featured",
+      "title": "Featured",
+      "rows": [
         {
-          "id": "ch62-station-id",
-          "title": "Channel 62 Station ID",
-          "category": "BROADCAST SIGNAL",
-          "description": "Official Channel 62 broadcast test signal and bumper. Replace or expand this row with your active HLS livestream (.m3u8) anytime.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_id.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
-        },
-        {
-          "id": "ch62-live-slot",
-          "title": "Studio Livestream Slot",
-          "category": "ON AIR / LIVE",
-          "description": "Standby broadcast slot. Point streamUrl to an HTTPS HLS (.m3u8) feed and set isLive: true when broadcasting live from OBS or FFmpeg.",
-          "mediaType": "live",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_live.jpg",
-          "durationLabel": "STANDBY",
-          "isLive": false
+          "id": "live",
+          "title": "On Now",
+          "items": [
+            {
+              "id": "ch62-station-id",
+              "title": "Channel 62 Station ID",
+              "category": "BROADCAST SIGNAL",
+              "language": "English",
+              "description": "Official Channel 62 broadcast test signal and bumper. Catalog refreshes automatically on launch.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_id.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            },
+            {
+              "id": "ch62-live-slot",
+              "title": "Channel 62 Live",
+              "category": "LIVE CHANNEL",
+              "language": "English",
+              "description": "Standby live channel slot — switches live automatically whenever Channel 62 goes On Air.",
+              "mediaType": "live",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_live.jpg",
+              "durationLabel": "STANDBY",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
-      "id": "otr",
-      "title": "Old-Time Radio",
-      "items": [
+      "id": "shakespeare",
+      "title": "Shakespeare",
+      "rows": [
         {
-          "id": "ch62-otr-sample",
-          "title": "Midnight Radio Theater (Slot Ready)",
-          "category": "OLD-TIME RADIO",
-          "description": "Public-domain old-time radio video slot. Drop H.264/AAC MP4 or HLS URLs from your CDN/bucket here to stream classic broadcasts.",
-          "mediaType": "episode",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_otr.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "shakespeare-en",
+          "title": "Shakespeare — English",
+          "items": [
+            {
+              "id": "ch62-shakespeare-standby",
+              "title": "Shakespeare Collection Loading...",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "Connecting to Channel 62's remote catalog for multilingual Shakespeare broadcasts.",
+              "mediaType": "episode",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_otr.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playlists",
+      "title": "Radio",
+      "rows": [
+        {
+          "id": "otr-classics",
+          "title": "Old-Time Radio Classics",
+          "items": [
+            {
+              "id": "ch62-otr-sample",
+              "title": "Midnight Radio Theater",
+              "category": "OLD-TIME RADIO",
+              "language": "English",
+              "description": "Curated non-Shakespeare radio drama playlists.",
+              "mediaType": "episode",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_otr.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
       "id": "art",
-      "title": "Video Art",
-      "items": [
+      "title": "Film & Art",
+      "rows": [
         {
-          "id": "ch62-art-sample",
-          "title": "Signal Drift #01 (Slot Ready)",
-          "category": "VIDEO ART",
-          "description": "Original generative visuals, CRT experiments, and looping ambient reels. Auto-play keeps the next piece rolling seamlessly.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_art.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "art-reels",
+          "title": "Music Videos & Visual Art",
+          "items": [
+            {
+              "id": "ch62-art-sample",
+              "title": "Signal Drift #01",
+              "category": "VIDEO ART",
+              "language": "Visual",
+              "description": "Music videos, VJ mixes, and generative visual experiments.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_art.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
       "id": "demos",
       "title": "App Demos",
-      "items": [
+      "rows": [
         {
-          "id": "ch62-demo-sample",
-          "title": "Builder Showcase (Slot Ready)",
-          "category": "APP DEMOS",
-          "description": "Software walkthroughs, tool showcases, and developer demos formatted for 1080p living-room playback.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_demos.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "demos-tools",
+          "title": "Software & OBS Tools",
+          "items": [
+            {
+              "id": "ch62-demo-sample",
+              "title": "Builder Showcase",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Walkthroughs and showcases of tools built by Jeffrey Brick.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_demos.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            }
+          ]
         }
       ]
     }

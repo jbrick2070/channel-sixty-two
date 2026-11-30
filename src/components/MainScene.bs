@@ -1,9 +1,11 @@
 import "pkg:/source/feedParser.bs"
 
 sub init()
-    m.taglineLabel = m.top.findNode("taglineLabel")
+    m.hubGrid = m.top.findNode("hubGrid")
     m.statusPillBg = m.top.findNode("statusPillBg")
     m.statusPillLabel = m.top.findNode("statusPillLabel")
+    m.breadcrumbLabel = m.top.findNode("breadcrumbLabel")
+    m.counterLabel = m.top.findNode("counterLabel")
     m.featuredMetaLabel = m.top.findNode("featuredMetaLabel")
     m.featuredTitleLabel = m.top.findNode("featuredTitleLabel")
     m.featuredDescLabel = m.top.findNode("featuredDescLabel")
@@ -14,12 +16,15 @@ sub init()
     m.errorMessageLabel = m.top.findNode("errorMessageLabel")
 
     m.feedRoot = invalid
+    m.activeSectionIndex = 0
     m.activeRowIndex = 0
     m.activeColIndex = 0
     m.launchBeaconSent = false
     m.pendingDeepLink = invalid
     m.lastFeaturedPosterUri = ""
 
+    m.hubGrid.observeField("itemFocused", "onHubTabFocused")
+    m.hubGrid.observeField("itemSelected", "onHubTabSelected")
     m.rowList.observeField("rowItemFocused", "onRowItemFocused")
     m.rowList.observeField("rowItemSelected", "onRowItemSelected")
     m.videoPlayer.observeField("state", "onVideoStateChanged")
@@ -59,11 +64,6 @@ end sub
 
 sub applyFeed(feedRoot as Object)
     m.feedRoot = feedRoot
-    m.rowList.content = feedRoot
-
-    if feedRoot.tagline <> invalid and feedRoot.tagline <> ""
-        m.taglineLabel.text = feedRoot.tagline
-    end if
 
     if feedRoot.liveActive = true
         m.statusPillBg.color = "#DA3030"
@@ -75,13 +75,14 @@ sub applyFeed(feedRoot as Object)
         m.statusPillLabel.text = "ON DEMAND"
     end if
 
+    buildHubTabs()
+    if m.activeSectionIndex >= feedRoot.getChildCount()
+        m.activeSectionIndex = 0
+    end if
+    selectSection(m.activeSectionIndex, false)
+
     if not m.videoPlayer.visible and not m.errorOverlay.visible
         m.rowList.setFocus(true)
-    end if
-
-    firstItem = getItemAt(0, 0)
-    if firstItem <> invalid
-        updateSpotlight(firstItem)
     end if
 
     if m.pendingDeepLink <> invalid
@@ -91,6 +92,70 @@ sub applyFeed(feedRoot as Object)
     end if
 
     sendLaunchBeaconOnce()
+end sub
+
+sub buildHubTabs()
+    if m.feedRoot = invalid then return
+    hubRoot = CreateObject("roSGNode", "ContentNode")
+    secCount = m.feedRoot.getChildCount()
+    for i = 0 to secCount - 1
+        sec = m.feedRoot.getChild(i)
+        if sec <> invalid
+            tabNode = hubRoot.createChild("ContentNode")
+            tabNode.id = sec.id
+            tabNode.title = sec.title
+            tabNode.addFields({ isActiveTab: (i = m.activeSectionIndex) })
+        end if
+    end for
+    m.hubGrid.numColumns = secCount
+    m.hubGrid.content = hubRoot
+end sub
+
+sub updateHubTabActiveState()
+    hubRoot = m.hubGrid.content
+    if hubRoot = invalid then return
+    count = hubRoot.getChildCount()
+    for i = 0 to count - 1
+        tabNode = hubRoot.getChild(i)
+        if tabNode <> invalid
+            tabNode.isActiveTab = (i = m.activeSectionIndex)
+        end if
+    end for
+end sub
+
+sub selectSection(secIndex as Integer, moveFocusToRows as Boolean)
+    if m.feedRoot = invalid then return
+    if secIndex < 0 or secIndex >= m.feedRoot.getChildCount() then return
+
+    m.activeSectionIndex = secIndex
+    updateHubTabActiveState()
+
+    secNode = m.feedRoot.getChild(secIndex)
+    m.rowList.content = secNode
+    m.rowList.jumpToRowItem = [0, 0]
+
+    firstItem = getItemAt(0, 0)
+    if firstItem <> invalid
+        updateSpotlight(firstItem, 0, 0)
+    end if
+
+    if moveFocusToRows
+        m.rowList.setFocus(true)
+    end if
+end sub
+
+sub onHubTabFocused()
+    idx = m.hubGrid.itemFocused
+    if idx >= 0 and idx <> m.activeSectionIndex
+        selectSection(idx, false)
+    end if
+end sub
+
+sub onHubTabSelected()
+    idx = m.hubGrid.itemSelected
+    if idx >= 0
+        selectSection(idx, true)
+    end if
 end sub
 
 sub sendLaunchBeaconOnce()
@@ -105,18 +170,31 @@ sub onRowItemFocused()
     if focused = invalid or focused.Count() < 2 then return
     item = getItemAt(focused[0], focused[1])
     if item <> invalid
-        updateSpotlight(item)
+        updateSpotlight(item, focused[0], focused[1])
     end if
 end sub
 
 sub onRowItemSelected()
     selected = m.rowList.rowItemSelected
     if selected = invalid or selected.Count() < 2 then return
-    playItemAt(selected[0], selected[1])
+    playItemAt(m.activeSectionIndex, selected[0], selected[1])
 end sub
 
-sub updateSpotlight(item as Object)
-    categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : "CHANNEL 62"
+sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
+    secNode = getCurrentSection()
+    rowNode = secNode <> invalid ? secNode.getChild(rowIndex) : invalid
+    secTitle = secNode <> invalid ? UCase(secNode.title) : "HOME"
+    rowTitle = rowNode <> invalid ? UCase(rowNode.title) : "LINEUP"
+    totalInRow = rowNode <> invalid ? rowNode.getChildCount() : 1
+
+    m.breadcrumbLabel.text = secTitle + "  ›  " + rowTitle
+    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr()
+
+    categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : rowTitle
+    if item.languageLabel <> invalid and item.languageLabel <> ""
+        categoryText = categoryText + "   •   " + UCase(item.languageLabel)
+    end if
+
     if item.live = true
         m.featuredMetaLabel.text = categoryText + "   •   LIVE STREAM"
         m.featuredMetaLabel.color = "#EB4848"
@@ -135,10 +213,16 @@ sub updateSpotlight(item as Object)
     m.featuredPoster.uri = posterUri
 end sub
 
-sub playItemAt(rowIndex as Integer, colIndex as Integer)
-    item = getItemAt(rowIndex, colIndex)
+sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
+    if m.feedRoot = invalid then return
+    secNode = m.feedRoot.getChild(secIndex)
+    if secNode = invalid then return
+    rowNode = secNode.getChild(rowIndex)
+    if rowNode = invalid then return
+    item = rowNode.getChild(colIndex)
     if item = invalid then return
 
+    m.activeSectionIndex = secIndex
     m.activeRowIndex = rowIndex
     m.activeColIndex = colIndex
     startPlayback(item)
@@ -191,7 +275,8 @@ end sub
 
 sub playNextInRow()
     if m.feedRoot = invalid then return
-    rowNode = m.feedRoot.getChild(m.activeRowIndex)
+    secNode = m.feedRoot.getChild(m.activeSectionIndex)
+    rowNode = secNode <> invalid ? secNode.getChild(m.activeRowIndex) : invalid
     if rowNode = invalid or rowNode.getChildCount() = 0
         stopPlayback()
         return
@@ -203,7 +288,7 @@ sub playNextInRow()
     end if
 
     m.rowList.jumpToRowItem = [m.activeRowIndex, nextCol]
-    playItemAt(m.activeRowIndex, nextCol)
+    playItemAt(m.activeSectionIndex, m.activeRowIndex, nextCol)
 end sub
 
 sub showPlaybackError(message as String)
@@ -235,8 +320,10 @@ sub processDeepLink(node as Object)
 
     match = findItemIndicesById(targetId)
     if match <> invalid
+        selectSection(match.secIndex, false)
+        m.hubGrid.jumpToItem = match.secIndex
         m.rowList.jumpToRowItem = [match.rowIndex, match.colIndex]
-        playItemAt(match.rowIndex, match.colIndex)
+        playItemAt(match.secIndex, match.rowIndex, match.colIndex)
     else
         print "Channel 62: deep link contentId not found: "; targetId
         stopPlayback()
@@ -252,25 +339,37 @@ sub onMemoryWarning()
     end if
 end sub
 
-function getItemAt(rowIndex as Integer, colIndex as Integer) as Object
+function getCurrentSection() as Object
     if m.feedRoot = invalid then return invalid
-    if rowIndex < 0 or rowIndex >= m.feedRoot.getChildCount() then return invalid
-    rowNode = m.feedRoot.getChild(rowIndex)
+    if m.activeSectionIndex < 0 or m.activeSectionIndex >= m.feedRoot.getChildCount() then return invalid
+    return m.feedRoot.getChild(m.activeSectionIndex)
+end function
+
+function getItemAt(rowIndex as Integer, colIndex as Integer) as Object
+    secNode = getCurrentSection()
+    if secNode = invalid or rowIndex < 0 or rowIndex >= secNode.getChildCount() then return invalid
+    rowNode = secNode.getChild(rowIndex)
     if rowNode = invalid or colIndex < 0 or colIndex >= rowNode.getChildCount() then return invalid
     return rowNode.getChild(colIndex)
 end function
 
 function findItemIndicesById(targetId as String) as Object
     if m.feedRoot = invalid then return invalid
-    rowCount = m.feedRoot.getChildCount()
-    for r = 0 to rowCount - 1
-        rowNode = m.feedRoot.getChild(r)
-        if rowNode <> invalid
-            itemCount = rowNode.getChildCount()
-            for c = 0 to itemCount - 1
-                item = rowNode.getChild(c)
-                if item <> invalid and item.id = targetId
-                    return { rowIndex: r, colIndex: c }
+    secCount = m.feedRoot.getChildCount()
+    for s = 0 to secCount - 1
+        secNode = m.feedRoot.getChild(s)
+        if secNode <> invalid
+            rowCount = secNode.getChildCount()
+            for r = 0 to rowCount - 1
+                rowNode = secNode.getChild(r)
+                if rowNode <> invalid
+                    itemCount = rowNode.getChildCount()
+                    for c = 0 to itemCount - 1
+                        item = rowNode.getChild(c)
+                        if item <> invalid and item.id = targetId
+                            return { secIndex: s, rowIndex: r, colIndex: c }
+                        end if
+                    end for
                 end if
             end for
         end if
@@ -297,10 +396,29 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
         return false
     end if
 
-    if key = "play"
+    if m.hubGrid.isInFocusChain()
+        if key = "down"
+            m.rowList.setFocus(true)
+            return true
+        end if
+        return false
+    end if
+
+    if key = "up"
+        focused = m.rowList.rowItemFocused
+        if focused <> invalid and focused.Count() >= 1 and focused[0] = 0
+            m.hubGrid.jumpToItem = m.activeSectionIndex
+            m.hubGrid.setFocus(true)
+            return true
+        end if
+    else if key = "back"
+        m.hubGrid.jumpToItem = m.activeSectionIndex
+        m.hubGrid.setFocus(true)
+        return true
+    else if key = "play"
         focused = m.rowList.rowItemFocused
         if focused <> invalid and focused.Count() >= 2
-            playItemAt(focused[0], focused[1])
+            playItemAt(m.activeSectionIndex, focused[0], focused[1])
             return true
         end if
     end if

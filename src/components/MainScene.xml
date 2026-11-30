@@ -23,44 +23,46 @@
             loadWidth="1920"
             loadHeight="1080" />
 
-        <!-- Header -->
-        <Group id="headerGroup" translation="[96, 45]">
-            <Rectangle width="156" height="60" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="150" height="54" color="#EBE01E" />
+        <!-- Top Overhang Header with Channel Badge, Hub Tabs, and Live Pill -->
+        <Group id="headerGroup" translation="[96, 36]">
+            <Rectangle width="144" height="54" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="138" height="48" color="#EBE01E" />
             <Label
-                width="156"
-                height="60"
+                width="144"
+                height="54"
                 text="CH 62"
                 color="#16161E"
                 font="font:MediumBoldSystemFont"
                 horizAlign="center"
                 vertAlign="center" />
 
-            <Label
-                id="taglineLabel"
-                translation="[180, 12]"
-                width="1260"
-                height="36"
-                text="OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE"
-                color="#EBEBEB"
-                font="font:SmallBoldSystemFont"
-                vertAlign="center" />
+            <!-- Top Hub Navigation Tabs -->
+            <MarkupGrid
+                id="hubGrid"
+                translation="[174, 3]"
+                itemComponentName="HubTabItem"
+                numColumns="5"
+                numRows="1"
+                itemSize="[246, 51]"
+                itemSpacing="[12, 0]"
+                drawFocusFeedback="false"
+                vertFocusAnimationStyle="fixedFocus" />
 
             <Rectangle
                 id="statusPillBorder"
-                translation="[1512, 9]"
+                translation="[1512, 6]"
                 width="216"
                 height="42"
                 color="#18A8E4" />
             <Rectangle
                 id="statusPillBg"
-                translation="[1515, 12]"
+                translation="[1515, 9]"
                 width="210"
                 height="36"
                 color="#201638" />
             <Label
                 id="statusPillLabel"
-                translation="[1512, 9]"
+                translation="[1512, 6]"
                 width="216"
                 height="42"
                 text="ON DEMAND"
@@ -70,25 +72,47 @@
                 vertAlign="center" />
         </Group>
 
+        <!-- Transparent Breadcrumb & Position Indicator -->
+        <Group id="breadcrumbGroup" translation="[96, 108]">
+            <Label
+                id="breadcrumbLabel"
+                width="1152"
+                height="30"
+                text="CH 62"
+                color="#24D4E6"
+                font="font:SmallestBoldSystemFont"
+                vertAlign="center" />
+            <Label
+                id="counterLabel"
+                translation="[1164, 0]"
+                width="564"
+                height="30"
+                text=""
+                color="#D4CCE4"
+                font="font:SmallestBoldSystemFont"
+                horizAlign="right"
+                vertAlign="center" />
+        </Group>
+
         <!-- Featured / Focused Item Spotlight -->
-        <Group id="spotlightGroup" translation="[96, 132]">
-            <Rectangle width="1728" height="318" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="1722" height="312" color="#22163AE0" />
-            <Rectangle width="9" height="318" color="#EBE01E" />
+        <Group id="spotlightGroup" translation="[96, 147]">
+            <Rectangle width="1728" height="294" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="1722" height="288" color="#22163AE0" />
+            <Rectangle width="9" height="294" color="#EBE01E" />
 
             <Label
                 id="featuredMetaLabel"
-                translation="[39, 27]"
-                width="1068"
-                height="30"
+                translation="[39, 24]"
+                width="1104"
+                height="27"
                 text="CHANNEL 62"
                 color="#EBE01E"
                 font="font:SmallestBoldSystemFont" />
 
             <Label
                 id="featuredTitleLabel"
-                translation="[39, 66]"
-                width="1068"
+                translation="[39, 60]"
+                width="1104"
                 height="96"
                 text="Loading Channel 62..."
                 color="#EBEBEB"
@@ -99,9 +123,9 @@
 
             <Label
                 id="featuredDescLabel"
-                translation="[39, 171]"
-                width="1068"
-                height="84"
+                translation="[39, 165]"
+                width="1104"
+                height="78"
                 text=""
                 color="#D4CCE4"
                 font="font:SmallSystemFont"
@@ -111,38 +135,38 @@
 
             <Label
                 id="featuredHintLabel"
-                translation="[39, 267]"
-                width="1068"
+                translation="[39, 252]"
+                width="1104"
                 height="27"
-                text="PRESS OK OR PLAY TO WATCH   •   AUTO-PLAY CONTINUES NEXT ITEM"
+                text="PRESS OK TO WATCH   •   ↑ FOR SECTIONS"
                 color="#24D4E6"
                 font="font:SmallestBoldSystemFont" />
 
-            <!-- Double-bevel Cyan/Yellow frame on the Spotlight Poster -->
+            <!-- Double-bevel Cyan/Yellow frame on Spotlight Poster (492x276) -->
             <Rectangle
-                translation="[1158, 6]"
-                width="540"
-                height="306"
+                translation="[1194, 3]"
+                width="504"
+                height="288"
                 color="#18A8E4" />
             <Rectangle
-                translation="[1161, 9]"
-                width="534"
-                height="300"
+                translation="[1197, 6]"
+                width="498"
+                height="282"
                 color="#EBE01E" />
             <Poster
                 id="featuredPoster"
-                translation="[1164, 12]"
-                width="528"
-                height="294"
+                translation="[1200, 9]"
+                width="492"
+                height="276"
                 loadDisplayMode="scaleToZoom"
-                loadWidth="528"
-                loadHeight="294" />
+                loadWidth="492"
+                loadHeight="276" />
         </Group>
 
-        <!-- Category Rails -->
+        <!-- Nested Playlist / Language Rails -->
         <RowList
             id="rowList"
-            translation="[96, 480]"
+            translation="[96, 468]"
             itemComponentName="RailItem"
             numRows="2"
             itemSize="[1728, 264]"
@@ -150,6 +174,7 @@
             itemSpacing="[0, 24]"
             rowItemSpacing="[[24, 0]]"
             showRowLabel="[true]"
+            showRowCounter="[true]"
             rowLabelOffset="[[0, 12]]"
             rowLabelColor="#EBE01E"
             focusBitmapBlendColor="#EBE01E"

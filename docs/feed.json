@@ -1,104 +1,818 @@
 {
   "channel": {
     "name": "Channel 62",
-    "tagline": "OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE",
+    "tagline": "SHAKESPEARE  \u2022  RADIO  \u2022  FESTIVAL FILMS  \u2022  VIDEO ART  \u2022  DEMOS  \u2022  LIVE",
     "liveActive": false,
     "remoteFeedUrl": "https://jbrick2070.github.io/channel-sixty-two/feed.json"
   },
-  "rows": [
+  "sections": [
     {
-      "id": "live",
-      "title": "Featured & Live",
-      "items": [
+      "id": "featured",
+      "title": "Featured",
+      "rows": [
         {
-          "id": "ch62-we-like-you",
-          "title": "Channel Sixty-Two (We Like You!) — A UHF Correction Unit Music Video",
-          "category": "FEATURED MUSIC VIDEO",
-          "description": "Original Channel 62 UHF music video premiere. Broadcast test-card edition formatted for 720p/1080p living-room streaming.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
-          "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
-          "durationLabel": "3:43",
-          "isLive": false
-        },
-        {
-          "id": "ch62-station-id",
-          "title": "Channel 62 Station ID",
-          "category": "BROADCAST SIGNAL",
-          "description": "Official Channel 62 broadcast test signal and bumper. Replace or expand this row with your active HLS livestream (.m3u8) anytime.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_id.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
-        },
-        {
-          "id": "ch62-live-slot",
-          "title": "Studio Livestream Slot",
-          "category": "ON AIR / LIVE",
-          "description": "Standby broadcast slot. Point streamUrl to an HTTPS HLS (.m3u8) feed and set isLive: true when broadcasting live from OBS or FFmpeg.",
-          "mediaType": "live",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_live.jpg",
-          "durationLabel": "STANDBY",
-          "isLive": false
+          "id": "live",
+          "title": "Premieres & On Now",
+          "items": [
+            {
+              "id": "jeeves-ep01-gussie",
+              "title": "Simply Jeeves \u2014 Ep 1: Extricating Young Gussie",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "Adaptation of P. G. Wodehouse's 1915 short story 'The Birth of Jeeves' \u2014 1080p feature presentation.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/thumbnail.jpg",
+              "durationLabel": "8:24",
+              "isLive": false
+            },
+            {
+              "id": "ch62-we-like-you",
+              "title": "Channel Sixty-Two (We Like You!) \u2014 UHF Correction Unit",
+              "category": "FEATURED MUSIC VIDEO",
+              "language": "English",
+              "description": "Official Channel 62 UHF music video premiere formatted for living-room broadcast.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
+              "durationLabel": "3:43",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-weight-of-gold",
+              "title": "The Weight of Gold (Shakespearean Documentary)",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "Archival-style dramatic feature from the Channel 62 Shakespeare collection.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/thumbnail.jpg",
+              "durationLabel": "3:36",
+              "isLive": false
+            },
+            {
+              "id": "pink-panthers-stewart",
+              "title": "The Pink Panthers \u2014 A Patrick Stewart Tribute",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "Widescreen 1080p visual music & film tribute to Patrick Stewart.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/thumbnail.jpg",
+              "durationLabel": "5:43",
+              "isLive": false
+            },
+            {
+              "id": "codex-olympia",
+              "title": "Codex Olympia",
+              "category": "FILM FESTIVAL WINNER",
+              "language": "Visual",
+              "description": "8x Festival Award Winner, 23 Official Selections, 4x Finalist \u2014 visionary AI experimental cinema.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
+              "durationLabel": "20:51",
+              "isLive": false
+            },
+            {
+              "id": "golden-gate-glide",
+              "title": "Golden Gate Glide",
+              "category": "FILM FESTIVAL WINNER",
+              "language": "Visual",
+              "description": "Festival Award Winner & Official Selection \u2014 gliding San Francisco aerial and street cinematics.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/146a3b78-8cc8-423e-a4d7-bf840cf78b33/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/146a3b78-8cc8-423e-a4d7-bf840cf78b33/thumbnail.jpg",
+              "durationLabel": "3:02",
+              "isLive": false
+            },
+            {
+              "id": "ch62-live-slot",
+              "title": "Channel 62 Live",
+              "category": "LIVE CHANNEL",
+              "language": "English",
+              "description": "Standby live channel slot \u2014 switches to live broadcast automatically whenever Channel 62 goes On Air.",
+              "mediaType": "live",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_live.jpg",
+              "durationLabel": "STANDBY",
+              "isLive": false
+            },
+            {
+              "id": "ch62-station-id",
+              "title": "Channel 62 Station ID",
+              "category": "BROADCAST SIGNAL",
+              "language": "English",
+              "description": "Official Channel 62 broadcast test card signal and 440Hz identification tone.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "pkg:/media/channel62_id.mp4",
+              "posterUrl": "pkg:/images/poster_id.jpg",
+              "durationLabel": "0:08",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
-      "id": "otr",
-      "title": "Old-Time Radio",
-      "items": [
+      "id": "shakespeare",
+      "title": "Shakespeare",
+      "rows": [
         {
-          "id": "ch62-otr-sample",
-          "title": "Midnight Radio Theater (Slot Ready)",
-          "category": "OLD-TIME RADIO",
-          "description": "Public-domain old-time radio video slot. Drop H.264/AAC MP4 or HLS URLs from your CDN/bucket here to stream classic broadcasts.",
-          "mediaType": "episode",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_otr.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "shakespeare-en",
+          "title": "Shakespeare \u2014 English",
+          "items": [
+            {
+              "id": "shakespeare-en-weight-of-gold",
+              "title": "The Weight of Gold",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "Archival-style Shakespearean documentary and dramatic visual piece.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/thumbnail.jpg",
+              "durationLabel": "3:36",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-en-name-stripped-bare",
+              "title": "A Name Stripped Bare",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "Paper-origami visual staging of Shakespearean themes.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/43ae18cf-0aae-426f-87fc-98dd62ab81b2/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/43ae18cf-0aae-426f-87fc-98dd62ab81b2/thumbnail.jpg",
+              "durationLabel": "1:28",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-en-words-physics",
+              "title": "Shakespeare's Words as Physics: Paradox to Power",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "Exploring Shakespearean language through structure, paradox, and dramatic momentum.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a3a6695-4a0a-4d35-8793-906e391791a7/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a3a6695-4a0a-4d35-8793-906e391791a7/thumbnail.jpg",
+              "durationLabel": "4:49",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-en-atoms-empires",
+              "title": "From Atoms to Empires: Physical Scale of Shakespeare",
+              "category": "SHAKESPEARE",
+              "language": "English",
+              "description": "A visual essay on scale, cosmos, and Shakespeare's dramatic worlds.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/aed62fec-e8f3-4a92-b88d-96ad686e498a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/aed62fec-e8f3-4a92-b88d-96ad686e498a/thumbnail.jpg",
+              "durationLabel": "4:58",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "shakespeare-fr",
+          "title": "Shakespeare \u2014 Fran\u00e7ais",
+          "items": [
+            {
+              "id": "shakespeare-fr-tempest",
+              "title": "The Tempest in French (Radio Drama)",
+              "category": "SHAKESPEARE",
+              "language": "Fran\u00e7ais",
+              "description": "French-language audio-visual adaptation of Shakespeare's The Tempest.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e3168893-df02-4613-b4e2-d443cd30de0f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e3168893-df02-4613-b4e2-d443cd30de0f/thumbnail.jpg",
+              "durationLabel": "2:25",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-fr-maitresse",
+              "title": "Une ma\u00eetresse de verre et de faux pleurs",
+              "category": "SHAKESPEARE",
+              "language": "Fran\u00e7ais",
+              "description": "Shakespeare en fran\u00e7ais \u2014 poetic French-language dramatic radio visual.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/thumbnail.jpg",
+              "durationLabel": "2:22",
+              "isLive": false
+            },
+            {
+              "id": "shakespeare-fr-voix",
+              "title": "La voix qui enflamme l'amour",
+              "category": "SHAKESPEARE",
+              "language": "Fran\u00e7ais",
+              "description": "Shakespeare en fran\u00e7ais \u2014 radioteatro dramatic piece.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/thumbnail.jpg",
+              "durationLabel": "2:18",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "shakespeare-zh",
+          "title": "Shakespeare \u2014 \u4e2d\u6587 (Chinese)",
+          "items": [
+            {
+              "id": "shakespeare-zh-bronze-cannons",
+              "title": "\u94dc\u70ae\u4e0e\u4ea1\u7075\u7684\u9884\u8b66 (Bronze Cannons & Ghosts)",
+              "category": "SHAKESPEARE",
+              "language": "\u4e2d\u6587",
+              "description": "Chinese Shakespeare radio drama adapted from the classic Zhu Shenghao translation.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d4f5ee11-3fc9-4942-8146-4a7251128aaf/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d4f5ee11-3fc9-4942-8146-4a7251128aaf/thumbnail.jpg",
+              "durationLabel": "2:27",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "shakespeare-pa",
+          "title": "Shakespeare \u2014 \u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40 (Punjabi)",
+          "items": [
+            {
+              "id": "shakespeare-pa-scifi",
+              "title": "Shakespeare Sci-Fi Radio (Punjabi Edition)",
+              "category": "SHAKESPEARE",
+              "language": "\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40",
+              "description": "Punjabi-language Shakespeare sci-fi radio theater staging.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/48370a39-b4cd-43f6-95a7-89e3d2eace70/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/48370a39-b4cd-43f6-95a7-89e3d2eace70/thumbnail.jpg",
+              "durationLabel": "1:14",
+              "isLive": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playlists",
+      "title": "Radio",
+      "rows": [
+        {
+          "id": "jeeves-comedy",
+          "title": "Jeeves & Wodehouse Comedy",
+          "items": [
+            {
+              "id": "playlist-jeeves-ep01",
+              "title": "Simply Jeeves \u2014 Ep 1: Extricating Young Gussie",
+              "category": "JEEVES & COMEDY",
+              "language": "English",
+              "description": "1080p adaptation of P. G. Wodehouse's 1915 Jeeves & Wooster debut story.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/thumbnail.jpg",
+              "durationLabel": "8:24",
+              "isLive": false
+            },
+            {
+              "id": "jeeves-mechanics-farce",
+              "title": "Don't Panic, Jeeves: The Mechanics of Farce",
+              "category": "JEEVES & COMEDY",
+              "language": "English",
+              "description": "Behind the comedic clockwork and pacing of Jeeves and Wodehouse farce.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b170a5e2-441d-4914-9e5a-9ea10c8199fe/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b170a5e2-441d-4914-9e5a-9ea10c8199fe/thumbnail.jpg",
+              "durationLabel": "6:17",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "signal-lost-en",
+          "title": "Signal Lost & Classic Radio (EN)",
+          "items": [
+            {
+              "id": "otr-needle-fold",
+              "title": "Signal Lost: Needle Fold",
+              "category": "OLD-TIME RADIO",
+              "language": "English",
+              "description": "Full 1080p audio-visual radio drama from the Signal Lost broadcast archive.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c28828b4-b9f4-44a4-b12b-89e25d07961c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c28828b4-b9f4-44a4-b12b-89e25d07961c/thumbnail.jpg",
+              "durationLabel": "3:48",
+              "isLive": false
+            },
+            {
+              "id": "otr-being-frequency",
+              "title": "Signal Lost: Being Frequency",
+              "category": "OLD-TIME RADIO",
+              "language": "English",
+              "description": "Mystery broadcast episode rendered with generative CRT visuals.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/300c11cb-242b-483a-86d2-a121e92fa69b/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/300c11cb-242b-483a-86d2-a121e92fa69b/thumbnail.jpg",
+              "durationLabel": "4:18",
+              "isLive": false
+            },
+            {
+              "id": "otr-buck-rogers-1939",
+              "title": "Buck Rogers: The Gyrocosmic Relativator (1939)",
+              "category": "RADIO DRAMAS REBORN",
+              "language": "English",
+              "description": "April 5, 1939 classic Buck Rogers radio broadcast paired with Jeffrey's Visual Mix.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/thumbnail.jpg",
+              "durationLabel": "15:16",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "world-radio",
+          "title": "World Radio \u2014 Multilingual Dramas",
+          "items": [
+            {
+              "id": "world-es-pulso-cristal",
+              "title": "[ES] El pulso de cristal en el abismo",
+              "category": "WORLD RADIO",
+              "language": "Espa\u00f1ol",
+              "description": "Original Spanish-language science fiction radio drama.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/thumbnail.jpg",
+              "durationLabel": "2:22",
+              "isLive": false
+            },
+            {
+              "id": "world-ja-assassin-corpse",
+              "title": "[JA] Assassin Corpse (\u65e5\u672c\u8a9e\u30e9\u30b8\u30aa\u30c9\u30e9\u30de)",
+              "category": "WORLD RADIO",
+              "language": "\u65e5\u672c\u8a9e",
+              "description": "Japanese-language 1080p audio-visual suspense radio drama.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
+              "durationLabel": "4:18",
+              "isLive": false
+            },
+            {
+              "id": "world-zh-rainbow-gift",
+              "title": "[ZH] Rainbow Gift (\u4e2d\u6587\u5e7f\u64ad\u5267)",
+              "category": "WORLD RADIO",
+              "language": "\u4e2d\u6587",
+              "description": "Mandarin-language mystery radio drama in 1080p.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
+              "durationLabel": "5:27",
+              "isLive": false
+            },
+            {
+              "id": "world-fr-waiver-form",
+              "title": "[FR] Waiver Form (Radiodrame en Fran\u00e7ais)",
+              "category": "WORLD RADIO",
+              "language": "Fran\u00e7ais",
+              "description": "French-language 1080p audio-visual radio play.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/thumbnail.jpg",
+              "durationLabel": "2:45",
+              "isLive": false
+            },
+            {
+              "id": "world-it-rainbow-smoke",
+              "title": "[IT] Rainbow Smoke (Radiodramma Italiano)",
+              "category": "WORLD RADIO",
+              "language": "Italiano",
+              "description": "Italian-language mystery radio drama in 1080p.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/thumbnail.jpg",
+              "durationLabel": "4:58",
+              "isLive": false
+            },
+            {
+              "id": "world-pt-shadow-touch",
+              "title": "[PT] Shadow Touch (R\u00e1dio Drama Portugu\u00eas)",
+              "category": "WORLD RADIO",
+              "language": "Portugu\u00eas",
+              "description": "Portuguese-language broadcast dispatch drama in 1080p.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/581bade1-0550-46e6-a73f-83f238a75fba/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/581bade1-0550-46e6-a73f-83f238a75fba/thumbnail.jpg",
+              "durationLabel": "3:29",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
       "id": "art",
-      "title": "Video Art",
-      "items": [
+      "title": "Film & Art",
+      "rows": [
         {
-          "id": "ch62-art-sample",
-          "title": "Signal Drift #01 (Slot Ready)",
-          "category": "VIDEO ART",
-          "description": "Original generative visuals, CRT experiments, and looping ambient reels. Auto-play keeps the next piece rolling seamlessly.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_art.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "festival-cuts",
+          "title": "Film Festival Selections & Winners",
+          "items": [
+            {
+              "id": "art-codex-olympia",
+              "title": "Codex Olympia",
+              "category": "8x AWARD WINNER",
+              "language": "Visual",
+              "description": "8x Festival Award Winner, 23 Official Selections, 4x Finalist \u2014 flagship Channel 62 festival cut.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
+              "durationLabel": "20:51",
+              "isLive": false
+            },
+            {
+              "id": "art-singapore-streets",
+              "title": "Singapore Streets",
+              "category": "2x AWARD WINNER",
+              "language": "Visual",
+              "description": "2x Festival Award Winner, 6 Official Selections, Quarter-Finalist \u2014 neon Singapore visual study.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4784f3ba-35da-438d-b1cb-2b3fd2114fa3/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4784f3ba-35da-438d-b1cb-2b3fd2114fa3/thumbnail.jpg",
+              "durationLabel": "4:03",
+              "isLive": false
+            },
+            {
+              "id": "art-pantomime-paradox",
+              "title": "Pantomime Paradox",
+              "category": "AWARD WINNER",
+              "language": "English",
+              "description": "Festival Award Winner, 7 Official Selections, 3x Semi-Finalist & Nominee.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1dfca122-9a51-4190-a7ef-ef4345dc912f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1dfca122-9a51-4190-a7ef-ef4345dc912f/thumbnail.jpg",
+              "durationLabel": "5:00",
+              "isLive": false
+            },
+            {
+              "id": "art-hard-days-anime",
+              "title": "Hard Day's Anime",
+              "category": "AWARD WINNER",
+              "language": "Visual",
+              "description": "Festival Award Winner & 7 Official Selections \u2014 kinetic anime-styled short film.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/thumbnail.jpg",
+              "durationLabel": "5:43",
+              "isLive": false
+            },
+            {
+              "id": "art-gpu-demos",
+              "title": "A Homage to GPU Demos: Past & Future",
+              "category": "AWARD WINNER",
+              "language": "English",
+              "description": "Festival Award Winner, 3 Official Selections & Semi-Finalist \u2014 demoscene & real-time shader tribute.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/efa1a8e1-2a82-4364-9d5c-16aad3ff041f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/efa1a8e1-2a82-4364-9d5c-16aad3ff041f/thumbnail.jpg",
+              "durationLabel": "9:41",
+              "isLive": false
+            },
+            {
+              "id": "art-projected-la28",
+              "title": "Projected: LA28 Teaser",
+              "category": "AWARD WINNER",
+              "language": "English",
+              "description": "Festival Award Winner & 2 Official Selections \u2014 Los Angeles 2028 architectural light vision.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f32adbb7-c72e-467c-8240-01cf6a9b49cf/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f32adbb7-c72e-467c-8240-01cf6a9b49cf/thumbnail.jpg",
+              "durationLabel": "7:28",
+              "isLive": false
+            },
+            {
+              "id": "art-golden-gate-glide",
+              "title": "Golden Gate Glide",
+              "category": "AWARD WINNER",
+              "language": "Visual",
+              "description": "Festival Award Winner & Official Selection \u2014 San Francisco visual glide.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/146a3b78-8cc8-423e-a4d7-bf840cf78b33/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/146a3b78-8cc8-423e-a4d7-bf840cf78b33/thumbnail.jpg",
+              "durationLabel": "3:02",
+              "isLive": false
+            },
+            {
+              "id": "art-knight-of-stars",
+              "title": "Knight of the Stars",
+              "category": "AWARD WINNER",
+              "language": "English",
+              "description": "Festival Award Winner & 2 Official Selections \u2014 sci-fi fairy tale cut.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22826e2f-16f9-489b-bcb5-2f15383eeaad/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22826e2f-16f9-489b-bcb5-2f15383eeaad/thumbnail.jpg",
+              "durationLabel": "2:53",
+              "isLive": false
+            },
+            {
+              "id": "art-hyperlane-delays",
+              "title": "Hyperlane Delays: Galactic Report",
+              "category": "AWARD WINNER",
+              "language": "English",
+              "description": "Festival Award Winner, Official Selection & Nominee \u2014 deep-space traffic dispatch.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d310a738-b2de-4784-9651-eaa74481c294/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d310a738-b2de-4784-9651-eaa74481c294/thumbnail.jpg",
+              "durationLabel": "4:19",
+              "isLive": false
+            },
+            {
+              "id": "art-deja-vu",
+              "title": "Deja-Vu",
+              "category": "2x AWARD WINNER",
+              "language": "Visual",
+              "description": "2x Festival Award Winner \u2014 hypnotic experimental memory loop.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/9c791fc9-b4d5-4a48-99ea-a60ddfae55e2/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/9c791fc9-b4d5-4a48-99ea-a60ddfae55e2/thumbnail.jpg",
+              "durationLabel": "1:45",
+              "isLive": false
+            },
+            {
+              "id": "art-macario",
+              "title": "Macario Macario Macario",
+              "category": "FESTIVAL SELECTION",
+              "language": "Visual",
+              "description": "6 Official Festival Selections & 2x Semi-Finalist.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d442579d-69df-4fdd-8ce1-d253c2dc0530/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d442579d-69df-4fdd-8ce1-d253c2dc0530/thumbnail.jpg",
+              "durationLabel": "8:06",
+              "isLive": false
+            },
+            {
+              "id": "art-bananaland",
+              "title": "Bananaland (To The Core Mix)",
+              "category": "FESTIVAL CUT",
+              "language": "Visual",
+              "description": "Latest FilmFreeway festival entry currently under review across 9 festivals.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c4de8a1b-4a63-4b8d-a6a4-5f1faae39f49/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c4de8a1b-4a63-4b8d-a6a4-5f1faae39f49/thumbnail.jpg",
+              "durationLabel": "6:21",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "music-tributes",
+          "title": "Music Videos & Tributes",
+          "items": [
+            {
+              "id": "art-we-like-you",
+              "title": "Channel Sixty-Two (We Like You!)",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "Official Channel 62 UHF Correction Unit music video.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
+              "durationLabel": "3:43",
+              "isLive": false
+            },
+            {
+              "id": "art-pink-panthers",
+              "title": "The Pink Panthers \u2014 A Patrick Stewart Tribute",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "Visual remix & tribute reel cut in 1080p.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/thumbnail.jpg",
+              "durationLabel": "5:43",
+              "isLive": false
+            },
+            {
+              "id": "art-comfy-day-dub",
+              "title": "Comfy Day Dub LogBlaster",
+              "category": "VIDEO ART",
+              "language": "Visual",
+              "description": "Audio-reactive generative music video cut in 1080p.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/dca1ddf7-7ab9-47d5-86ed-be4c3225d824/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/dca1ddf7-7ab9-47d5-86ed-be4c3225d824/thumbnail.jpg",
+              "durationLabel": "3:58",
+              "isLive": false
+            },
+            {
+              "id": "art-la-walk",
+              "title": "LA Walk Sizzle Reel",
+              "category": "VIDEO ART",
+              "language": "Visual",
+              "description": "Fast-cut Los Angeles kinetic street motion reel.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/442708b1-e148-4aa5-b8ea-7d5d76b095d4/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/442708b1-e148-4aa5-b8ea-7d5d76b095d4/thumbnail.jpg",
+              "durationLabel": "0:24",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "visual-shorts",
+          "title": "Visual Shorts & Night Rides",
+          "items": [
+            {
+              "id": "art-dead-air",
+              "title": "DEAD AIR (Animated Short)",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "1080p animated broadcast short film.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/5524843c-b5a6-4df1-bb6c-fcd75559cc63/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5524843c-b5a6-4df1-bb6c-fcd75559cc63/thumbnail.jpg",
+              "durationLabel": "1:24",
+              "isLive": false
+            },
+            {
+              "id": "art-taipei-film",
+              "title": "Taipei Film \u2014 Cinematic Camera Reel",
+              "category": "VIDEO ART",
+              "language": "Visual",
+              "description": "Atmospheric Taipei city camera study.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/88834c7d-dcb1-49ee-b124-592d4abc01de/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/88834c7d-dcb1-49ee-b124-592d4abc01de/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false
+            },
+            {
+              "id": "art-night-bike-la",
+              "title": "Night Bike in Los Angeles (Seventy-Six Cities Remix)",
+              "category": "VIDEO ART",
+              "language": "Visual",
+              "description": "Late-night LA cycling video art & ambient remix.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/thumbnail.jpg",
+              "durationLabel": "21:13",
+              "isLive": false
+            }
+          ]
         }
       ]
     },
     {
       "id": "demos",
       "title": "App Demos",
-      "items": [
+      "rows": [
         {
-          "id": "ch62-demo-sample",
-          "title": "Builder Showcase (Slot Ready)",
-          "category": "APP DEMOS",
-          "description": "Software walkthroughs, tool showcases, and developer demos formatted for 1080p living-room playback.",
-          "mediaType": "short-form",
-          "streamFormat": "mp4",
-          "streamUrl": "pkg:/media/channel62_id.mp4",
-          "posterUrl": "pkg:/images/poster_demos.jpg",
-          "durationLabel": "0:08",
-          "isLive": false
+          "id": "vj-broadcast-tools",
+          "title": "VJ & OBS Broadcast Tools",
+          "items": [
+            {
+              "id": "demo-vjster",
+              "title": "VJster \u2014 Stream Deck Dials for OBS",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Free open-source Stream Deck + OBS dial controller demo.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/ca0bfbec-bace-41f1-98f4-cb59b1a1996c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/ca0bfbec-bace-41f1-98f4-cb59b1a1996c/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false
+            },
+            {
+              "id": "demo-obs-apps",
+              "title": "My New Set of OBS Related Apps",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Tour of custom OBS automation & live-broadcast helper tools.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/24769e86-89c2-49b1-9e26-2fff81143258/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/24769e86-89c2-49b1-9e26-2fff81143258/thumbnail.jpg",
+              "durationLabel": "2:33",
+              "isLive": false
+            },
+            {
+              "id": "demo-resolume-cowork",
+              "title": "Resolume CoWork Helper: AI-Driven VJ Automation",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "AI-driven VJ toolkit for automating Resolume Arena clips and decks.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f6c669d8-3612-456f-b7af-7e119a51fc1a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f6c669d8-3612-456f-b7af-7e119a51fc1a/thumbnail.jpg",
+              "durationLabel": "3:36",
+              "isLive": false
+            },
+            {
+              "id": "demo-obs-tapedeck",
+              "title": "Engineering the Tape Deck in OBS",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Deep dive into building a physical/virtual tape-deck workflow inside OBS.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/515529da-c44c-4036-8244-bc93ab08347a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/515529da-c44c-4036-8244-bc93ab08347a/thumbnail.jpg",
+              "durationLabel": "6:55",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "studio-workflows",
+          "title": "Radio Play & AI Workflows",
+          "items": [
+            {
+              "id": "demo-radio-play-studio",
+              "title": "Radio Play Studio: Full Play on Your Own GPU",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "One-button local pipeline generating complete illustrated radio plays on local GPU.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/ccb89115-2362-42b8-bc2c-9c3bb745ee78/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/ccb89115-2362-42b8-bc2c-9c3bb745ee78/thumbnail.jpg",
+              "durationLabel": "2:13",
+              "isLive": false
+            },
+            {
+              "id": "demo-otr-engine",
+              "title": "Old-Time Radio Video Engine Upgrade Explainer",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Architecture walkthrough of the ComfyUI Old-Time Radio video engine.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1c86825e-def5-410c-9789-00d8c8d985d1/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1c86825e-def5-410c-9789-00d8c8d985d1/thumbnail.jpg",
+              "durationLabel": "8:01",
+              "isLive": false
+            },
+            {
+              "id": "demo-claude-demoscene",
+              "title": "Asking Claude to Recreate the Demoscene",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Live creative coding demo recreating classic demoscene shader effects.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4e4fa178-f95e-4335-9cb8-24acb2b1583f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4e4fa178-f95e-4335-9cb8-24acb2b1583f/thumbnail.jpg",
+              "durationLabel": "1:38",
+              "isLive": false
+            }
+          ]
         }
       ]
     }

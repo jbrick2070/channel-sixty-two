@@ -1,5 +1,5 @@
 namespace ch62
-    ' Parse raw JSON feed text into a SceneGraph ContentNode tree.
+    ' Parse feed.json (supports nested `sections` or legacy top-level `rows`) into a SceneGraph ContentNode tree.
     function parseFeedJson(rawJson as String) as Object
         if rawJson = "" then return invalid
 
@@ -8,8 +8,12 @@ namespace ch62
             return invalid
         end if
 
-        rowsData = parsed.rows
-        if rowsData = invalid or type(rowsData) <> "roArray" or rowsData.Count() = 0
+        sectionsInput = invalid
+        if parsed.sections <> invalid and type(parsed.sections) = "roArray" and parsed.sections.Count() > 0
+            sectionsInput = parsed.sections
+        else if parsed.rows <> invalid and type(parsed.rows) = "roArray" and parsed.rows.Count() > 0
+            sectionsInput = [{ id: "featured", title: "Featured", rows: parsed.rows }]
+        else
             return invalid
         end if
 
@@ -34,37 +38,51 @@ namespace ch62
             remoteFeedUrl: remoteFeedUrl
         })
 
-        for each rowEntry in rowsData
-            if type(rowEntry) = "roAssociativeArray" and rowEntry.items <> invalid and type(rowEntry.items) = "roArray"
-                rowNode = root.createChild("ContentNode")
-                rowNode.id = rowEntry.id <> invalid ? rowEntry.id.ToStr() : ""
-                rowNode.title = rowEntry.title <> invalid ? rowEntry.title.ToStr() : "Featured"
+        for each secEntry in sectionsInput
+            if type(secEntry) = "roAssociativeArray" and secEntry.rows <> invalid and type(secEntry.rows) = "roArray"
+                secNode = root.createChild("ContentNode")
+                secNode.id = secEntry.id <> invalid ? secEntry.id.ToStr() : ""
+                secNode.title = secEntry.title <> invalid ? secEntry.title.ToStr() : "Browse"
 
-                for each itemEntry in rowEntry.items
-                    if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid
-                        itemNode = rowNode.createChild("ContentNode")
-                        itemNode.id = itemEntry.id <> invalid ? itemEntry.id.ToStr() : ""
-                        itemNode.title = itemEntry.title <> invalid ? itemEntry.title.ToStr() : "Untitled"
-                        itemNode.description = itemEntry.description <> invalid ? itemEntry.description.ToStr() : ""
-                        itemNode.url = itemEntry.streamUrl.ToStr()
-                        itemNode.streamFormat = itemEntry.streamFormat <> invalid ? itemEntry.streamFormat.ToStr() : "mp4"
-                        itemNode.live = (itemEntry.isLive = true)
+                for each rowEntry in secEntry.rows
+                    if type(rowEntry) = "roAssociativeArray" and rowEntry.items <> invalid and type(rowEntry.items) = "roArray" and rowEntry.items.Count() > 0
+                        rowNode = secNode.createChild("ContentNode")
+                        rowNode.id = rowEntry.id <> invalid ? rowEntry.id.ToStr() : ""
+                        rowNode.title = rowEntry.title <> invalid ? rowEntry.title.ToStr() : "Playlist"
 
-                        posterUrl = itemEntry.posterUrl <> invalid ? itemEntry.posterUrl.ToStr() : "pkg:/images/poster_id.jpg"
-                        itemNode.hdPosterUrl = posterUrl
-                        itemNode.fhdPosterUrl = posterUrl
+                        for each itemEntry in rowEntry.items
+                            if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid
+                                itemNode = rowNode.createChild("ContentNode")
+                                itemNode.id = itemEntry.id <> invalid ? itemEntry.id.ToStr() : ""
+                                itemNode.title = itemEntry.title <> invalid ? itemEntry.title.ToStr() : "Untitled"
+                                itemNode.description = itemEntry.description <> invalid ? itemEntry.description.ToStr() : ""
+                                itemNode.url = itemEntry.streamUrl.ToStr()
+                                itemNode.streamFormat = itemEntry.streamFormat <> invalid ? itemEntry.streamFormat.ToStr() : "mp4"
+                                itemNode.live = (itemEntry.isLive = true)
 
-                        categoryLabel = itemEntry.category <> invalid ? itemEntry.category.ToStr() : rowNode.title
-                        durationLabel = itemEntry.durationLabel <> invalid ? itemEntry.durationLabel.ToStr() : ""
-                        mediaType = itemEntry.mediaType <> invalid ? itemEntry.mediaType.ToStr() : "short-form"
+                                posterUrl = itemEntry.posterUrl <> invalid ? itemEntry.posterUrl.ToStr() : "pkg:/images/poster_id.jpg"
+                                itemNode.hdPosterUrl = posterUrl
+                                itemNode.fhdPosterUrl = posterUrl
 
-                        itemNode.addFields({
-                            categoryLabel: categoryLabel,
-                            durationLabel: durationLabel,
-                            mediaType: mediaType
-                        })
+                                categoryLabel = itemEntry.category <> invalid ? itemEntry.category.ToStr() : rowNode.title
+                                durationLabel = itemEntry.durationLabel <> invalid ? itemEntry.durationLabel.ToStr() : ""
+                                mediaType = itemEntry.mediaType <> invalid ? itemEntry.mediaType.ToStr() : "short-form"
+                                languageLabel = itemEntry.language <> invalid ? itemEntry.language.ToStr() : ""
+
+                                itemNode.addFields({
+                                    categoryLabel: categoryLabel,
+                                    durationLabel: durationLabel,
+                                    mediaType: mediaType,
+                                    languageLabel: languageLabel
+                                })
+                            end if
+                        end for
                     end if
                 end for
+
+                if secNode.getChildCount() = 0
+                    root.removeChild(secNode)
+                end if
             end if
         end for
 

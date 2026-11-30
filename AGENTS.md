@@ -9,6 +9,8 @@
   - `ROKU_PASSWORD_FILE=C:\Users\jeffr\.ssh\roku.txt`
 - **Security Rule:** Never read, echo, log, or commit the contents of `C:\Users\jeffr\.ssh\roku.txt` or `.env`. Use `scripts/deploy.mjs` (via `scripts/roku-env.mjs`) to deploy.
 - **Bunny.net Media Hosting:** Connected via the global `bunny-stream` Antigravity plugin (`C:\Users\jeffr\.gemini\config\plugins\bunny-stream\`), reading `BUNNY_KEY_FILE=C:\Users\jeffr\.ssh\bunnynetkey.txt` from `C:\Users\jeffr\.gemini\config\connectors\bunny-stream\.env`. Never read or log `bunnynetkey.txt`.
+  - **Channel 62 Bunny Stream Library ID:** `825880`
+  - **Pull Zone ID / CDN Hostname:** `7107253` / `vz-7a3163dd-09e.b-cdn.net` (`https://vz-7a3163dd-09e.b-cdn.net/<guid>/playlist.m3u8`)
 
 ## Key Commands
 - `npm run assets` — Regenerate Roku icons (`540x405`, `290x218`), splash screens (`1920x1080`, `1280x720`), posters, and `src/media/channel62_id.mp4` from `assets/source/channel62-testcard.jpg`.

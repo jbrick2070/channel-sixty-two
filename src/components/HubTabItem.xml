@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="HubTabItem" extends="Group">
+    <script type="text/brightscript" uri="pkg:/components/HubTabItem.bs" />
+    <interface>
+        <field id="itemContent" type="node" onChange="onTabContentChanged" />
+        <field id="focusPercent" type="float" onChange="onTabFocusChanged" />
+    </interface>
+
+    <children>
+        <Rectangle id="tabBorder" width="246" height="51" color="#18A8E4" visible="false" />
+        <Rectangle id="tabBg" translation="[3, 3]" width="240" height="45" color="#22163A" />
+        <Label
+            id="tabLabel"
+            translation="[6, 3]"
+            width="234"
+            height="42"
+            color="#D4CCE4"
+            font="font:SmallestBoldSystemFont"
+            horizAlign="center"
+            vertAlign="center"
+            ellipsizeOnTruncation="true" />
+        <Rectangle id="activeBar" translation="[12, 45]" width="222" height="6" color="#EBE01E" visible="false" />
+    </children>
+</component>

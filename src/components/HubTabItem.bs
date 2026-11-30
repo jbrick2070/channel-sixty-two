@@ -1,0 +1,44 @@
+sub init()
+    m.tabBorder = m.top.findNode("tabBorder")
+    m.tabBg = m.top.findNode("tabBg")
+    m.tabLabel = m.top.findNode("tabLabel")
+    m.activeBar = m.top.findNode("activeBar")
+end sub
+
+sub onTabContentChanged()
+    item = m.top.itemContent
+    if item = invalid then return
+    m.tabLabel.text = UCase(item.title)
+    refreshAppearance()
+end sub
+
+sub onTabFocusChanged()
+    refreshAppearance()
+end sub
+
+sub refreshAppearance()
+    item = m.top.itemContent
+    isActive = (item <> invalid and item.isActiveTab = true)
+    isFocused = (m.top.focusPercent > 0.5)
+
+    if isFocused
+        m.tabBorder.visible = true
+        m.tabBorder.color = "#18A8E4"
+        m.tabBg.color = "#EBE01E"
+        m.tabLabel.color = "#16161E"
+        m.activeBar.visible = true
+        m.activeBar.color = "#18A8E4"
+    else if isActive
+        m.tabBorder.visible = true
+        m.tabBorder.color = "#4A3678"
+        m.tabBg.color = "#2D1E4D"
+        m.tabLabel.color = "#EBE01E"
+        m.activeBar.visible = true
+        m.activeBar.color = "#EBE01E"
+    else
+        m.tabBorder.visible = false
+        m.tabBg.color = "#201638"
+        m.tabLabel.color = "#D4CCE4"
+        m.activeBar.visible = false
+    end if
+end sub
