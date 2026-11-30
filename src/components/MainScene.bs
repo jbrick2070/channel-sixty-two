@@ -1,0 +1,309 @@
+import "pkg:/source/feedParser.bs"
+
+sub init()
+    m.taglineLabel = m.top.findNode("taglineLabel")
+    m.statusPillBg = m.top.findNode("statusPillBg")
+    m.statusPillLabel = m.top.findNode("statusPillLabel")
+    m.featuredMetaLabel = m.top.findNode("featuredMetaLabel")
+    m.featuredTitleLabel = m.top.findNode("featuredTitleLabel")
+    m.featuredDescLabel = m.top.findNode("featuredDescLabel")
+    m.featuredPoster = m.top.findNode("featuredPoster")
+    m.rowList = m.top.findNode("rowList")
+    m.videoPlayer = m.top.findNode("videoPlayer")
+    m.errorOverlay = m.top.findNode("errorOverlay")
+    m.errorMessageLabel = m.top.findNode("errorMessageLabel")
+
+    m.feedRoot = invalid
+    m.activeRowIndex = 0
+    m.activeColIndex = 0
+    m.launchBeaconSent = false
+    m.pendingDeepLink = invalid
+    m.lastFeaturedPosterUri = ""
+
+    m.rowList.observeField("rowItemFocused", "onRowItemFocused")
+    m.rowList.observeField("rowItemSelected", "onRowItemSelected")
+    m.videoPlayer.observeField("state", "onVideoStateChanged")
+
+    loadBundledFeed()
+end sub
+
+sub loadBundledFeed()
+    rawJson = ReadAsciiFile("pkg:/data/feed.json")
+    localRoot = ch62.parseFeedJson(rawJson)
+    if localRoot <> invalid
+        applyFeed(localRoot)
+        if localRoot.remoteFeedUrl <> invalid and localRoot.remoteFeedUrl <> ""
+            startRemoteFeedRefresh(localRoot.remoteFeedUrl)
+        end if
+    else
+        m.featuredTitleLabel.text = "Channel 62"
+        m.featuredDescLabel.text = "No catalog items found in feed.json."
+        sendLaunchBeaconOnce()
+    end if
+end sub
+
+sub startRemoteFeedRefresh(remoteUrl as String)
+    m.feedTask = CreateObject("roSGNode", "FeedTask")
+    m.feedTask.feedUrl = remoteUrl
+    m.feedTask.observeField("feedRoot", "onRemoteFeedLoaded")
+    m.feedTask.control = "RUN"
+end sub
+
+sub onRemoteFeedLoaded()
+    if m.feedTask = invalid then return
+    remoteRoot = m.feedTask.feedRoot
+    if remoteRoot <> invalid
+        applyFeed(remoteRoot)
+    end if
+end sub
+
+sub applyFeed(feedRoot as Object)
+    m.feedRoot = feedRoot
+    m.rowList.content = feedRoot
+
+    if feedRoot.tagline <> invalid and feedRoot.tagline <> ""
+        m.taglineLabel.text = feedRoot.tagline
+    end if
+
+    if feedRoot.liveActive = true
+        m.statusPillBg.color = "#DA3030"
+        m.statusPillLabel.color = "#EBEBEB"
+        m.statusPillLabel.text = "ON AIR  •  LIVE"
+    else
+        m.statusPillBg.color = "#201638"
+        m.statusPillLabel.color = "#EBE01E"
+        m.statusPillLabel.text = "ON DEMAND"
+    end if
+
+    if not m.videoPlayer.visible and not m.errorOverlay.visible
+        m.rowList.setFocus(true)
+    end if
+
+    firstItem = getItemAt(0, 0)
+    if firstItem <> invalid
+        updateSpotlight(firstItem)
+    end if
+
+    if m.pendingDeepLink <> invalid
+        pending = m.pendingDeepLink
+        m.pendingDeepLink = invalid
+        processDeepLink(pending)
+    end if
+
+    sendLaunchBeaconOnce()
+end sub
+
+sub sendLaunchBeaconOnce()
+    if m.launchBeaconSent then return
+    m.launchBeaconSent = true
+    m.top.signalBeacon("AppLaunchComplete")
+    print "Channel 62: AppLaunchComplete fired"
+end sub
+
+sub onRowItemFocused()
+    focused = m.rowList.rowItemFocused
+    if focused = invalid or focused.Count() < 2 then return
+    item = getItemAt(focused[0], focused[1])
+    if item <> invalid
+        updateSpotlight(item)
+    end if
+end sub
+
+sub onRowItemSelected()
+    selected = m.rowList.rowItemSelected
+    if selected = invalid or selected.Count() < 2 then return
+    playItemAt(selected[0], selected[1])
+end sub
+
+sub updateSpotlight(item as Object)
+    categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : "CHANNEL 62"
+    if item.live = true
+        m.featuredMetaLabel.text = categoryText + "   •   LIVE STREAM"
+        m.featuredMetaLabel.color = "#EB4848"
+    else if item.durationLabel <> invalid and item.durationLabel <> ""
+        m.featuredMetaLabel.text = categoryText + "   •   " + item.durationLabel
+        m.featuredMetaLabel.color = "#EBE01E"
+    else
+        m.featuredMetaLabel.text = categoryText
+        m.featuredMetaLabel.color = "#EBE01E"
+    end if
+
+    m.featuredTitleLabel.text = item.title
+    m.featuredDescLabel.text = item.description
+    posterUri = item.fhdPosterUrl <> "" ? item.fhdPosterUrl : item.hdPosterUrl
+    m.lastFeaturedPosterUri = posterUri
+    m.featuredPoster.uri = posterUri
+end sub
+
+sub playItemAt(rowIndex as Integer, colIndex as Integer)
+    item = getItemAt(rowIndex, colIndex)
+    if item = invalid then return
+
+    m.activeRowIndex = rowIndex
+    m.activeColIndex = colIndex
+    startPlayback(item)
+end sub
+
+sub startPlayback(item as Object)
+    if item.url = invalid or item.url = ""
+        showPlaybackError("No stream URL is configured for """ + item.title + """.")
+        return
+    end if
+
+    playContent = CreateObject("roSGNode", "ContentNode")
+    playContent.id = item.id
+    playContent.title = item.title
+    playContent.description = item.description
+    playContent.url = item.url
+    playContent.streamFormat = item.streamFormat <> "" ? item.streamFormat : "mp4"
+    playContent.live = (item.live = true)
+
+    m.errorOverlay.visible = false
+    m.videoPlayer.content = playContent
+    m.videoPlayer.visible = true
+    m.videoPlayer.setFocus(true)
+    m.videoPlayer.control = "play"
+end sub
+
+sub stopPlayback()
+    m.videoPlayer.control = "stop"
+    m.videoPlayer.visible = false
+    m.videoPlayer.content = invalid
+    if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
+        m.featuredPoster.uri = m.lastFeaturedPosterUri
+    end if
+    m.rowList.setFocus(true)
+end sub
+
+sub onVideoStateChanged()
+    state = m.videoPlayer.state
+    if state = "finished"
+        playNextInRow()
+    else if state = "error"
+        errorMsg = m.videoPlayer.errorMsg
+        if errorMsg = invalid or errorMsg = ""
+            errorMsg = "Unable to play the selected stream."
+        end if
+        stopPlayback()
+        showPlaybackError(errorMsg)
+    end if
+end sub
+
+sub playNextInRow()
+    if m.feedRoot = invalid then return
+    rowNode = m.feedRoot.getChild(m.activeRowIndex)
+    if rowNode = invalid or rowNode.getChildCount() = 0
+        stopPlayback()
+        return
+    end if
+
+    nextCol = m.activeColIndex + 1
+    if nextCol >= rowNode.getChildCount()
+        nextCol = 0
+    end if
+
+    m.rowList.jumpToRowItem = [m.activeRowIndex, nextCol]
+    playItemAt(m.activeRowIndex, nextCol)
+end sub
+
+sub showPlaybackError(message as String)
+    m.errorMessageLabel.text = message
+    m.errorOverlay.visible = true
+    m.errorOverlay.setFocus(true)
+end sub
+
+sub dismissPlaybackError()
+    m.errorOverlay.visible = false
+    m.rowList.setFocus(true)
+end sub
+
+sub onDeepLinkChanged()
+    node = m.top.deepLinkNode
+    if node = invalid then return
+
+    if m.feedRoot = invalid
+        m.pendingDeepLink = node
+        return
+    end if
+
+    processDeepLink(node)
+end sub
+
+sub processDeepLink(node as Object)
+    targetId = node.contentId <> invalid ? node.contentId : ""
+    if targetId = "" then return
+
+    match = findItemIndicesById(targetId)
+    if match <> invalid
+        m.rowList.jumpToRowItem = [match.rowIndex, match.colIndex]
+        playItemAt(match.rowIndex, match.colIndex)
+    else
+        print "Channel 62: deep link contentId not found: "; targetId
+        stopPlayback()
+    end if
+    sendLaunchBeaconOnce()
+end sub
+
+sub onMemoryWarning()
+    percent = m.top.memoryWarningPercent
+    print "Channel 62: handling memory warning at "; percent; "%"
+    if m.videoPlayer.visible
+        m.featuredPoster.uri = ""
+    end if
+end sub
+
+function getItemAt(rowIndex as Integer, colIndex as Integer) as Object
+    if m.feedRoot = invalid then return invalid
+    if rowIndex < 0 or rowIndex >= m.feedRoot.getChildCount() then return invalid
+    rowNode = m.feedRoot.getChild(rowIndex)
+    if rowNode = invalid or colIndex < 0 or colIndex >= rowNode.getChildCount() then return invalid
+    return rowNode.getChild(colIndex)
+end function
+
+function findItemIndicesById(targetId as String) as Object
+    if m.feedRoot = invalid then return invalid
+    rowCount = m.feedRoot.getChildCount()
+    for r = 0 to rowCount - 1
+        rowNode = m.feedRoot.getChild(r)
+        if rowNode <> invalid
+            itemCount = rowNode.getChildCount()
+            for c = 0 to itemCount - 1
+                item = rowNode.getChild(c)
+                if item <> invalid and item.id = targetId
+                    return { rowIndex: r, colIndex: c }
+                end if
+            end for
+        end if
+    end for
+    return invalid
+end function
+
+function onKeyEvent(key as String, press as Boolean) as Boolean
+    if not press then return false
+
+    if m.errorOverlay.visible
+        if key = "OK" or key = "back"
+            dismissPlaybackError()
+            return true
+        end if
+        return true
+    end if
+
+    if m.videoPlayer.visible
+        if key = "back"
+            stopPlayback()
+            return true
+        end if
+        return false
+    end if
+
+    if key = "play"
+        focused = m.rowList.rowItemFocused
+        if focused <> invalid and focused.Count() >= 2
+            playItemAt(focused[0], focused[1])
+            return true
+        end if
+    end if
+
+    return false
+end function

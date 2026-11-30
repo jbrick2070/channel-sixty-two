@@ -1,0 +1,19 @@
+{
+  "rootDir": "src",
+  "files": [
+    "manifest",
+    "source/**/*",
+    "components/**/*",
+    "images/**/*",
+    "data/**/*",
+    "media/**/*"
+  ],
+  "outFile": "out/channel-sixty-two.zip",
+  "createPackage": true,
+  "copyToStaging": true,
+  "sourceMap": false,
+  "plugins": [
+    "@rokucommunity/bslint"
+  ],
+  "lintConfig": "bslint.json"
+}

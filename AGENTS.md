@@ -1,0 +1,25 @@
+# Channel 62 — Agent & Project Setup Notes
+
+## Roku Target & Credentials
+- **Developer Portal:** `https://developer.roku.com` (Owner: Jeffrey A Brick / `jbrick2070@gmail.com`, Individual account)
+- **Target Test Hardware:** Roku Express (`3960S2`), Roku OS `16.0.4`, native UI `720p` (Developer Mode enabled)
+- **Local Config (`.env`, gitignored):**
+  - `ROKU_HOST=192.168.26.140`
+  - `ROKU_USERNAME=rokudev`
+  - `ROKU_PASSWORD_FILE=C:\Users\jeffr\.ssh\roku.txt`
+- **Security Rule:** Never read, echo, log, or commit the contents of `C:\Users\jeffr\.ssh\roku.txt` or `.env`. Use `scripts/deploy.mjs` (via `scripts/roku-env.mjs`) to deploy.
+
+## Key Commands
+- `npm run assets` — Regenerate Roku icons (`540x405`, `290x218`), splash screens (`1920x1080`, `1280x720`), posters, and `src/media/channel62_id.mp4` from `assets/source/channel62-testcard.jpg`.
+- `npm run verify` — Run `@rokucommunity/bslint` + BrighterScript compiler (`bsc`).
+- `npm run deploy` — Lint, compile `out/channel-sixty-two.zip`, and sideload onto the Roku at `ROKU_HOST`.
+- `npm run deeplink -- launch <contentId> <mediaType>` — Test cold ECP deep link (`/launch/dev`).
+- `npm run deeplink -- input <contentId> <mediaType>` — Test warm ECP deep link (`/input`). Note: if ECP returns `403`, enable *Settings > System > Advanced system settings > Control by mobile apps* on the Roku.
+
+## Public Store Certification Requirements Baked In
+- `src/manifest` sets `rsg_version=1.3`, `ui_resolutions=fhd`, `supports_input_launch=1`.
+- All UI coordinates and dimensions in `src/components/*.xml` are divisible by 3 so `ui_resolutions=fhd` scales cleanly to the `720p` Roku Express.
+- Colors stay within Roku broadcast-safe bounds (`#161616` to `#EBEBEB`).
+- `src/source/main.bs` wires `roAppMemoryMonitor` and `roInput` (`roInputEvent`) on a shared `roMessagePort`.
+- `src/components/MainScene.bs` fires `signalBeacon("AppLaunchComplete")` after the initial feed renders.
+- `docs/feed.json` and `docs/privacy.html` are prepared for GitHub Pages (`https://jbrick2070.github.io/channel-sixty-two/`).

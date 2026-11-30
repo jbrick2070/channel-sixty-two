@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "inline-if-style": "then",
+    "block-if-style": "no-then",
+    "condition-style": "no-group",
+    "named-function-style": "auto",
+    "anon-function-style": "auto",
+    "aa-comma-style": "no-dangling",
+    "eol-last": "always",
+    "no-stop": "error",
+    "assign-all-paths": "error",
+    "unsafe-path-loop": "error",
+    "unsafe-iterators": "error",
+    "consistent-return": "error",
+    "case-sensitivity": "warn",
+    "unused-variable": "warn",
+    "unused-parameter": "warn",
+    "color-format": "hash-hex",
+    "color-cert": "always",
+    "no-assocarray-component-field-type": "warn"
+  },
+  "globals": [],
+  "ignores": []
+}

@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+.roku-deploy-staging/
+.env
+*.zip
+*.pkg
+.DS_Store
+Thumbs.db

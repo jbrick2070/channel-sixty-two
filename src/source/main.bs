@@ -1,0 +1,72 @@
+sub Main(args as Dynamic)
+    showChannelScreen(args)
+end sub
+
+sub showChannelScreen(args as Dynamic)
+    screen = CreateObject("roSGScreen")
+    port = CreateObject("roMessagePort")
+    screen.setMessagePort(port)
+
+    scene = screen.CreateScene("MainScene")
+    screen.Show()
+
+    if args <> invalid and type(args) = "roAssociativeArray"
+        contentId = ""
+        mediaType = ""
+        if args.DoesExist("contentId") and args.contentId <> invalid
+            contentId = args.contentId.ToStr()
+        end if
+        if args.DoesExist("mediaType") and args.mediaType <> invalid
+            mediaType = args.mediaType.ToStr()
+        end if
+        if contentId <> ""
+            scene.deepLinkNode = createDeepLinkNode(contentId, mediaType)
+        end if
+    end if
+
+    inputObj = CreateObject("roInput")
+    inputObj.SetMessagePort(port)
+
+    memoryMonitor = CreateObject("roAppMemoryMonitor")
+    memoryMonitor.SetMessagePort(port)
+    if memoryMonitor.EnableMemoryWarningEvent(true)
+        print "Channel 62: roAppMemoryMonitor enabled"
+    else
+        print "Channel 62: roAppMemoryMonitor unavailable on this hardware"
+    end if
+
+    while true
+        msg = wait(0, port)
+        msgType = type(msg)
+
+        if msgType = "roSGScreenEvent"
+            if msg.isScreenClosed() then exit while
+        else if msgType = "roInputEvent"
+            if msg.IsInput()
+                info = msg.GetInfo()
+                if info <> invalid and info.DoesExist("contentId") and info.contentId <> invalid
+                    deepMediaType = ""
+                    if info.DoesExist("mediaType") and info.mediaType <> invalid
+                        deepMediaType = info.mediaType.ToStr()
+                    end if
+                    scene.deepLinkNode = createDeepLinkNode(info.contentId.ToStr(), deepMediaType)
+                end if
+            end if
+        else if msgType = "roAppMemoryMonitorEvent"
+            limitPercent = memoryMonitor.GetMemoryLimitPercent()
+            print "Channel 62: memory warning threshold reached at "; limitPercent; "%"
+            scene.memoryWarningPercent = limitPercent
+        end if
+    end while
+
+    screen.Close()
+end sub
+
+function createDeepLinkNode(contentId as String, mediaType as String) as Object
+    node = CreateObject("roSGNode", "Node")
+    node.addFields({
+        contentId: contentId,
+        mediaType: mediaType
+    })
+    return node
+end function

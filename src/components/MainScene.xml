@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.bs" />
+    <interface>
+        <field id="deepLinkNode" type="node" alwaysNotify="true" onChange="onDeepLinkChanged" />
+        <field id="memoryWarningPercent" type="integer" alwaysNotify="true" onChange="onMemoryWarning" />
+    </interface>
+
+    <children>
+        <Rectangle
+            id="bgRect"
+            width="1920"
+            height="1080"
+            color="#221636" />
+
+        <!-- Channel 62 Test-Card Broadcast Backdrop -->
+        <Poster
+            id="bgPoster"
+            width="1920"
+            height="1080"
+            uri="pkg:/images/ui_bg_fhd.jpg"
+            loadDisplayMode="scaleToFill"
+            loadWidth="1920"
+            loadHeight="1080" />
+
+        <!-- Header -->
+        <Group id="headerGroup" translation="[96, 45]">
+            <Rectangle width="156" height="60" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="150" height="54" color="#EBE01E" />
+            <Label
+                width="156"
+                height="60"
+                text="CH 62"
+                color="#16161E"
+                font="font:MediumBoldSystemFont"
+                horizAlign="center"
+                vertAlign="center" />
+
+            <Label
+                id="taglineLabel"
+                translation="[180, 12]"
+                width="1260"
+                height="36"
+                text="OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE"
+                color="#EBEBEB"
+                font="font:SmallBoldSystemFont"
+                vertAlign="center" />
+
+            <Rectangle
+                id="statusPillBorder"
+                translation="[1512, 9]"
+                width="216"
+                height="42"
+                color="#18A8E4" />
+            <Rectangle
+                id="statusPillBg"
+                translation="[1515, 12]"
+                width="210"
+                height="36"
+                color="#201638" />
+            <Label
+                id="statusPillLabel"
+                translation="[1512, 9]"
+                width="216"
+                height="42"
+                text="ON DEMAND"
+                color="#EBE01E"
+                font="font:SmallestBoldSystemFont"
+                horizAlign="center"
+                vertAlign="center" />
+        </Group>
+
+        <!-- Featured / Focused Item Spotlight -->
+        <Group id="spotlightGroup" translation="[96, 132]">
+            <Rectangle width="1728" height="318" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="1722" height="312" color="#22163AE0" />
+            <Rectangle width="9" height="318" color="#EBE01E" />
+
+            <Label
+                id="featuredMetaLabel"
+                translation="[39, 27]"
+                width="1068"
+                height="30"
+                text="CHANNEL 62"
+                color="#EBE01E"
+                font="font:SmallestBoldSystemFont" />
+
+            <Label
+                id="featuredTitleLabel"
+                translation="[39, 66]"
+                width="1068"
+                height="96"
+                text="Loading Channel 62..."
+                color="#EBEBEB"
+                font="font:LargeBoldSystemFont"
+                wrap="true"
+                maxLines="2"
+                ellipsizeOnTruncation="true" />
+
+            <Label
+                id="featuredDescLabel"
+                translation="[39, 171]"
+                width="1068"
+                height="84"
+                text=""
+                color="#D4CCE4"
+                font="font:SmallSystemFont"
+                wrap="true"
+                maxLines="3"
+                ellipsizeOnTruncation="true" />
+
+            <Label
+                id="featuredHintLabel"
+                translation="[39, 267]"
+                width="1068"
+                height="27"
+                text="PRESS OK OR PLAY TO WATCH   •   AUTO-PLAY CONTINUES NEXT ITEM"
+                color="#24D4E6"
+                font="font:SmallestBoldSystemFont" />
+
+            <!-- Double-bevel Cyan/Yellow frame on the Spotlight Poster -->
+            <Rectangle
+                translation="[1158, 6]"
+                width="540"
+                height="306"
+                color="#18A8E4" />
+            <Rectangle
+                translation="[1161, 9]"
+                width="534"
+                height="300"
+                color="#EBE01E" />
+            <Poster
+                id="featuredPoster"
+                translation="[1164, 12]"
+                width="528"
+                height="294"
+                loadDisplayMode="scaleToZoom"
+                loadWidth="528"
+                loadHeight="294" />
+        </Group>
+
+        <!-- Category Rails -->
+        <RowList
+            id="rowList"
+            translation="[96, 480]"
+            itemComponentName="RailItem"
+            numRows="2"
+            itemSize="[1728, 264]"
+            rowItemSize="[[384, 216]]"
+            itemSpacing="[0, 24]"
+            rowItemSpacing="[[24, 0]]"
+            showRowLabel="[true]"
+            rowLabelOffset="[[0, 12]]"
+            rowLabelColor="#EBE01E"
+            focusBitmapBlendColor="#EBE01E"
+            drawFocusFeedback="true"
+            vertFocusAnimationStyle="floatingFocus"
+            rowFocusAnimationStyle="floatingFocus" />
+
+        <!-- Fullscreen Video Player -->
+        <Video
+            id="videoPlayer"
+            width="1920"
+            height="1080"
+            visible="false" />
+
+        <!-- Playback Error Overlay -->
+        <Group id="errorOverlay" visible="false">
+            <Rectangle width="1920" height="1080" color="#161624E0" />
+            <Group translation="[510, 360]">
+                <Rectangle width="900" height="360" color="#18A8E4" />
+                <Rectangle translation="[3, 3]" width="894" height="354" color="#22163A" />
+                <Rectangle width="900" height="9" color="#DA3030" />
+                <Label
+                    translation="[48, 42]"
+                    width="804"
+                    height="48"
+                    text="Stream Unavailable"
+                    color="#EBE01E"
+                    font="font:LargeBoldSystemFont" />
+                <Label
+                    id="errorMessageLabel"
+                    translation="[48, 114]"
+                    width="804"
+                    height="132"
+                    text="This stream could not be loaded right now."
+                    color="#EBEBEB"
+                    font="font:SmallSystemFont"
+                    wrap="true"
+                    maxLines="4" />
+                <Label
+                    translation="[48, 276]"
+                    width="804"
+                    height="42"
+                    text="PRESS OK OR BACK TO RETURN"
+                    color="#24D4E6"
+                    font="font:SmallestBoldSystemFont" />
+            </Group>
+        </Group>
+    </children>
+</component>

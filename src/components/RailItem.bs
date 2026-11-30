@@ -1,0 +1,40 @@
+sub init()
+    m.poster = m.top.findNode("poster")
+    m.badgeBg = m.top.findNode("badgeBg")
+    m.badgeLabel = m.top.findNode("badgeLabel")
+    m.titleLabel = m.top.findNode("titleLabel")
+    m.focusCyanOuter = m.top.findNode("focusCyanOuter")
+    m.focusCyanBottom = m.top.findNode("focusCyanBottom")
+    m.focusYellowTop = m.top.findNode("focusYellowTop")
+    m.focusYellowBottom = m.top.findNode("focusYellowBottom")
+end sub
+
+sub onItemContentChanged()
+    item = m.top.itemContent
+    if item = invalid then return
+
+    m.titleLabel.text = item.title
+    m.poster.uri = item.fhdPosterUrl <> "" ? item.fhdPosterUrl : item.hdPosterUrl
+
+    if item.live = true
+        m.badgeLabel.text = "LIVE NOW"
+        m.badgeLabel.color = "#EBEBEB"
+        m.badgeBg.color = "#DA3030"
+    else if item.durationLabel <> invalid and item.durationLabel <> ""
+        m.badgeLabel.text = item.durationLabel
+        m.badgeLabel.color = "#EBE01E"
+        m.badgeBg.color = "#181628E0"
+    else
+        m.badgeLabel.text = "CH 62"
+        m.badgeLabel.color = "#18A8E4"
+        m.badgeBg.color = "#181628E0"
+    end if
+end sub
+
+sub onFocusChanged()
+    isFocused = (m.top.focusPercent > 0.5)
+    m.focusCyanOuter.visible = isFocused
+    m.focusCyanBottom.visible = isFocused
+    m.focusYellowTop.visible = isFocused
+    m.focusYellowBottom.visible = isFocused
+end sub

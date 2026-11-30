@@ -1,0 +1,74 @@
+namespace ch62
+    ' Parse raw JSON feed text into a SceneGraph ContentNode tree.
+    function parseFeedJson(rawJson as String) as Object
+        if rawJson = "" then return invalid
+
+        parsed = ParseJson(rawJson)
+        if parsed = invalid or type(parsed) <> "roAssociativeArray"
+            return invalid
+        end if
+
+        rowsData = parsed.rows
+        if rowsData = invalid or type(rowsData) <> "roArray" or rowsData.Count() = 0
+            return invalid
+        end if
+
+        root = CreateObject("roSGNode", "ContentNode")
+        channelMeta = parsed.channel
+        channelName = "Channel 62"
+        tagline = "OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE"
+        liveActive = false
+        remoteFeedUrl = ""
+
+        if channelMeta <> invalid and type(channelMeta) = "roAssociativeArray"
+            if channelMeta.name <> invalid then channelName = channelMeta.name.ToStr()
+            if channelMeta.tagline <> invalid then tagline = channelMeta.tagline.ToStr()
+            if channelMeta.liveActive <> invalid then liveActive = (channelMeta.liveActive = true)
+            if channelMeta.remoteFeedUrl <> invalid then remoteFeedUrl = channelMeta.remoteFeedUrl.ToStr()
+        end if
+
+        root.addFields({
+            channelName: channelName,
+            tagline: tagline,
+            liveActive: liveActive,
+            remoteFeedUrl: remoteFeedUrl
+        })
+
+        for each rowEntry in rowsData
+            if type(rowEntry) = "roAssociativeArray" and rowEntry.items <> invalid and type(rowEntry.items) = "roArray"
+                rowNode = root.createChild("ContentNode")
+                rowNode.id = rowEntry.id <> invalid ? rowEntry.id.ToStr() : ""
+                rowNode.title = rowEntry.title <> invalid ? rowEntry.title.ToStr() : "Featured"
+
+                for each itemEntry in rowEntry.items
+                    if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid
+                        itemNode = rowNode.createChild("ContentNode")
+                        itemNode.id = itemEntry.id <> invalid ? itemEntry.id.ToStr() : ""
+                        itemNode.title = itemEntry.title <> invalid ? itemEntry.title.ToStr() : "Untitled"
+                        itemNode.description = itemEntry.description <> invalid ? itemEntry.description.ToStr() : ""
+                        itemNode.url = itemEntry.streamUrl.ToStr()
+                        itemNode.streamFormat = itemEntry.streamFormat <> invalid ? itemEntry.streamFormat.ToStr() : "mp4"
+                        itemNode.live = (itemEntry.isLive = true)
+
+                        posterUrl = itemEntry.posterUrl <> invalid ? itemEntry.posterUrl.ToStr() : "pkg:/images/poster_id.jpg"
+                        itemNode.hdPosterUrl = posterUrl
+                        itemNode.fhdPosterUrl = posterUrl
+
+                        categoryLabel = itemEntry.category <> invalid ? itemEntry.category.ToStr() : rowNode.title
+                        durationLabel = itemEntry.durationLabel <> invalid ? itemEntry.durationLabel.ToStr() : ""
+                        mediaType = itemEntry.mediaType <> invalid ? itemEntry.mediaType.ToStr() : "short-form"
+
+                        itemNode.addFields({
+                            categoryLabel: categoryLabel,
+                            durationLabel: durationLabel,
+                            mediaType: mediaType
+                        })
+                    end if
+                end for
+            end if
+        end for
+
+        if root.getChildCount() = 0 then return invalid
+        return root
+    end function
+end namespace
