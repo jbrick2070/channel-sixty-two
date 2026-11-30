@@ -44,6 +44,14 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 
 Enable **GitHub Pages** on `docs/` (or point `remoteFeedUrl` in `src/data/feed.json` to your CDN/object storage). Whenever you add H.264/AAC `.mp4` videos, `.m3u8` HLS livestreams, and `640×360` poster images to `docs/feed.json`, the channel picks up the changes automatically on launch.
 
+Or use the built-in helper to encode a local video, extract a `640×360` poster, and prepend it to `docs/feed.json`:
+
+```bash
+npm run add-video -- --file "C:\path\to\video.mp4" --row art --title "My Video"
+# or link an externally hosted MP4 / HLS stream:
+npm run add-video -- --url "https://cdn.example.com/episode.mp4" --row otr --title "Radio Show" --duration "28:30"
+```
+
 ### Converting Audio + Art to Roku-Ready MP4 with FFmpeg
 
 ```bash

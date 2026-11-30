@@ -8,8 +8,20 @@
   "rows": [
     {
       "id": "live",
-      "title": "Live & On Now",
+      "title": "Featured & Live",
       "items": [
+        {
+          "id": "ch62-we-like-you",
+          "title": "Channel Sixty-Two (We Like You!) — A UHF Correction Unit Music Video",
+          "category": "FEATURED MUSIC VIDEO",
+          "description": "Original Channel 62 UHF music video premiere. Broadcast test-card edition formatted for 720p/1080p living-room streaming.",
+          "mediaType": "short-form",
+          "streamFormat": "mp4",
+          "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
+          "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
+          "durationLabel": "3:43",
+          "isLive": false
+        },
         {
           "id": "ch62-station-id",
           "title": "Channel 62 Station ID",
