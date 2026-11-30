@@ -8,6 +8,7 @@
     "build": "bsc",
     "verify": "npm run lint && npm run build",
     "deploy": "node scripts/deploy.mjs",
+    "package": "node scripts/package.mjs",
     "deeplink": "node scripts/test-deeplink.mjs",
     "assets": "python scripts/generate_assets.py",
     "add-video": "node scripts/add-video.mjs",
