@@ -121,7 +121,7 @@ async function main() {
   execFileSync(process.execPath, [bscBin], { cwd: rootDir, stdio: 'inherit' });
 
   const outDir = path.join(rootDir, 'out');
-  console.log(`Sideloading Channel 62 build to Roku at ${host}...`);
+  console.log(`Sideloading Channel 62 1/2 build to Roku at ${host}...`);
   await rokuDeploy.publish({
     host,
     username,

@@ -1,4 +1,4 @@
-"""Headless unit and GUI smoke tests for Channel 62 Studio."""
+"""Headless unit and GUI smoke tests for Channel 62 1/2 Studio."""
 
 from __future__ import annotations
 
@@ -93,4 +93,4 @@ def test_gui_smoke() -> None:
 if __name__ == "__main__":
     test_media_ops_helpers()
     test_gui_smoke()
-    print("Channel 62 Studio tests passed.")
+    print("Channel 62 1/2 Studio tests passed.")

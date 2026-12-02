@@ -1,6 +1,6 @@
-# Channel 62
+# Channel 62 1/2
 
-Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku SceneGraph (RSG 1.3)** for:
+Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku SceneGraph (RSG 1.3)** for **radio, movies, art, documentaries, music, experiments, and coding**:
 
 - **Old-Time Radio** (public-domain radio videos & visualizers)
 - **Video Art** (generative loops, CRT visuals, experimental pieces)
@@ -19,7 +19,8 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 - `docs/` — GitHub Pages static site (`feed.json` + public-store `privacy.html`)
 - `scripts/deploy.mjs` — Lints, builds, and sideloads to your Roku via `roku-deploy`
 - `scripts/test-deeplink.mjs` — Tests cold (`/launch/dev`) and warm (`/input`) ECP deep links
-- `assets/source/channel62-testcard.jpg` — Master Channel 62 broadcast test-card branding
+- `assets/source/channel62-half-base.jpg` — Clean 62 ½ broadcast test-card base artwork
+- `assets/source/channel62-testcard.jpg` — Generated 1920x1080 Channel 62 1/2 master front card (`CHANNEL` header + 7 minimalist icons)
 - `AGENTS.md` — Roku hardware/developer setup notes for local tools and future AI sessions
 - `scripts/generate_assets.py` — Generates broadcast-safe channel icons, splash screens, test-card UI backdrop, posters, and `channel62_id.mp4`
 
@@ -40,9 +41,9 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
    npm run deeplink -- input ch62-station-id short-form
    ```
 
-## Channel 62 Studio (Desktop App)
+## Channel 62 1/2 Studio (Desktop App)
 
-Double-click [Channel62-Studio.cmd](file:///d:/channel-sixty-two/Channel62-Studio.cmd) or run `npm run studio` to open the standalone Windows desktop app (**Channel 62 Studio**) for:
+Double-click [Channel62-Studio.cmd](file:///d:/channel-sixty-two/Channel62-Studio.cmd) or run `npm run studio` to open the standalone Windows desktop app (**Channel 62 1/2 Studio**) for:
 - Reordering, editing, or deleting items in your channel rows with thumbnail previews
 - Encoding local videos or adding external HTTPS / Cloudflare R2 / HLS URLs
 - Building Old-Time Radio MP4s from audio + cover art

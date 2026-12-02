@@ -25,7 +25,7 @@ sub onItemContentChanged()
         m.badgeLabel.color = "#EB8A38"
         m.badgeBg.color = "#181628E0"
     else
-        m.badgeLabel.text = "CH 62"
+        m.badgeLabel.text = "CH 62 1/2"
         m.badgeLabel.color = "#18A8E4"
         m.badgeBg.color = "#181628E0"
     end if

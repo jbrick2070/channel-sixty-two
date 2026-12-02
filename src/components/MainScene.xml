@@ -13,7 +13,7 @@
             height="1080"
             color="#221636" />
 
-        <!-- Channel 62 Test-Card Broadcast Backdrop (sized dynamically to UI resolution) -->
+        <!-- Channel 62 1/2 Test-Card Broadcast Backdrop (sized dynamically to UI resolution) -->
         <Poster
             id="bgPoster"
             width="1920"
@@ -35,12 +35,12 @@
 
         <Group id="headerGroup" translation="[96, 24]">
             <!-- Non-interactive brand emblem (static dark/cyan, never yellow) -->
-            <Rectangle width="138" height="75" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="132" height="69" color="#1D1634" />
+            <Rectangle width="204" height="75" color="#18A8E4" />
+            <Rectangle translation="[3, 3]" width="198" height="69" color="#1D1634" />
             <Label
-                width="138"
+                width="204"
                 height="75"
-                text="CH 62"
+                text="CH 62 1/2"
                 color="#EBEBEB"
                 font="font:MediumBoldSystemFont"
                 horizAlign="center"
@@ -49,11 +49,11 @@
             <!-- Top Main Menu Tabs -->
             <MarkupGrid
                 id="hubGrid"
-                translation="[159, 0]"
+                translation="[219, 0]"
                 itemComponentName="HubTabItem"
                 numColumns="5"
                 numRows="1"
-                itemSize="[264, 75]"
+                itemSize="[252, 75]"
                 itemSpacing="[12, 0]"
                 drawFocusFeedback="false"
                 vertFocusAnimationStyle="fixedFocus" />
@@ -88,7 +88,7 @@
                 id="breadcrumbLabel"
                 width="1152"
                 height="30"
-                text="CH 62"
+                text="CH 62 1/2"
                 color="#24D4E6"
                 font="font:SmallestBoldSystemFont"
                 vertAlign="center" />
@@ -115,7 +115,7 @@
                 translation="[39, 18]"
                 width="1170"
                 height="27"
-                text="CHANNEL 62"
+                text="CHANNEL 62 1/2"
                 color="#EB7820"
                 font="font:SmallestBoldSystemFont" />
 
@@ -124,7 +124,7 @@
                 translation="[39, 51]"
                 width="1170"
                 height="96"
-                text="Loading Channel 62..."
+                text="Loading Channel 62 1/2..."
                 color="#EBEBEB"
                 font="font:LargeBoldSystemFont"
                 wrap="true"

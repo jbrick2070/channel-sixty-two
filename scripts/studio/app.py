@@ -1,4 +1,4 @@
-"""Channel 62 Studio — Desktop manager for nested Roku sections, Bunny Stream uploads, OTR, and deploy."""
+"""Channel 62 1/2 Studio — Desktop manager for nested Roku sections, Bunny Stream uploads, OTR, and deploy."""
 
 from __future__ import annotations
 
@@ -45,7 +45,7 @@ def enable_hidpi() -> None:
 class Channel62StudioApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("Channel 62 Studio")
+        self.root.title("Channel 62 1/2 Studio")
         self.root.geometry("1280x860")
         self.root.minsize(1080, 720)
         self.root.configure(bg=BG_DARK)
@@ -126,7 +126,7 @@ class Channel62StudioApp:
 
         tk.Label(
             header,
-            text=" CH 62 STUDIO ",
+            text=" CH 62 1/2 STUDIO ",
             bg=ACCENT_YELLOW,
             fg="#16161E",
             font=("Segoe UI", 13, "bold"),
@@ -292,7 +292,7 @@ class Channel62StudioApp:
         self._build_publish_tab(tab_publish)
 
     def _build_add_tab(self, tab: ttk.Frame) -> None:
-        ttk.Label(tab, text="ADD A VIDEO TO CHANNEL 62", style="Title.TLabel").pack(anchor="w", pady=(0, 8))
+        ttk.Label(tab, text="ADD A VIDEO TO CHANNEL 62 1/2", style="Title.TLabel").pack(anchor="w", pady=(0, 8))
 
         self.add_mode = tk.StringVar(value="bunny")
         mode_row = ttk.Frame(tab, style="Panel.TFrame")
@@ -436,10 +436,10 @@ class Channel62StudioApp:
         ).pack(fill="x", pady=(14, 6))
 
     def _build_live_tab(self, tab: ttk.Frame) -> None:
-        ttk.Label(tab, text="GO LIVE ON CHANNEL 62", style="Title.TLabel").pack(anchor="w", pady=(0, 8))
+        ttk.Label(tab, text="GO LIVE ON CHANNEL 62 1/2", style="Title.TLabel").pack(anchor="w", pady=(0, 8))
         ttk.Label(
             tab,
-            text="Switch Channel 62 between On Demand and ON AIR Live. When ON AIR is enabled, viewers see your live stream first in Featured.",
+            text="Switch Channel 62 1/2 between On Demand and ON AIR Live. When ON AIR is enabled, viewers see your live stream first in Featured.",
             style="Muted.TLabel",
             wraplength=680,
         ).pack(anchor="w", pady=(0, 14))
@@ -449,7 +449,7 @@ class Channel62StudioApp:
         self.live_title_var = tk.StringVar()
         self.live_desc_var = tk.StringVar()
 
-        ttk.Checkbutton(tab, text="CHANNEL 62 IS ON AIR LIVE NOW", variable=self.live_active_var).pack(anchor="w", pady=(0, 12))
+        ttk.Checkbutton(tab, text="CHANNEL 62 1/2 IS ON AIR LIVE NOW", variable=self.live_active_var).pack(anchor="w", pady=(0, 12))
 
         ttk.Label(tab, text="HLS Livestream URL (https://.../stream.m3u8)").pack(anchor="w")
         ttk.Entry(tab, textvariable=self.live_url_var).pack(fill="x", pady=(3, 10))
@@ -477,7 +477,7 @@ class Channel62StudioApp:
         tk.Label(card1, text="1. Publish Lineup Updates to Every TV", bg=BG_CARD, fg=ACCENT_YELLOW, font=("Segoe UI", 10, "bold")).pack(anchor="w")
         tk.Label(
             card1,
-            text="Pushes your updated playlists live so every Roku running Channel 62 gets your changes automatically.",
+            text="Pushes your updated playlists live so every Roku running Channel 62 1/2 gets your changes automatically.",
             bg=BG_CARD, fg=TEXT_MUTED, font=("Segoe UI", 9), wraplength=660, justify="left",
         ).pack(anchor="w", pady=(4, 8))
         ttk.Button(card1, text="Publish Lineup Updates", style="Primary.TButton", command=self._publish_feed_async).pack(fill="x")
@@ -487,7 +487,7 @@ class Channel62StudioApp:
         tk.Label(card2, text=f"2. Install App on Your Roku ({ops.load_roku_host()})", bg=BG_CARD, fg=ACCENT_CYAN, font=("Segoe UI", 10, "bold")).pack(anchor="w")
         tk.Label(
             card2,
-            text="Sends the latest Channel 62 app package directly to your Roku on the local network.",
+            text="Sends the latest Channel 62 1/2 app package directly to your Roku on the local network.",
             bg=BG_CARD, fg=TEXT_MUTED, font=("Segoe UI", 9), wraplength=660, justify="left",
         ).pack(anchor="w", pady=(4, 8))
         btn_bar = ttk.Frame(card2, style="Card.TFrame")
@@ -794,7 +794,7 @@ class Channel62StudioApp:
                 "title": title,
                 "category": sec_title.upper(),
                 "language": lang,
-                "description": desc or f"{title} on Channel 62.",
+                "description": desc or f"{title} on Channel 62 1/2.",
                 "mediaType": "live" if is_hls else "short-form",
                 "streamFormat": "hls" if is_hls else "mp4",
                 "streamUrl": url,
@@ -824,7 +824,7 @@ class Channel62StudioApp:
                     "title": final_title,
                     "category": sec_title.upper(),
                     "language": lang,
-                    "description": desc or f"{final_title} on Channel 62.",
+                    "description": desc or f"{final_title} on Channel 62 1/2.",
                     "mediaType": "episode" if sec_id in ("shakespeare", "playlists") else "short-form",
                     "streamFormat": "hls",
                     "streamUrl": uploaded["hlsPlaylistUrl"],
@@ -854,7 +854,7 @@ class Channel62StudioApp:
                     "title": final_title,
                     "category": sec_title.upper(),
                     "language": lang,
-                    "description": desc or f"{final_title} on Channel 62.",
+                    "description": desc or f"{final_title} on Channel 62 1/2.",
                     "mediaType": "episode" if sec_id in ("shakespeare", "playlists") else "short-form",
                     "streamFormat": "hls",
                     "streamUrl": uploaded["hlsPlaylistUrl"],
@@ -876,7 +876,7 @@ class Channel62StudioApp:
                 "title": final_title,
                 "category": sec_title.upper(),
                 "language": lang,
-                "description": desc or f"{final_title} on Channel 62.",
+                "description": desc or f"{final_title} on Channel 62 1/2.",
                 "mediaType": "short-form",
                 "streamFormat": "mp4",
                 "streamUrl": stream_url,
@@ -900,7 +900,7 @@ class Channel62StudioApp:
         art_text = self.otr_art_var.get().strip()
         art_path = Path(art_text) if art_text else ops.DEFAULT_TESTCARD
         title = self.otr_title_var.get().strip() or audio_path.stem.replace("_", " ")
-        desc = self.otr_desc_var.get().strip() or f"{title} — Channel 62 broadcast."
+        desc = self.otr_desc_var.get().strip() or f"{title} — Channel 62 1/2 broadcast."
         lang = self.otr_lang_var.get().strip() or "English"
         sec_id, row_id, sec_title = self._parse_target(self.otr_target_var.get())
         slug = ops.slugify(title)
@@ -970,7 +970,7 @@ class Channel62StudioApp:
 
     def _publish_feed_async(self) -> None:
         def work() -> None:
-            ops.publish_docs_to_github("Update Channel 62 feed from Studio", self._log)
+            ops.publish_docs_to_github("Update Channel 62 1/2 feed from Studio", self._log)
             self.ui_queue.put(("refresh_status",))
 
         self._run_worker("Publishing to GitHub Pages...", work)
@@ -1050,7 +1050,7 @@ class Channel62StudioApp:
                 else:
                     self.pages_pill.configure(text=" FEED: error ", bg=BG_CARD, fg=ACCENT_RED)
             elif kind == "error":
-                messagebox.showerror("Channel 62 Studio", event[1])
+                messagebox.showerror("Channel 62 1/2 Studio", event[1])
             elif kind == "worker_done":
                 self.worker_busy = False
                 self.busy_label.configure(text="Idle", fg=TEXT_MUTED)

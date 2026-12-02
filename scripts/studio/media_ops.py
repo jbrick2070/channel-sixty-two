@@ -1,4 +1,4 @@
-"""Backend media, nested feed, Bunny Stream, GitHub Pages, and Roku operations for Channel 62 Studio."""
+"""Backend media, nested feed, Bunny Stream, GitHub Pages, and Roku operations for Channel 62 1/2 Studio."""
 
 from __future__ import annotations
 
@@ -454,7 +454,7 @@ def update_live_channel_config(
         items.append(live_slot)
 
     live_slot["title"] = title.strip() or "Studio Livestream"
-    live_slot["description"] = description.strip() or "Live Channel 62 studio broadcast."
+    live_slot["description"] = description.strip() or "Live Channel 62 1/2 studio broadcast."
     if live_active and hls_url.strip():
         live_slot["streamFormat"] = "hls"
         live_slot["streamUrl"] = hls_url.strip()

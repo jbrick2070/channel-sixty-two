@@ -1,7 +1,7 @@
 {
   "name": "channel-sixty-two",
-  "version": "1.0.0",
-  "description": "Channel 62 — Public Roku Streaming Store channel for old-time radio videos, video art, app demos, and livestreams.",
+  "version": "1.2.0",
+  "description": "Channel 62 1/2 — Public Roku Streaming Store channel for radio, movies, art, documentaries, music, experiments, and coding.",
   "private": true,
   "scripts": {
     "lint": "bslint",

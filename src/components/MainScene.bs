@@ -62,7 +62,7 @@ sub loadBundledFeed()
         end if
     else
         m.remoteFeedDone = true
-        m.featuredTitleLabel.text = "Channel 62"
+        m.featuredTitleLabel.text = "Channel 62 1/2"
         m.featuredDescLabel.text = "No catalog items found in feed.json."
         sendLaunchBeaconOnce()
     end if
@@ -195,7 +195,7 @@ sub sendLaunchBeaconOnce()
     if m.launchBeaconSent then return
     m.launchBeaconSent = true
     m.top.signalBeacon("AppLaunchComplete")
-    print "Channel 62: AppLaunchComplete fired"
+    print "Channel 62 1/2: AppLaunchComplete fired"
 end sub
 
 sub onRowItemFocused()
@@ -407,13 +407,13 @@ sub processDeepLink(node as Object)
         m.hubGrid.jumpToItem = match.secIndex
         m.rowList.jumpToRowItem = [match.rowIndex, match.colIndex]
         playItemAt(match.secIndex, match.rowIndex, match.colIndex)
-        print "Channel 62: deep link playing contentId: "; targetId
+        print "Channel 62 1/2: deep link playing contentId: "; targetId
     else if not m.remoteFeedDone
         m.pendingDeepLink = node
-        print "Channel 62: deferring deep link until remote feed loads: "; targetId
+        print "Channel 62 1/2: deferring deep link until remote feed loads: "; targetId
         return
     else
-        print "Channel 62: deep link contentId not found (fallback to Home): "; targetId
+        print "Channel 62 1/2: deep link contentId not found (fallback to Home): "; targetId
         if m.videoPlayer.visible
             stopPlayback()
         else
@@ -425,7 +425,7 @@ end sub
 
 sub onMemoryWarning()
     percent = m.top.memoryWarningPercent
-    print "Channel 62: handling memory warning at "; percent; "%"
+    print "Channel 62 1/2: handling memory warning at "; percent; "%"
     if m.videoPlayer.visible
         m.featuredPoster.uri = ""
     end if

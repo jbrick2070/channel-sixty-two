@@ -19,7 +19,7 @@ namespace ch62
 
         root = CreateObject("roSGNode", "ContentNode")
         channelMeta = parsed.channel
-        channelName = "Channel 62"
+        channelName = "Channel 62 1/2"
         tagline = "OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE"
         liveActive = false
         remoteFeedUrl = ""

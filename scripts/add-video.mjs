@@ -122,7 +122,7 @@ function main() {
     id: slug,
     title,
     category: (opts.category || targetRow.title).toUpperCase(),
-    description: opts.desc || `${title} on Channel 62.`,
+    description: opts.desc || `${title} on Channel 62 1/2.`,
     mediaType: opts.mediaType || (isLive ? 'live' : 'short-form'),
     streamFormat,
     streamUrl,

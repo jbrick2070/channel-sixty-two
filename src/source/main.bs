@@ -30,9 +30,9 @@ sub showChannelScreen(args as Dynamic)
     memoryMonitor = CreateObject("roAppMemoryMonitor")
     memoryMonitor.SetMessagePort(port)
     if memoryMonitor.EnableMemoryWarningEvent(true)
-        print "Channel 62: roAppMemoryMonitor enabled"
+        print "Channel 62 1/2: roAppMemoryMonitor enabled"
     else
-        print "Channel 62: roAppMemoryMonitor unavailable; enabling roDeviceInfo low-memory fallback"
+        print "Channel 62 1/2: roAppMemoryMonitor unavailable; enabling roDeviceInfo low-memory fallback"
         devInfo = CreateObject("roDeviceInfo")
         devInfo.SetMessagePort(port)
         devInfo.EnableLowGeneralMemoryEvent(true)
@@ -57,11 +57,11 @@ sub showChannelScreen(args as Dynamic)
             end if
         else if msgType = "roAppMemoryNotificationEvent"
             limitPercent = memoryMonitor.GetMemoryLimitPercent()
-            print "Channel 62: memory warning threshold reached at "; limitPercent; "%"
+            print "Channel 62 1/2: memory warning threshold reached at "; limitPercent; "%"
             scene.memoryWarningPercent = limitPercent
         else if msgType = "roDeviceInfoEvent"
             if msg.IsLowGeneralMemory()
-                print "Channel 62: roDeviceInfo low general memory warning"
+                print "Channel 62 1/2: roDeviceInfo low general memory warning"
                 scene.memoryWarningPercent = 90
             end if
         end if

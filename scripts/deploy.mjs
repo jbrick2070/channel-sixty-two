@@ -22,7 +22,7 @@ async function main() {
   execFileSync(process.execPath, [bslintBin], { cwd: rootDir, stdio: 'inherit' });
   execFileSync(process.execPath, [bscBin], { cwd: rootDir, stdio: 'inherit' });
 
-  console.log(`Deploying Channel 62 package to Roku at ${host}...`);
+  console.log(`Deploying Channel 62 1/2 package to Roku at ${host}...`);
   await rokuDeploy.publish({
     host,
     username,

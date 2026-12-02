@@ -1,7 +1,7 @@
 {
   "channel": {
-    "name": "Channel 62",
-    "tagline": "SHAKESPEARE  •  OLD-TIME RADIO  •  VIDEO ART  •  APP DEMOS  •  LIVE",
+    "name": "Channel 62 1/2",
+    "tagline": "RADIO  •  MOVIES  •  ART  •  DOCUMENTARIES  •  MUSIC  •  EXPERIMENTS  •  CODING",
     "liveActive": false,
     "remoteFeedUrl": "https://jbrick2070.github.io/channel-sixty-two/feed.json"
   },
@@ -16,10 +16,10 @@
           "items": [
             {
               "id": "ch62-station-id",
-              "title": "Channel 62 Station ID",
+              "title": "Channel 62 1/2 Station ID",
               "category": "BROADCAST SIGNAL",
               "language": "English",
-              "description": "Official Channel 62 broadcast test signal and bumper. Catalog refreshes automatically on launch.",
+              "description": "Official Channel 62 1/2 broadcast test signal and bumper. Catalog refreshes automatically on launch.",
               "mediaType": "short-form",
               "streamFormat": "mp4",
               "streamUrl": "pkg:/media/channel62_id.mp4",
@@ -29,10 +29,10 @@
             },
             {
               "id": "ch62-live-slot",
-              "title": "Channel 62 Live",
+              "title": "Channel 62 1/2 Live",
               "category": "LIVE CHANNEL",
               "language": "English",
-              "description": "Standby live channel slot — switches live automatically whenever Channel 62 goes On Air.",
+              "description": "Standby live channel slot — switches live automatically whenever Channel 62 1/2 goes On Air.",
               "mediaType": "live",
               "streamFormat": "mp4",
               "streamUrl": "pkg:/media/channel62_id.mp4",
@@ -57,7 +57,7 @@
               "title": "Shakespeare Collection Loading...",
               "category": "SHAKESPEARE",
               "language": "English",
-              "description": "Connecting to Channel 62's remote catalog for multilingual Shakespeare broadcasts.",
+              "description": "Connecting to Channel 62 1/2's remote catalog for multilingual Shakespeare broadcasts.",
               "mediaType": "episode",
               "streamFormat": "mp4",
               "streamUrl": "pkg:/media/channel62_id.mp4",
