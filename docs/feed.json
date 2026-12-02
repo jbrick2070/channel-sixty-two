@@ -111,7 +111,7 @@
               "title": "Channel 62 1/2 Station ID",
               "category": "BROADCAST SIGNAL",
               "language": "English",
-              "description": "Official Channel 62 1/2 broadcast test card signal and 440Hz identification tone.",
+              "description": "Official Channel 62 1/2 broadcast test card signal and 440Hz identification tone. (Not affiliated with the other Channel 62s \u2014 we broadcast strictly on the extra half-channel!)",
               "mediaType": "short-form",
               "streamFormat": "mp4",
               "streamUrl": "pkg:/media/channel62_id.mp4",

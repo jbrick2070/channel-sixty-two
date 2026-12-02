@@ -42,13 +42,13 @@ namespace ch62
             if type(secEntry) = "roAssociativeArray" and secEntry.rows <> invalid and type(secEntry.rows) = "roArray"
                 secNode = root.createChild("ContentNode")
                 secNode.id = secEntry.id <> invalid ? secEntry.id.ToStr() : ""
-                secNode.title = secEntry.title <> invalid ? secEntry.title.ToStr() : "Browse"
+                secNode.title = secEntry.title <> invalid ? tr(secEntry.title.ToStr()) : tr("Browse")
 
                 for each rowEntry in secEntry.rows
                     if type(rowEntry) = "roAssociativeArray" and rowEntry.items <> invalid and type(rowEntry.items) = "roArray" and rowEntry.items.Count() > 0
                         rowNode = secNode.createChild("ContentNode")
                         rowNode.id = rowEntry.id <> invalid ? rowEntry.id.ToStr() : ""
-                        rowNode.title = rowEntry.title <> invalid ? rowEntry.title.ToStr() : "Playlist"
+                        rowNode.title = rowEntry.title <> invalid ? tr(rowEntry.title.ToStr()) : tr("Playlist")
 
                         for each itemEntry in rowEntry.items
                             if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid

@@ -29,6 +29,16 @@ sub showChannelScreen(args as Dynamic)
 
     memoryMonitor = CreateObject("roAppMemoryMonitor")
     memoryMonitor.SetMessagePort(port)
+    if FindMemberFunction(memoryMonitor, "GetChannelMemoryLimit") <> invalid
+        memLimit = memoryMonitor.GetChannelMemoryLimit()
+        if memLimit <> invalid
+            print "Channel 62 1/2: memory limits initialized"
+        end if
+    end if
+    if FindMemberFunction(memoryMonitor, "GetChannelAvailableMemory") <> invalid
+        initAvailKb = memoryMonitor.GetChannelAvailableMemory()
+        print "Channel 62 1/2: initial available memory (KB): "; initAvailKb
+    end if
     if memoryMonitor.EnableMemoryWarningEvent(true)
         print "Channel 62 1/2: roAppMemoryMonitor enabled"
     else
@@ -57,7 +67,12 @@ sub showChannelScreen(args as Dynamic)
             end if
         else if msgType = "roAppMemoryNotificationEvent"
             limitPercent = memoryMonitor.GetMemoryLimitPercent()
-            print "Channel 62 1/2: memory warning threshold reached at "; limitPercent; "%"
+            availKb = -1
+            if FindMemberFunction(memoryMonitor, "GetChannelAvailableMemory") <> invalid
+                availKb = memoryMonitor.GetChannelAvailableMemory()
+            end if
+            print "Channel 62 1/2: memory warning at "; limitPercent; "% (avail KB: "; availKb; ")"
+            scene.availableMemoryKb = availKb
             scene.memoryWarningPercent = limitPercent
         else if msgType = "roDeviceInfoEvent"
             if msg.IsLowGeneralMemory()

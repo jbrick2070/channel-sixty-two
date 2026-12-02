@@ -10,11 +10,21 @@ sub init()
     m.featuredMetaLabel = m.top.findNode("featuredMetaLabel")
     m.featuredTitleLabel = m.top.findNode("featuredTitleLabel")
     m.featuredDescLabel = m.top.findNode("featuredDescLabel")
+    m.featuredHintLabel = m.top.findNode("featuredHintLabel")
     m.featuredPoster = m.top.findNode("featuredPoster")
     m.rowList = m.top.findNode("rowList")
     m.videoPlayer = m.top.findNode("videoPlayer")
     m.errorOverlay = m.top.findNode("errorOverlay")
+    m.errorTitleLabel = m.top.findNode("errorTitleLabel")
     m.errorMessageLabel = m.top.findNode("errorMessageLabel")
+    m.errorHintLabel = m.top.findNode("errorHintLabel")
+
+    m.statusPillLabel.text = tr("ON DEMAND")
+    m.featuredTitleLabel.text = tr("Loading Channel 62 1/2...")
+    m.featuredHintLabel.text = tr("PRESS OK TO WATCH   -   UP FOR MAIN MENU")
+    m.errorTitleLabel.text = tr("Stream Unavailable")
+    m.errorMessageLabel.text = tr("This stream could not be loaded right now.")
+    m.errorHintLabel.text = tr("PRESS OK OR BACK TO RETURN")
 
     devInfo = CreateObject("roDeviceInfo")
     uiRes = devInfo.GetUIResolution()
@@ -63,7 +73,7 @@ sub loadBundledFeed()
     else
         m.remoteFeedDone = true
         m.featuredTitleLabel.text = "Channel 62 1/2"
-        m.featuredDescLabel.text = "No catalog items found in feed.json."
+        m.featuredDescLabel.text = tr("No catalog items found in feed.json.")
         sendLaunchBeaconOnce()
     end if
 end sub
@@ -101,11 +111,11 @@ sub applyFeed(feedRoot as Object)
     if feedRoot.liveActive = true
         m.statusPillBg.color = "#DA3030"
         m.statusPillLabel.color = "#EBEBEB"
-        m.statusPillLabel.text = "ON AIR  •  LIVE"
+        m.statusPillLabel.text = tr("ON AIR  -  LIVE")
     else
         m.statusPillBg.color = "#1D1634"
         m.statusPillLabel.color = "#24D4E6"
-        m.statusPillLabel.text = "ON DEMAND"
+        m.statusPillLabel.text = tr("ON DEMAND")
     end if
 
     buildHubTabs()
@@ -216,23 +226,23 @@ end sub
 sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     secNode = getCurrentSection()
     rowNode = secNode <> invalid ? secNode.getChild(rowIndex) : invalid
-    secTitle = secNode <> invalid ? UCase(secNode.title) : "HOME"
-    rowTitle = rowNode <> invalid ? UCase(rowNode.title) : "LINEUP"
+    secTitle = secNode <> invalid ? UCase(secNode.title) : tr("HOME")
+    rowTitle = rowNode <> invalid ? UCase(rowNode.title) : tr("LINEUP")
     totalInRow = rowNode <> invalid ? rowNode.getChildCount() : 1
 
     m.breadcrumbLabel.text = secTitle + "  >  " + rowTitle
-    m.counterLabel.text = (colIndex + 1).ToStr() + " OF " + totalInRow.ToStr() + "   -   UP: MENU"
+    m.counterLabel.text = (colIndex + 1).ToStr() + " " + tr("OF") + " " + totalInRow.ToStr() + "   -   " + tr("UP: MENU")
 
-    categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? item.categoryLabel : rowTitle
+    categoryText = item.categoryLabel <> invalid and item.categoryLabel <> "" ? tr(item.categoryLabel) : rowTitle
     if item.languageLabel <> invalid and item.languageLabel <> ""
-        categoryText = categoryText + "   -   " + UCase(item.languageLabel)
+        categoryText = categoryText + "   -   " + UCase(tr(item.languageLabel))
     end if
 
     if item.live = true
-        m.featuredMetaLabel.text = categoryText + "   -   LIVE STREAM"
+        m.featuredMetaLabel.text = categoryText + "   -   " + tr("LIVE STREAM")
         m.featuredMetaLabel.color = "#EB4848"
     else if item.durationLabel <> invalid and item.durationLabel <> ""
-        m.featuredMetaLabel.text = categoryText + "   -   " + item.durationLabel
+        m.featuredMetaLabel.text = categoryText + "   -   " + tr(item.durationLabel)
         m.featuredMetaLabel.color = "#EB7820"
     else
         m.featuredMetaLabel.text = categoryText
@@ -308,6 +318,9 @@ sub stopPlayback()
     m.videoPlayer.content = invalid
     m.currentPlayingId = ""
     m.currentPlayingIsLive = false
+    if m.bgPoster.uri = ""
+        m.bgPoster.uri = "pkg:/images/ui_bg_fhd.jpg"
+    end if
     if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
         m.featuredPoster.uri = m.lastFeaturedPosterUri
     end if
@@ -326,7 +339,7 @@ sub onVideoStateChanged()
     else if state = "error"
         errorMsg = m.videoPlayer.errorMsg
         if errorMsg = invalid or errorMsg = ""
-            errorMsg = "Unable to play the selected stream."
+            errorMsg = tr("Unable to play the selected stream.")
         end if
         stopPlayback()
         showPlaybackError(errorMsg)
@@ -425,9 +438,13 @@ end sub
 
 sub onMemoryWarning()
     percent = m.top.memoryWarningPercent
-    print "Channel 62 1/2: handling memory warning at "; percent; "%"
+    availKb = m.top.availableMemoryKb
+    print "Channel 62 1/2: handling memory warning at "; percent; "% (avail KB: "; availKb; ")"
     if m.videoPlayer.visible
         m.featuredPoster.uri = ""
+        if percent >= 90 or (availKb > 0 and availKb < 16384)
+            m.bgPoster.uri = ""
+        end if
     end if
 end sub
 

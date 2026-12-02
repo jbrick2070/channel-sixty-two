@@ -6,7 +6,8 @@
     "components/**/*",
     "images/**/*",
     "data/**/*",
-    "media/**/*"
+    "media/**/*",
+    "locale/**/*"
   ],
   "outFile": "out/channel-sixty-two.zip",
   "createPackage": true,

@@ -17,11 +17,11 @@ sub onItemContentChanged()
     m.poster.uri = item.fhdPosterUrl <> "" ? item.fhdPosterUrl : item.hdPosterUrl
 
     if item.live = true
-        m.badgeLabel.text = "LIVE NOW"
+        m.badgeLabel.text = tr("LIVE NOW")
         m.badgeLabel.color = "#EBEBEB"
         m.badgeBg.color = "#DA3030"
     else if item.durationLabel <> invalid and item.durationLabel <> ""
-        m.badgeLabel.text = item.durationLabel
+        m.badgeLabel.text = tr(item.durationLabel)
         m.badgeLabel.color = "#EB8A38"
         m.badgeBg.color = "#181628E0"
     else

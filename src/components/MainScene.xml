@@ -4,6 +4,7 @@
     <interface>
         <field id="deepLinkNode" type="node" alwaysNotify="true" onChange="onDeepLinkChanged" />
         <field id="memoryWarningPercent" type="integer" alwaysNotify="true" onChange="onMemoryWarning" />
+        <field id="availableMemoryKb" type="integer" value="-1" />
     </interface>
 
     <children>
@@ -205,6 +206,7 @@
                 <Rectangle translation="[3, 3]" width="894" height="354" color="#22163A" />
                 <Rectangle width="900" height="9" color="#DA3030" />
                 <Label
+                    id="errorTitleLabel"
                     translation="[48, 42]"
                     width="804"
                     height="48"
@@ -222,6 +224,7 @@
                     wrap="true"
                     maxLines="4" />
                 <Label
+                    id="errorHintLabel"
                     translation="[48, 276]"
                     width="804"
                     height="42"
