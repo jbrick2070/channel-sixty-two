@@ -326,11 +326,8 @@ LOCALE_MAP = {
     "es_ES": "es",
     "es_MX": "es",
     "fr_CA": "fr",
-    "fr_FR": "fr",
     "de_DE": "de",
     "pt_BR": "pt",
-    "pt_PT": "pt",
-    "pl_PL": "pl",
     "it_IT": "it",
 }
 

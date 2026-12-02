@@ -42,6 +42,7 @@ sub init()
     m.activeRowIndex = 0
     m.activeColIndex = 0
     m.launchBeaconSent = false
+    m.preLaunchDialogActive = false
     m.remoteFeedDone = false
     m.pendingDeepLink = invalid
     m.lastFeaturedPosterUri = ""
@@ -388,6 +389,10 @@ sub playNextInRow()
 end sub
 
 sub showPlaybackError(message as String)
+    if not m.launchBeaconSent and not m.preLaunchDialogActive
+        m.preLaunchDialogActive = true
+        m.top.signalBeacon("AppDialogInitiate")
+    end if
     m.errorMessageLabel.text = message
     m.errorOverlay.visible = true
     m.errorOverlay.setFocus(true)
@@ -395,6 +400,11 @@ end sub
 
 sub dismissPlaybackError()
     m.errorOverlay.visible = false
+    if m.preLaunchDialogActive
+        m.preLaunchDialogActive = false
+        m.top.signalBeacon("AppDialogComplete")
+        sendLaunchBeaconOnce()
+    end if
     m.rowList.setFocus(true)
 end sub
 
