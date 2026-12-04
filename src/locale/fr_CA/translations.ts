@@ -296,6 +296,22 @@
         <translation>RADIO D'ÉPOQUE</translation>
     </message>
     <message>
+        <source>JEEVES &amp; COMEDY</source>
+        <translation>JEEVES &amp; COMÉDIE</translation>
+    </message>
+    <message>
+        <source>WORLD RADIO</source>
+        <translation>RADIO DU MONDE</translation>
+    </message>
+    <message>
+        <source>HR</source>
+        <translation>H</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation>MIN</translation>
+    </message>
+    <message>
         <source>APP DEMOS</source>
         <translation>DÉMOS D'APPLICATIONS</translation>
     </message>

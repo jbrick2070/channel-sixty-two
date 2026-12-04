@@ -296,6 +296,22 @@
         <translation>HÖRSPIEL-KLASSIKER</translation>
     </message>
     <message>
+        <source>JEEVES &amp; COMEDY</source>
+        <translation>JEEVES &amp; KOMÖDIE</translation>
+    </message>
+    <message>
+        <source>WORLD RADIO</source>
+        <translation>WELTRADIO</translation>
+    </message>
+    <message>
+        <source>HR</source>
+        <translation>STD</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation>MIN</translation>
+    </message>
+    <message>
         <source>APP DEMOS</source>
         <translation>APP-DEMOS</translation>
     </message>

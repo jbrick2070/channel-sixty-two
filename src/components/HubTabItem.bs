@@ -4,9 +4,19 @@ sub init()
     m.tabLabel = m.top.findNode("tabLabel")
     m.mascotPoster = m.top.findNode("mascotPoster")
     m.activeBar = m.top.findNode("activeBar")
+    m.observedItem = invalid
 end sub
 
 sub onTabContentChanged()
+    if m.observedItem <> invalid
+        m.observedItem.unobserveField("isActiveTab")
+        m.observedItem = invalid
+    end if
+    item = m.top.itemContent
+    if item <> invalid
+        item.observeField("isActiveTab", "onTabFocusChanged")
+        m.observedItem = item
+    end if
     applyLayout()
     refreshAppearance()
 end sub

@@ -296,6 +296,22 @@
         <translation>RÁDIO CLÁSSICO</translation>
     </message>
     <message>
+        <source>JEEVES &amp; COMEDY</source>
+        <translation>JEEVES &amp; COMÉDIA</translation>
+    </message>
+    <message>
+        <source>WORLD RADIO</source>
+        <translation>RÁDIO MUNDIAL</translation>
+    </message>
+    <message>
+        <source>HR</source>
+        <translation>H</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation>MIN</translation>
+    </message>
+    <message>
         <source>APP DEMOS</source>
         <translation>DEMOS DE APPS</translation>
     </message>

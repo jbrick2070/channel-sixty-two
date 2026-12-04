@@ -26,7 +26,7 @@
             id="headerBarBg"
             width="1920"
             height="117"
-            color="#161428D8" />
+            color="#161628D8" />
         <Rectangle
             id="headerDivider"
             translation="[0, 114]"

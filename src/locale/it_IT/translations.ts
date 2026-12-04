@@ -96,6 +96,142 @@
         <translation>PREMI OK O INDIETRO PER TORNARE</translation>
     </message>
     <message>
+        <source>On Now</source>
+        <translation>In onda ora</translation>
+    </message>
+    <message>
+        <source>Premieres &amp; On Now</source>
+        <translation>Prime visioni e in onda</translation>
+    </message>
+    <message>
+        <source>Shakespeare — English</source>
+        <translation>Shakespeare — Inglese</translation>
+    </message>
+    <message>
+        <source>Shakespeare — Français</source>
+        <translation>Shakespeare — Francese</translation>
+    </message>
+    <message>
+        <source>Shakespeare — Mandarin Chinese</source>
+        <translation>Shakespeare — Mandarino</translation>
+    </message>
+    <message>
+        <source>Shakespeare — Punjabi</source>
+        <translation>Shakespeare — Punjabi</translation>
+    </message>
+    <message>
+        <source>Old-Time Radio Classics</source>
+        <translation>Classici della radio d'epoca</translation>
+    </message>
+    <message>
+        <source>Jeeves &amp; Wodehouse Comedy</source>
+        <translation>Commedie di Jeeves &amp; Wodehouse</translation>
+    </message>
+    <message>
+        <source>Signal Lost &amp; Classic Radio (EN)</source>
+        <translation>Signal Lost e radio classica (EN)</translation>
+    </message>
+    <message>
+        <source>World Radio — Multilingual Dramas</source>
+        <translation>Radio dal mondo — Drammi multilingue</translation>
+    </message>
+    <message>
+        <source>Music Videos &amp; Visual Art</source>
+        <translation>Video musicali e arte visiva</translation>
+    </message>
+    <message>
+        <source>Film Festival Selections &amp; Winners</source>
+        <translation>Selezioni e vincitori di festival</translation>
+    </message>
+    <message>
+        <source>Music Videos &amp; Tributes</source>
+        <translation>Video musicali e tributi</translation>
+    </message>
+    <message>
+        <source>Visual Shorts &amp; Night Rides</source>
+        <translation>Corti visivi e giri notturni</translation>
+    </message>
+    <message>
+        <source>Software &amp; OBS Tools</source>
+        <translation>Software e strumenti OBS</translation>
+    </message>
+    <message>
+        <source>VJ &amp; OBS Broadcast Tools</source>
+        <translation>Strumenti VJ e OBS</translation>
+    </message>
+    <message>
+        <source>Radio Play &amp; AI Workflows</source>
+        <translation>Radiodrammi e flussi IA</translation>
+    </message>
+    <message>
+        <source>FEATURED PREMIERE</source>
+        <translation>PRIMA IN EVIDENZA</translation>
+    </message>
+    <message>
+        <source>FEATURED MUSIC VIDEO</source>
+        <translation>VIDEO MUSICALE IN EVIDENZA</translation>
+    </message>
+    <message>
+        <source>SHAKESPEARE</source>
+        <translation>SHAKESPEARE</translation>
+    </message>
+    <message>
+        <source>FILM FESTIVAL WINNER</source>
+        <translation>VINCITORE DI FESTIVAL</translation>
+    </message>
+    <message>
+        <source>8x AWARD WINNER</source>
+        <translation>VINCITORE DI 8 PREMI</translation>
+    </message>
+    <message>
+        <source>LIVE CHANNEL</source>
+        <translation>CANALE IN DIRETTA</translation>
+    </message>
+    <message>
+        <source>BROADCAST SIGNAL</source>
+        <translation>SEGNALE DI PROVA</translation>
+    </message>
+    <message>
+        <source>OLD-TIME RADIO</source>
+        <translation>RADIO D'EPOCA</translation>
+    </message>
+    <message>
+        <source>JEEVES &amp; COMEDY</source>
+        <translation>JEEVES E COMMEDIA</translation>
+    </message>
+    <message>
+        <source>WORLD RADIO</source>
+        <translation>RADIO DAL MONDO</translation>
+    </message>
+    <message>
+        <source>APP DEMOS</source>
+        <translation>DEMO APP</translation>
+    </message>
+    <message>
+        <source>HR</source>
+        <translation>H</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation>MIN</translation>
+    </message>
+    <message>
+        <source>English</source>
+        <translation>Inglese</translation>
+    </message>
+    <message>
+        <source>Visual</source>
+        <translation>Visivo</translation>
+    </message>
+    <message>
+        <source>Mandarin</source>
+        <translation>Mandarino</translation>
+    </message>
+    <message>
+        <source>Japanese</source>
+        <translation>Giapponese</translation>
+    </message>
+    <message>
         <source>Feature-Length &amp; Reimagined Radio</source>
         <translation>Lungometraggi e radio reinventata</translation>
     </message>

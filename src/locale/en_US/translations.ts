@@ -296,6 +296,22 @@
         <translation>OLD-TIME RADIO</translation>
     </message>
     <message>
+        <source>JEEVES &amp; COMEDY</source>
+        <translation>JEEVES &amp; COMEDY</translation>
+    </message>
+    <message>
+        <source>WORLD RADIO</source>
+        <translation>WORLD RADIO</translation>
+    </message>
+    <message>
+        <source>HR</source>
+        <translation>HR</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation>MIN</translation>
+    </message>
+    <message>
         <source>APP DEMOS</source>
         <translation>APP DEMOS</translation>
     </message>

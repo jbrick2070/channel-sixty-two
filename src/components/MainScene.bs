@@ -172,9 +172,9 @@ function formatRuntimeSummary(totalSeconds as Integer) as String
     hrs = Int(totalSeconds / 3600)
     mins = Int((totalSeconds - hrs * 3600) / 60)
     if hrs > 0
-        return hrs.ToStr() + " HR " + mins.ToStr() + " MIN"
+        return hrs.ToStr() + " " + tr("HR") + " " + mins.ToStr() + " " + tr("MIN")
     end if
-    return mins.ToStr() + " MIN"
+    return mins.ToStr() + " " + tr("MIN")
 end function
 
 sub rebuildMarathonCatalog()
@@ -670,9 +670,9 @@ sub processDeepLink(node as Object)
         print "Channel 62 1/2: deep link contentId not found (fallback to Home): "; targetId
         if m.videoPlayer.visible
             stopPlayback()
-        else
-            m.rowList.setFocus(true)
         end if
+        m.hubGrid.jumpToItem = 0
+        selectSection(0, true)
     end if
     sendLaunchBeaconOnce()
 end sub
