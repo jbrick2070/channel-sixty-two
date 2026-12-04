@@ -2,7 +2,7 @@
 
 ## Roku Target & Credentials
 - **Developer Portal:** `https://developer.roku.com` (Owner: Jeffrey A Brick / `jbrick2070@gmail.com`, Individual account, Channel ID: `898106`, Access Code: `Channel62`)
-- **Public Roku Channel Store URL:** `https://channelstore.roku.com/details/898106/channel-62-1-2` (`https://my.roku.com/account/add?channel=Channel62`)
+- **Public Roku Channel Store URL:** `https://channelstore.roku.com/details/76f0b7645947c67481c1250c2ee94b06:8ff428bd96feceafce3e378cdbb94f9c/channel-62-1-2` (`https://my.roku.com/account/add?channel=Channel62`)
 - **Target Test Hardware:** Roku Express (`3960S2`), Roku OS `16.0.4`, native UI `720p` (Developer Mode enabled)
 - **Local Config (`.env`, gitignored):**
   - `ROKU_HOST=192.168.26.140`
