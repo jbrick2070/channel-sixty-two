@@ -164,12 +164,44 @@
         <translation>Création radio &amp; flux IA</translation>
     </message>
     <message>
+        <source>Feature-Length &amp; Reimagined Radio</source>
+        <translation>Longs métrages &amp; radio réinventée</translation>
+    </message>
+    <message>
+        <source>Festival Finalists, Nominees &amp; Selections</source>
+        <translation>Finalistes, nommés &amp; sélections</translation>
+    </message>
+    <message>
+        <source>Experimental &amp; Deep Cuts</source>
+        <translation>Expérimental &amp; pépites rares</translation>
+    </message>
+    <message>
+        <source>Video Art</source>
+        <translation>Art vidéo</translation>
+    </message>
+    <message>
         <source>FEATURED PREMIERE</source>
         <translation>PREMIÈRE À LA UNE</translation>
     </message>
     <message>
         <source>FEATURED MUSIC VIDEO</source>
         <translation>CLIP À LA UNE</translation>
+    </message>
+    <message>
+        <source>FEATURED RADIO CINEMA</source>
+        <translation>CINÉMA RADIO À LA UNE</translation>
+    </message>
+    <message>
+        <source>RADIO DRAMAS REBORN</source>
+        <translation>RADIODRAME RÉINVENTÉ</translation>
+    </message>
+    <message>
+        <source>RADIO DOCUMENTARY</source>
+        <translation>DOCUMENTAIRE RADIO</translation>
+    </message>
+    <message>
+        <source>BEHIND THE BROADCAST</source>
+        <translation>COULISSES D'ÉMISSION</translation>
     </message>
     <message>
         <source>SHAKESPEARE</source>
@@ -186,6 +218,70 @@
     <message>
         <source>8x AWARD WINNER</source>
         <translation>8 PRIX DE FESTIVAL</translation>
+    </message>
+    <message>
+        <source>2x AWARD WINNER</source>
+        <translation>2 PRIX DE FESTIVAL</translation>
+    </message>
+    <message>
+        <source>AWARD WINNER</source>
+        <translation>LAURÉAT DE FESTIVAL</translation>
+    </message>
+    <message>
+        <source>OFFICIAL SELECTION</source>
+        <translation>SÉLECTION OFFICIELLE</translation>
+    </message>
+    <message>
+        <source>3x OFFICIAL SELECTION</source>
+        <translation>3 SÉLECTIONS OFFICIELLES</translation>
+    </message>
+    <message>
+        <source>FESTIVAL FINALIST</source>
+        <translation>FINALISTE DE FESTIVAL</translation>
+    </message>
+    <message>
+        <source>FESTIVAL NOMINEE</source>
+        <translation>NOMMÉ EN FESTIVAL</translation>
+    </message>
+    <message>
+        <source>SEMI-FINALIST</source>
+        <translation>DEMI-FINALISTE</translation>
+    </message>
+    <message>
+        <source>FESTIVAL SELECTION</source>
+        <translation>SÉLECTION DE FESTIVAL</translation>
+    </message>
+    <message>
+        <source>DEEP CUTS</source>
+        <translation>PÉPITES D'ARCHIVE</translation>
+    </message>
+    <message>
+        <source>EXPERIMENTAL FEATURE</source>
+        <translation>LONG MÉTRAGE EXPÉRIMENTAL</translation>
+    </message>
+    <message>
+        <source>Watch Everything</source>
+        <translation>Tout regarder</translation>
+    </message>
+    <message>
+        <source>NON-STOP MARATHON</source>
+        <translation>MARATHON CONTINU</translation>
+    </message>
+    <message>
+        <source>SHOWS</source>
+        <translation>ÉMISSIONS</translation>
+    </message>
+    <message>
+        <source>DOWN: BROWSE</source>
+        <translation>BAS : PARCOURIR</translation>
+    </message>
+    <message>
+        <source>PRESS OK TO WATCH ALL   -   DOWN TO BROWSE</source>
+        <translation>OK POUR TOUT VOIR   -   BAS POUR PARCOURIR</translation>
+    </message>
+    <message>
+        <source>Press OK to play every film, radio drama, Shakespeare piece, experiment, and video art cut back-to-back.</source>
+        <translation>Appuyez sur OK pour lancer en continu tous les films, radiodrames, pièces de Shakespeare et œuvres d'art vidéo.</translation>
     </message>
     <message>
         <source>LIVE CHANNEL</source>

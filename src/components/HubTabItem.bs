@@ -2,13 +2,17 @@ sub init()
     m.tabBorder = m.top.findNode("tabBorder")
     m.tabBg = m.top.findNode("tabBg")
     m.tabLabel = m.top.findNode("tabLabel")
+    m.mascotPoster = m.top.findNode("mascotPoster")
     m.activeBar = m.top.findNode("activeBar")
 end sub
 
 sub onTabContentChanged()
-    item = m.top.itemContent
-    if item = invalid then return
-    m.tabLabel.text = item.title
+    applyLayout()
+    refreshAppearance()
+end sub
+
+sub onTabSizeChanged()
+    applyLayout()
     refreshAppearance()
 end sub
 
@@ -16,10 +20,42 @@ sub onTabFocusChanged()
     refreshAppearance()
 end sub
 
+sub applyLayout()
+    item = m.top.itemContent
+    w = 234
+    if item <> invalid and item.tabWidth <> invalid and item.tabWidth > 0
+        w = item.tabWidth
+    else if m.top.width > 0
+        w = Int(m.top.width)
+    end if
+
+    m.tabBorder.width = w
+    m.tabBg.width = w - 6
+    m.tabLabel.width = w - 12
+    barW = w - 30
+    if barW < 24 then barW = 24
+    m.activeBar.width = barW
+    m.activeBar.translation = [Int((w - barW) / 2), 66]
+
+    isMascot = (item <> invalid and item.isMarathon = true)
+    if isMascot
+        m.tabLabel.text = ""
+        m.tabLabel.visible = false
+        m.mascotPoster.visible = true
+        m.mascotPoster.translation = [Int((w - 63) / 2), 6]
+    else
+        m.mascotPoster.visible = false
+        m.mascotPoster.uri = ""
+        m.tabLabel.visible = true
+        m.tabLabel.text = item <> invalid ? item.title : ""
+    end if
+end sub
+
 sub refreshAppearance()
     item = m.top.itemContent
     isActive = (item <> invalid and item.isActiveTab = true)
-    isFocused = (m.top.focusPercent > 0.5)
+    isMascot = (item <> invalid and item.isMarathon = true)
+    isFocused = (m.top.gridHasFocus = true and m.top.focusPercent > 0.5)
 
     if isFocused
         m.tabBorder.visible = true
@@ -28,6 +64,9 @@ sub refreshAppearance()
         m.tabLabel.color = "#16161E"
         m.activeBar.visible = true
         m.activeBar.color = "#18A8E4"
+        if isMascot
+            m.mascotPoster.uri = "pkg:/images/icon_binge_focus.png"
+        end if
     else if isActive
         m.tabBorder.visible = true
         m.tabBorder.color = "#EBE01E"
@@ -35,11 +74,17 @@ sub refreshAppearance()
         m.tabLabel.color = "#EBE01E"
         m.activeBar.visible = true
         m.activeBar.color = "#EBE01E"
+        if isMascot
+            m.mascotPoster.uri = "pkg:/images/icon_binge_idle.png"
+        end if
     else
         m.tabBorder.visible = true
         m.tabBorder.color = "#4A3875"
         m.tabBg.color = "#201638"
-        m.tabLabel.color = "#E0DCF0"
+        m.tabLabel.color = "#E0DCEB"
         m.activeBar.visible = false
+        if isMascot
+            m.mascotPoster.uri = "pkg:/images/icon_binge_idle.png"
+        end if
     end if
 end sub

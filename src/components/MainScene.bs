@@ -39,6 +39,7 @@ sub init()
 
     m.feedRoot = invalid
     m.activeSectionIndex = 0
+    m.lastHubIndex = 0
     m.activeRowIndex = 0
     m.activeColIndex = 0
     m.launchBeaconSent = false
@@ -48,6 +49,14 @@ sub init()
     m.lastFeaturedPosterUri = ""
     m.currentPlayingId = ""
     m.currentPlayingIsLive = false
+    m.marathonCatalog = []
+    m.marathonTotalLabel = ""
+    m.marathonTabIndex = -1
+    m.marathonQueue = []
+    m.marathonCursor = 0
+    m.marathonActive = false
+    m.marathonErrorSkips = 0
+    m.launchedFromMarathon = false
     m.bookmarkSection = CreateObject("roRegistrySection", "Channel62Bookmarks")
 
     m.hubGrid.observeField("itemFocused", "onHubTabFocused")
@@ -119,14 +128,23 @@ sub applyFeed(feedRoot as Object)
         m.statusPillLabel.text = tr("ON DEMAND")
     end if
 
+    rebuildMarathonCatalog()
     buildHubTabs()
+
     if m.activeSectionIndex >= feedRoot.getChildCount()
         m.activeSectionIndex = 0
     end if
-    selectSection(m.activeSectionIndex, false)
 
-    if not m.videoPlayer.visible and not m.errorOverlay.visible
-        m.rowList.setFocus(true)
+    hubHadFocus = m.hubGrid.isInFocusChain()
+    if not m.videoPlayer.visible
+        selectSection(m.activeSectionIndex, false)
+        if not m.errorOverlay.visible
+            if hubHadFocus
+                m.hubGrid.setFocus(true)
+            else
+                m.rowList.setFocus(true)
+            end if
+        end if
     end if
 
     if m.pendingDeepLink <> invalid
@@ -138,21 +156,113 @@ sub applyFeed(feedRoot as Object)
     sendLaunchBeaconOnce()
 end sub
 
+function parseDurationSeconds(label as String) as Integer
+    if label = "" then return 0
+    parts = label.Split(":")
+    if parts.Count() = 3
+        return Int(Val(parts[0])) * 3600 + Int(Val(parts[1])) * 60 + Int(Val(parts[2]))
+    else if parts.Count() = 2
+        return Int(Val(parts[0])) * 60 + Int(Val(parts[1]))
+    end if
+    return 0
+end function
+
+function formatRuntimeSummary(totalSeconds as Integer) as String
+    if totalSeconds <= 0 then return ""
+    hrs = Int(totalSeconds / 3600)
+    mins = Int((totalSeconds - hrs * 3600) / 60)
+    if hrs > 0
+        return hrs.ToStr() + " HR " + mins.ToStr() + " MIN"
+    end if
+    return mins.ToStr() + " MIN"
+end function
+
+sub rebuildMarathonCatalog()
+    m.marathonCatalog = []
+    m.marathonTotalLabel = ""
+    if m.feedRoot = invalid then return
+
+    seenUrls = CreateObject("roAssociativeArray")
+    seenUrls.SetModeCaseSensitive()
+    totalSeconds = 0
+
+    secCount = m.feedRoot.getChildCount()
+    for s = 0 to secCount - 1
+        secNode = m.feedRoot.getChild(s)
+        if secNode <> invalid
+            rowCount = secNode.getChildCount()
+            for r = 0 to rowCount - 1
+                rowNode = secNode.getChild(r)
+                if rowNode <> invalid
+                    itemCount = rowNode.getChildCount()
+                    for c = 0 to itemCount - 1
+                        item = rowNode.getChild(c)
+                        if item <> invalid and item.live <> true
+                            u = item.url <> invalid ? item.url.Trim() : ""
+                            if u <> "" and u <> "pkg:/media/channel62_id.mp4" and not seenUrls.DoesExist(u)
+                                seenUrls[u] = true
+                                m.marathonCatalog.Push(item)
+                                durStr = item.durationLabel <> invalid ? item.durationLabel : ""
+                                totalSeconds = totalSeconds + parseDurationSeconds(durStr)
+                            end if
+                        end if
+                    end for
+                end if
+            end for
+        end if
+    end for
+
+    m.marathonTotalLabel = formatRuntimeSummary(totalSeconds)
+end sub
+
 sub buildHubTabs()
     if m.feedRoot = invalid then return
     hubRoot = CreateObject("roSGNode", "ContentNode")
     secCount = m.feedRoot.getChildCount()
+    hasMarathon = (m.marathonCatalog.Count() > 0)
+    tabWidth = hasMarathon ? 234 : 252
+    widths = []
+
     for i = 0 to secCount - 1
         sec = m.feedRoot.getChild(i)
         if sec <> invalid
             tabNode = hubRoot.createChild("ContentNode")
             tabNode.id = sec.id
             tabNode.title = sec.title
-            tabNode.addFields({ isActiveTab: (i = m.activeSectionIndex) })
+            tabNode.addFields({
+                isActiveTab: (i = m.activeSectionIndex),
+                isMarathon: false,
+                tabWidth: tabWidth
+            })
+            widths.Push(tabWidth)
         end if
     end for
-    m.hubGrid.numColumns = secCount
+
+    if hasMarathon
+        bingeNode = hubRoot.createChild("ContentNode")
+        bingeNode.id = "ch62-watch-everything"
+        bingeNode.title = tr("Watch Everything")
+        bingeNode.addFields({
+            isActiveTab: false,
+            isMarathon: true,
+            tabWidth: 87
+        })
+        widths.Push(87)
+        m.marathonTabIndex = widths.Count() - 1
+        m.hubGrid.translation = [216, 0]
+        m.hubGrid.itemSize = [234, 75]
+    else
+        m.marathonTabIndex = -1
+        m.hubGrid.translation = [219, 0]
+        m.hubGrid.itemSize = [252, 75]
+    end if
+
+    m.hubGrid.numColumns = widths.Count()
+    m.hubGrid.columnWidths = widths
     m.hubGrid.content = hubRoot
+    if m.lastHubIndex >= widths.Count()
+        m.lastHubIndex = m.activeSectionIndex
+    end if
 end sub
 
 sub updateHubTabActiveState()
@@ -162,7 +272,7 @@ sub updateHubTabActiveState()
     for i = 0 to count - 1
         tabNode = hubRoot.getChild(i)
         if tabNode <> invalid
-            tabNode.isActiveTab = (i = m.activeSectionIndex)
+            tabNode.isActiveTab = (tabNode.isMarathon <> true and i = m.activeSectionIndex)
         end if
     end for
 end sub
@@ -172,6 +282,7 @@ sub selectSection(secIndex as Integer, moveFocusToRows as Boolean)
     if secIndex < 0 or secIndex >= m.feedRoot.getChildCount() then return
 
     m.activeSectionIndex = secIndex
+    m.lastHubIndex = secIndex
     updateHubTabActiveState()
 
     secNode = m.feedRoot.getChild(secIndex)
@@ -188,18 +299,93 @@ sub selectSection(secIndex as Integer, moveFocusToRows as Boolean)
     end if
 end sub
 
+sub showMarathonSpotlight()
+    countStr = m.marathonCatalog.Count().ToStr() + " " + tr("SHOWS")
+    metaText = tr("NON-STOP MARATHON") + "   -   " + countStr
+    if m.marathonTotalLabel <> ""
+        metaText = metaText + "   -   " + m.marathonTotalLabel
+    end if
+
+    m.breadcrumbLabel.text = "CH 62 1/2  >  " + UCase(tr("Watch Everything"))
+    m.counterLabel.text = countStr + "   -   " + tr("DOWN: BROWSE")
+    m.featuredMetaLabel.text = metaText
+    m.featuredMetaLabel.color = "#EBE01E"
+    m.featuredTitleLabel.text = tr("Watch Everything")
+    m.featuredDescLabel.text = tr("Press OK to play every film, radio drama, Shakespeare piece, experiment, and video art cut back-to-back.")
+    m.featuredHintLabel.text = tr("PRESS OK TO WATCH ALL   -   DOWN TO BROWSE")
+    m.lastFeaturedPosterUri = "pkg:/images/poster_marathon.jpg"
+    m.featuredPoster.uri = "pkg:/images/poster_marathon.jpg"
+end sub
+
+sub refreshCurrentRowSpotlight()
+    m.featuredHintLabel.text = tr("PRESS OK TO WATCH   -   UP FOR MAIN MENU")
+    focused = m.rowList.rowItemFocused
+    rIdx = 0
+    cIdx = 0
+    if focused <> invalid and focused.Count() >= 2
+        rIdx = focused[0]
+        cIdx = focused[1]
+    end if
+    item = getItemAt(rIdx, cIdx)
+    if item <> invalid
+        updateSpotlight(item, rIdx, cIdx)
+    end if
+end sub
+
 sub onHubTabFocused()
     idx = m.hubGrid.itemFocused
-    if idx >= 0 and idx <> m.activeSectionIndex
+    if idx < 0 then return
+    m.lastHubIndex = idx
+
+    hubRoot = m.hubGrid.content
+    tabNode = hubRoot <> invalid ? hubRoot.getChild(idx) : invalid
+    if tabNode <> invalid and tabNode.isMarathon = true
+        showMarathonSpotlight()
+        return
+    end if
+
+    m.featuredHintLabel.text = tr("PRESS OK TO WATCH   -   UP FOR MAIN MENU")
+    if idx <> m.activeSectionIndex
         selectSection(idx, false)
+    else
+        refreshCurrentRowSpotlight()
     end if
 end sub
 
 sub onHubTabSelected()
     idx = m.hubGrid.itemSelected
-    if idx >= 0
-        selectSection(idx, true)
+    if idx < 0 then return
+    m.lastHubIndex = idx
+
+    hubRoot = m.hubGrid.content
+    tabNode = hubRoot <> invalid ? hubRoot.getChild(idx) : invalid
+    if tabNode <> invalid and tabNode.isMarathon = true
+        startMarathonPlayback()
+        return
     end if
+
+    selectSection(idx, true)
+end sub
+
+sub startMarathonPlayback()
+    if m.marathonCatalog.Count() = 0 then return
+    m.marathonQueue = []
+    count = m.marathonCatalog.Count()
+    for i = 0 to count - 1
+        m.marathonQueue.Push(m.marathonCatalog[i])
+    end for
+    m.marathonCursor = 0
+    m.marathonErrorSkips = 0
+    m.marathonActive = true
+    m.launchedFromMarathon = true
+    startPlayback(m.marathonQueue[0])
+end sub
+
+sub clearMarathonState()
+    m.marathonActive = false
+    m.marathonQueue = []
+    m.marathonCursor = 0
+    m.marathonErrorSkips = 0
 end sub
 
 sub sendLaunchBeaconOnce()
@@ -221,6 +407,8 @@ end sub
 sub onRowItemSelected()
     selected = m.rowList.rowItemSelected
     if selected = invalid or selected.Count() < 2 then return
+    clearMarathonState()
+    m.launchedFromMarathon = false
     playItemAt(m.activeSectionIndex, selected[0], selected[1])
 end sub
 
@@ -231,6 +419,7 @@ sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     rowTitle = rowNode <> invalid ? UCase(rowNode.title) : tr("LINEUP")
     totalInRow = rowNode <> invalid ? rowNode.getChildCount() : 1
 
+    m.featuredHintLabel.text = tr("PRESS OK TO WATCH   -   UP FOR MAIN MENU")
     m.breadcrumbLabel.text = secTitle + "  >  " + rowTitle
     m.counterLabel.text = (colIndex + 1).ToStr() + " " + tr("OF") + " " + totalInRow.ToStr() + "   -   " + tr("UP: MENU")
 
@@ -314,6 +503,10 @@ end sub
 
 sub stopPlayback()
     saveCurrentBookmark(false)
+    wasMarathonLaunch = m.launchedFromMarathon
+    clearMarathonState()
+    m.launchedFromMarathon = false
+
     m.videoPlayer.control = "stop"
     m.videoPlayer.visible = false
     m.videoPlayer.content = invalid
@@ -325,19 +518,39 @@ sub stopPlayback()
     if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
         m.featuredPoster.uri = m.lastFeaturedPosterUri
     end if
-    m.rowList.setFocus(true)
+
+    if wasMarathonLaunch and m.marathonTabIndex >= 0
+        m.hubGrid.jumpToItem = m.marathonTabIndex
+        m.hubGrid.setFocus(true)
+        showMarathonSpotlight()
+    else
+        m.rowList.setFocus(true)
+    end if
 end sub
 
 sub onVideoStateChanged()
     state = m.videoPlayer.state
     if state = "playing"
+        m.marathonErrorSkips = 0
         sendLaunchBeaconOnce()
     else if state = "paused"
         saveCurrentBookmark(false)
     else if state = "finished"
         saveCurrentBookmark(true)
-        playNextInRow()
+        if m.marathonActive
+            playNextMarathonItem()
+        else
+            playNextInRow()
+        end if
     else if state = "error"
+        if m.marathonActive and m.marathonErrorSkips < m.marathonQueue.Count() - 1
+            m.marathonErrorSkips = m.marathonErrorSkips + 1
+            m.marathonCursor = m.marathonCursor + 1
+            if m.marathonCursor < m.marathonQueue.Count()
+                startPlayback(m.marathonQueue[m.marathonCursor])
+                return
+            end if
+        end if
         errorMsg = m.videoPlayer.errorMsg
         if errorMsg = invalid or errorMsg = ""
             errorMsg = tr("Unable to play the selected stream.")
@@ -345,6 +558,15 @@ sub onVideoStateChanged()
         stopPlayback()
         showPlaybackError(errorMsg)
     end if
+end sub
+
+sub playNextMarathonItem()
+    m.marathonCursor = m.marathonCursor + 1
+    if m.marathonCursor >= m.marathonQueue.Count()
+        stopPlayback()
+        return
+    end if
+    startPlayback(m.marathonQueue[m.marathonCursor])
 end sub
 
 function loadBookmark(contentId as String) as Integer
@@ -423,6 +645,15 @@ end sub
 sub processDeepLink(node as Object)
     targetId = node.contentId <> invalid ? node.contentId : ""
     if targetId = "" then return
+
+    clearMarathonState()
+    m.launchedFromMarathon = false
+
+    if targetId = "ch62-watch-everything" and m.marathonCatalog.Count() > 0
+        startMarathonPlayback()
+        sendLaunchBeaconOnce()
+        return
+    end if
 
     match = findItemIndicesById(targetId)
     if match <> invalid
@@ -517,6 +748,7 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
 
     if m.hubGrid.isInFocusChain()
         if key = "down"
+            refreshCurrentRowSpotlight()
             m.rowList.setFocus(true)
             return true
         else if key = "back"
@@ -533,8 +765,9 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
     if key = "up"
         focused = m.rowList.rowItemFocused
         if focused <> invalid and focused.Count() >= 1 and focused[0] = 0
-            m.hubGrid.jumpToItem = m.activeSectionIndex
+            m.hubGrid.jumpToItem = m.lastHubIndex
             m.hubGrid.setFocus(true)
+            onHubTabFocused()
             return true
         end if
     else if key = "back"
@@ -543,11 +776,13 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
             selectSection(0, true)
             return true
         end if
-        ' Criterion 4.3: Back on Home screen exits cleanly to Roku Home
+        ' Criterion 4.6: Back on Home screen exits cleanly to Roku Home
         return false
     else if key = "play"
         focused = m.rowList.rowItemFocused
         if focused <> invalid and focused.Count() >= 2
+            clearMarathonState()
+            m.launchedFromMarathon = false
             playItemAt(m.activeSectionIndex, focused[0], focused[1])
             return true
         end if

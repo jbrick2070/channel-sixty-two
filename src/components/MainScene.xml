@@ -47,14 +47,14 @@
                 horizAlign="center"
                 vertAlign="center" />
 
-            <!-- Top Main Menu Tabs -->
+            <!-- Top Main Menu Tabs + Small Funny Yellow Marathon Tab -->
             <MarkupGrid
                 id="hubGrid"
-                translation="[219, 0]"
+                translation="[216, 0]"
                 itemComponentName="HubTabItem"
                 numColumns="5"
                 numRows="1"
-                itemSize="[252, 75]"
+                itemSize="[234, 75]"
                 itemSpacing="[12, 0]"
                 drawFocusFeedback="false"
                 vertFocusAnimationStyle="fixedFocus" />

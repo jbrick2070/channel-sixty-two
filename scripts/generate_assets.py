@@ -297,6 +297,74 @@ def icon_coding() -> Image.Image:
     return im
 
 
+def build_binge_mascot_icons(idle_path: Path, focus_path: Path) -> None:
+    """Render a funny wide-eyed rabbit-ear CRT mascot (63x57 -> 42x38 at 720p) in idle yellow & focused dark."""
+    # Supersampled 16x canvas of 63x57 = 1008x912
+    ss = 16
+    w_px, h_px = 63 * ss, 57 * ss
+
+    def render_variant(fg_rgba: tuple[int, int, int, int]) -> Image.Image:
+        im = Image.new("RGBA", (w_px, h_px), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+
+        def s(x: float, y: float) -> tuple[float, float]:
+            return (x * ss, y * ss)
+
+        def thick_seg(p0: tuple[float, float], p1: tuple[float, float], width_u: float) -> None:
+            x0, y0 = s(*p0)
+            x1, y1 = s(*p1)
+            r = (width_u * ss) / 2.0
+            dx, dy = x1 - x0, y1 - y0
+            ln = math.hypot(dx, dy)
+            if ln < 1e-3:
+                d.ellipse([x0 - r, y0 - r, x0 + r, y0 + r], fill=fg_rgba)
+                return
+            nx, ny = -dy / ln * r, dx / ln * r
+            d.polygon([(x0 + nx, y0 + ny), (x1 + nx, y1 + ny), (x1 - nx, y1 - ny), (x0 - nx, y0 - ny)], fill=fg_rgba)
+            d.ellipse([x0 - r, y0 - r, x0 + r, y0 + r], fill=fg_rgba)
+            d.ellipse([x1 - r, y1 - r, x1 + r, y1 + r], fill=fg_rgba)
+
+        # Left rabbit ear (jaunty tilt) + tip ball
+        thick_seg((25.0, 16.5), (15.0, 4.8), 3.6)
+        d.ellipse([11.2 * ss, 1.2 * ss, 18.8 * ss, 8.8 * ss], fill=fg_rgba)
+
+        # Right rabbit ear (kinked/bent zig-zag!) + tip ball
+        thick_seg((37.0, 16.5), (44.5, 9.2), 3.6)
+        thick_seg((44.5, 9.2), (39.5, 5.6), 3.4)
+        thick_seg((39.5, 5.6), (49.5, 3.6), 3.4)
+        d.ellipse([46.0 * ss, 0.2 * ss, 53.2 * ss, 7.4 * ss], fill=fg_rgba)
+
+        # Little stubby TV feet
+        thick_seg((17.0, 50.0), (13.5, 54.5), 4.2)
+        thick_seg((46.0, 50.0), (49.5, 54.5), 4.2)
+
+        # Chunky CRT outer cabinet (solid silhouette)
+        d.rounded_rectangle([5.5 * ss, 15.0 * ss, 57.5 * ss, 51.0 * ss], radius=9.5 * ss, fill=fg_rgba)
+
+        # Cut out inner CRT screen bezel (transparent so underlying tab pill shows through!)
+        d.rounded_rectangle([10.5 * ss, 19.5 * ss, 52.5 * ss, 46.5 * ss], radius=5.5 * ss, fill=(0, 0, 0, 0))
+
+        # Two goofy wide-open eyes (left normal-big, right extra-huge caffeinated binge eye!)
+        # Left eye ring
+        d.ellipse([14.0 * ss, 22.8 * ss, 27.0 * ss, 35.8 * ss], fill=fg_rgba)
+        d.ellipse([17.2 * ss, 26.0 * ss, 23.8 * ss, 32.6 * ss], fill=(0, 0, 0, 0))
+        d.ellipse([19.6 * ss, 27.8 * ss, 22.8 * ss, 31.0 * ss], fill=fg_rgba)
+
+        # Right eye ring (oversized!)
+        d.ellipse([33.0 * ss, 21.2 * ss, 48.6 * ss, 36.8 * ss], fill=fg_rgba)
+        d.ellipse([36.4 * ss, 24.6 * ss, 45.2 * ss, 33.4 * ss], fill=(0, 0, 0, 0))
+        d.ellipse([38.6 * ss, 27.2 * ss, 42.4 * ss, 31.0 * ss], fill=fg_rgba)
+
+        # Sideways play-button grin centered near bottom of CRT screen
+        grin = [s(26.5, 36.8), s(26.5, 44.4), s(38.0, 40.6)]
+        d.polygon(grin, fill=fg_rgba)
+
+        return im.resize((63, 57), Image.Resampling.LANCZOS)
+
+    render_variant((*TEST_YELLOW, 255)).save(idle_path, format="PNG")
+    render_variant((*DARK_BASE, 255)).save(focus_path, format="PNG")
+
+
 CHANNEL_ICONS = [
     icon_radio,
     icon_movie,
@@ -680,6 +748,20 @@ def main() -> None:
         (78, 24, 124),
         (122, 22, 74),
         IMAGES_DIR / "poster_demos.jpg",
+    )
+    build_poster(
+        "WATCH EVERYTHING",
+        "Non-Stop TV",
+        "Full Channel 62 1/2 Marathon",
+        TEST_YELLOW,
+        VIOLET_TOP,
+        MAGENTA_MID,
+        CRIMSON_BOT,
+        IMAGES_DIR / "poster_marathon.jpg",
+    )
+    build_binge_mascot_icons(
+        IMAGES_DIR / "icon_binge_idle.png",
+        IMAGES_DIR / "icon_binge_focus.png",
     )
 
     build_station_id_video(MEDIA_DIR / "channel62_id.mp4")

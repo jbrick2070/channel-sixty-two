@@ -95,5 +95,105 @@
         <source>PRESS OK OR BACK TO RETURN</source>
         <translation>PREMI OK O INDIETRO PER TORNARE</translation>
     </message>
+    <message>
+        <source>Feature-Length &amp; Reimagined Radio</source>
+        <translation>Lungometraggi e radio reinventata</translation>
+    </message>
+    <message>
+        <source>Festival Finalists, Nominees &amp; Selections</source>
+        <translation>Finalisti, candidati e selezioni</translation>
+    </message>
+    <message>
+        <source>Experimental &amp; Deep Cuts</source>
+        <translation>Sperimentali e rarità</translation>
+    </message>
+    <message>
+        <source>Video Art</source>
+        <translation>Videoarte</translation>
+    </message>
+    <message>
+        <source>FEATURED RADIO CINEMA</source>
+        <translation>CINEMA RADIO IN EVIDENZA</translation>
+    </message>
+    <message>
+        <source>RADIO DRAMAS REBORN</source>
+        <translation>RADIODRAMMA REINVENTATO</translation>
+    </message>
+    <message>
+        <source>RADIO DOCUMENTARY</source>
+        <translation>DOCUMENTARIO RADIO</translation>
+    </message>
+    <message>
+        <source>BEHIND THE BROADCAST</source>
+        <translation>DIETRO LE QUINTE</translation>
+    </message>
+    <message>
+        <source>2x AWARD WINNER</source>
+        <translation>VINCITORE DI 2 PREMI</translation>
+    </message>
+    <message>
+        <source>AWARD WINNER</source>
+        <translation>VINCITORE DI PREMIO</translation>
+    </message>
+    <message>
+        <source>OFFICIAL SELECTION</source>
+        <translation>SELEZIONE UFFICIALE</translation>
+    </message>
+    <message>
+        <source>3x OFFICIAL SELECTION</source>
+        <translation>3 SELEZIONI UFFICIALI</translation>
+    </message>
+    <message>
+        <source>FESTIVAL FINALIST</source>
+        <translation>FINALISTA DI FESTIVAL</translation>
+    </message>
+    <message>
+        <source>FESTIVAL NOMINEE</source>
+        <translation>CANDIDATO DI FESTIVAL</translation>
+    </message>
+    <message>
+        <source>SEMI-FINALIST</source>
+        <translation>SEMIFINALISTA</translation>
+    </message>
+    <message>
+        <source>FESTIVAL SELECTION</source>
+        <translation>SELEZIONE DI FESTIVAL</translation>
+    </message>
+    <message>
+        <source>DEEP CUTS</source>
+        <translation>RARITÀ D'ARCHIVIO</translation>
+    </message>
+    <message>
+        <source>EXPERIMENTAL FEATURE</source>
+        <translation>LUNGOMETRAGGIO SPERIMENTALE</translation>
+    </message>
+    <message>
+        <source>Watch Everything</source>
+        <translation>Guarda tutto</translation>
+    </message>
+    <message>
+        <source>NON-STOP MARATHON</source>
+        <translation>MARATONA CONTINUA</translation>
+    </message>
+    <message>
+        <source>SHOWS</source>
+        <translation>PROGRAMMI</translation>
+    </message>
+    <message>
+        <source>DOWN: BROWSE</source>
+        <translation>GIÙ: SFOGLIA</translation>
+    </message>
+    <message>
+        <source>PRESS OK TO WATCH ALL   -   DOWN TO BROWSE</source>
+        <translation>OK PER GUARDARE TUTTO   -   GIÙ PER SFOGLIARE</translation>
+    </message>
+    <message>
+        <source>Press OK to play every film, radio drama, Shakespeare piece, experiment, and video art cut back-to-back.</source>
+        <translation>Premi OK per riprodurre in sequenza tutti i film, radiodrammi, opere di Shakespeare e videoarte del canale.</translation>
+    </message>
+    <message>
+        <source>VIDEO ART</source>
+        <translation>VIDEOARTE</translation>
+    </message>
 </context>
 </TS>

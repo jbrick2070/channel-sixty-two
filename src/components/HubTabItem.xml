@@ -4,20 +4,31 @@
     <interface>
         <field id="itemContent" type="node" onChange="onTabContentChanged" />
         <field id="focusPercent" type="float" onChange="onTabFocusChanged" />
+        <field id="gridHasFocus" type="boolean" value="false" onChange="onTabFocusChanged" />
+        <field id="width" type="float" value="234" onChange="onTabSizeChanged" />
     </interface>
 
     <children>
-        <Rectangle id="tabBorder" width="252" height="75" color="#4A3875" visible="true" />
-        <Rectangle id="tabBg" translation="[3, 3]" width="246" height="69" color="#201638" />
+        <Rectangle id="tabBorder" width="234" height="75" color="#4A3875" visible="true" />
+        <Rectangle id="tabBg" translation="[3, 3]" width="228" height="69" color="#201638" />
         <Label
             id="tabLabel"
             translation="[6, 3]"
-            width="240"
+            width="222"
             height="63"
-            color="#E0DCF0"
+            color="#E0DCEB"
             font="font:SmallBoldSystemFont"
             horizAlign="center"
             vertAlign="center" />
-        <Rectangle id="activeBar" translation="[15, 66]" width="222" height="6" color="#EBE01E" visible="false" />
+        <Poster
+            id="mascotPoster"
+            translation="[12, 6]"
+            width="63"
+            height="57"
+            loadWidth="63"
+            loadHeight="57"
+            loadDisplayMode="scaleToFit"
+            visible="false" />
+        <Rectangle id="activeBar" translation="[15, 66]" width="204" height="6" color="#EBE01E" visible="false" />
     </children>
 </component>
