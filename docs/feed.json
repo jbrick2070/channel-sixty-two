@@ -15,6 +15,32 @@
           "title": "Premieres & On Now",
           "items": [
             {
+              "id": "featured-who-flagged-otr",
+              "title": "Who Flagged Old-Time Radio?",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "British noir parody trailer: 8.5 months of hard-boiled Python, 7,400 commits, and 316 files of ComfyUI-OldTimeRadio versus a 707-node pure-JSON rookie strolling past the Comfy Registry.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
+              "durationLabel": "1:04",
+              "isLive": false
+            },
+            {
+              "id": "featured-the-trail-remastered-analysis",
+              "title": "\"The Trail Remastered\" (Analysis)",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "Visual and lyrical analysis of The Trail (Remastered) — unpacking its neon nocturnal cityscapes, lingering memories, unmailed letters, and silent modern-metropolis atmosphere.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
+              "durationLabel": "4:33",
+              "isLive": false
+            },
+            {
               "id": "featured-christmas-yokai",
               "title": "Christmas Yokai",
               "category": "FEATURED PREMIERE",
@@ -580,6 +606,19 @@
           "id": "radio-features",
           "title": "Feature-Length & Reimagined Radio",
           "items": [
+            {
+              "id": "radio-who-flagged-otr",
+              "title": "Who Flagged Old-Time Radio?",
+              "category": "BEHIND THE BROADCAST",
+              "language": "English",
+              "description": "British noir parody trailer: 8.5 months of hard-boiled Python, 7,400 commits, and 316 files of ComfyUI-OldTimeRadio versus a 707-node pure-JSON rookie strolling past the Comfy Registry.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
+              "durationLabel": "1:04",
+              "isLive": false
+            },
             {
               "id": "radio-archival-reconstruction-pipeline",
               "title": "The Archival Reconstruction Pipeline (Internet Archive '27)",
@@ -1190,6 +1229,19 @@
               "isLive": false
             },
             {
+              "id": "art-the-trail-remastered-analysis",
+              "title": "\"The Trail Remastered\" (Analysis)",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "Visual and lyrical analysis of The Trail (Remastered) — unpacking its neon nocturnal cityscapes, lingering memories, unmailed letters, and silent modern-metropolis atmosphere.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
+              "durationLabel": "4:33",
+              "isLive": false
+            },
+            {
               "id": "art-we-like-you",
               "title": "Channel Sixty-Two (We Like You!)",
               "category": "VIDEO ART",
@@ -1358,6 +1410,19 @@
           "id": "experimental-deep-cuts",
           "title": "Experimental & Deep Cuts",
           "items": [
+            {
+              "id": "deep-the-trail-remastered-analysis",
+              "title": "\"The Trail Remastered\" (Analysis)",
+              "category": "DEEP CUTS",
+              "language": "English",
+              "description": "Visual and lyrical analysis of The Trail (Remastered) — unpacking its neon nocturnal cityscapes, lingering memories, unmailed letters, and silent modern-metropolis atmosphere.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
+              "durationLabel": "4:33",
+              "isLive": false
+            },
             {
               "id": "deep-megatripolis-mirage",
               "title": "The Megatripolis Mirage: Tracing the Lost 90s VR App",
@@ -1915,6 +1980,19 @@
           "id": "studio-workflows",
           "title": "Radio Play & AI Workflows",
           "items": [
+            {
+              "id": "demo-who-flagged-otr",
+              "title": "Who Flagged Old-Time Radio?",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "British noir parody trailer: 8.5 months of hard-boiled Python, 7,400 commits, and 316 files of ComfyUI-OldTimeRadio versus a 707-node pure-JSON rookie strolling past the Comfy Registry.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
+              "durationLabel": "1:04",
+              "isLive": false
+            },
             {
               "id": "demo-the-false-badge",
               "title": "The False Badge: Lazy Nodes in ComfyUI",
