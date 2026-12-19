@@ -15,6 +15,19 @@
           "title": "Premieres & On Now",
           "items": [
             {
+              "id": "featured-guess-the-token",
+              "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
+              "language": "Greek / EN",
+              "description": "1976 Athens TV game show satire in spoken Greek (with English subtitles): Host Kostas Varkas, Yiayia Sofia, and the Wheel of Aegean Fish battle over $0.03, $1.20, and $4.00 Anthropic Duet Dollars—and the dreaded 429 Rate Limit mystery box.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
+              "durationLabel": "2:45",
+              "isLive": false,
+              "category": "FEATURED PREMIERE"
+            },
+            {
               "id": "featured-who-flagged-otr",
               "title": "Who Flagged Old-Time Radio?",
               "category": "FEATURED PREMIERE",
@@ -1300,6 +1313,19 @@
           "title": "Visual Shorts & Night Rides",
           "items": [
             {
+              "id": "art-guess-the-token",
+              "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
+              "language": "Greek / EN",
+              "description": "1976 Athens TV game show satire in spoken Greek (with English subtitles): Host Kostas Varkas, Yiayia Sofia, and the Wheel of Aegean Fish battle over $0.03, $1.20, and $4.00 Anthropic Duet Dollars—and the dreaded 429 Rate Limit mystery box.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
+              "durationLabel": "2:45",
+              "isLive": false,
+              "category": "VIDEO ART"
+            },
+            {
               "id": "art-christmas-yokai",
               "title": "Christmas Yokai",
               "category": "VIDEO ART",
@@ -1410,6 +1436,19 @@
           "id": "experimental-deep-cuts",
           "title": "Experimental & Deep Cuts",
           "items": [
+            {
+              "id": "deep-guess-the-token",
+              "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
+              "language": "Greek / EN",
+              "description": "1976 Athens TV game show satire in spoken Greek (with English subtitles): Host Kostas Varkas, Yiayia Sofia, and the Wheel of Aegean Fish battle over $0.03, $1.20, and $4.00 Anthropic Duet Dollars—and the dreaded 429 Rate Limit mystery box.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
+              "durationLabel": "2:45",
+              "isLive": false,
+              "category": "DEEP CUTS"
+            },
             {
               "id": "deep-the-trail-remastered-analysis",
               "title": "\"The Trail Remastered\" (Analysis)",
