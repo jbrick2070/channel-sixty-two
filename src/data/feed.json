@@ -15,6 +15,45 @@
           "title": "Premieres & On Now",
           "items": [
             {
+              "id": "featured-la-entrevista-de-salida",
+              "title": "La Entrevista de Salida (The Big Banana Theory)",
+              "language": "Spanish (MX) / EN",
+              "description": "Mexican Spanish satire-mystery with English subtitles (featuring a Channel 62 1/2 broadcast segment): 30 internet memes, AI parody agents, and viral legends collide on a Manhattan pier over a folding chair, a shoe, and bananas.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
+              "durationLabel": "8:44",
+              "isLive": false,
+              "category": "FEATURED PREMIERE"
+            },
+            {
+              "id": "featured-la-entrevista-de-salida-trailer",
+              "title": "La Entrevista de Salida — Official 60s Trailer",
+              "language": "Spanish (MX) / EN",
+              "description": "Official 60-second trailer for La Entrevista de Salida (The Big Banana Theory) — 30 memes, one Manhattan pier, and a folding chair (Mexican Spanish with English subtitles).",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false,
+              "category": "FEATURED PREMIERE"
+            },
+            {
+              "id": "featured-the-missing-right-side",
+              "title": "The Missing Right Side — \"La Entrevista de Salida\" (Analysis)",
+              "language": "English",
+              "description": "Visual breakdown of La Entrevista de Salida (The Big Banana Theory) — unpacking the corporate training library, Fin's viral clip, and what the 1:1 restricted crop hid on the missing right side of the frame.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
+              "durationLabel": "4:27",
+              "isLive": false,
+              "category": "FEATURED PREMIERE"
+            },
+            {
               "id": "featured-guess-the-token",
               "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
               "language": "Greek / EN",
@@ -1313,6 +1352,45 @@
           "title": "Visual Shorts & Night Rides",
           "items": [
             {
+              "id": "art-la-entrevista-de-salida",
+              "title": "La Entrevista de Salida (The Big Banana Theory)",
+              "language": "Spanish (MX) / EN",
+              "description": "Mexican Spanish satire-mystery with English subtitles (featuring a Channel 62 1/2 broadcast segment): 30 internet memes, AI parody agents, and viral legends collide on a Manhattan pier over a folding chair, a shoe, and bananas.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
+              "durationLabel": "8:44",
+              "isLive": false,
+              "category": "VIDEO ART"
+            },
+            {
+              "id": "art-la-entrevista-de-salida-trailer",
+              "title": "La Entrevista de Salida — Official 60s Trailer",
+              "language": "Spanish (MX) / EN",
+              "description": "Official 60-second trailer for La Entrevista de Salida (The Big Banana Theory) — 30 memes, one Manhattan pier, and a folding chair (Mexican Spanish with English subtitles).",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false,
+              "category": "VIDEO ART"
+            },
+            {
+              "id": "art-the-missing-right-side",
+              "title": "The Missing Right Side — \"La Entrevista de Salida\" (Analysis)",
+              "language": "English",
+              "description": "Visual breakdown of La Entrevista de Salida (The Big Banana Theory) — unpacking the corporate training library, Fin's viral clip, and what the 1:1 restricted crop hid on the missing right side of the frame.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
+              "durationLabel": "4:27",
+              "isLive": false,
+              "category": "VIDEO ART"
+            },
+            {
               "id": "art-guess-the-token",
               "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
               "language": "Greek / EN",
@@ -1436,6 +1514,45 @@
           "id": "experimental-deep-cuts",
           "title": "Experimental & Deep Cuts",
           "items": [
+            {
+              "id": "deep-la-entrevista-de-salida",
+              "title": "La Entrevista de Salida (The Big Banana Theory)",
+              "language": "Spanish (MX) / EN",
+              "description": "Mexican Spanish satire-mystery with English subtitles (featuring a Channel 62 1/2 broadcast segment): 30 internet memes, AI parody agents, and viral legends collide on a Manhattan pier over a folding chair, a shoe, and bananas.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
+              "durationLabel": "8:44",
+              "isLive": false,
+              "category": "DEEP CUTS"
+            },
+            {
+              "id": "deep-la-entrevista-de-salida-trailer",
+              "title": "La Entrevista de Salida — Official 60s Trailer",
+              "language": "Spanish (MX) / EN",
+              "description": "Official 60-second trailer for La Entrevista de Salida (The Big Banana Theory) — 30 memes, one Manhattan pier, and a folding chair (Mexican Spanish with English subtitles).",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false,
+              "category": "DEEP CUTS"
+            },
+            {
+              "id": "deep-the-missing-right-side",
+              "title": "The Missing Right Side — \"La Entrevista de Salida\" (Analysis)",
+              "language": "English",
+              "description": "Visual breakdown of La Entrevista de Salida (The Big Banana Theory) — unpacking the corporate training library, Fin's viral clip, and what the 1:1 restricted crop hid on the missing right side of the frame.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
+              "durationLabel": "4:27",
+              "isLive": false,
+              "category": "DEEP CUTS"
+            },
             {
               "id": "deep-guess-the-token",
               "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
