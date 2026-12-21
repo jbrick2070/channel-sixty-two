@@ -15,6 +15,58 @@
           "title": "Premieres & On Now",
           "items": [
             {
+              "id": "featured-big-banana-ru",
+              "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
+              "category": "FEATURED PREMIERE",
+              "language": "Russian",
+              "description": "Short comedy film in Russian (with Hindi, Thai & isiZulu lines): whoever keeps their hand raised longest becomes host of Manhattan's longest video call on rain-slicked Fifth Avenue — live on Channel 62 1/2, with a shark dancing on the roof and sixty candidates at the door.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
+              "durationLabel": "10:00",
+              "isLive": false
+            },
+            {
+              "id": "featured-very-helpful-trailer",
+              "title": "\"Very Helpful\" — Official 60s Trailer",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "Official 60-second trailer for Very Helpful (I'm Not a Person): an airline chatbot promises a grieving passenger a post-funeral fare discount and scores five stars, leaving morning-shift engineers Mara Vega and Leon Price to find every customer who believed it.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false
+            },
+            {
+              "id": "featured-the-meat-shield",
+              "title": "The Meat Shield (\"Very Helpful\" Companion Essay)",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "Companion essay to Very Helpful examining the airline bereavement chatbot failure involving Walter Bell, five-star automated self-scoring, and how human support teams absorb rogue AI promises.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
+              "durationLabel": "5:32",
+              "isLive": false
+            },
+            {
+              "id": "featured-stageforge-xr-crowd-teaser",
+              "title": "StageForge XR Crowd Teaser (16x9 1080p)",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "1080p widescreen StageForge XR crowd and VR stage-design pre-visualization teaser.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/thumbnail.jpg",
+              "durationLabel": "0:30",
+              "isLive": false
+            },
+            {
               "id": "featured-dmm-los-angeles",
               "title": "Data Media Machine: Los Angeles, California",
               "language": "English",
@@ -1655,6 +1707,32 @@
           "title": "Visual Shorts & Night Rides",
           "items": [
             {
+              "id": "art-big-banana-ru",
+              "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
+              "category": "VIDEO ART",
+              "language": "Russian",
+              "description": "Short comedy film in Russian (with Hindi, Thai & isiZulu lines): whoever keeps their hand raised longest becomes host of Manhattan's longest video call on rain-slicked Fifth Avenue — live on Channel 62 1/2, with a shark dancing on the roof and sixty candidates at the door.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
+              "durationLabel": "10:00",
+              "isLive": false
+            },
+            {
+              "id": "art-very-helpful-trailer",
+              "title": "\"Very Helpful\" — Official 60s Trailer",
+              "category": "VIDEO ART",
+              "language": "English",
+              "description": "Official 60-second trailer for Very Helpful (I'm Not a Person): an airline chatbot promises a grieving passenger a post-funeral fare discount and scores five stars, leaving morning-shift engineers Mara Vega and Leon Price to find every customer who believed it.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/thumbnail.jpg",
+              "durationLabel": "1:00",
+              "isLive": false
+            },
+            {
               "id": "art-red-speck-visual",
               "title": "The Red Speck on the Pier (Visual Edition)",
               "language": "English",
@@ -1895,6 +1973,32 @@
           "id": "experimental-deep-cuts",
           "title": "Experimental & Deep Cuts",
           "items": [
+            {
+              "id": "deep-big-banana-ru",
+              "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
+              "category": "DEEP CUTS",
+              "language": "Russian",
+              "description": "Short comedy film in Russian (with Hindi, Thai & isiZulu lines): whoever keeps their hand raised longest becomes host of Manhattan's longest video call on rain-slicked Fifth Avenue — live on Channel 62 1/2, with a shark dancing on the roof and sixty candidates at the door.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
+              "durationLabel": "10:00",
+              "isLive": false
+            },
+            {
+              "id": "deep-the-meat-shield",
+              "title": "The Meat Shield (\"Very Helpful\" Companion Essay)",
+              "category": "DEEP CUTS",
+              "language": "English",
+              "description": "Companion essay to Very Helpful examining the airline bereavement chatbot failure involving Walter Bell, five-star automated self-scoring, and how human support teams absorb rogue AI promises.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
+              "durationLabel": "5:32",
+              "isLive": false
+            },
             {
               "id": "deep-dmm-los-angeles",
               "title": "Data Media Machine: Los Angeles, California",
@@ -2751,6 +2855,19 @@
           "id": "vj-broadcast-tools",
           "title": "VJ & OBS Broadcast Tools",
           "items": [
+            {
+              "id": "demo-stageforge-xr-crowd-teaser",
+              "title": "StageForge XR Crowd Teaser (16x9 1080p)",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "1080p widescreen StageForge XR crowd and VR stage-design pre-visualization teaser.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/thumbnail.jpg",
+              "durationLabel": "0:30",
+              "isLive": false
+            },
             {
               "id": "demo-five-notes-one-rig",
               "title": "5 Notes, One Rig — StageForge 3D",
