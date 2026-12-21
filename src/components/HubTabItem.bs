@@ -42,6 +42,11 @@ sub applyLayout()
     m.tabBorder.width = w
     m.tabBg.width = w - 6
     m.tabLabel.width = w - 12
+    if w < 210
+        m.tabLabel.font = "font:SmallestBoldSystemFont"
+    else
+        m.tabLabel.font = "font:SmallBoldSystemFont"
+    end if
     barW = w - 30
     if barW < 24 then barW = 24
     m.activeBar.width = barW

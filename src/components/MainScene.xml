@@ -52,10 +52,11 @@
                 id="hubGrid"
                 translation="[216, 0]"
                 itemComponentName="HubTabItem"
-                numColumns="5"
+                numColumns="6"
                 numRows="1"
                 itemSize="[234, 75]"
                 itemSpacing="[12, 0]"
+                clippingRect="[0, 0, 1320, 75]"
                 drawFocusFeedback="false"
                 vertFocusAnimationStyle="fixedFocus" />
 

@@ -24,6 +24,10 @@
         <translation>Demo</translation>
     </message>
     <message>
+        <source>Data Media</source>
+        <translation>Data Media</translation>
+    </message>
+    <message>
         <source>Browse</source>
         <translation>Sfoglia</translation>
     </message>
@@ -134,6 +138,38 @@
     <message>
         <source>World Radio — Multilingual Dramas</source>
         <translation>Radio dal mondo — Drammi multilingue</translation>
+    </message>
+    <message>
+        <source>Radio — Español</source>
+        <translation>Radio — Spagnolo</translation>
+    </message>
+    <message>
+        <source>Radio — Français</source>
+        <translation>Radio — Francese</translation>
+    </message>
+    <message>
+        <source>Radio — Japanese</source>
+        <translation>Radio — Giapponese</translation>
+    </message>
+    <message>
+        <source>Radio — Mandarin Chinese</source>
+        <translation>Radio — Mandarino</translation>
+    </message>
+    <message>
+        <source>Radio — Italiano</source>
+        <translation>Radio — Italiano</translation>
+    </message>
+    <message>
+        <source>Radio — Português</source>
+        <translation>Radio — Portoghese</translation>
+    </message>
+    <message>
+        <source>Data Media Machine</source>
+        <translation>Data Media Machine</translation>
+    </message>
+    <message>
+        <source>DATA MEDIA MACHINE</source>
+        <translation>DATA MEDIA MACHINE</translation>
     </message>
     <message>
         <source>Music Videos &amp; Visual Art</source>

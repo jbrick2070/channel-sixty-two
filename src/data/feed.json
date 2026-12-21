@@ -3,7 +3,7 @@
     "name": "Channel 62 1/2",
     "tagline": "RADIO  •  MOVIES  •  ART  •  DOCUMENTARIES  •  MUSIC  •  EXPERIMENTS  •  CODING",
     "liveActive": false,
-    "remoteFeedUrl": "https://jbrick2070.github.io/channel-sixty-two/feed.json"
+    "remoteFeedUrl": "https://jbrick2070.github.io/channel-sixty-two/feed-v2.json"
   },
   "sections": [
     {
@@ -1080,8 +1080,8 @@
           ]
         },
         {
-          "id": "world-radio",
-          "title": "World Radio — Multilingual Dramas",
+          "id": "radio-es",
+          "title": "Radio — Español",
           "items": [
             {
               "id": "world-es-pulso-cristal",
@@ -1095,33 +1095,13 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/thumbnail.jpg",
               "durationLabel": "2:22",
               "isLive": false
-            },
-            {
-              "id": "world-ja-assassin-corpse",
-              "title": "[JA] Assassin Corpse (Japanese Radio Drama)",
-              "category": "WORLD RADIO",
-              "language": "Japanese",
-              "description": "Japanese-language 1080p audio-visual suspense radio drama.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
-              "durationLabel": "4:18",
-              "isLive": false
-            },
-            {
-              "id": "world-zh-rainbow-gift",
-              "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
-              "category": "WORLD RADIO",
-              "language": "Mandarin",
-              "description": "Mandarin-language mystery radio drama in 1080p.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
-              "durationLabel": "5:27",
-              "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-fr",
+          "title": "Radio — Français",
+          "items": [
             {
               "id": "world-fr-waiver-form",
               "title": "[FR] Waiver Form (Radiodrame en Français)",
@@ -1134,7 +1114,51 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/thumbnail.jpg",
               "durationLabel": "2:45",
               "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-ja",
+          "title": "Radio — Japanese",
+          "items": [
+            {
+              "id": "world-ja-assassin-corpse",
+              "title": "[JA] Assassin Corpse (Japanese Radio Drama)",
+              "category": "WORLD RADIO",
+              "language": "Japanese",
+              "description": "Japanese-language 1080p audio-visual suspense radio drama.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
+              "durationLabel": "4:18",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "radio-zh",
+          "title": "Radio — Mandarin Chinese",
+          "items": [
+            {
+              "id": "world-zh-rainbow-gift",
+              "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
+              "category": "WORLD RADIO",
+              "language": "Mandarin",
+              "description": "Mandarin-language mystery radio drama in 1080p.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
+              "durationLabel": "5:27",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "radio-it",
+          "title": "Radio — Italiano",
+          "items": [
             {
               "id": "world-it-rainbow-smoke",
               "title": "[IT] Rainbow Smoke (Radiodramma Italiano)",
@@ -1147,7 +1171,13 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/thumbnail.jpg",
               "durationLabel": "4:58",
               "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-pt",
+          "title": "Radio — Português",
+          "items": [
             {
               "id": "world-pt-shadow-touch",
               "title": "[PT] Shadow Touch (Rádio Drama Português)",
@@ -2634,90 +2664,6 @@
       "title": "App Demos",
       "rows": [
         {
-          "id": "data-media-machine",
-          "title": "Data Media Machine",
-          "items": [
-            {
-              "id": "dmm-dmm-los-angeles",
-              "title": "Data Media Machine: Los Angeles, California",
-              "language": "English",
-              "description": "Automated 51-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Caltrans highway cameras (US-101 Vignes St, I-110 1st St), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
-              "durationLabel": "0:51",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            },
-            {
-              "id": "dmm-dmm-london",
-              "title": "Data Media Machine: London, England",
-              "language": "English",
-              "description": "Automated 41-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Transport for London cameras (Trafalgar Square, Northumberland Ave), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
-              "durationLabel": "0:41",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            },
-            {
-              "id": "dmm-dmm-bangkok",
-              "title": "Data Media Machine: Bangkok, Thailand",
-              "language": "English",
-              "description": "Automated 47-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
-              "durationLabel": "0:47",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            },
-            {
-              "id": "dmm-dmm-helsinki",
-              "title": "Data Media Machine: Helsinki, Finland",
-              "language": "English",
-              "description": "Automated 43-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Fintraffic Digitraffic cameras (Ruoholahti, Kivihaka Ilmala) with a data-driven synthetic scene, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
-              "durationLabel": "0:43",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            },
-            {
-              "id": "dmm-dmm-nairobi",
-              "title": "Data Media Machine: Nairobi, Kenya",
-              "language": "English",
-              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
-              "durationLabel": "0:46",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            },
-            {
-              "id": "dmm-dmm-open-pacific",
-              "title": "Data Media Machine: Open Pacific (0°N, 140°W)",
-              "language": "English",
-              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI for the equatorial Pacific (0°N, 140°W) — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
-              "durationLabel": "0:46",
-              "isLive": false,
-              "category": "DATA MEDIA MACHINE"
-            }
-          ]
-        },
-        {
           "id": "vj-broadcast-tools",
           "title": "VJ & OBS Broadcast Tools",
           "items": [
@@ -2921,6 +2867,96 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/61d6d5af-dbe3-455e-9209-33836cb681ea/thumbnail.jpg",
               "durationLabel": "10:37",
               "isLive": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-media",
+      "title": "Data Media",
+      "rows": [
+        {
+          "id": "data-media-machine",
+          "title": "Data Media Machine",
+          "items": [
+            {
+              "id": "dmm-dmm-los-angeles",
+              "title": "Data Media Machine: Los Angeles, California",
+              "language": "English",
+              "description": "Automated 51-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Caltrans highway cameras (US-101 Vignes St, I-110 1st St), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
+              "durationLabel": "0:51",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
+            },
+            {
+              "id": "dmm-dmm-london",
+              "title": "Data Media Machine: London, England",
+              "language": "English",
+              "description": "Automated 41-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Transport for London cameras (Trafalgar Square, Northumberland Ave), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
+              "durationLabel": "0:41",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
+            },
+            {
+              "id": "dmm-dmm-bangkok",
+              "title": "Data Media Machine: Bangkok, Thailand",
+              "language": "English",
+              "description": "Automated 47-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
+              "durationLabel": "0:47",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
+            },
+            {
+              "id": "dmm-dmm-helsinki",
+              "title": "Data Media Machine: Helsinki, Finland",
+              "language": "English",
+              "description": "Automated 43-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Fintraffic Digitraffic cameras (Ruoholahti, Kivihaka Ilmala) with a data-driven synthetic scene, weather, AQI, nearby aircraft count, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
+              "durationLabel": "0:43",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
+            },
+            {
+              "id": "dmm-dmm-nairobi",
+              "title": "Data Media Machine: Nairobi, Kenya",
+              "language": "English",
+              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
+              "durationLabel": "0:46",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
+            },
+            {
+              "id": "dmm-dmm-open-pacific",
+              "title": "Data Media Machine: Open Pacific (0°N, 140°W)",
+              "language": "English",
+              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI for the equatorial Pacific (0°N, 140°W) — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, narration, and music.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
+              "durationLabel": "0:46",
+              "isLive": false,
+              "category": "DATA MEDIA MACHINE"
             }
           ]
         }

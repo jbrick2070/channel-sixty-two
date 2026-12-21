@@ -1080,8 +1080,8 @@
           ]
         },
         {
-          "id": "world-radio",
-          "title": "World Radio — Multilingual Dramas",
+          "id": "radio-es",
+          "title": "Radio — Español",
           "items": [
             {
               "id": "world-es-pulso-cristal",
@@ -1095,33 +1095,13 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/thumbnail.jpg",
               "durationLabel": "2:22",
               "isLive": false
-            },
-            {
-              "id": "world-ja-assassin-corpse",
-              "title": "[JA] Assassin Corpse (Japanese Radio Drama)",
-              "category": "WORLD RADIO",
-              "language": "Japanese",
-              "description": "Japanese-language 1080p audio-visual suspense radio drama.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
-              "durationLabel": "4:18",
-              "isLive": false
-            },
-            {
-              "id": "world-zh-rainbow-gift",
-              "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
-              "category": "WORLD RADIO",
-              "language": "Mandarin",
-              "description": "Mandarin-language mystery radio drama in 1080p.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
-              "durationLabel": "5:27",
-              "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-fr",
+          "title": "Radio — Français",
+          "items": [
             {
               "id": "world-fr-waiver-form",
               "title": "[FR] Waiver Form (Radiodrame en Français)",
@@ -1134,7 +1114,51 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/thumbnail.jpg",
               "durationLabel": "2:45",
               "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-ja",
+          "title": "Radio — Japanese",
+          "items": [
+            {
+              "id": "world-ja-assassin-corpse",
+              "title": "[JA] Assassin Corpse (Japanese Radio Drama)",
+              "category": "WORLD RADIO",
+              "language": "Japanese",
+              "description": "Japanese-language 1080p audio-visual suspense radio drama.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
+              "durationLabel": "4:18",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "radio-zh",
+          "title": "Radio — Mandarin Chinese",
+          "items": [
+            {
+              "id": "world-zh-rainbow-gift",
+              "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
+              "category": "WORLD RADIO",
+              "language": "Mandarin",
+              "description": "Mandarin-language mystery radio drama in 1080p.",
+              "mediaType": "episode",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
+              "durationLabel": "5:27",
+              "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "radio-it",
+          "title": "Radio — Italiano",
+          "items": [
             {
               "id": "world-it-rainbow-smoke",
               "title": "[IT] Rainbow Smoke (Radiodramma Italiano)",
@@ -1147,7 +1171,13 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/thumbnail.jpg",
               "durationLabel": "4:58",
               "isLive": false
-            },
+            }
+          ]
+        },
+        {
+          "id": "radio-pt",
+          "title": "Radio — Português",
+          "items": [
             {
               "id": "world-pt-shadow-touch",
               "title": "[PT] Shadow Touch (Rádio Drama Português)",

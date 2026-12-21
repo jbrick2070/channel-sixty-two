@@ -219,8 +219,20 @@ sub buildHubTabs()
     if m.feedRoot = invalid then return
     hubRoot = CreateObject("roSGNode", "ContentNode")
     secCount = m.feedRoot.getChildCount()
+    if secCount <= 0 then return
+
     hasMarathon = (m.marathonCatalog.Count() > 0)
-    tabWidth = hasMarathon ? 234 : 252
+    gap = 12
+    mascotWidth = hasMarathon ? 87 : 0
+    availWidth = hasMarathon ? 1317 : 1314
+    totalGaps = hasMarathon ? secCount * gap : (secCount - 1) * gap
+    rawTabWidth = Int((availWidth - mascotWidth - totalGaps) / secCount)
+    maxTabWidth = hasMarathon ? 234 : 252
+    if rawTabWidth > maxTabWidth then rawTabWidth = maxTabWidth
+    ' Keep tab width divisible by 3 so 1080p UI scales cleanly to 720p displays
+    tabWidth = rawTabWidth - (rawTabWidth mod 3)
+    if tabWidth < 150 then tabWidth = 150
+
     widths = []
 
     for i = 0 to secCount - 1
@@ -250,11 +262,11 @@ sub buildHubTabs()
         widths.Push(87)
         m.marathonTabIndex = widths.Count() - 1
         m.hubGrid.translation = [216, 0]
-        m.hubGrid.itemSize = [234, 75]
+        m.hubGrid.itemSize = [tabWidth, 75]
     else
         m.marathonTabIndex = -1
         m.hubGrid.translation = [219, 0]
-        m.hubGrid.itemSize = [252, 75]
+        m.hubGrid.itemSize = [tabWidth, 75]
     end if
 
     m.hubGrid.numColumns = widths.Count()
