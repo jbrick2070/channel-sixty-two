@@ -71,6 +71,24 @@ namespace ch62
                                     itemNode.fhdBifUrl = bif
                                 end if
 
+                                if itemEntry.subtitleTracks <> invalid and type(itemEntry.subtitleTracks) = "roArray" and itemEntry.subtitleTracks.Count() > 0
+                                    tracks = []
+                                    for each trackEntry in itemEntry.subtitleTracks
+                                        if type(trackEntry) = "roAssociativeArray" and trackEntry.url <> invalid and trackEntry.url.ToStr() <> ""
+                                            trackLang = trackEntry.language <> invalid and trackEntry.language.ToStr() <> "" ? trackEntry.language.ToStr() : "eng"
+                                            trackLabel = trackEntry.label <> invalid and trackEntry.label.ToStr() <> "" ? trackEntry.label.ToStr() : trackLang
+                                            tracks.Push({
+                                                Language: trackLang,
+                                                Description: trackLabel,
+                                                TrackName: trackEntry.url.ToStr()
+                                            })
+                                        end if
+                                    end for
+                                    if tracks.Count() > 0
+                                        itemNode.SubtitleTracks = tracks
+                                    end if
+                                end if
+
                                 categoryLabel = itemEntry.category <> invalid ? itemEntry.category.ToStr() : rowNode.title
                                 durationLabel = itemEntry.durationLabel <> invalid ? itemEntry.durationLabel.ToStr() : ""
                                 mediaType = itemEntry.mediaType <> invalid ? itemEntry.mediaType.ToStr() : "short-form"

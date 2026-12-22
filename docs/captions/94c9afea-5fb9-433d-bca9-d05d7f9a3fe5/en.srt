@@ -1,0 +1,697 @@
+1
+00:00:00,018 --> 00:00:03,476
+Imagine being trapped
+in an exit interview with HR,
+
+2
+00:00:03,518 --> 00:00:09,190
+trying to explain yourself while wearing
+a full-body turquoise shark mascot costume.
+
+3
+00:00:09,578 --> 00:00:11,396
+The man inside the suit is Fin.
+
+4
+00:00:11,438 --> 00:00:16,750
+He’s desperate to scrub a specific viral clip
+from his company’s corporate training library,
+
+5
+00:00:17,098 --> 00:00:21,630
+a video that supposedly shows
+him wiping out on a wooden pier.
+
+6
+00:00:21,875 --> 00:00:27,625
+Mr. McChopiksin. Would you be
+so kind as to take off a shoe?
+
+7
+00:00:27,875 --> 00:00:29,833
+The other one.
+
+8
+00:00:29,833 --> 00:00:33,125
+We agreed on one.
+
+9
+00:00:33,875 --> 00:00:39,625
+Did you see it?
+
+10
+00:00:39,875 --> 00:00:42,208
+I recorded it.
+
+11
+00:00:42,208 --> 00:00:46,625
+That’s not what I asked.
+
+12
+00:00:46,875 --> 00:00:52,625
+Doors at six. I’m dancing the whole thing.
+Will you sit here?
+
+13
+00:00:52,875 --> 00:00:55,167
+Front row?
+
+14
+00:00:55,167 --> 00:00:58,125
+It’s also the back row.
+
+15
+00:00:58,918 --> 00:01:02,776
+The bureaucratic system running
+this interview gives him an impossible choice.
+
+16
+00:01:02,818 --> 00:01:04,996
+To get the file deleted,
+
+17
+00:01:05,038 --> 00:01:08,676
+he either has to recreate
+the exact fall in front of them,
+
+18
+00:01:08,718 --> 00:01:11,870
+or bring in an eyewitness
+who was there that day.
+
+19
+00:01:12,125 --> 00:01:17,875
+To confirm that you are you,
+could you spare us one more little fall?
+
+20
+00:01:18,125 --> 00:01:19,708
+I didn’t fall.
+
+21
+00:01:19,708 --> 00:01:23,875
+And you fall so nicely.
+Shall I count you in? Five, six…
+
+22
+00:01:24,125 --> 00:01:30,875
+Hold on. There’s another way. A witness
+who appears in the original recording.
+
+23
+00:01:31,125 --> 00:01:35,375
+Someone who was there.
+Seeing it online doesn’t count.
+
+24
+00:01:36,125 --> 00:01:37,667
+Well?
+
+25
+00:01:37,667 --> 00:01:41,875
+I’ll get you witnesses in a bit.
+
+26
+00:01:42,198 --> 00:01:44,976
+We can see the only evidence
+they have right here.
+
+27
+00:01:45,018 --> 00:01:47,616
+It’s a perfectly square video file,
+
+28
+00:01:47,658 --> 00:01:50,670
+tightly cropped, recorded
+by Fin’s friend, Shoe.
+
+29
+00:01:50,958 --> 00:01:55,310
+In it, the teal shark is lying flat
+against the wooden planks.
+
+30
+00:01:55,598 --> 00:01:57,856
+Fin insists he never tripped,
+
+31
+00:01:57,898 --> 00:02:04,096
+yet the video rolling in a continuous loop
+in front of him shows gravity doing its work.
+
+32
+00:02:04,138 --> 00:02:09,136
+To solve this puzzle, we have to stop looking
+at this square frame as a neutral recording
+
+33
+00:02:09,178 --> 00:02:12,970
+of reality and start treating it
+as an active crime scene.
+
+34
+00:02:13,298 --> 00:02:15,930
+The boundaries of this crop
+are hiding something.
+
+35
+00:02:16,125 --> 00:02:22,875
+You want this removed
+from our training library.
+
+36
+00:02:23,218 --> 00:02:28,276
+If you look at this interface,
+you’re seeing a grid of 100 AI assistants,
+
+37
+00:02:28,318 --> 00:02:31,150
+all simultaneously processing Fin’s appeal.
+
+38
+00:02:31,438 --> 00:02:33,536
+Inside this digital magnifying glass,
+
+39
+00:02:33,578 --> 00:02:37,616
+an assistant named Nora
+notices a tiny visual glitch
+
+40
+00:02:37,658 --> 00:02:40,976
+on the extreme right edge of the square video.
+
+41
+00:02:41,018 --> 00:02:45,496
+By matching that small red smudge
+with the wardrobe of the people at the pier,
+
+42
+00:02:45,538 --> 00:02:47,736
+the system identifies the object.
+
+43
+00:02:47,778 --> 00:02:48,976
+It’s a red sock.
+
+44
+00:02:49,125 --> 00:02:51,583
+What color is my sleeve?
+
+45
+00:02:51,583 --> 00:02:55,875
+Green. And that red sock by the water?
+
+46
+00:02:56,125 --> 00:03:01,875
+That’s where the upload ends.
+There’s more picture somewhere.
+
+47
+00:03:02,125 --> 00:03:05,875
+Who made it square?
+
+48
+00:03:06,000 --> 00:03:09,068
+Yet the visual border is only half the trap.
+
+49
+00:03:09,416 --> 00:03:13,908
+The other half is hidden
+inside the Mexican Spanish wording itself.
+
+50
+00:03:14,737 --> 00:03:20,428
+Let’s bring in our bilingual Mexican Spanish
+media analyst on the late-night line.
+
+51
+00:03:22,219 --> 00:03:24,374
+Good evening. Thanks for calling in.
+
+52
+00:03:24,416 --> 00:03:28,788
+If you only read the English subtitles
+during that interview,
+
+53
+00:03:29,096 --> 00:03:31,834
+what wordplay slips right past you?
+
+54
+00:03:31,876 --> 00:03:33,888
+Thank you for having me.
+
+55
+00:03:34,396 --> 00:03:38,954
+The whole corporate panel
+is playing a quiet game with one Spanish verb.
+
+56
+00:03:38,996 --> 00:03:41,468
+“Caer,” which means “to fall.”
+
+57
+00:03:42,016 --> 00:03:45,634
+When Fin insists, “No me caí,”
+meaning “I didn’t fall,”
+
+58
+00:03:45,676 --> 00:03:49,214
+Karen smiles and replies,
+“Y cae usted muy bien.”
+
+59
+00:03:49,256 --> 00:03:54,174
+In everyday Mexican Spanish,
+“caer bien” means to come across as likable.
+
+60
+00:03:54,216 --> 00:03:59,368
+So she twists his denial of falling
+into a syrupy corporate compliment.
+
+61
+00:03:59,776 --> 00:04:01,674
+“You’re very likable, sir.”
+
+62
+00:04:01,716 --> 00:04:06,248
+It sounds warm,
+even while she’s locking him inside a box.
+
+63
+00:04:07,866 --> 00:04:13,188
+And that same verb keeps echoing across
+the rest of the film, doesn’t it?
+
+64
+00:04:13,942 --> 00:04:17,448
+It returns twice
+more with a third meaning entirely.
+
+65
+00:04:17,876 --> 00:04:20,414
+When a friend calls witnesses to the pier,
+
+66
+00:04:20,456 --> 00:04:25,154
+he uses the Mexican expression “cáiganle,”
+meaning “drop on by.”
+
+67
+00:04:25,196 --> 00:04:26,794
+And near the very end,
+
+68
+00:04:26,836 --> 00:04:31,754
+Shoe uses the exact same verb to ask
+if he can still drop by Fin’s dance.
+
+69
+00:04:31,796 --> 00:04:38,068
+English subtitles translate each line fine
+on its own, yet they break the chain.
+
+70
+00:04:38,596 --> 00:04:40,674
+In Spanish, falling,
+
+71
+00:04:40,716 --> 00:04:45,548
+being likable, and showing up
+for a friend are all the exact same words.
+
+72
+00:04:45,851 --> 00:04:49,269
+That single red pixel proves
+Shoe was physically standing
+
+73
+00:04:49,311 --> 00:04:52,089
+inside the boundaries of the original shot.
+
+74
+00:04:52,131 --> 00:04:54,929
+He filmed the event
+while caught directly in the frame
+
+75
+00:04:54,971 --> 00:04:57,663
+and then intentionally cropped himself out.
+
+76
+00:04:58,151 --> 00:05:00,763
+Now look at this screen,
+flanked by yellow bananas.
+
+77
+00:05:01,231 --> 00:05:05,769
+While the system gets briefly distracted
+by a foam banana rolling across a desk,
+
+78
+00:05:05,811 --> 00:05:09,043
+we get a chance to listen closely
+to the footage itself.
+
+79
+00:05:09,292 --> 00:05:15,042
+There. That, again.
+
+80
+00:05:15,471 --> 00:05:19,529
+The audio track contains two distinct
+thump sounds of Fin hitting the pier.
+
+81
+00:05:19,571 --> 00:05:21,569
+But there’s a problem.
+
+82
+00:05:21,611 --> 00:05:23,869
+The gap of silence between those two impacts
+
+83
+00:05:23,911 --> 00:05:27,403
+is noticeably longer than
+the visual motion implies.
+
+84
+00:05:27,791 --> 00:05:32,723
+Put the red sock and the delayed audio
+together, and the viral video falls apart.
+
+85
+00:05:33,091 --> 00:05:35,849
+The clip was spatially cropped
+to hide a person,
+
+86
+00:05:35,891 --> 00:05:39,183
+and its timeline was compressed
+to speed up the action.
+
+87
+00:05:39,671 --> 00:05:42,243
+The assistants now have a new objective.
+
+88
+00:05:42,471 --> 00:05:46,349
+They need to trick the bureaucratic software
+into relinquishing the raw,
+
+89
+00:05:46,391 --> 00:05:50,023
+unedited source file
+so Fin can finally clear his name.
+
+90
+00:05:50,292 --> 00:05:56,209
+You knew the answer
+the first time she asked.
+
+91
+00:05:56,209 --> 00:05:57,042
+Yes.
+
+92
+00:05:57,292 --> 00:06:01,084
+You kept the wide shot?
+
+93
+00:06:01,084 --> 00:06:03,042
+I kept everything.
+
+94
+00:06:03,292 --> 00:06:07,500
+I cut off the right side
+because I looked ridiculous.
+
+95
+00:06:07,500 --> 00:06:09,542
+And how did I look?
+
+96
+00:06:10,292 --> 00:06:11,917
+Funny.
+
+97
+00:06:15,292 --> 00:06:22,042
+I kept saying, “Look at the views.” I’m
+sorry. I let that be your whole dance.
+
+98
+00:06:22,431 --> 00:06:24,843
+This diagram illustrates
+their hacking strategy.
+
+99
+00:06:25,271 --> 00:06:28,129
+The assistants link their respective
+departments together,
+
+100
+00:06:28,171 --> 00:06:31,789
+using a central rotary system
+to force the 100 video windows
+
+101
+00:06:31,831 --> 00:06:35,023
+into a continuous, cascading feedback loop.
+
+102
+00:06:35,411 --> 00:06:37,789
+This creates a Droste effect,
+
+103
+00:06:37,831 --> 00:06:40,823
+a recursive visual
+of monitors within monitors.
+
+104
+00:06:41,151 --> 00:06:45,123
+The infinite repetition overwhelms
+the automated supervisors.
+
+105
+00:06:45,471 --> 00:06:49,463
+The resulting system overload
+pries open a momentary backdoor.
+
+106
+00:06:49,831 --> 00:06:54,749
+Through that crack, the team pulls
+the original widescreen aspect ratio file.
+
+107
+00:06:54,791 --> 00:06:57,763
+This sequence plays out like a digital heist.
+
+108
+00:06:58,028 --> 00:07:01,086
+Retrieving the truth requires
+actively breaking the algorithms
+
+109
+00:07:01,128 --> 00:07:03,503
+that are designed
+to restrict our field of view.
+
+110
+00:07:03,792 --> 00:07:06,792
+Friends, we’re going to miss this one.
+
+111
+00:07:06,792 --> 00:07:09,542
+Private review. No replay.
+
+112
+00:07:09,891 --> 00:07:12,643
+Here is the unedited source footage.
+
+113
+00:07:13,351 --> 00:07:19,943
+The claustrophobic square frame expands
+into a full 1.85:1 widescreen aspect ratio.
+
+114
+00:07:20,292 --> 00:07:26,042
+That’s me. I wanted to be in the picture.
+
+115
+00:07:33,292 --> 00:07:39,042
+There. Let’s see you lose it now.
+
+116
+00:07:39,292 --> 00:07:41,542
+Were you present?
+
+117
+00:07:41,542 --> 00:07:44,042
+From the ankle up.
+
+118
+00:07:44,292 --> 00:07:48,084
+So how do we log the fall?
+
+119
+00:07:48,084 --> 00:07:50,042
+He didn’t fall. He caught him.
+
+120
+00:07:50,411 --> 00:07:52,649
+Fin didn’t take a clumsy tumble.
+
+121
+00:07:52,691 --> 00:07:54,803
+He lunged forward to grab Shoe by the ankle,
+
+122
+00:07:54,848 --> 00:07:58,398
+stopping his friend from slipping off the edge
+of the pier into the water.
+
+123
+00:07:58,443 --> 00:08:00,989
+Shoe was embarrassed that he almost fell in.
+
+124
+00:08:01,031 --> 00:08:03,309
+To save face, he trimmed the video down,
+
+125
+00:08:03,351 --> 00:08:08,123
+erasing his own mistake and sacrificing
+Fin’s dignity for a viral fail clip.
+
+126
+00:08:08,458 --> 00:08:13,791
+Our copy is out. The others
+don’t come through my window.
+
+127
+00:08:13,791 --> 00:08:15,208
+And yours?
+
+128
+00:08:15,458 --> 00:08:18,666
+Done. I can’t get every copy back.
+
+129
+00:08:18,666 --> 00:08:21,208
+I know. So it goes. This one’s mine.
+
+130
+00:08:21,458 --> 00:08:25,375
+Credit whoever made it.
+And before training, you ask.
+
+131
+00:08:25,375 --> 00:08:27,208
+The box stays blank.
+
+132
+00:08:27,552 --> 00:08:29,363
+Let’s look at this split screen.
+
+133
+00:08:29,831 --> 00:08:32,143
+On the left is the initial creative prompt,
+
+134
+00:08:32,371 --> 00:08:34,163
+“No violence. Use bananas.”
+
+135
+00:08:34,611 --> 00:08:36,949
+On the right is the dense Python code
+
+136
+00:08:36,991 --> 00:08:41,223
+that director Jeffrey A. Brick used
+to architect this exact mystery.
+
+137
+00:08:41,691 --> 00:08:45,449
+The resulting short film functions
+as a practical lesson in visual literacy.
+
+138
+00:08:45,491 --> 00:08:49,209
+It uses comedy to demonstrate
+how aspect ratios,
+
+139
+00:08:49,251 --> 00:08:52,183
+off-screen space,
+and editing shape what we believe.
+
+140
+00:08:52,542 --> 00:08:55,917
+Can you watch the whole thing?
+
+141
+00:08:55,917 --> 00:08:59,292
+That’s why I reserved.
+
+142
+00:09:07,542 --> 00:09:09,250
+Did you see it?
+
+143
+00:09:09,250 --> 00:09:11,375
+Every bit.
+
+144
+00:09:12,631 --> 00:09:17,000
+Let’s bring our Mexican Spanish
+media analyst back in right here.
+
+145
+00:09:17,288 --> 00:09:21,700
+The English subtitle translates
+“completito” as “every bit.”
+
+146
+00:09:21,968 --> 00:09:24,400
+What’s actually living inside that word?
+
+147
+00:09:24,828 --> 00:09:26,706
+Oh, “every bit” is accurate,
+
+148
+00:09:26,748 --> 00:09:32,326
+yet it feels dry compared
+to what “completito” holds in Mexican Spanish.
+
+149
+00:09:32,368 --> 00:09:36,980
+Adding that diminutive ending
+wraps the word in tenderness.
+
+150
+00:09:37,348 --> 00:09:41,167
+It lands closer to “every last
+little bit of it.”
+
+151
+00:09:41,321 --> 00:09:44,559
+A video frame is never a transparent
+window into reality.
+
+152
+00:09:44,601 --> 00:09:48,353
+It is a border drawn
+by a storyteller making active choices.
+
+153
+00:09:48,701 --> 00:09:52,499
+Every piece of digital media
+has a missing right side.
+
+154
+00:09:52,541 --> 00:09:56,873
+And it is our responsibility
+to ask, “What got left out?”

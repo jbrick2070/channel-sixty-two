@@ -1,0 +1,203 @@
+1
+00:00:00,000 --> 00:00:04,938
+Paradoxe du Pantomime
+
+2
+00:00:04,938 --> 00:00:07,282
+Film par : Jeffrey A Brick
+
+3
+00:00:07,970 --> 00:00:11,265
+Je marche où les ombres embrassent le sable,
+
+4
+00:00:11,265 --> 00:00:16,927
+Des visages se perdent dans une mer sans fin.
+
+5
+00:00:19,275 --> 00:00:22,168
+Mes mains dessinent un ciel silencieux,
+
+6
+00:00:22,431 --> 00:00:27,330
+Un souffle de brume, un murmure qui s’enfuit.
+
+7
+00:00:34,112 --> 00:00:37,834
+Des visages se perdent dans une mer sans fin.
+
+8
+00:00:38,219 --> 00:00:42,603
+Un portail se dresse, ses barreaux comme des cordes.
+
+9
+00:00:45,438 --> 00:00:49,843
+Un souffle de brume, un murmure qui s’enfuit,
+
+10
+00:00:52,269 --> 00:00:57,455
+Je joue une mélodie que personne ne chante.
+
+11
+00:00:59,605 --> 00:01:03,000
+Un portail se dresse, ses barreaux comme des cordes.
+
+12
+00:01:03,154 --> 00:01:07,212
+Ils me voient bouger, mais je ne suis plus le même.
+
+13
+00:01:07,212 --> 00:01:11,211
+Je joue une mélodie que personne ne chante.
+
+14
+00:01:14,324 --> 00:01:18,730
+Le reflet d’un autre mime joue le même jeu.
+
+15
+00:01:23,452 --> 00:01:27,319
+Ils me voient bouger, mais je ne suis plus le même.
+
+16
+00:01:27,319 --> 00:01:30,826
+Le pouls de la foule bat dans mes veines,
+
+17
+00:01:30,826 --> 00:01:34,230
+Le reflet d’un autre mime joue le même jeu,
+
+18
+00:01:34,230 --> 00:01:38,540
+Chaque note s’accroche à mon souffle discret.
+
+19
+00:01:49,218 --> 00:01:53,599
+Chaque note s’accroche à mon souffle discret.
+
+20
+00:01:53,720 --> 00:01:56,853
+Le pouls de la foule bat dans mes veines,
+
+21
+00:01:56,899 --> 00:02:00,531
+Pourtant des murmures réclament mes pas muets,
+
+22
+00:02:00,531 --> 00:02:04,500
+Chaque note s’accroche à mon souffle discret,
+
+23
+00:02:04,808 --> 00:02:08,297
+Le mystère s’écrit dans des gestes perdus.
+
+24
+00:02:08,770 --> 00:02:12,000
+Pourtant des murmures réclament mes pas muets,
+
+25
+00:02:12,297 --> 00:02:15,794
+Les vagues reculent, mais l’écho demeure.
+
+26
+00:02:15,794 --> 00:02:20,181
+Le mystère s’écrit dans des gestes perdus,
+
+27
+00:02:20,181 --> 00:02:22,181
+Un chant fantôme sur une plage voilée.
+
+28
+00:02:30,000 --> 00:02:34,074
+Les vagues reculent, mais l’écho demeure.
+
+29
+00:02:34,700 --> 00:02:36,639
+Mes mains dessinent un ciel silencieux,
+
+30
+00:02:36,639 --> 00:02:39,096
+Un chant fantôme sur une plage voilée,
+
+31
+00:02:42,337 --> 00:02:47,000
+Je marche où les ombres embrassent le sable,
+
+32
+00:02:54,321 --> 00:02:57,271
+Ils me voient bouger, mais je ne suis plus le même,
+
+33
+00:02:58,184 --> 00:03:00,082
+Ils me voient bouger, mais je ne suis plus le même.
+
+34
+00:03:05,473 --> 00:03:08,943
+Le pouls de la foule bat dans mes veines,
+
+35
+00:03:16,948 --> 00:03:20,331
+Le pouls de la foule bat dans mes veines,
+
+36
+00:03:20,331 --> 00:03:23,661
+Les vagues reculent, mais l’écho demeure,
+
+37
+00:03:24,145 --> 00:03:27,703
+Le mystère s’écrit dans des gestes perdus,
+
+38
+00:03:27,813 --> 00:03:32,786
+Un chant fantôme sur une plage voilée.
+
+39
+00:03:35,202 --> 00:03:38,896
+Les vagues reculent, mais l’écho demeure.
+
+40
+00:03:39,000 --> 00:03:43,262
+Mes mains dessinent un ciel silencieux,
+
+41
+00:03:43,613 --> 00:03:46,988
+Un chant fantôme sur une plage voilée,
+
+42
+00:03:50,467 --> 00:03:54,359
+Je marche où les ombres embrassent le sable.
+
+43
+00:04:07,869 --> 00:04:11,112
+Je marche où les ombres embrassent le sable,
+
+44
+00:04:11,112 --> 00:04:15,000
+Des visages se perdent dans une mer sans fin.
+
+45
+00:04:19,037 --> 00:04:21,744
+Mes mains dessinent un ciel silencieux,
+
+46
+00:04:22,602 --> 00:04:27,051
+Un souffle de brume, un murmure qui s’enfuit.
+
+47
+00:04:33,721 --> 00:04:37,338
+Des visages se perdent dans une mer sans fin,
+
+48
+00:04:37,910 --> 00:04:41,500
+Un portail se dresse, ses barreaux comme des cordes.
+
+49
+00:04:45,000 --> 00:04:48,771
+Un souffle de brume, un murmure qui s’enfuit,
+
+50
+00:04:49,738 --> 00:04:54,487
+Paradoxe du Pantomime
+
+51
+00:04:54,487 --> 00:05:00,233
+Film par : Jeffrey A Brick

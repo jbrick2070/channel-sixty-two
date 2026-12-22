@@ -439,6 +439,13 @@ sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     if item.languageLabel <> invalid and item.languageLabel <> ""
         categoryText = categoryText + "   -   " + UCase(tr(item.languageLabel))
     end if
+    if item.SubtitleTracks <> invalid and type(item.SubtitleTracks) = "roArray" and item.SubtitleTracks.Count() > 0
+        if item.SubtitleTracks.Count() > 1
+            categoryText = categoryText + "   -   CC (" + item.SubtitleTracks.Count().ToStr() + ")"
+        else
+            categoryText = categoryText + "   -   CC"
+        end if
+    end if
 
     if item.live = true
         m.featuredMetaLabel.text = categoryText + "   -   " + tr("LIVE STREAM")
@@ -495,6 +502,9 @@ sub startPlayback(item as Object)
     end if
     if item.fhdBifUrl <> invalid and item.fhdBifUrl <> ""
         playContent.fhdBifUrl = item.fhdBifUrl
+    end if
+    if item.SubtitleTracks <> invalid and type(item.SubtitleTracks) = "roArray" and item.SubtitleTracks.Count() > 0
+        playContent.SubtitleTracks = item.SubtitleTracks
     end if
 
     if not playContent.live

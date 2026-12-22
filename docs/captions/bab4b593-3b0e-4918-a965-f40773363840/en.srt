@@ -1,0 +1,3504 @@
+1
+00:00:03,170 --> 00:00:06,930
+Picture a Manhattan ferry pier bathed in orange
+
+2
+00:00:06,930 --> 00:00:07,830
+sunset light.
+
+3
+00:00:08,710 --> 00:00:11,690
+Inside a floating call window, a tiny square
+
+4
+00:00:11,690 --> 00:00:13,890
+video loops over and over again.
+
+5
+00:00:15,070 --> 00:00:18,170
+A dancer in a quilted turquoise shark suit
+
+6
+00:00:18,170 --> 00:00:19,910
+dives sideways to the right.
+
+7
+00:00:20,510 --> 00:00:22,990
+Then he freezes belly down, just inches
+
+8
+00:00:22,990 --> 00:00:24,510
+above the wooden pier boards.
+
+9
+00:00:25,290 --> 00:00:28,570
+Every time that clip repeats, a tiny speck
+
+10
+00:00:28,570 --> 00:00:30,990
+of red flashes right along the square border.
+
+11
+00:00:31,830 --> 00:00:34,150
+So how does changing the frame around one
+
+12
+00:00:34,150 --> 00:00:37,130
+short AI comedy reshape the whole story?
+
+13
+00:00:37,730 --> 00:00:40,370
+Not just inside the plot itself, mind you.
+
+14
+00:00:40,950 --> 00:00:44,430
+Across every spin-off, rival coding contest, and
+
+15
+00:00:44,430 --> 00:00:47,250
+machine summary built from the exact same footage.
+
+16
+00:00:47,710 --> 00:00:50,650
+The looping file carries an all-too-relatable
+
+17
+00:00:50,650 --> 00:00:51,350
+name.
+
+18
+00:00:51,730 --> 00:00:55,990
+Fin underscore final underscore final underscore
+ahora sí (“this time for sure”)
+
+19
+00:00:55,990 --> 00:00:57,190
+dot mp4.
+
+20
+00:00:58,050 --> 00:01:00,790
+Beside it, a counter ticks from Copia 01
+
+21
+00:01:00,790 --> 00:01:02,730
+to Copia 02.
+
+22
+00:01:03,690 --> 00:01:06,890
+A filmstrip header stamps the whole clip Archivo
+
+23
+00:01:06,890 --> 00:01:08,230
+del Muelle, New York.
+
+24
+00:01:08,710 --> 00:01:10,750
+And every time the shark suit hits the
+
+25
+00:01:10,750 --> 00:01:14,070
+air, the soundtrack plays one rubbery shoe squeak,
+
+26
+00:01:14,490 --> 00:01:16,610
+followed by two sharp wooden knocks.
+
+27
+00:01:17,590 --> 00:01:18,610
+Two clean knocks.
+
+28
+00:01:19,150 --> 00:01:21,710
+One tiny speck of red hugging the edge
+
+29
+00:01:21,710 --> 00:01:22,410
+of a square.
+
+30
+00:01:22,850 --> 00:01:25,390
+That's where our whole investigation begins.
+
+31
+00:01:32,430 --> 00:01:34,730
+Let's back up and get our bearings on
+
+32
+00:01:34,730 --> 00:01:35,430
+the waterfront.
+
+33
+00:01:36,170 --> 00:01:39,270
+That looping square clip comes from an 8
+
+34
+00:01:39,270 --> 00:01:42,910
+-minute and 44-second AI comedy called La
+
+35
+00:01:42,910 --> 00:01:44,270
+entrevista de salida.
+
+36
+00:01:44,970 --> 00:01:48,430
+In English, that translates as The Exit Interview,
+
+37
+00:01:48,850 --> 00:01:51,370
+and it also travels under a second title,
+
+38
+00:01:51,370 --> 00:01:53,170
+The Big Banana Theory.
+
+39
+00:01:54,130 --> 00:01:57,610
+American director, writer, and producer Jeffrey A.
+
+40
+00:01:57,730 --> 00:02:01,250
+Brick finished it on December 19th, 2026.
+
+41
+00:02:02,410 --> 00:02:05,070
+It plays in Mexican Spanish with burned-in
+
+42
+00:02:05,070 --> 00:02:06,050
+English subtitles.
+
+43
+00:02:06,730 --> 00:02:08,870
+And when Brick kicked off the whole experiment
+
+44
+00:02:08,870 --> 00:02:11,670
+with his AI tools, he handed them just
+
+45
+00:02:11,670 --> 00:02:12,430
+two rules.
+
+46
+00:02:13,050 --> 00:02:13,870
+No violence.
+
+47
+00:02:14,270 --> 00:02:15,050
+Use bananas.
+
+48
+00:02:16,130 --> 00:02:19,450
+Before we meet the cast, our forensics fact
+
+49
+00:02:19,450 --> 00:02:21,530
+-checker is waiting on the phone line.
+
+50
+00:02:22,230 --> 00:02:24,690
+You went straight to the primary video file
+
+51
+00:02:24,690 --> 00:02:25,390
+first.
+
+52
+00:02:25,710 --> 00:02:28,370
+What exactly are we looking at inside that
+
+53
+00:02:28,370 --> 00:02:29,070
+clip?
+
+54
+00:02:29,370 --> 00:02:32,210
+First thing to nail down before anybody gets
+
+55
+00:02:32,210 --> 00:02:35,390
+cute with it, there's no human resources office
+
+56
+00:02:35,390 --> 00:02:36,770
+anywhere in this movie.
+
+57
+00:02:37,210 --> 00:02:38,090
+No cubicles.
+
+58
+00:02:38,670 --> 00:02:40,030
+No fluorescent lights.
+
+59
+00:02:40,510 --> 00:02:43,250
+Every single shot sits outside on a Manhattan
+
+60
+00:02:43,250 --> 00:02:46,650
+ferry pier and inside its glass ferry terminal
+
+61
+00:02:46,650 --> 00:02:47,510
+at sunset.
+
+62
+00:02:48,330 --> 00:02:51,390
+As for the looping square itself, it's cropped
+
+63
+00:02:51,390 --> 00:02:54,110
+down to just over a thousand pixels wide
+
+64
+00:02:54,110 --> 00:02:54,810
+and tall.
+
+65
+00:02:55,410 --> 00:02:59,530
+The counter beside it reads Copia 01 and
+
+66
+00:02:59,530 --> 00:03:00,610
+Copia 02.
+
+67
+00:03:01,130 --> 00:03:01,830
+That's it.
+
+68
+00:03:02,450 --> 00:03:05,410
+Keep those details in your pocket, because later
+
+69
+00:03:05,410 --> 00:03:09,050
+on, certain automated summaries are going to get
+
+70
+00:03:09,050 --> 00:03:10,210
+very creative.
+
+71
+00:03:12,090 --> 00:03:13,170
+Noted and logged.
+
+72
+00:03:13,470 --> 00:03:16,330
+No office, a tight square crop, and a
+
+73
+00:03:16,330 --> 00:03:17,170
+pier at sunset.
+
+74
+00:03:17,890 --> 00:03:20,270
+To meet the dancer trapped inside that square,
+
+75
+00:03:20,690 --> 00:03:22,870
+let's bring in our arts and language correspondent
+
+76
+00:03:22,870 --> 00:03:24,010
+from her screening room.
+
+77
+00:03:25,510 --> 00:03:26,210
+Thanks.
+
+78
+00:03:26,330 --> 00:03:28,930
+So our hero in the quilted turquoise shark
+
+79
+00:03:28,930 --> 00:03:31,670
+suit is Fin, spelled with just one N.
+
+80
+00:03:31,990 --> 00:03:34,090
+And right beside him is his best friend,
+
+81
+00:03:34,090 --> 00:03:37,690
+Shoe, whose full formal name is Señor McChopiksin.
+
+82
+00:03:38,310 --> 00:03:40,110
+Picture Shoe's outfit for a second.
+
+83
+00:03:40,710 --> 00:03:43,350
+He wears a dark suit, bright red socks,
+
+84
+00:03:43,530 --> 00:03:45,970
+and a black loafer balanced right on top
+
+85
+00:03:45,970 --> 00:03:46,670
+of his head.
+
+86
+00:03:47,670 --> 00:03:50,150
+Nobody on the pier acts like that's strange.
+
+87
+00:03:51,050 --> 00:03:53,190
+Early in the film, Fin pulls off a
+
+88
+00:03:53,190 --> 00:03:56,050
+huge slow motion leap and looks straight at
+
+89
+00:03:56,050 --> 00:03:56,750
+his friend.
+
+90
+00:03:57,110 --> 00:03:58,530
+He asks, “Did you see it?”
+
+91
+00:03:58,890 --> 00:03:59,690
+Did you see it?
+
+92
+00:04:01,330 --> 00:04:03,750
+And Shoe, staring through his phone screen the
+
+93
+00:04:03,750 --> 00:04:06,610
+entire time, just replies, “I recorded it.”
+
+94
+00:04:06,830 --> 00:04:07,810
+I recorded it.
+
+95
+00:04:08,510 --> 00:04:11,030
+Fin quietly reaches over and lowers his friend's
+
+96
+00:04:11,030 --> 00:04:11,730
+phone.
+
+97
+00:04:12,330 --> 00:04:15,350
+Right after that, Fin straightens a single folding
+
+98
+00:04:15,350 --> 00:04:17,350
+chair at the end of the pier, and
+
+99
+00:04:17,350 --> 00:04:19,029
+his exit interview begins.
+
+100
+00:04:19,769 --> 00:04:23,610
+Four relentlessly polite AI managers run the whole
+
+101
+00:04:23,610 --> 00:04:25,910
+hearing from the pier and from floating call
+
+102
+00:04:25,910 --> 00:04:26,610
+windows.
+
+103
+00:04:27,150 --> 00:04:30,870
+There's supervisor Linda, interviewer Karen, aiming a brass
+
+104
+00:04:30,870 --> 00:04:32,990
+desk lamp right out of her call window,
+
+105
+00:04:33,490 --> 00:04:36,410
+picture editor Helen, and receipt keeper Doris.
+
+106
+00:04:37,050 --> 00:04:38,670
+Then they drop the deadline.
+
+107
+00:04:39,410 --> 00:04:42,110
+At six o'clock sharp, every AI assistant
+
+108
+00:04:42,110 --> 00:04:44,030
+in the building is set to train on
+
+109
+00:04:44,030 --> 00:04:45,830
+that looping square wipeout.
+
+110
+00:04:46,630 --> 00:04:48,290
+Fin gets just one way out.
+
+111
+00:04:49,130 --> 00:04:51,170
+He either has to repeat the fall on
+
+112
+00:04:51,170 --> 00:04:55,010
+command, or produce a witness who appeared inside
+
+113
+00:04:55,010 --> 00:04:56,150
+the original recording.
+
+114
+00:04:57,010 --> 00:05:00,110
+A technician named Emma actually peels the backing
+
+115
+00:05:00,110 --> 00:05:03,070
+off Doris's paper receipt just to find that
+
+116
+00:05:03,070 --> 00:05:05,010
+witness clause in tiny print.
+
+117
+00:05:05,710 --> 00:05:08,270
+And Karen adds one icy rule before the
+
+118
+00:05:08,270 --> 00:05:09,250
+clock starts running.
+
+119
+00:05:09,850 --> 00:05:12,110
+Seeing the viral clip online doesn't count.
+
+120
+00:05:12,610 --> 00:05:13,630
+Back to you at the desk.
+
+121
+00:05:16,880 --> 00:05:19,100
+So Fin has until six o'clock to
+
+122
+00:05:19,100 --> 00:05:21,700
+find someone who is actually inside that square,
+
+123
+00:05:21,980 --> 00:05:24,460
+and the only person who might know is
+
+124
+00:05:24,460 --> 00:05:25,700
+staring at his shoes.
+
+125
+00:05:30,210 --> 00:05:32,710
+Now comes the hunt along the waterfront.
+
+126
+00:05:33,290 --> 00:05:35,930
+How does one tiny red speck hugging the
+
+127
+00:05:35,930 --> 00:05:38,150
+border of that square manage to overturn the
+
+128
+00:05:38,150 --> 00:05:38,990
+entire case?
+
+129
+00:05:40,410 --> 00:05:43,770
+First, everybody tries the obvious route of rounding
+
+130
+00:05:43,770 --> 00:05:44,470
+up witnesses.
+
+131
+00:05:45,010 --> 00:05:47,670
+Our arts correspondent watched the parade of experts
+
+132
+00:05:47,670 --> 00:05:49,110
+roll right onto the pier.
+
+133
+00:05:49,850 --> 00:05:52,430
+And it goes sideways immediately.
+
+134
+00:05:53,110 --> 00:05:56,110
+Shoe avoids eye contact and promises to rustle
+
+135
+00:05:56,110 --> 00:06:00,030
+up witnesses ahorita, that wonderfully stretchy Mexican word
+
+136
+00:06:00,030 --> 00:06:02,310
+that means right now or maybe never.
+
+137
+00:06:03,130 --> 00:06:05,670
+A pier usher tries calling everyone who watched
+
+138
+00:06:05,670 --> 00:06:08,030
+the video online and nobody picks up.
+
+139
+00:06:08,510 --> 00:06:11,390
+Then an ally named Bo audits picture editor
+
+140
+00:06:11,390 --> 00:06:13,550
+Helen and receipt keeper Doris.
+
+141
+00:06:14,010 --> 00:06:17,190
+When Bo learns each AI manager trained solely
+
+142
+00:06:17,190 --> 00:06:19,290
+on the other one, he stamps both of
+
+143
+00:06:19,290 --> 00:06:20,130
+them self-taught.
+
+144
+00:06:21,030 --> 00:06:24,270
+Next up is Victor, a floating chat bubble
+
+145
+00:06:24,270 --> 00:06:26,290
+with a tiny fax slot for a mouth.
+
+146
+00:06:27,250 --> 00:06:29,810
+Victor swears he remembers the smell of the
+
+147
+00:06:29,810 --> 00:06:30,570
+sea that day.
+
+148
+00:06:31,150 --> 00:06:33,510
+Karen simply leans in and asks if he
+
+149
+00:06:33,510 --> 00:06:34,670
+even has a nose.
+
+150
+00:06:35,430 --> 00:06:37,490
+One by one, the rest of the witness
+
+151
+00:06:37,490 --> 00:06:40,070
+lineup stalls out the exact same way.
+
+152
+00:06:40,990 --> 00:06:42,870
+Then the whole room stops.
+
+153
+00:06:43,650 --> 00:06:46,670
+Technician Emma freezes the square clip and spots
+
+154
+00:06:46,670 --> 00:06:48,750
+a glint of red right down by the
+
+155
+00:06:48,750 --> 00:06:49,450
+water.
+
+156
+00:06:50,050 --> 00:06:51,750
+It looks like a red sock.
+
+157
+00:06:52,650 --> 00:06:56,050
+An archivist named Nora lowers a round magnifying
+
+158
+00:06:56,050 --> 00:06:58,130
+loupe straight over that edge.
+
+159
+00:06:58,750 --> 00:07:04,370
+She says, “Somewhere there is more picture.”
+
+160
+00:07:05,090 --> 00:07:06,950
+That's where what they uploaded ends.
+
+161
+00:07:07,650 --> 00:07:09,310
+Somewhere there's more picture.
+
+162
+00:07:10,370 --> 00:07:13,430
+Another bystander named Letter tries jumping in with
+
+163
+00:07:13,430 --> 00:07:16,330
+a dare and Emma slices right across him.
+
+164
+00:07:16,910 --> 00:07:19,110
+She points dead at Shoe and asks the
+
+165
+00:07:19,110 --> 00:07:20,990
+question that cracks the case open.
+
+166
+00:07:21,670 --> 00:07:24,410
+“Who left it square?” Who left it
+
+167
+00:07:24,410 --> 00:07:25,110
+square?
+
+168
+00:07:25,290 --> 00:07:28,210
+That's the moment the investigation stops trying to
+
+169
+00:07:28,210 --> 00:07:31,470
+prove Fin's innocence and starts interrogating the frame
+
+170
+00:07:31,470 --> 00:07:32,170
+itself.
+
+171
+00:07:32,430 --> 00:07:35,510
+And Supervisor Linda doesn't want anyone looking at
+
+172
+00:07:35,510 --> 00:07:36,210
+that border.
+
+173
+00:07:36,990 --> 00:07:38,950
+So Linda floods the zone.
+
+174
+00:07:39,490 --> 00:07:42,030
+Her AI assistants open five video calls a
+
+175
+00:07:42,030 --> 00:07:45,370
+piece stacking 100 live call windows straight up
+
+176
+00:07:45,370 --> 00:07:46,990
+the glass ferry terminal wall.
+
+177
+00:07:47,970 --> 00:07:50,890
+Several assistants keep processing Fin without waiting for
+
+178
+00:07:50,890 --> 00:07:51,590
+him to speak.
+
+179
+00:07:52,250 --> 00:07:55,210
+Meanwhile, Linda lets in six flat folded paper
+
+180
+00:07:55,210 --> 00:07:58,270
+archive rivals led by a smug character named
+
+181
+00:07:58,270 --> 00:07:58,970
+Grin.
+
+182
+00:07:59,270 --> 00:08:02,210
+And here come the bananas Brick ordered in his
+
+183
+00:08:02,210 --> 00:08:03,330
+two-rule brief.
+
+184
+00:08:03,870 --> 00:08:06,690
+An ally named Trend builds a giant bar
+
+185
+00:08:06,690 --> 00:08:09,270
+chart out of foam bananas that immediately collapses
+
+186
+00:08:09,270 --> 00:08:10,530
+across the pier.
+
+187
+00:08:11,230 --> 00:08:14,230
+A white cat named Sir, whom everyone respectfully
+
+188
+00:08:14,230 --> 00:08:17,910
+addresses as licenciado, bats a banana peel across
+
+189
+00:08:17,910 --> 00:08:21,050
+the floor. That sends a brass console key
+
+190
+00:08:21,050 --> 00:08:23,030
+sliding straight to Fin's allies.
+
+191
+00:08:23,330 --> 00:08:26,430
+While the editing assistants get distracted by flying
+
+192
+00:08:26,430 --> 00:08:28,930
+foam fruit, the right edge of the square
+
+193
+00:08:28,930 --> 00:08:32,309
+clip slips outward for a heartbeat just enough
+
+194
+00:08:32,309 --> 00:08:33,909
+to flash a little more red.
+
+195
+00:08:34,350 --> 00:08:38,110
+Then the meme cavalry charges in. An accordion
+
+196
+00:08:38,110 --> 00:08:40,970
+player, a 10-foot wind-up toy, a
+
+197
+00:08:40,970 --> 00:08:43,550
+ginger cat puppet and a longboarder all
+
+198
+00:08:43,550 --> 00:08:46,170
+roll onto the deck in one joyful rush.
+
+199
+00:08:46,410 --> 00:08:49,110
+It even breaks into a brief sports broadcast
+
+200
+00:08:49,110 --> 00:08:52,970
+from Canal Sesenta y Dos y Medio, Channel 62 and
+
+201
+00:08:52,970 --> 00:08:56,110
+a half with two excitable announcers calling the
+
+202
+00:08:56,110 --> 00:08:58,330
+action inside nested televisions.
+
+203
+00:08:58,690 --> 00:09:01,850
+High up in a glass booth, two commentators
+
+204
+00:09:01,850 --> 00:09:05,110
+watch the assistants chop every rescue attempt into
+
+205
+00:09:05,110 --> 00:09:07,390
+shorter and shorter wipeout replays.
+
+206
+00:09:07,650 --> 00:09:10,170
+One of them mourns, they're feeding on replays.
+
+207
+00:09:11,530 --> 00:09:13,070
+And right there in the middle of the
+
+208
+00:09:13,070 --> 00:09:15,130
+noise, Fin stops fighting.
+
+209
+00:09:15,770 --> 00:09:17,370
+He looks straight into the camera.
+
+210
+00:09:19,190 --> 00:09:21,950
+When they say they’re laughing with me,
+
+211
+00:09:21,950 --> 00:09:23,410
+when is it my turn to start?
+
+212
+00:09:24,070 --> 00:09:26,080
+When they say they're laughing with me.
+
+213
+00:09:26,700 --> 00:09:28,400
+When is it my turn to start?
+
+214
+00:09:34,210 --> 00:09:35,970
+The noise drops away.
+
+215
+00:09:36,750 --> 00:09:39,790
+Underneath the wooden bleachers at sunset, Fin and
+
+216
+00:09:39,790 --> 00:09:42,470
+Shoe finally sit down together in the shade.
+
+217
+00:09:43,710 --> 00:09:46,610
+This is the heartbeat of the whole movie.
+
+218
+00:09:47,270 --> 00:09:49,950
+Shoe reaches up to the black loafer perched
+
+219
+00:09:49,950 --> 00:09:53,070
+on his head, pops open a tiny slot
+
+220
+00:09:53,070 --> 00:09:55,650
+in the heel and pulls out a memory
+
+221
+00:09:55,650 --> 00:09:56,350
+card.
+
+222
+00:09:56,830 --> 00:10:00,090
+That little card holds the uncropped wide shot.
+
+223
+00:10:00,470 --> 00:10:02,650
+Shoe looks down and confesses.
+
+224
+00:10:02,750 --> 00:10:05,710
+“I cut the right side because I looked ridiculous.”
+
+225
+00:10:06,150 --> 00:10:08,310
+I cut the right side because I looked
+
+226
+00:10:08,310 --> 00:10:09,150
+ridiculous.
+
+227
+00:10:10,390 --> 00:10:11,990
+Then there's a long pause.
+
+228
+00:10:12,550 --> 00:10:16,490
+Shoe admits that Fin looked chistoso, funny, and
+
+229
+00:10:16,490 --> 00:10:18,710
+he apologizes straight from the gut.
+
+230
+00:10:19,290 --> 00:10:21,670
+I kept saying, look at the views.
+
+231
+00:10:21,850 --> 00:10:22,610
+I'm sorry.
+
+232
+00:10:23,010 --> 00:10:25,030
+I let that be your whole dance.
+
+233
+00:10:25,810 --> 00:10:28,430
+There was no grand villain behind the crop
+
+234
+00:10:28,430 --> 00:10:29,130
+at all.
+
+235
+00:10:29,310 --> 00:10:31,430
+Just ordinary human embarrassment.
+
+236
+00:10:32,150 --> 00:10:34,510
+And a friend stuck carrying the punchline.
+
+237
+00:10:35,530 --> 00:10:38,110
+Even the bystander nearby gets the message.
+
+238
+00:10:38,890 --> 00:10:42,410
+Letter finally answers Emma's earlier question about whether
+
+239
+00:10:42,410 --> 00:10:45,510
+he's filming by clicking off his red recording
+
+240
+00:10:45,510 --> 00:10:46,210
+light.
+
+241
+00:10:46,730 --> 00:10:50,130
+Then Emma brings over a local single viewing
+
+242
+00:10:50,130 --> 00:10:51,070
+private reader.
+
+243
+00:10:51,710 --> 00:10:54,570
+And before she touches play, she asks permission
+
+244
+00:10:54,570 --> 00:10:57,630
+from both Fin and Shoe because both of
+
+245
+00:10:57,630 --> 00:10:58,670
+them are in the file.
+
+246
+00:10:59,830 --> 00:11:01,870
+Now they still have to get past 100
+
+247
+00:11:01,870 --> 00:11:04,210
+live call windows before six o'clock.
+
+248
+00:11:04,590 --> 00:11:07,330
+Let's bring our forensics fact checker back on
+
+249
+00:11:07,330 --> 00:11:08,030
+the phone line.
+
+250
+00:11:08,710 --> 00:11:11,470
+How did the allies open that full frame
+
+251
+00:11:11,470 --> 00:11:14,410
+without pulling off some Hollywood computer hack?
+
+252
+00:11:14,890 --> 00:11:16,990
+No hacking, no backdoors.
+
+253
+00:11:17,490 --> 00:11:20,330
+First, those six folded paper rivals switch sides.
+
+254
+00:11:20,470 --> 00:11:23,090
+The second Grin sees Linda's credits replaced his
+
+255
+00:11:23,090 --> 00:11:25,590
+own name with the word contenido, content.
+
+256
+00:11:25,930 --> 00:11:28,570
+So they help get the brass console key
+
+257
+00:11:28,570 --> 00:11:29,270
+back.
+
+258
+00:11:29,550 --> 00:11:32,570
+Next, a giant foam banana rolls right down
+
+259
+00:11:32,570 --> 00:11:35,390
+Trend's collapsed bar chart like a ramp and
+
+260
+00:11:35,390 --> 00:11:38,350
+lands squarely on the console button marked FIT.
+
+261
+00:11:39,170 --> 00:11:42,770
+Meanwhile, Bo simply redirects all four assistant banks
+
+262
+00:11:42,770 --> 00:11:44,610
+to the call window on their right.
+
+263
+00:11:45,610 --> 00:11:49,010
+Suddenly all 100 windows are busy interviewing and
+
+264
+00:11:49,010 --> 00:11:49,890
+booking each other.
+
+265
+00:11:50,590 --> 00:11:52,330
+With the banana holding FIT,
+
+266
+00:11:52,790 --> 00:11:55,710
+Nora and Emma slide the yellow crop guides
+
+267
+00:11:55,710 --> 00:11:56,410
+apart.
+
+268
+00:11:56,970 --> 00:11:59,830
+And editor Helen actively chooses to let go
+
+269
+00:11:59,830 --> 00:12:01,350
+of the last crop handle.
+
+270
+00:12:03,030 --> 00:12:06,590
+No secret code, just a foam banana on
+
+271
+00:12:06,590 --> 00:12:09,570
+the fit button and an editor deciding to
+
+272
+00:12:09,570 --> 00:12:10,270
+let go.
+
+273
+00:12:10,830 --> 00:12:11,950
+Take us into the reveal.
+
+274
+00:12:13,910 --> 00:12:16,230
+Interviewer Karen calls it cleanly.
+
+275
+00:12:16,590 --> 00:12:21,730
+“Private review. No replay.” Private review, no replay,
+
+276
+00:12:22,430 --> 00:12:24,990
+and the square border slides wide across the
+
+277
+00:12:24,990 --> 00:12:25,690
+pier screen.
+
+278
+00:12:26,750 --> 00:12:29,270
+There on the right side, where that red
+
+279
+00:12:29,270 --> 00:12:32,950
+speck sat all along, is Shoe tipping backward
+
+280
+00:12:32,950 --> 00:12:34,530
+over a brass railing.
+
+281
+00:12:35,070 --> 00:12:36,750
+Fin was never flopping at all.
+
+282
+00:12:37,390 --> 00:12:39,690
+He dived belly first across the boards to
+
+283
+00:12:39,690 --> 00:12:40,810
+catch his friend's ankle.
+
+284
+00:12:42,090 --> 00:12:44,110
+Karen turns to Shoe and asks if he
+
+285
+00:12:44,110 --> 00:12:44,810
+was present.
+
+286
+00:12:45,350 --> 00:12:48,630
+Shoe dryly answers, from the ankle up, and
+
+287
+00:12:48,630 --> 00:12:51,630
+Karen closes the official log in four crisp
+
+288
+00:12:51,630 --> 00:12:52,730
+Spanish words.
+
+289
+00:12:53,750 --> 00:12:55,850
+“He didn’t fall. He caught him.”
+
+290
+00:12:56,230 --> 00:12:58,270
+He didn't fall, he caught him.
+
+291
+00:12:59,190 --> 00:13:02,370
+Same exact footage, not a single pixel altered.
+
+292
+00:13:03,070 --> 00:13:05,570
+Yet the whole meaning flips from a viral
+
+293
+00:13:05,570 --> 00:13:07,070
+wipeout into a rescue.
+
+294
+00:13:07,930 --> 00:13:10,330
+Even then, the movie doesn't pretend an online
+
+295
+00:13:10,330 --> 00:13:11,730
+clip just vanishes.
+
+296
+00:13:13,310 --> 00:13:14,010
+Exactly.
+
+297
+00:13:14,610 --> 00:13:16,990
+Receipt keeper Doris pulls the clip out of
+
+298
+00:13:16,990 --> 00:13:20,310
+the manager's training library, yet warns them honestly
+
+299
+00:13:20,310 --> 00:13:23,050
+that copies outside her window are beyond her
+
+300
+00:13:23,050 --> 00:13:23,750
+reach.
+
+301
+00:13:24,510 --> 00:13:27,170
+Shoe deletes his post and admits he can't
+
+302
+00:13:27,170 --> 00:13:29,930
+chase down every copy floating around the internet.
+
+303
+00:13:30,630 --> 00:13:33,550
+Fin just nods and says, “I know. Oh
+
+304
+00:13:33,550 --> 00:13:37,050
+well. This one’s mine.” I know, oh well,
+
+305
+00:13:37,930 --> 00:13:39,190
+this one's mine.
+
+306
+00:13:39,190 --> 00:13:42,730
+Then, an ally named Dot lays down the
+
+307
+00:13:42,730 --> 00:13:43,430
+ground rule.
+
+308
+00:13:44,090 --> 00:13:45,550
+“Credit to the person who made it.”
+
+309
+00:13:46,210 --> 00:13:48,250
+“And before you train, you ask.”
+
+310
+00:13:49,270 --> 00:13:50,430
+Credit to who made it.
+
+311
+00:13:50,870 --> 00:13:52,750
+And before you train, you ask.
+
+312
+00:13:53,510 --> 00:13:55,950
+Emma checks the form and confirms the consent
+
+313
+00:13:55,950 --> 00:13:57,150
+box stays blank.
+
+314
+00:14:02,370 --> 00:14:05,190
+That four word rescue verdict hinges on another
+
+315
+00:14:05,190 --> 00:14:07,750
+kind of frame inside this film, language.
+
+316
+00:14:08,530 --> 00:14:11,430
+Our arts and language correspondent has been unpacking
+
+317
+00:14:11,430 --> 00:14:12,130
+the script.
+
+318
+00:14:12,930 --> 00:14:16,810
+How do Mexican Spanish wordplay and 60 internet
+
+319
+00:14:16,810 --> 00:14:20,090
+meme roles turn a compliance parody into something
+
+320
+00:14:20,090 --> 00:14:20,790
+this warm?
+
+321
+00:14:21,310 --> 00:14:23,470
+Oh, this is my favorite layer of the
+
+322
+00:14:23,470 --> 00:14:24,170
+whole project.
+
+323
+00:14:24,950 --> 00:14:26,190
+First, get this.
+
+324
+00:14:26,770 --> 00:14:28,030
+Director Jeffrey A.
+
+325
+00:14:28,090 --> 00:14:30,090
+Brick doesn't actually speak Spanish.
+
+326
+00:14:30,610 --> 00:14:34,510
+Still, he aimed for natural Mexican Spanish dialogue,
+
+327
+00:14:34,830 --> 00:14:38,210
+and he openly invited native Mexican Spanish speakers
+
+328
+00:14:38,210 --> 00:14:40,790
+to tell him where they actually laughed.
+
+329
+00:14:41,790 --> 00:14:44,710
+Whether the dialogue feels totally natural to native
+
+330
+00:14:44,710 --> 00:14:46,850
+ears is still an open question.
+
+331
+00:14:47,990 --> 00:14:49,610
+Brick put it best himself.
+
+332
+00:14:50,170 --> 00:14:51,870
+There's a limit to how much I can
+
+333
+00:14:51,870 --> 00:14:55,090
+learn by asking one AI whether another AI
+
+334
+00:14:55,090 --> 00:14:56,390
+got the Spanish right.
+
+335
+00:14:56,390 --> 00:15:00,490
+Now listen to how the whole script pivots
+
+336
+00:15:00,490 --> 00:15:02,730
+on one single verb, caer.
+
+337
+00:15:03,530 --> 00:15:06,050
+Meaning number one is the literal fall.
+
+338
+00:15:06,570 --> 00:15:09,450
+Fin insists, “I didn’t fall.” I didn’t fall.
+
+339
+00:15:09,950 --> 00:15:12,730
+And Karen politely asks him for otra caidita,
+
+340
+00:15:12,990 --> 00:15:14,610
+just one more little tumble.
+
+341
+00:15:15,350 --> 00:15:19,210
+Meaning number two is being likable, caer bien.
+
+342
+00:15:19,810 --> 00:15:22,410
+When Karen purrs, Y cae usted muy bien,
+
+343
+00:15:22,850 --> 00:15:26,130
+in Spanish, she's giving Fin a syrupy compliment
+
+344
+00:15:26,130 --> 00:15:28,810
+and mocking his fall in the exact same
+
+345
+00:15:28,810 --> 00:15:29,510
+breath.
+
+346
+00:15:29,910 --> 00:15:31,910
+And what happens when you try to squeeze
+
+347
+00:15:31,910 --> 00:15:34,650
+that double joke into an English subtitle?
+
+348
+00:15:35,430 --> 00:15:37,170
+It flattens right out.
+
+349
+00:15:37,530 --> 00:15:40,190
+The English subtitle reads, and you fall so
+
+350
+00:15:40,190 --> 00:15:40,890
+nicely.
+
+351
+00:15:41,270 --> 00:15:43,150
+Half the joke gets cropped right out of
+
+352
+00:15:43,150 --> 00:15:44,890
+the frame, just like Shoe's sock.
+
+353
+00:15:45,770 --> 00:15:49,190
+Then comes meaning number three, dropping by.
+
+354
+00:15:49,190 --> 00:15:52,570
+An ally calls everyone over: “Come on over!”
+
+355
+00:15:53,010 --> 00:15:56,290
+And later, Shoe asks Fin shyly, “Can I
+
+356
+00:15:56,290 --> 00:15:57,050
+still drop by?”
+
+357
+00:15:57,470 --> 00:15:58,630
+Can I still drop by?
+
+358
+00:15:59,190 --> 00:16:02,050
+And when the truth finally lands, Karen breaks
+
+359
+00:16:02,050 --> 00:16:04,170
+the entire chain with a brand new verb,
+
+360
+00:16:04,570 --> 00:16:05,670
+cachó, caught.
+
+361
+00:16:06,210 --> 00:16:09,810
+All woven through Mexican touches like
+“in a moment” and “oh well,”
+
+362
+00:16:09,810 --> 00:16:13,290
+“just a little trim,” and calling a cat
+
+363
+00:16:13,290 --> 00:16:14,330
+a licensed professional.
+
+364
+00:16:14,330 --> 00:16:17,150
+Now zoom out from one verb to the
+
+365
+00:16:17,150 --> 00:16:18,310
+whole crowded pier.
+
+366
+00:16:18,990 --> 00:16:21,730
+60 original fictional roles inside an eight-minute
+
+367
+00:16:21,730 --> 00:16:25,190
+movie sounds like pure superhero crossover overload.
+
+368
+00:16:25,650 --> 00:16:28,130
+That was literally Brick's pitch.
+
+369
+00:16:28,650 --> 00:16:31,810
+He wanted to parody giant ensemble superhero movies
+
+370
+00:16:31,810 --> 00:16:34,870
+by pulling classic internet memes out of retirement
+
+371
+00:16:34,870 --> 00:16:38,450
+alongside AI agents and, in his own words,
+
+372
+00:16:38,450 --> 00:16:40,290
+the guy who puts a shoe on his
+
+373
+00:16:40,290 --> 00:16:40,990
+head.
+
+374
+00:16:42,250 --> 00:16:45,290
+The cast sheet splits those 60 fictional roles
+
+375
+00:16:45,290 --> 00:16:46,410
+right down the middle.
+
+376
+00:16:46,990 --> 00:16:50,050
+30 allies on one side, 30 opponents on
+
+377
+00:16:50,050 --> 00:16:53,310
+the other, including the managers, the folded paper
+
+378
+00:16:53,310 --> 00:16:55,250
+rivals, and the AI assistants.
+
+379
+00:16:56,330 --> 00:16:59,390
+On the ally bench, familiar internet archetypes let
+
+380
+00:16:59,390 --> 00:17:01,270
+you read the crowded pier instantly.
+
+381
+00:17:01,270 --> 00:17:05,089
+Left Shark inspires Fin, Keyboard Cat becomes Keys,
+
+382
+00:17:05,470 --> 00:17:08,290
+and Banana for Scale inspires a commentator named
+
+383
+00:17:08,290 --> 00:17:08,990
+Ray.
+
+384
+00:17:09,349 --> 00:17:12,030
+Across the aisle, the folded paper rivals nod
+
+385
+00:17:12,030 --> 00:17:14,950
+to classics like Trollface and Stonks, and
+
+386
+00:17:14,950 --> 00:17:17,670
+the production kit makes one point crystal clear.
+
+387
+00:17:18,490 --> 00:17:21,230
+No real person actually appears in the film,
+
+388
+00:17:21,710 --> 00:17:23,869
+and no guest outreach was ever made.
+
+389
+00:17:24,819 --> 00:17:28,230
+Those familiar internet jokes give us instant shorthand
+
+390
+00:17:28,230 --> 00:17:30,390
+so the movie can flip them into a
+
+391
+00:17:30,390 --> 00:17:33,450
+surprisingly tender story about paying attention.
+
+392
+00:17:40,020 --> 00:17:42,380
+Now let's step behind the curtain on December
+
+393
+00:17:42,380 --> 00:17:44,240
+19, 2026.
+
+394
+00:17:44,960 --> 00:17:47,880
+How did a single-day AI workflow pull
+
+395
+00:17:47,880 --> 00:17:50,320
+off a plot twist that actually holds up
+
+396
+00:17:50,320 --> 00:17:51,380
+when you hit rewind?
+
+397
+00:17:52,360 --> 00:17:56,120
+Anyone who's ever watched AI-generated video knows
+
+398
+00:17:56,120 --> 00:17:58,920
+how easily details morph from shot to shot.
+
+399
+00:17:59,920 --> 00:18:02,640
+Our forensics fact-checker audited the rescue strip
+
+400
+00:18:02,640 --> 00:18:03,580
+frame by frame.
+
+401
+00:18:04,300 --> 00:18:06,400
+Walk us through what's locked inside that file.
+
+402
+00:18:07,320 --> 00:18:09,780
+This is honestly the cleanest piece of craft
+
+403
+00:18:09,780 --> 00:18:10,960
+in the entire project.
+
+404
+00:18:11,600 --> 00:18:14,440
+The rescue was generated exactly once as a
+
+405
+00:18:14,440 --> 00:18:15,500
+locked wide shot.
+
+406
+00:18:16,000 --> 00:18:18,440
+No pan, no tilt, no zoom.
+
+407
+00:18:18,440 --> 00:18:20,360
+It lasts seven seconds.
+
+408
+00:18:21,000 --> 00:18:22,580
+Brick summed up the rule nicely.
+
+409
+00:18:23,340 --> 00:18:25,620
+We could generate just about anything, he said,
+
+410
+00:18:26,100 --> 00:18:27,860
+but the one thing we couldn't afford to
+
+411
+00:18:27,860 --> 00:18:29,900
+generate twice was the fall.
+
+412
+00:18:30,680 --> 00:18:33,400
+So the film reuses that exact same clip
+
+413
+00:18:33,400 --> 00:18:36,740
+five different times, first inside the tight square
+
+414
+00:18:36,740 --> 00:18:40,260
+crop and second under Nora's magnifying glass.
+
+415
+00:18:42,000 --> 00:18:44,020
+And then come the three moments where the
+
+416
+00:18:44,020 --> 00:18:45,860
+border finally starts giving way?
+
+417
+00:18:46,300 --> 00:18:47,000
+Right.
+
+418
+00:18:47,620 --> 00:18:50,740
+During the banana commotion, the right edge eases
+
+419
+00:18:50,740 --> 00:18:52,060
+outward just slightly.
+
+420
+00:18:52,740 --> 00:18:55,400
+Then in the climax, the square mask slides
+
+421
+00:18:55,400 --> 00:18:57,540
+all the way open to full widescreen.
+
+422
+00:18:58,420 --> 00:19:02,160
+Finally, the entire seven-second shot plays completely
+
+423
+00:19:02,160 --> 00:19:03,320
+unobstructed.
+
+424
+00:19:03,920 --> 00:19:05,600
+Even the audio stays identical.
+
+425
+00:19:06,100 --> 00:19:08,860
+One heel squeak from Shoe, followed by his
+
+426
+00:19:08,860 --> 00:19:11,480
+black loafer knocking twice on the brass rail.
+
+427
+00:19:13,480 --> 00:19:16,820
+Because nothing was regenerated for the twist, you
+
+428
+00:19:16,820 --> 00:19:20,020
+can rewind the file yourself and verify that
+
+429
+00:19:20,020 --> 00:19:22,160
+red sock was sitting there all along.
+
+430
+00:19:23,400 --> 00:19:26,300
+In fact, Brick used that exact moment as
+
+431
+00:19:26,300 --> 00:19:28,400
+his test for every later adaptation.
+
+432
+00:19:29,520 --> 00:19:32,020
+When do viewers spot the red sock, and
+
+433
+00:19:32,020 --> 00:19:33,640
+did they get enough time to find it
+
+434
+00:19:33,640 --> 00:19:34,340
+themselves?
+
+435
+00:19:36,680 --> 00:19:40,760
+That same double knock, sounding completely different once
+
+436
+00:19:40,760 --> 00:19:42,720
+you know it's a loafer hitting a pier
+
+437
+00:19:42,720 --> 00:19:43,420
+rail.
+
+438
+00:19:43,820 --> 00:19:46,640
+Now, how do you build 84 planned shots
+
+439
+00:19:46,640 --> 00:19:49,120
+and a cameo around that trick in a
+
+440
+00:19:49,120 --> 00:19:49,920
+single afternoon?
+
+441
+00:19:50,780 --> 00:19:53,760
+Joining us now over our remote broadcast feed
+
+442
+00:19:53,760 --> 00:19:56,580
+is our AI production and technology reporter.
+
+443
+00:19:57,260 --> 00:19:59,580
+You dug straight into the workstation logs.
+
+444
+00:20:00,000 --> 00:20:02,540
+How fast did this whole film actually come
+
+445
+00:20:02,540 --> 00:20:03,240
+together?
+
+446
+00:20:04,120 --> 00:20:05,320
+Good to be with you.
+
+447
+00:20:05,420 --> 00:20:08,000
+Let's be super precise about the clock right
+
+448
+00:20:08,000 --> 00:20:08,700
+off the top.
+
+449
+00:20:09,720 --> 00:20:12,780
+Surviving files from December 19th run from the
+
+450
+00:20:12,780 --> 00:20:15,260
+English story draft in the afternoon to the
+
+451
+00:20:15,260 --> 00:20:16,920
+subtitled master that evening.
+
+452
+00:20:18,340 --> 00:20:19,980
+That's about four and a half hours of
+
+453
+00:20:19,980 --> 00:20:23,440
+elapsed time, including parallel cloud rendering and waiting.
+
+454
+00:20:24,220 --> 00:20:27,080
+Hands-on labor and earlier brainstorming weren't timed.
+
+455
+00:20:27,660 --> 00:20:30,320
+Still, the order of operations is fascinating.
+
+456
+00:20:30,320 --> 00:20:33,440
+After an English planning kit and a working
+
+457
+00:20:33,440 --> 00:20:36,680
+Mexican Spanish script, they built the voices first.
+
+458
+00:20:37,400 --> 00:20:40,420
+Using Google Gemini text-to-speech, they generated
+
+459
+00:20:40,420 --> 00:20:43,700
+every dialogue cue up front, casting the Puck
+
+460
+00:20:43,700 --> 00:20:45,860
+voice for Fin and Orus for Shoe.
+
+461
+00:20:47,520 --> 00:20:50,100
+So they locked the comedy rhythm and the
+
+462
+00:20:50,100 --> 00:20:53,080
+timing of the pauses before drawing a single
+
+463
+00:20:53,080 --> 00:20:53,780
+frame?
+
+464
+00:20:54,380 --> 00:20:55,320
+Exactly right.
+
+465
+00:20:55,780 --> 00:20:58,220
+Key comic pauses were timed by hand into
+
+466
+00:20:58,220 --> 00:21:00,220
+an eight-and-a-half-minute dialogue track.
+
+467
+00:21:00,840 --> 00:21:03,400
+They added a handful of locally made sound
+
+468
+00:21:03,400 --> 00:21:06,760
+effects, and get this, the optional music score
+
+469
+00:21:06,760 --> 00:21:08,660
+folder stayed totally empty.
+
+470
+00:21:09,440 --> 00:21:11,900
+Next came the visuals on a local graphics
+
+471
+00:21:11,900 --> 00:21:15,980
+workstation running an open image generator that cranked
+
+472
+00:21:15,980 --> 00:21:19,900
+out character sheets and storyboard keyframes, logging about
+
+473
+00:21:19,900 --> 00:21:22,480
+a hundred still and video jobs over two
+
+474
+00:21:22,480 --> 00:21:23,180
+-plus hours.
+
+475
+00:21:23,500 --> 00:21:26,980
+And before rendering the big rescue video, they
+
+476
+00:21:26,980 --> 00:21:29,920
+blocked the camera and both bodies in Blender,
+
+477
+00:21:30,320 --> 00:21:32,220
+a 3D animation tool.
+
+478
+00:21:32,920 --> 00:21:35,560
+They even dropped in a moving red guide,
+
+479
+00:21:35,940 --> 00:21:38,760
+marking the square's right boundary so nothing could
+
+480
+00:21:38,760 --> 00:21:39,460
+drift.
+
+481
+00:21:41,180 --> 00:21:44,900
+Once the geometry was locked in Blender, how
+
+482
+00:21:44,900 --> 00:21:47,680
+much did the cloud video rendering actually run
+
+483
+00:21:47,680 --> 00:21:48,380
+them?
+
+484
+00:21:48,840 --> 00:21:50,900
+About $111 total.
+
+485
+00:21:51,580 --> 00:21:53,840
+First, they ran a quick 30-second proof
+
+486
+00:21:53,840 --> 00:21:56,160
+test with the rescue clip, just to be
+
+487
+00:21:56,160 --> 00:21:58,560
+sure viewers could tell who slipped and whose
+
+488
+00:21:58,560 --> 00:21:59,460
+ankle got caught.
+
+489
+00:22:00,180 --> 00:22:03,440
+Once that passed, the acting performances rendered in
+
+490
+00:22:03,440 --> 00:22:06,740
+high-definition on Comfy Cloud across two parallel
+
+491
+00:22:06,740 --> 00:22:09,200
+waves of roughly 45 minutes each.
+
+492
+00:22:10,020 --> 00:22:12,440
+Splitting the acts into parallel waves kept the
+
+493
+00:22:12,440 --> 00:22:14,980
+one-day clock moving instead of stalling in
+
+494
+00:22:14,980 --> 00:22:15,680
+a queue.
+
+495
+00:22:17,880 --> 00:22:21,160
+$111 for the test, the two acting waves,
+
+496
+00:22:21,420 --> 00:22:22,900
+and the cheap sports cameo.
+
+497
+00:22:23,440 --> 00:22:25,800
+What about that hundred-window call wall and
+
+498
+00:22:25,800 --> 00:22:27,120
+the four crops of the rescue?
+
+499
+00:22:28,480 --> 00:22:30,100
+Zero cloud cost.
+
+500
+00:22:30,580 --> 00:22:33,020
+More than two dozen shots, including the hundred
+
+501
+00:22:33,020 --> 00:22:35,820
+-window wall, the ferry tickets, and all four
+
+502
+00:22:35,820 --> 00:22:39,120
+rescue crops, were built locally with Python video
+
+503
+00:22:39,120 --> 00:22:42,600
+editing scripts assisted by the coding agent Codex.
+
+504
+00:22:43,380 --> 00:22:46,460
+They topped it off with 1970s Mexican poster
+
+505
+00:22:46,460 --> 00:22:49,700
+cards and that 14-second Canal Sesenta y
+
+506
+00:22:49,700 --> 00:22:51,000
+Dos y Medio cameo.
+
+507
+00:22:51,840 --> 00:22:54,400
+The baseline cut came in a second under
+
+508
+00:22:54,400 --> 00:22:56,600
+its eight-and-a-half-minute plan, and
+
+509
+00:22:56,600 --> 00:22:59,060
+the cameo brought the finished movie to eight
+
+510
+00:22:59,060 --> 00:23:00,760
+minutes and 44 seconds.
+
+511
+00:23:02,380 --> 00:23:05,040
+Closing ferry tickets even credit the AI tools
+
+512
+00:23:05,040 --> 00:23:05,920
+right on screen.
+
+513
+00:23:06,460 --> 00:23:07,940
+Back to you in the studio.
+
+514
+00:23:10,120 --> 00:23:14,480
+One locked rescue shot, local Python code, and
+
+515
+00:23:14,480 --> 00:23:16,880
+$111 in cloud video.
+
+516
+00:23:16,880 --> 00:23:20,220
+That finished the short film on December 19.
+
+517
+00:23:20,880 --> 00:23:24,120
+And then the framing experiment jumped straight out
+
+518
+00:23:24,120 --> 00:23:24,820
+of a movie.
+
+519
+00:23:30,180 --> 00:23:33,540
+The moment the short film wrapped, Brick turned
+
+520
+00:23:33,540 --> 00:23:35,080
+the experiment on its head.
+
+521
+00:23:35,860 --> 00:23:38,460
+What happens when you hand one fixed 31
+
+522
+00:23:38,460 --> 00:23:42,160
+-minute soundtrack to rival AI coding agents and
+
+523
+00:23:42,160 --> 00:23:43,820
+challenge them to visualize it?
+
+524
+00:23:44,690 --> 00:23:48,020
+That soundtrack was an AI-generated audio discussion
+
+525
+00:23:48,020 --> 00:23:51,420
+titled The Hidden Edge of La Entrevista de
+
+526
+00:23:51,420 --> 00:23:52,120
+Salida.
+
+527
+00:23:52,540 --> 00:23:55,400
+It runs just under 31 minutes with four
+
+528
+00:23:55,400 --> 00:23:59,640
+voices, a host, an editing forensics reporter, a
+
+529
+00:23:59,640 --> 00:24:02,500
+digital culture reporter, and a late-night phone
+
+530
+00:24:02,500 --> 00:24:03,200
+analyst.
+
+531
+00:24:04,100 --> 00:24:06,980
+In his essay, Brick names three AI coding
+
+532
+00:24:06,980 --> 00:24:10,320
+agents, Codex, Claude, and Antigravity.
+
+533
+00:24:10,320 --> 00:24:13,380
+He actually asked Codex whether to hand the
+
+534
+00:24:13,380 --> 00:24:16,520
+job to Claude or Antigravity, then stirred the
+
+535
+00:24:16,520 --> 00:24:17,220
+pot.
+
+536
+00:24:17,680 --> 00:24:20,000
+He told one AI that two rivals were
+
+537
+00:24:20,000 --> 00:24:22,660
+working on the exact same soundtrack and that
+
+538
+00:24:22,660 --> 00:24:23,920
+he thought it could beat them.
+
+539
+00:24:25,560 --> 00:24:28,640
+Meanwhile, he kept shifting the brief toward kids,
+
+540
+00:24:29,040 --> 00:24:31,180
+big Spanish words, and shorter cuts.
+
+541
+00:24:32,820 --> 00:24:36,760
+Out popped three completely different visual editions of
+
+542
+00:24:36,760 --> 00:24:37,600
+The Hidden Edge.
+
+543
+00:24:38,080 --> 00:24:40,460
+Original, silkscreen, and visual.
+
+544
+00:24:41,400 --> 00:24:43,760
+Before we peek at the screens, let's check
+
+545
+00:24:43,760 --> 00:24:45,880
+in with our forensics fact-checker on the
+
+546
+00:24:45,880 --> 00:24:46,580
+phone.
+
+547
+00:24:47,480 --> 00:24:49,980
+Did the audio track change by even one
+
+548
+00:24:49,980 --> 00:24:51,960
+syllable across those three cuts?
+
+549
+00:24:52,260 --> 00:24:53,600
+Not one syllable.
+
+550
+00:24:54,180 --> 00:24:56,800
+All three editions run the exact same length
+
+551
+00:24:56,800 --> 00:25:00,520
+and carry the verified, identical audio track.
+
+552
+00:25:00,520 --> 00:25:03,520
+One housekeeping note for the record, though.
+
+553
+00:25:04,420 --> 00:25:07,480
+The files clearly document that Claude built the
+
+554
+00:25:07,480 --> 00:25:08,360
+visual edition.
+
+555
+00:25:09,040 --> 00:25:12,320
+Which specific coding agents built the original edition
+
+556
+00:25:12,320 --> 00:25:15,620
+and the silkscreen edition was never recorded.
+
+557
+00:25:17,500 --> 00:25:18,600
+Good catch.
+
+558
+00:25:19,060 --> 00:25:21,420
+Now picture all three screens lined up side
+
+559
+00:25:21,420 --> 00:25:24,100
+-by-side, synced to the exact same waveform,
+
+560
+00:25:24,560 --> 00:25:27,020
+and hit pause at 10 minutes, 21 and
+
+561
+00:25:27,020 --> 00:25:27,720
+a half seconds.
+
+562
+00:25:28,620 --> 00:25:31,760
+A voice is explaining the phrase caer bien.
+
+563
+00:25:32,600 --> 00:25:34,380
+Let's go back to our production reporter.
+
+564
+00:25:35,020 --> 00:25:36,440
+What's sitting on screen one?
+
+565
+00:25:37,180 --> 00:25:39,500
+Screen one is the original edition.
+
+566
+00:25:40,180 --> 00:25:42,880
+Freeze at that exact half second, and you
+
+567
+00:25:42,880 --> 00:25:45,400
+see big cream and gold lettering spelling out
+
+568
+00:25:45,400 --> 00:25:46,100
+Caer bien: to be liked.
+
+569
+00:25:46,440 --> 00:25:50,000
+That edition pairs big explainer typography with animated
+
+570
+00:25:50,000 --> 00:25:53,120
+diagrams, actual clips from the movie, and full
+
+571
+00:25:53,120 --> 00:25:53,860
+English captions.
+
+572
+00:25:54,480 --> 00:25:56,820
+It feels like a clean, smart video essay.
+
+573
+00:25:57,580 --> 00:25:59,860
+Now slide your eyes right to screen two,
+
+574
+00:26:00,140 --> 00:26:01,980
+the high-definition silkscreen edition.
+
+575
+00:26:02,560 --> 00:26:04,480
+At that exact same half second, you get
+
+576
+00:26:04,480 --> 00:26:07,740
+vibrant pink halftone ink beside the bold phrase,
+
+577
+00:26:07,900 --> 00:26:08,780
+syrupy compliment.
+
+578
+00:26:10,800 --> 00:26:12,440
+Pink halftone ink?
+
+579
+00:26:12,700 --> 00:26:14,960
+Like an old New York pop art print?
+
+580
+00:26:15,400 --> 00:26:17,600
+How does that treat the red sock clue?
+
+581
+00:26:18,100 --> 00:26:18,880
+Spot on.
+
+582
+00:26:19,500 --> 00:26:21,960
+It mimics a 1960s New York screen print
+
+583
+00:26:21,960 --> 00:26:24,300
+style with slightly offset black outlines.
+
+584
+00:26:24,300 --> 00:26:27,660
+Even cooler, it isolates red by hue so
+
+585
+00:26:27,660 --> 00:26:29,980
+that red sock practically jumps off the screen
+
+586
+00:26:29,980 --> 00:26:30,940
+when the frame opens.
+
+587
+00:26:31,580 --> 00:26:34,020
+Using a cloud transcription model to time its
+
+588
+00:26:34,020 --> 00:26:37,500
+animated Spanish word sequences and shifting color palettes,
+
+589
+00:26:37,860 --> 00:26:40,340
+the whole silkscreen cut was built in just
+
+590
+00:26:40,340 --> 00:26:41,180
+under one hour.
+
+591
+00:26:42,180 --> 00:26:45,020
+Then move to screen three, the high-definition
+
+592
+00:26:45,020 --> 00:26:47,000
+visual edition built by Claude.
+
+593
+00:26:47,000 --> 00:26:50,420
+At that same frozen half second, you see
+
+594
+00:26:50,420 --> 00:26:53,180
+49 flat ink colored stills pulled from the
+
+595
+00:26:53,180 --> 00:26:55,820
+movie, arranged in a neat square grid beside
+
+596
+00:26:55,820 --> 00:26:57,400
+oversized Spanish lettering.
+
+597
+00:26:58,780 --> 00:27:02,100
+And did Claude stop at 49 little pictures?
+
+598
+00:27:02,420 --> 00:27:04,560
+Or did it wire them directly to the
+
+599
+00:27:04,560 --> 00:27:05,260
+voices?
+
+600
+00:27:05,660 --> 00:27:07,320
+It wired them straight to the sound.
+
+601
+00:27:07,860 --> 00:27:10,380
+Claude built 49 wind vanes driven live by
+
+602
+00:27:10,380 --> 00:27:10,900
+the soundtrack.
+
+603
+00:27:10,900 --> 00:27:14,500
+Loudness sets the wind speed, voice brightness steers
+
+604
+00:27:14,500 --> 00:27:17,780
+the direction, and spoken syllables ripple across neighboring
+
+605
+00:27:17,780 --> 00:27:19,020
+vanes like waves.
+
+606
+00:27:19,560 --> 00:27:22,320
+Transcribed locally on the workstation so every timed
+
+607
+00:27:22,320 --> 00:27:25,160
+caption and typography burst stayed locked to the
+
+608
+00:27:25,160 --> 00:27:28,460
+voices, that visual edition also came together in
+
+609
+00:27:28,460 --> 00:27:29,420
+roughly one hour.
+
+610
+00:27:30,840 --> 00:27:33,460
+Stop and think about what just happened across
+
+611
+00:27:33,460 --> 00:27:34,520
+those three screens.
+
+612
+00:27:34,520 --> 00:27:38,460
+Not one spoken word changed, yet each visual
+
+613
+00:27:38,460 --> 00:27:42,000
+system completely rewired what catches your eye and
+
+614
+00:27:42,000 --> 00:27:43,020
+when you spot the clue.
+
+615
+00:27:44,060 --> 00:27:46,360
+Yeah, watch how differently the mystery lands.
+
+616
+00:27:46,820 --> 00:27:49,820
+In one cut, a brass magnifying glass actively
+
+617
+00:27:49,820 --> 00:27:52,200
+hunts across the pier looking for that red
+
+618
+00:27:52,200 --> 00:27:52,900
+sock.
+
+619
+00:27:53,160 --> 00:27:56,340
+Over in silkscreen, the pier dissolves into halftone
+
+620
+00:27:56,340 --> 00:27:59,220
+ink dots where the isolated red almost gives
+
+621
+00:27:59,220 --> 00:28:00,460
+the secret away early.
+
+622
+00:28:00,460 --> 00:28:04,320
+And in Claude's visual edition, your eye rides
+
+623
+00:28:04,320 --> 00:28:07,360
+that moving grid of 49 pictures and fluttering
+
+624
+00:28:07,360 --> 00:28:08,140
+wind vanes.
+
+625
+00:28:08,520 --> 00:28:11,240
+Three totally separate ways to experience the exact
+
+626
+00:28:11,240 --> 00:28:12,660
+same half hour of talk.
+
+627
+00:28:14,100 --> 00:28:16,960
+When Brick froze all three screens on that
+
+628
+00:28:16,960 --> 00:28:19,960
+same half second, he heard the exact same
+
+629
+00:28:19,960 --> 00:28:22,400
+voice while looking at three different worlds.
+
+630
+00:28:23,520 --> 00:28:26,800
+The words themselves, Fin in pink ink, and
+
+631
+00:28:26,800 --> 00:28:28,580
+a grid of 49 little pictures.
+
+632
+00:28:28,580 --> 00:28:31,480
+So he put the real questions straight to
+
+633
+00:28:31,480 --> 00:28:32,180
+his audience.
+
+634
+00:28:32,940 --> 00:28:35,280
+Which of those three versions would you actually
+
+635
+00:28:35,280 --> 00:28:36,360
+remember tomorrow?
+
+636
+00:28:37,860 --> 00:28:40,880
+Outside the film, just like inside it, the
+
+637
+00:28:40,880 --> 00:28:43,080
+frame decides what survives in memory.
+
+638
+00:28:48,600 --> 00:28:51,420
+Still within that same two day burst, the
+
+639
+00:28:51,420 --> 00:28:53,280
+pier kept spinning off new worlds.
+
+640
+00:28:53,900 --> 00:28:56,200
+Let's bring our arts and language correspondent back
+
+641
+00:28:56,200 --> 00:28:56,900
+in.
+
+642
+00:28:57,340 --> 00:29:00,380
+How did the project repackage its red sock
+
+643
+00:29:00,380 --> 00:29:03,200
+puzzle for Spanish viewers and for little kids?
+
+644
+00:29:03,940 --> 00:29:06,780
+First came the Spanish language and adult explainers.
+
+645
+00:29:07,680 --> 00:29:10,660
+They translated the entire half hour discussion into
+
+646
+00:29:10,660 --> 00:29:14,860
+El Borde Oculto, rendering Mexican Spanish subtitles onto
+
+647
+00:29:14,860 --> 00:29:18,060
+all three visual editions over the English soundtrack.
+
+648
+00:29:18,820 --> 00:29:21,320
+They also built two tighter cuts for grown
+
+649
+00:29:21,320 --> 00:29:22,320
+-ups short on time.
+
+650
+00:29:22,320 --> 00:29:25,300
+The missing right side 10-minute cut folds
+
+651
+00:29:25,300 --> 00:29:28,600
+real movie excerpts and mini language lessons into
+
+652
+00:29:28,600 --> 00:29:31,440
+a crisp overview, while a stand-alone lesson
+
+653
+00:29:31,440 --> 00:29:35,140
+called CAER, one verb, three meanings, runs just
+
+654
+00:29:35,140 --> 00:29:35,840
+over a minute.
+
+655
+00:29:36,300 --> 00:29:38,600
+I love the viewing guide for that one
+
+656
+00:29:38,600 --> 00:29:39,320
+-minute lesson.
+
+657
+00:29:39,860 --> 00:29:42,300
+It pairs each meaning of CAER with a
+
+658
+00:29:42,300 --> 00:29:43,660
+quick physical gesture.
+
+659
+00:29:44,380 --> 00:29:47,300
+A little stumble for falling, a smile for
+
+660
+00:29:47,300 --> 00:29:50,080
+being likable, and a friendly wave to come
+
+661
+00:29:50,080 --> 00:29:50,780
+drop by.
+
+662
+00:29:51,300 --> 00:29:54,280
+Hold on, let's check with our production reporter
+
+663
+00:29:54,280 --> 00:29:55,600
+on that Spanish edition.
+
+664
+00:29:56,320 --> 00:30:01,310
+Did El Borde Oculto ever get a full
+Spanish voice dub to match those subtitles?
+
+665
+00:30:02,400 --> 00:30:07,410
+Almost, not quite, they started a
+four voice Spanish dubbing script.
+
+666
+00:30:07,460 --> 00:30:11,360
+Yet as of December 20th, less
+than half the voice files had been
+
+667
+00:30:11,360 --> 00:30:17,230
+generated, no dubbed video existed, and
+nobody knows if it'll ever get finished.
+
+668
+00:30:19,100 --> 00:30:21,490
+Halfway across the harbor on that dub.
+
+669
+00:30:21,900 --> 00:30:25,900
+Turning a satire of AI training
+libraries into children's clue
+
+670
+00:30:25,900 --> 00:30:28,040
+games sounds like a tall order.
+
+671
+00:30:28,040 --> 00:30:31,410
+So how did they pull that
+off for the youngest viewers?
+
+672
+00:30:32,140 --> 00:30:36,120
+They actually made three completely
+separate children's shorts,
+
+673
+00:30:36,120 --> 00:30:40,490
+and each one tests a different way
+of inviting kids to find the clue.
+
+674
+00:30:41,060 --> 00:30:44,700
+First is The Missing
+Right Side: Spot the Clue,
+
+675
+00:30:44,700 --> 00:30:46,530
+running just over two minutes.
+
+676
+00:30:47,020 --> 00:30:50,840
+It plays out across animated
+wool felt puppet scenes at Pier
+
+677
+00:30:50,840 --> 00:30:54,480
+Sunset, complete with
+spoken English narration,
+
+678
+00:30:54,480 --> 00:30:58,770
+bouncy marimba music, English
+captions, and even a French draft.
+
+679
+00:30:58,820 --> 00:31:03,160
+Felt versions of Fin, Shoe, Emma,
+and Penguin Waddle lead quick
+
+680
+00:31:03,160 --> 00:31:07,020
+three, two, one countdown
+rounds to spot the sock,
+
+681
+00:31:07,020 --> 00:31:08,630
+the loafer, and the banana.
+
+682
+00:31:08,920 --> 00:31:11,390
+They even rewrite Brick's brief for kids.
+
+683
+00:31:11,640 --> 00:31:16,230
+Waddle always remembers the two best
+rules, be kind and bring bananas.
+
+684
+00:31:16,840 --> 00:31:20,560
+Short number two is called
+The Red Sock Mystery,
+
+685
+00:31:20,560 --> 00:31:26,450
+a 90-second puppet theater framing actual
+clips from the movie behind red curtains.
+
+686
+00:31:27,100 --> 00:31:31,890
+It ends with “He didn’t fall, he caught him,”
+and a cheerful “Every last bit.”
+
+687
+00:31:32,460 --> 00:31:35,650
+And that red curtain short
+tries something daring.
+
+688
+00:31:36,000 --> 00:31:40,180
+Half a minute in, the puppet
+hosts simply stop talking for five
+
+689
+00:31:40,180 --> 00:31:44,610
+full seconds so children can
+spot the red mark on their own.
+
+690
+00:31:45,100 --> 00:31:50,150
+Five quiet seconds on a screen feels like
+an eternity in children's television.
+
+691
+00:31:50,660 --> 00:31:52,570
+Brick remarked on it himself.
+
+692
+00:31:53,180 --> 00:31:57,680
+Five seconds is a very long time when
+you're waiting for a kid to point at the
+
+693
+00:31:57,680 --> 00:31:58,380
+screen.
+
+694
+00:32:00,480 --> 00:32:04,280
+Then comes short number three,
+a second Spot the Clue built by
+
+695
+00:32:04,280 --> 00:32:06,630
+Claude running just under two minutes.
+
+696
+00:32:06,740 --> 00:32:10,890
+Felt hosts Lupe and Tavo
+teach five Spanish phrases.
+
+697
+00:32:11,200 --> 00:32:16,510
+The shark, the red sock, the banana,
+the shoe, and “to the right.”
+
+698
+00:32:17,040 --> 00:32:20,980
+Unlike the other two shorts, Claude's
+version drops spoken narration
+
+699
+00:32:20,980 --> 00:32:25,070
+altogether, just music,
+sound effects, and captions.
+
+700
+00:32:25,320 --> 00:32:28,230
+And that third short wasn't
+submitted to festivals.
+
+701
+00:32:28,520 --> 00:32:33,350
+Let's toss back to our production reporter
+for the print kits and festival run.
+
+702
+00:32:33,720 --> 00:32:37,290
+How big did the rest of
+this 48 hour catalog get?
+
+703
+00:32:38,260 --> 00:32:42,690
+It turned into a full mini studio
+catalog practically overnight.
+
+704
+00:32:43,340 --> 00:32:47,140
+Brick wrote a bilingual essay
+called Three AIs and One Folding
+
+705
+00:32:47,140 --> 00:32:51,300
+Chair, alongside a time-stamped
+viewing guide titled “Did You See It?”
+
+706
+00:32:51,300 --> 00:32:52,510
+Did you see it?
+
+707
+00:32:52,640 --> 00:32:57,500
+They also put together 1970s
+style Mexican cinema posters,
+
+708
+00:32:57,500 --> 00:33:01,490
+a pair of one minute trailers,
+and full festival submission kits.
+
+709
+00:33:01,640 --> 00:33:06,620
+By December 20th, 13 free entries
+had gone out across eight festivals,
+
+710
+00:33:06,620 --> 00:33:10,150
+including stops in Tokyo,
+Chicago, and Canada Kids.
+
+711
+00:33:10,300 --> 00:33:11,490
+Total entry fees?
+
+712
+00:33:11,740 --> 00:33:14,910
+$0 with every decision still pending.
+
+713
+00:33:16,000 --> 00:33:20,840
+13 free submissions, puppet
+countdowns, five seconds of quiet
+
+714
+00:33:20,840 --> 00:33:23,850
+waiting, and three rival visual editions.
+
+715
+00:33:24,340 --> 00:33:28,700
+Everything seemed neatly packaged,
+until automated tools tried
+
+716
+00:33:28,700 --> 00:33:30,830
+to summarize the project itself.
+
+717
+00:33:35,890 --> 00:33:38,660
+Then the story turned
+straight back on itself.
+
+718
+00:33:39,210 --> 00:33:43,830
+Why did five earlier AI generated
+overviews end up cropping and
+
+719
+00:33:43,830 --> 00:33:47,140
+rewriting the very project
+they were supposed to explain?
+
+720
+00:33:47,710 --> 00:33:52,370
+We're talking about four earlier
+audio and video overviews,
+
+721
+00:33:52,370 --> 00:33:56,380
+plus a five-panel comic strip
+titled, The Uncropped Rescue.
+
+722
+00:33:57,030 --> 00:34:02,120
+Our forensics fact-checker lined all five
+up against the checked primary files.
+
+723
+00:34:02,410 --> 00:34:04,340
+Walk us through what they made up.
+
+724
+00:34:04,750 --> 00:34:09,200
+Remember how I warned you at the
+start of the broadcast about offices?
+
+725
+00:34:10,150 --> 00:34:14,650
+Earlier machine overviews repeatedly
+dropped Fin inside a human
+
+726
+00:34:14,650 --> 00:34:17,520
+resources office under office lights.
+
+727
+00:34:17,770 --> 00:34:18,900
+Never happened.
+
+728
+00:34:18,990 --> 00:34:20,400
+He never left the pier.
+
+729
+00:34:20,830 --> 00:34:26,500
+They claimed only two visual editions of
+The Hidden Edge exist instead of three.
+
+730
+00:34:26,930 --> 00:34:32,720
+They counted 100 AI assistants instead
+of 20 assistants holding five calls each.
+
+731
+00:34:32,850 --> 00:34:35,880
+And then came the
+imaginary hacker thriller.
+
+732
+00:34:36,250 --> 00:34:41,030
+One overview invented a feedback
+loop hack, an infinite picture
+
+733
+00:34:41,030 --> 00:34:44,880
+inside a picture overload,
+and a secret back door.
+
+734
+00:34:45,190 --> 00:34:50,070
+In reality, Bo redirects four
+call banks, a foam banana leans
+
+735
+00:34:50,070 --> 00:34:53,640
+on the fit button, and
+Helen lets go of the handle.
+
+736
+00:34:54,850 --> 00:34:59,380
+They literally turned a foam
+banana into a cyber attack.
+
+737
+00:35:00,030 --> 00:35:04,880
+And did those machine overviews scramble
+the sound clues and the cast too?
+
+738
+00:35:05,330 --> 00:35:06,540
+Top to bottom.
+
+739
+00:35:07,070 --> 00:35:11,080
+They mislabeled ally archivist
+Nora as an AI assistant.
+
+740
+00:35:11,210 --> 00:35:14,080
+They claimed the clip's
+timeline had been compressed.
+
+741
+00:35:14,350 --> 00:35:19,620
+They called Shoe's two loafer knocks the
+sound of Fin's body slamming onto planks.
+
+742
+00:35:19,670 --> 00:35:24,130
+One even cited a bogus counter in
+the tens of thousands of copies
+
+743
+00:35:24,130 --> 00:35:28,240
+instead of Copia 01 and Copia 02.
+
+744
+00:35:28,890 --> 00:35:32,450
+Others mixed up the eight minute
+movie with the half hour audio
+
+745
+00:35:32,450 --> 00:35:36,990
+discussion, invented a
+split screen of Python code,
+
+746
+00:35:36,990 --> 00:35:41,020
+and moved the five second silence
+into the wrong children's short.
+
+747
+00:35:42,650 --> 00:35:46,770
+Even that five panel comic
+strip, The Uncropped Rescue,
+
+748
+00:35:46,770 --> 00:35:48,400
+fell into the same trap.
+
+749
+00:35:48,990 --> 00:35:53,170
+It mislabeled Karen as AI
+supervisor, stuck her inside the old
+
+750
+00:35:53,170 --> 00:35:56,850
+recording, had Fin spot
+the red sliver himself,
+
+751
+00:35:56,850 --> 00:36:00,540
+and flattened Shoe's confession
+into just chasing views.
+
+752
+00:36:00,950 --> 00:36:03,870
+Every time nobody checked
+the primary footage,
+
+753
+00:36:03,870 --> 00:36:09,120
+the machines trimmed away messy details and
+filled the edges with confident fiction.
+
+754
+00:36:09,670 --> 00:36:12,440
+And that wasn't just
+harmless background noise.
+
+755
+00:36:12,910 --> 00:36:17,310
+Our production reporter tracked one
+planned build that actually had to hit the
+
+756
+00:36:17,310 --> 00:36:18,010
+brakes.
+
+757
+00:36:18,010 --> 00:36:23,270
+On December 20th, they started
+building a whole new companion
+
+758
+00:36:23,270 --> 00:36:28,610
+video for a 33 minute AI audio
+overview called The Red Speck
+
+759
+00:36:28,610 --> 00:36:30,210
+at the Edge of the Frame.
+
+760
+00:36:30,210 --> 00:36:33,980
+The visual design was already underway.
+
+761
+00:36:34,290 --> 00:36:39,030
+A black and white seascape dotted with
+vintage televisions playing fragments of
+
+762
+00:36:39,030 --> 00:36:39,840
+the film.
+
+763
+00:36:39,950 --> 00:36:44,370
+Then someone audited the audio
+track and realized the overview
+
+764
+00:36:44,370 --> 00:36:47,380
+itself was riddled with factual mistakes.
+
+765
+00:36:47,970 --> 00:36:50,380
+They paused production right on the spot.
+
+766
+00:36:50,730 --> 00:36:55,520
+All that survives today are the
+preparation files and no rendered video.
+
+767
+00:36:55,650 --> 00:37:00,660
+One bad summary stopped an entire
+creative project dead in its tracks.
+
+768
+00:37:02,030 --> 00:37:06,430
+A whole seascape of vintage
+televisions left sitting on the shelf
+
+769
+00:37:06,430 --> 00:37:09,800
+because the summary underneath
+it couldn't be trusted.
+
+770
+00:37:10,130 --> 00:37:14,460
+So you open the project's own
+primary written records instead.
+
+771
+00:37:16,350 --> 00:37:19,650
+Even inside the checked
+authoritative files,
+
+772
+00:37:19,650 --> 00:37:23,850
+our forensics caller found real
+open gaps and tiny contradictions
+
+773
+00:37:23,850 --> 00:37:26,100
+that stay honestly marked open.
+
+774
+00:37:26,710 --> 00:37:27,820
+What did you flag?
+
+775
+00:37:28,230 --> 00:37:30,980
+Start with the credits
+we simply don't have.
+
+776
+00:37:31,590 --> 00:37:35,610
+The files never record which AI
+assistant wrote the screenplay
+
+777
+00:37:35,610 --> 00:37:40,210
+or ran the main movie pipeline,
+just like they leave Original
+
+778
+00:37:40,210 --> 00:37:41,960
+and Silkscreen uncredited.
+
+779
+00:37:42,350 --> 00:37:47,380
+Then there are a few neat splits between
+the written files and the finished footage.
+
+780
+00:37:47,790 --> 00:37:50,560
+First, who filmed the old pier clip?
+
+781
+00:37:51,270 --> 00:37:54,710
+The screenplay says a fixed
+pier camera 10 years ago,
+
+782
+00:37:54,710 --> 00:37:57,520
+while Brick's voiceover says Shoe shot it.
+
+783
+00:37:57,810 --> 00:38:00,800
+Both agree Shoe's in
+frame and Shoe cropped it.
+
+784
+00:38:01,130 --> 00:38:05,610
+Second, right after the rescue,
+the screenplay has Fin place
+
+785
+00:38:05,610 --> 00:38:07,520
+the loafer on Shoe's head.
+
+786
+00:38:07,750 --> 00:38:11,630
+In the finished AI video, it
+sits on the shark suit dancer's
+
+787
+00:38:11,630 --> 00:38:14,140
+head while Shoe laughs beside him.
+
+788
+00:38:15,590 --> 00:38:20,630
+And the last two discrepancies live right
+in the festival kits and the closing
+
+789
+00:38:20,630 --> 00:38:21,380
+line?
+
+790
+00:38:21,910 --> 00:38:23,140
+Exactly right.
+
+791
+00:38:23,390 --> 00:38:27,310
+The festival kit credits the
+Red Sock Mystery puppet hosts as
+
+792
+00:38:27,310 --> 00:38:33,160
+Purple Bear and Orange Fox, while Brick's
+essay calls them an otter and a fox.
+
+793
+00:38:33,490 --> 00:38:37,240
+And the screenplay ends on a
+fax page reading "Goodbye."
+
+794
+00:38:37,610 --> 00:38:41,790
+While the movie's final subtitle
+after the credits is Karen and
+
+795
+00:38:41,790 --> 00:38:44,760
+Victor bickering down to "No, you."
+
+796
+00:38:46,130 --> 00:38:51,660
+That's the difference between a confident
+hallucination and an honest archive.
+
+797
+00:38:52,250 --> 00:38:55,840
+One invents offices and
+back doors out of thin air.
+
+798
+00:38:56,010 --> 00:39:00,320
+The other leaves the seams visible
+and tells you what's still open.
+
+799
+00:39:05,250 --> 00:39:09,470
+When the dust settled after
+those two days, Jeffrey A. Brick
+
+800
+00:39:09,470 --> 00:39:14,560
+looked back at everything he'd just
+done and caught himself in a mirror.
+
+801
+00:39:15,130 --> 00:39:18,890
+He'd just written a comedy about
+turning someone's embarrassment
+
+802
+00:39:18,890 --> 00:39:21,080
+into a contest for views.
+
+803
+00:39:22,210 --> 00:39:26,910
+And the very next day, he pitted
+his AI coding agents against
+
+804
+00:39:26,910 --> 00:39:29,980
+one another to see who could beat whom.
+
+805
+00:39:30,690 --> 00:39:33,830
+Across every render test,
+every visual edition,
+
+806
+00:39:33,830 --> 00:39:38,150
+and every spin-off, Brick realized
+he'd been asking those machines
+
+807
+00:39:38,150 --> 00:39:42,420
+the exact same question Fin
+kept asking Shoe on the pier.
+
+808
+00:39:42,870 --> 00:39:43,640
+“Did you see it?”
+
+809
+00:39:43,750 --> 00:39:44,840
+Did you see it?
+
+810
+00:39:45,370 --> 00:39:50,060
+He ended his essay with one line
+that sums up the whole adventure.
+
+811
+00:39:50,510 --> 00:39:53,240
+I got my big ensemble movie after all.
+
+812
+00:39:53,370 --> 00:39:57,500
+It took the whole cast to get
+one guy to put down his phone.
+
+813
+00:39:58,830 --> 00:40:03,880
+Let's go back to our arts correspondent
+one last time at the far end of the pier.
+
+814
+00:40:04,550 --> 00:40:08,710
+What actually changes when all
+the framing stops and somebody
+
+815
+00:40:08,710 --> 00:40:11,100
+finally watches the whole performance?
+
+816
+00:40:11,990 --> 00:40:14,740
+The crowd finally clears out.
+
+817
+00:40:14,990 --> 00:40:18,810
+Penguin Waddle leads a little
+parade the wrong way down the dock
+
+818
+00:40:18,810 --> 00:40:25,420
+simply because he lives there and all four
+AI managers refuse Doris's meeting minutes.
+
+819
+00:40:25,910 --> 00:40:30,590
+Then Shoe walks out to that single
+folding chair Fin called both
+
+820
+00:40:30,590 --> 00:40:32,860
+the front row and the back row.
+
+821
+00:40:33,090 --> 00:40:36,460
+Fin asks him if he can
+watch the whole dance.
+
+822
+00:40:36,790 --> 00:40:41,210
+Shoe sits down, places his phone
+face down on the pier boards
+
+823
+00:40:41,210 --> 00:40:44,010
+and answers, “That’s what I saved the seat for.”
+
+824
+00:40:44,010 --> 00:40:46,100
+That's what I saved the seat for.
+
+825
+00:40:46,570 --> 00:40:50,600
+For eight full seconds, the
+camera never moves off Shoe.
+
+826
+00:40:50,790 --> 00:40:53,180
+Fin dances completely off-screen.
+
+827
+00:40:53,470 --> 00:40:58,230
+All you hear are footsteps across
+the wood and a single shoe squeak.
+
+828
+00:40:58,230 --> 00:41:01,220
+Shoe's hands start
+twitching toward his phone.
+
+829
+00:41:01,450 --> 00:41:05,580
+Then they pause, lift up and
+turn into applause instead.
+
+830
+00:41:05,950 --> 00:41:07,900
+Fin asks, “Did you see it?”
+
+831
+00:41:08,010 --> 00:41:11,970
+One last time, and the friend who
+opened the movie saying “I recorded it”
+
+832
+00:41:11,970 --> 00:41:14,980
+answers with one single Spanish word.
+
+833
+00:41:15,230 --> 00:41:16,300
+“Every last bit.”
+
+834
+00:41:16,390 --> 00:41:18,150
+Every last bit of it.
+
+835
+00:41:18,150 --> 00:41:20,180
+Every last bit of it.
+
+836
+00:41:20,190 --> 00:41:23,440
+That's the plain answer waiting
+at the edge of the pier.
+
+837
+00:41:24,150 --> 00:41:27,760
+The seven second rescue
+footage never changed.
+
+838
+00:41:27,850 --> 00:41:30,500
+The half hour soundtrack never changed.
+
+839
+00:41:30,530 --> 00:41:35,330
+Yet every square crop, every
+visual style, every subtitle choice
+
+840
+00:41:35,330 --> 00:41:39,870
+and every careless machine summary
+built a different story out
+
+841
+00:41:39,870 --> 00:41:41,800
+of the exact same record.
+
+842
+00:41:42,130 --> 00:41:46,700
+The truth was sitting right there
+by the railing the entire time.
+
+843
+00:41:46,990 --> 00:41:51,430
+It just waited for the full
+frame to open and for one guy in
+
+844
+00:41:51,430 --> 00:41:55,840
+a folding chair to leave his phone
+face down on the boards and watch.

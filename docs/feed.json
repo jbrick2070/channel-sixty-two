@@ -26,7 +26,14 @@
               "durationLabel": "35:39",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3cfac043-7631-4714-9ce2-44740dc5d492/en.srt"
+                }
+              ]
             },
             {
               "id": "ch62-we-like-you",
@@ -52,7 +59,34 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
               "durationLabel": "10:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
+                },
+                {
+                  "language": "hin",
+                  "label": "Hindi",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "tha",
+                  "label": "Thai",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/th.srt"
+                },
+                {
+                  "language": "zul",
+                  "label": "isiZulu",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/zu.srt"
+                }
+              ]
             },
             {
               "id": "featured-very-helpful-trailer",
@@ -65,7 +99,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/thumbnail.jpg",
               "durationLabel": "1:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/es.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-meat-shield",
@@ -182,7 +228,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/thumbnail.jpg",
               "durationLabel": "42:08",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bab4b593-3b0e-4918-a965-f40773363840/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-hidden-edge-silkscreen",
@@ -195,7 +248,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/es.srt"
+                }
+              ]
             },
             {
               "id": "featured-hidden-edge-visual",
@@ -208,7 +273,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/es.srt"
+                }
+              ]
             },
             {
               "id": "featured-borde-oculto-visual",
@@ -221,7 +298,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
+                },
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-borde-oculto-silkscreen",
@@ -234,7 +323,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
+                },
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-band-aid-24-hour-miracle",
@@ -286,7 +387,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/thumbnail.jpg",
               "durationLabel": "10:00",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-missing-right-side-illustrated",
@@ -299,7 +407,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/thumbnail.jpg",
               "durationLabel": "4:45",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/64968ae4-7658-4287-92ae-561159996b3e/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-kids-spot-the-clue",
@@ -312,7 +427,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/thumbnail.jpg",
               "durationLabel": "2:09",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/fr.srt"
+                }
+              ]
             },
             {
               "id": "featured-red-sock-mystery",
@@ -325,7 +452,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/thumbnail.jpg",
               "durationLabel": "1:30",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/361b8dc7-175e-4fdd-8327-6729a2aada58/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-caer-three-meanings",
@@ -338,7 +472,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/thumbnail.jpg",
               "durationLabel": "1:12",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5144d2bf-310c-44b4-b219-8039f60a8428/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-la-entrevista-de-salida",
@@ -351,7 +492,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
               "durationLabel": "8:44",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/es.srt"
+                }
+              ]
             },
             {
               "id": "featured-la-entrevista-de-salida-trailer",
@@ -377,7 +530,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
               "durationLabel": "4:27",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6c29ec13-d078-438b-8fd9-15c19433b1ef/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-guess-the-token",
@@ -390,7 +550,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
               "durationLabel": "2:45",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-who-flagged-otr",
@@ -429,7 +596,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1b9ab2ee-5287-4165-a111-81f82d0314e8/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1b9ab2ee-5287-4165-a111-81f82d0314e8/thumbnail.jpg",
               "durationLabel": "3:40",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1b9ab2ee-5287-4165-a111-81f82d0314e8/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-christmas-yokai-trailer",
@@ -442,7 +616,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/thumbnail.jpg",
               "durationLabel": "1:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/849af05a-27fa-4baf-be56-14214582ba45/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-act-three-prodos-bbs",
@@ -494,7 +675,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/thumbnail.jpg",
               "durationLabel": "3:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-false-badge",
@@ -651,7 +839,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/940e028c-ba8d-42ce-b9ca-24acbd6186ff/thumbnail.jpg",
               "durationLabel": "59:40",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/wotw-1938-reimagined.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/wotw-1938-reimagined.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/940e028c-ba8d-42ce-b9ca-24acbd6186ff/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-earthsearch-ep1",
@@ -665,7 +860,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20df4405-aa4f-4632-8972-9c91b7b6f533/thumbnail.jpg",
               "durationLabel": "27:11",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/earthsearch-ep1-mix-b.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/earthsearch-ep1-mix-b.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/20df4405-aa4f-4632-8972-9c91b7b6f533/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-thai-space-oddity",
@@ -679,7 +881,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/923c2c8d-2245-4784-88c6-3801cc4d63ce/thumbnail.jpg",
               "durationLabel": "28:09",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/thai-space-oddity.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/thai-space-oddity.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/923c2c8d-2245-4784-88c6-3801cc4d63ce/en.srt"
+                },
+                {
+                  "language": "tha",
+                  "label": "Thai",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/923c2c8d-2245-4784-88c6-3801cc4d63ce/th.srt"
+                }
+              ]
             },
             {
               "id": "jeeves-ep01-gussie",
@@ -692,7 +906,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/thumbnail.jpg",
               "durationLabel": "8:24",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-weight-of-gold",
@@ -718,7 +939,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/thumbnail.jpg",
               "durationLabel": "5:43",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/en.srt"
+                }
+              ]
             },
             {
               "id": "codex-olympia",
@@ -732,7 +960,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
               "durationLabel": "20:51",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English / Italian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/080154cf-9989-4a35-a14f-114b83d4f75b/en.srt"
+                }
+              ]
             },
             {
               "id": "golden-gate-glide",
@@ -1009,7 +1244,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/940e028c-ba8d-42ce-b9ca-24acbd6186ff/thumbnail.jpg",
               "durationLabel": "59:40",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/wotw-1938-reimagined.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/wotw-1938-reimagined.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/940e028c-ba8d-42ce-b9ca-24acbd6186ff/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-wotw-cylinders",
@@ -1036,7 +1278,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20df4405-aa4f-4632-8972-9c91b7b6f533/thumbnail.jpg",
               "durationLabel": "27:11",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/earthsearch-ep1-mix-b.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/earthsearch-ep1-mix-b.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/20df4405-aa4f-4632-8972-9c91b7b6f533/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-making-of-earthsearch",
@@ -1082,7 +1331,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/thumbnail.jpg",
               "durationLabel": "8:24",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/en.srt"
+                }
+              ]
             },
             {
               "id": "jeeves-mechanics-farce",
@@ -1141,7 +1397,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/thumbnail.jpg",
               "durationLabel": "15:16",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/otr-buck-rogers-1939.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/otr-buck-rogers-1939.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8fdb87c1-d6e8-47ef-9158-a6edd69c7445/en.srt"
+                }
+              ]
             }
           ]
         },
@@ -1281,7 +1544,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/080154cf-9989-4a35-a14f-114b83d4f75b/thumbnail.jpg",
               "durationLabel": "20:51",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/codex-olympia.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English / Italian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/080154cf-9989-4a35-a14f-114b83d4f75b/en.srt"
+                }
+              ]
             },
             {
               "id": "art-singapore-streets",
@@ -1294,7 +1564,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4784f3ba-35da-438d-b1cb-2b3fd2114fa3/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4784f3ba-35da-438d-b1cb-2b3fd2114fa3/thumbnail.jpg",
               "durationLabel": "4:03",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4784f3ba-35da-438d-b1cb-2b3fd2114fa3/en.srt"
+                }
+              ]
             },
             {
               "id": "art-pantomime-paradox",
@@ -1307,7 +1584,24 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1dfca122-9a51-4190-a7ef-ef4345dc912f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1dfca122-9a51-4190-a7ef-ef4345dc912f/thumbnail.jpg",
               "durationLabel": "5:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/fr.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/es.srt"
+                }
+              ]
             },
             {
               "id": "art-hard-days-anime",
@@ -1320,7 +1614,24 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/thumbnail.jpg",
               "durationLabel": "5:43",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English / Japanese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/en.srt"
+                },
+                {
+                  "language": "jpn",
+                  "label": "Japanese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/ja.srt"
+                },
+                {
+                  "language": "ita",
+                  "label": "Italian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/it.srt"
+                }
+              ]
             },
             {
               "id": "art-gpu-demos",
@@ -1411,7 +1722,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d442579d-69df-4fdd-8ce1-d253c2dc0530/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d442579d-69df-4fdd-8ce1-d253c2dc0530/thumbnail.jpg",
               "durationLabel": "8:06",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d442579d-69df-4fdd-8ce1-d253c2dc0530/es.srt"
+                }
+              ]
             },
             {
               "id": "art-bananaland",
@@ -1438,7 +1756,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/923c2c8d-2245-4784-88c6-3801cc4d63ce/thumbnail.jpg",
               "durationLabel": "28:09",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/thai-space-oddity.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/thai-space-oddity.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/923c2c8d-2245-4784-88c6-3801cc4d63ce/en.srt"
+                },
+                {
+                  "language": "tha",
+                  "label": "Thai",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/923c2c8d-2245-4784-88c6-3801cc4d63ce/th.srt"
+                }
+              ]
             }
           ]
         },
@@ -1458,7 +1788,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bb526575-fe0b-4404-8359-f674b16b46e6/thumbnail.jpg",
               "durationLabel": "31:35",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/art-heidelberg-story.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/art-heidelberg-story.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bb526575-fe0b-4404-8359-f674b16b46e6/en.srt"
+                }
+              ]
             },
             {
               "id": "art-yamagata-mon-amour",
@@ -1485,7 +1822,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fbabcd67-aa95-479a-8958-34379c3d4935/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fbabcd67-aa95-479a-8958-34379c3d4935/thumbnail.jpg",
               "durationLabel": "12:12",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/fbabcd67-aa95-479a-8958-34379c3d4935/en.srt"
+                }
+              ]
             },
             {
               "id": "art-comical",
@@ -1498,7 +1842,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e4880e9-c892-4453-990f-6aba1af83495/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e4880e9-c892-4453-990f-6aba1af83495/thumbnail.jpg",
               "durationLabel": "6:59",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "bel",
+                  "label": "Belarusian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e4880e9-c892-4453-990f-6aba1af83495/be.srt"
+                }
+              ]
             },
             {
               "id": "art-the-nest",
@@ -1524,7 +1875,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/32d95a5c-2097-4a87-a4ad-ff9a6942b9f7/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/32d95a5c-2097-4a87-a4ad-ff9a6942b9f7/thumbnail.jpg",
               "durationLabel": "3:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "deu",
+                  "label": "German / Chinese / EN",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/32d95a5c-2097-4a87-a4ad-ff9a6942b9f7/de.srt"
+                }
+              ]
             },
             {
               "id": "art-paik-2-cage",
@@ -1563,7 +1921,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/162dda33-ebd6-49d2-9c16-8274990591f3/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/162dda33-ebd6-49d2-9c16-8274990591f3/thumbnail.jpg",
               "durationLabel": "2:29",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English / Chinese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/162dda33-ebd6-49d2-9c16-8274990591f3/en.srt"
+                }
+              ]
             },
             {
               "id": "art-robin-williams-ai",
@@ -1602,7 +1967,29 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3e2612cc-3c99-4105-a287-666f59953cd9/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3e2612cc-3c99-4105-a287-666f59953cd9/thumbnail.jpg",
               "durationLabel": "1:56",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3e2612cc-3c99-4105-a287-666f59953cd9/en.srt"
+                },
+                {
+                  "language": "kor",
+                  "label": "Korean",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3e2612cc-3c99-4105-a287-666f59953cd9/ko.srt"
+                },
+                {
+                  "language": "zho",
+                  "label": "Chinese (Simplified)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3e2612cc-3c99-4105-a287-666f59953cd9/zh.srt"
+                },
+                {
+                  "language": "zho",
+                  "label": "Chinese (Traditional)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3e2612cc-3c99-4105-a287-666f59953cd9/zht.srt"
+                }
+              ]
             }
           ]
         },
@@ -1647,7 +2034,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/thumbnail.jpg",
               "durationLabel": "3:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/en.srt"
+                }
+              ]
             },
             {
               "id": "art-the-trail-remastered-analysis",
@@ -1686,7 +2080,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/thumbnail.jpg",
               "durationLabel": "5:43",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/fa7331f7-6f7f-414b-b8ff-6b6ad254c411/en.srt"
+                }
+              ]
             },
             {
               "id": "art-comfy-day-dub",
@@ -1732,7 +2133,14 @@
               "durationLabel": "35:39",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3cfac043-7631-4714-9ce2-44740dc5d492/en.srt"
+                }
+              ]
             },
             {
               "id": "art-big-banana-ru",
@@ -1745,7 +2153,34 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
               "durationLabel": "10:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
+                },
+                {
+                  "language": "hin",
+                  "label": "Hindi",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "tha",
+                  "label": "Thai",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/th.srt"
+                },
+                {
+                  "language": "zul",
+                  "label": "isiZulu",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/zu.srt"
+                }
+              ]
             },
             {
               "id": "art-very-helpful-trailer",
@@ -1758,7 +2193,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/thumbnail.jpg",
               "durationLabel": "1:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/es.srt"
+                }
+              ]
             },
             {
               "id": "art-red-speck-visual",
@@ -1771,7 +2218,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/thumbnail.jpg",
               "durationLabel": "42:08",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bab4b593-3b0e-4918-a965-f40773363840/en.srt"
+                }
+              ]
             },
             {
               "id": "art-scaling-of-spectacle",
@@ -1797,7 +2251,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/thumbnail.jpg",
               "durationLabel": "4:45",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/64968ae4-7658-4287-92ae-561159996b3e/en.srt"
+                }
+              ]
             },
             {
               "id": "art-kids-spot-the-clue",
@@ -1810,7 +2271,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/thumbnail.jpg",
               "durationLabel": "2:09",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/fr.srt"
+                }
+              ]
             },
             {
               "id": "art-red-sock-mystery",
@@ -1823,7 +2296,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/thumbnail.jpg",
               "durationLabel": "1:30",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/361b8dc7-175e-4fdd-8327-6729a2aada58/en.srt"
+                }
+              ]
             },
             {
               "id": "art-caer-three-meanings",
@@ -1836,7 +2316,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/thumbnail.jpg",
               "durationLabel": "1:12",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5144d2bf-310c-44b4-b219-8039f60a8428/en.srt"
+                }
+              ]
             },
             {
               "id": "art-la-entrevista-de-salida",
@@ -1849,7 +2336,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
               "durationLabel": "8:44",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/es.srt"
+                }
+              ]
             },
             {
               "id": "art-la-entrevista-de-salida-trailer",
@@ -1875,7 +2374,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
               "durationLabel": "4:27",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6c29ec13-d078-438b-8fd9-15c19433b1ef/en.srt"
+                }
+              ]
             },
             {
               "id": "art-guess-the-token",
@@ -1888,7 +2394,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
               "durationLabel": "2:45",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                }
+              ]
             },
             {
               "id": "art-christmas-yokai",
@@ -1901,7 +2414,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1b9ab2ee-5287-4165-a111-81f82d0314e8/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1b9ab2ee-5287-4165-a111-81f82d0314e8/thumbnail.jpg",
               "durationLabel": "3:40",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1b9ab2ee-5287-4165-a111-81f82d0314e8/en.srt"
+                }
+              ]
             },
             {
               "id": "art-christmas-yokai-trailer",
@@ -1914,7 +2434,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/thumbnail.jpg",
               "durationLabel": "1:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/849af05a-27fa-4baf-be56-14214582ba45/en.srt"
+                }
+              ]
             },
             {
               "id": "art-act-three-prodos-bbs",
@@ -2013,7 +2540,14 @@
               "durationLabel": "35:39",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
-              "category": "EXPERIMENTAL FEATURE"
+              "category": "EXPERIMENTAL FEATURE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3cfac043-7631-4714-9ce2-44740dc5d492/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-big-banana-ru",
@@ -2026,7 +2560,34 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a68567e-3b21-4ebd-aedb-88785cc20125/thumbnail.jpg",
               "durationLabel": "10:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
+                },
+                {
+                  "language": "hin",
+                  "label": "Hindi",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "tha",
+                  "label": "Thai",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/th.srt"
+                },
+                {
+                  "language": "zul",
+                  "label": "isiZulu",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/zu.srt"
+                }
+              ]
             },
             {
               "id": "deep-the-meat-shield",
@@ -2130,7 +2691,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/thumbnail.jpg",
               "durationLabel": "42:08",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bab4b593-3b0e-4918-a965-f40773363840/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-hidden-edge-silkscreen",
@@ -2143,7 +2711,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/es.srt"
+                }
+              ]
             },
             {
               "id": "deep-hidden-edge-visual",
@@ -2156,7 +2736,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/es.srt"
+                }
+              ]
             },
             {
               "id": "deep-borde-oculto-visual",
@@ -2169,7 +2761,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
+                },
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-borde-oculto-silkscreen",
@@ -2182,7 +2786,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/thumbnail.jpg",
               "durationLabel": "30:57",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
+                },
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-band-aid-24-hour-miracle",
@@ -2234,7 +2850,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/thumbnail.jpg",
               "durationLabel": "10:00",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-missing-right-side-illustrated",
@@ -2247,7 +2870,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/thumbnail.jpg",
               "durationLabel": "4:45",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/64968ae4-7658-4287-92ae-561159996b3e/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-kids-spot-the-clue",
@@ -2260,7 +2890,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/thumbnail.jpg",
               "durationLabel": "2:09",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/fr.srt"
+                }
+              ]
             },
             {
               "id": "deep-red-sock-mystery",
@@ -2273,7 +2915,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/thumbnail.jpg",
               "durationLabel": "1:30",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/361b8dc7-175e-4fdd-8327-6729a2aada58/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-caer-three-meanings",
@@ -2286,7 +2935,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/thumbnail.jpg",
               "durationLabel": "1:12",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5144d2bf-310c-44b4-b219-8039f60a8428/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-la-entrevista-de-salida",
@@ -2299,7 +2955,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/956f5da4-3ae3-471f-9022-af689e8492cb/thumbnail.jpg",
               "durationLabel": "8:44",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/956f5da4-3ae3-471f-9022-af689e8492cb/es.srt"
+                }
+              ]
             },
             {
               "id": "deep-la-entrevista-de-salida-trailer",
@@ -2325,7 +2993,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
               "durationLabel": "4:27",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6c29ec13-d078-438b-8fd9-15c19433b1ef/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-guess-the-token",
@@ -2338,7 +3013,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1556c561-b820-4eae-8149-ada8cdc5ba10/thumbnail.jpg",
               "durationLabel": "2:45",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-the-trail-remastered-analysis",
@@ -2482,7 +3164,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbd9558c-6798-4262-a12e-94d2e63b6048/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbd9558c-6798-4262-a12e-94d2e63b6048/thumbnail.jpg",
               "durationLabel": "2:56",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "gle",
+                  "label": "Irish (Gaeilge)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bbd9558c-6798-4262-a12e-94d2e63b6048/ga.srt"
+                }
+              ]
             },
             {
               "id": "deep-an-scathan-vj",
@@ -2549,7 +3238,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/72a057fc-e500-4c7d-8173-e2a4d582f6c3/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/72a057fc-e500-4c7d-8173-e2a4d582f6c3/thumbnail.jpg",
               "durationLabel": "5:41",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/72a057fc-e500-4c7d-8173-e2a4d582f6c3/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-the-beach",
@@ -2577,7 +3273,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bc11f1d3-3ce8-4c3d-a154-0d8f5214a7cb/thumbnail.jpg",
               "durationLabel": "1:14:41",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-twart.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-twart.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bc11f1d3-3ce8-4c3d-a154-0d8f5214a7cb/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-detroit-hot-yoga",
@@ -2591,7 +3294,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/57312f1a-1c88-4c19-a577-e56e33f2c1d6/thumbnail.jpg",
               "durationLabel": "1:35:53",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-detroit-hot-yoga.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-detroit-hot-yoga.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/57312f1a-1c88-4c19-a577-e56e33f2c1d6/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-deja-view",

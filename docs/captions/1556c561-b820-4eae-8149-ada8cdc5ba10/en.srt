@@ -1,0 +1,171 @@
+1
+00:00:04,900 --> 00:00:08,100
+[1976 Athens bouzouki game-show fanfare & wild studio cheering]
+
+2
+00:00:08,600 --> 00:00:10,150
+KOSTAS: Good evening, Greece!
+
+3
+00:00:10,250 --> 00:00:12,600
+KOSTAS: Live from Athens...
+
+4
+00:00:12,650 --> 00:00:14,900
+KOSTAS: welcome to GUESS THE TOKEN!
+
+5
+00:00:15,050 --> 00:00:17,250
+KOSTAS: Here in Athens, we don't play in drachmas —
+
+6
+00:00:17,280 --> 00:00:19,350
+KOSTAS: we guess prices in Duet Dollars!
+
+7
+00:00:19,400 --> 00:00:21,200
+KOSTAS: Meet our contestants!
+
+8
+00:00:21,400 --> 00:00:25,800
+[Bouzouki brass sting — Eleni, Nikos & Kyria Sofia wave]
+
+9
+00:00:27,600 --> 00:00:31,500
+[Curtains part on a 1976 CRT & steaming Greek moussaka]
+
+10
+00:00:32,150 --> 00:00:33,700
+KOSTAS: Round One!
+
+11
+00:00:33,750 --> 00:00:37,950
+KOSTAS: We asked the AI for a three-line poem about moussaka — with NO deep thinking!
+
+12
+00:00:38,508 --> 00:00:42,108
+ELENI: Three cents, Kostas! Zero point zero three! ($0.03)
+
+13
+00:00:42,608 --> 00:00:45,858
+NIKOS: Four cents, Kostas! One cent higher! ($0.04)
+
+14
+00:00:46,758 --> 00:00:49,108
+SOFIA: One cent, my boy. ($0.01)
+
+15
+00:00:50,458 --> 00:00:52,758
+KOSTAS: And the actual price is...
+
+16
+00:00:54,458 --> 00:00:56,258
+KOSTAS: THREE CENTS! ($0.03!)
+
+17
+00:00:56,508 --> 00:01:01,008
+[Victory bells! Nikos overbid — Eleni wins Round One!]
+
+18
+00:01:02,908 --> 00:01:06,908
+[Suspenseful organ — 1976 mainframe: “THINKING 4 MIN”]
+
+19
+00:01:07,508 --> 00:01:08,808
+KOSTAS: Round Two!
+
+20
+00:01:08,858 --> 00:01:12,358
+KOSTAS: The model thought for four whole minutes burning Duet Dollars...
+
+21
+00:01:12,408 --> 00:01:14,458
+KOSTAS: just to nod “Yes” — how much did it cost?
+
+22
+00:01:15,781 --> 00:01:18,431
+ELENI: Good grief, Kostas — fifteen cents? ($0.15)
+
+23
+00:01:19,581 --> 00:01:21,681
+NIKOS: One dollar and nineteen cents! ($1.19)
+
+24
+00:01:22,081 --> 00:01:25,831
+SOFIA: One dollar and twenty cents ($1.20) — he forgot prompt caching!
+
+25
+00:01:27,031 --> 00:01:29,531
+[Flip-board clacks onto $1.20! Bells & bouzouki fanfare!]
+
+26
+00:01:30,381 --> 00:01:32,831
+KOSTAS: Kyria Sofia nailed it to the cent! ($1.20!)
+
+27
+00:01:34,431 --> 00:01:36,531
+NIKOS: By ONE cent?!
+
+28
+00:01:39,131 --> 00:01:40,931
+[Audience chants: “FISH! FISH! WHEEL OF AEGEAN FISH!”]
+
+29
+00:01:40,981 --> 00:01:45,131
+KOSTAS: Spin the Wheel of Aegean Fish! Red mullet, sea bream, or $100 in Duet Dollars?!
+
+30
+00:01:47,431 --> 00:01:50,631
+[DING! A tiny silver Aegean sardine lands on $0.03!]
+
+31
+00:01:51,331 --> 00:01:54,631
+[Suspenseful bouzouki tremolo — Aegean Fish vs. Duet Dollars Box]
+
+32
+00:01:54,931 --> 00:01:58,981
+KOSTAS: Do you keep the fresh Aegean sardine... or take THE DUET DOLLAR BOX?!
+
+33
+00:01:59,031 --> 00:02:01,781
+NIKOS: THE BOX! Give me the dollars, Kostas!
+
+34
+00:02:01,811 --> 00:02:02,931
+AUDIENCE: THE BOX! THE BOX!
+
+35
+00:02:03,931 --> 00:02:06,631
+[Gasps & sad descending bouzouki — “429 RATE LIMIT: NOTHING!”]
+
+36
+00:02:06,981 --> 00:02:09,631
+KOSTAS: Ooooh! NOTHING! You hit a 429 Rate Limit!
+
+37
+00:02:09,681 --> 00:02:11,881
+KOSTAS: You should've taken the Aegean red mullet!
+
+38
+00:02:11,931 --> 00:02:14,831
+NIKOS: Not my red mullets!! Not my dollars!!
+
+39
+00:02:15,181 --> 00:02:19,681
+KOSTAS: Grand Finale, Kyria Sofia! How many Duet Dollars for an AI video?
+
+40
+00:02:19,931 --> 00:02:22,281
+SOFIA: Four dollars flat, Kostas! ($4.00!)
+
+41
+00:02:22,431 --> 00:02:26,131
+[EXACT MATCH! Confetti cannons, victory bells & bouzouki brass!]
+
+42
+00:02:28,781 --> 00:02:33,881
+KOSTAS: And don't forget: protect your Duet Dollars — cache your prompts!
+
+43
+00:02:34,231 --> 00:02:36,931
+KOSTAS: Goodnight, Greece!
