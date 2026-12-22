@@ -15,6 +15,33 @@
           "title": "Premieres & On Now",
           "items": [
             {
+              "id": "featured-doorbell-under-fifth-avenue",
+              "title": "The Doorbell Under Fifth Avenue | A Review of The Big Banana Theory",
+              "language": "English",
+              "description": "Three ice cubes, a two-note doorbell, and someone waiting since five o'clock — a 35-minute visual essay reviewing The Big Banana Theory (Теория большого банана), drawn as one subway line with fourteen stops.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/thumbnail.jpg",
+              "durationLabel": "35:39",
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
+              "category": "FEATURED PREMIERE"
+            },
+            {
+              "id": "ch62-we-like-you",
+              "title": "Channel Sixty-Two (We Like You!) — UHF Correction Unit",
+              "category": "FEATURED MUSIC VIDEO",
+              "language": "English",
+              "description": "Official Channel 62 1/2 UHF music video premiere formatted for living-room broadcast.",
+              "mediaType": "short-form",
+              "streamFormat": "mp4",
+              "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
+              "durationLabel": "3:43",
+              "isLive": false
+            },
+            {
               "id": "featured-big-banana-ru",
               "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
               "category": "FEATURED PREMIERE",
@@ -665,19 +692,6 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a36c89a-3c1f-4263-bf75-da4ce8d8e623/thumbnail.jpg",
               "durationLabel": "8:24",
-              "isLive": false
-            },
-            {
-              "id": "ch62-we-like-you",
-              "title": "Channel Sixty-Two (We Like You!) — UHF Correction Unit",
-              "category": "FEATURED MUSIC VIDEO",
-              "language": "English",
-              "description": "Official Channel 62 1/2 UHF music video premiere formatted for living-room broadcast.",
-              "mediaType": "short-form",
-              "streamFormat": "mp4",
-              "streamUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.mp4",
-              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
-              "durationLabel": "3:43",
               "isLive": false
             },
             {
@@ -1707,6 +1721,20 @@
           "title": "Visual Shorts & Night Rides",
           "items": [
             {
+              "id": "art-doorbell-under-fifth-avenue",
+              "title": "The Doorbell Under Fifth Avenue | A Review of The Big Banana Theory",
+              "language": "English",
+              "description": "Three ice cubes, a two-note doorbell, and someone waiting since five o'clock — a 35-minute visual essay reviewing The Big Banana Theory (Теория большого банана), drawn as one subway line with fourteen stops.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/thumbnail.jpg",
+              "durationLabel": "35:39",
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
+              "category": "VIDEO ART"
+            },
+            {
               "id": "art-big-banana-ru",
               "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
               "category": "VIDEO ART",
@@ -1973,6 +2001,20 @@
           "id": "experimental-deep-cuts",
           "title": "Experimental & Deep Cuts",
           "items": [
+            {
+              "id": "deep-doorbell-under-fifth-avenue",
+              "title": "The Doorbell Under Fifth Avenue | A Review of The Big Banana Theory",
+              "language": "English",
+              "description": "Three ice cubes, a two-note doorbell, and someone waiting since five o'clock — a 35-minute visual essay reviewing The Big Banana Theory (Теория большого банана), drawn as one subway line with fourteen stops.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/thumbnail.jpg",
+              "durationLabel": "35:39",
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
+              "category": "EXPERIMENTAL FEATURE"
+            },
             {
               "id": "deep-big-banana-ru",
               "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
