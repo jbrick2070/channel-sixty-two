@@ -6,7 +6,7 @@ It's a separate app. The channel in `src/` doesn't change.
 
 ## How a small Roku can do this
 
-A Roku Express can't draw this live, but it plays video very well. So the work is split:
+This one is a film, because every picture has effects that a Roku can't compute. For a show that the Roku draws itself, see [live/](live/README.md). Here the work is split:
 
 - **Drawn in advance:** `render/show.py` draws every frame on a PC. Every letter in the falling code comes from the Roku app's source files, in reading order.
 - **Live on the Roku:** the remote. OK throws marigolds, and the arrows sweep light across the picture. The Roku shows the line of code your button just ran and how many milliseconds you were from the beat. The `*` button shows real numbers: pictures shown and missed, and free memory.

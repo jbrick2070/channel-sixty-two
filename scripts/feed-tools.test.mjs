@@ -58,9 +58,9 @@ test('feed tools', { concurrency: true }, async (t) => {
     t.test('titles that need the remote are left out of feed.json only', async (t) => {
       const s = sandbox(t);
       const ids = (f) => allItems(s.feed(f)).filter((e) => e.item.playAlong).map((e) => e.item.id);
-      assert.deepEqual(ids('feed-v2.json'), ['ch62-code-visualizer']);
+      assert.deepEqual(ids('feed-v2.json'), ['ch62-live-show', 'ch62-code-visualizer']);
       assert.deepEqual(ids('feed.json'), []);
-      assert.equal(allItems(s.feed('feed.json')).length, allItems(s.feed()).length - 1);
+      assert.equal(allItems(s.feed('feed.json')).length, allItems(s.feed()).length - 2);
     }),
     t.test('sync-feed --check fails on an old feed.json and changes nothing', async (t) => {
       const s = sandbox(t);

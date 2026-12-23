@@ -14,10 +14,11 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 - `src/source/feedParser.bs` — Shared JSON-to-SceneGraph feed parser
 - `src/components/MainScene.xml|bs` — Broadcast + Rails home UI, `AppLaunchComplete` beacon, fullscreen `Video` player with auto-play next
 - `src/components/PlayAlong.xml|bs` — The code visualizer *We Like You! in Code*: a film drawn in advance, with live answers to the remote (its drawing scripts are in `roku-visualizer/`)
+- `src/source/LiveShow.brs` — *We Like You! Live*: a show the Roku draws itself with `roScreen` on top of the open scene, 60 pictures a second (how it works: `roku-visualizer/live/README.md`)
 - `src/components/FeedTask.xml|bs` — Background HTTPS feed refresh from `remoteFeedUrl`
 - `src/components/RailItem.xml|bs` — 16:9 poster tile component
 - `src/data/feed.json` — Bundled instant-boot catalog (with local `pkg:/media/channel62_id.mp4` station ID clip)
-- `docs/` — GitHub Pages static site (`feed-v2.json`, generated `feed.json`, captions, public-store `privacy.html`)
+- `docs/` — GitHub Pages static site (`feed-v2.json`, generated `feed.json`, captions, `live/` with the live show's film pictures, public-store `privacy.html`)
 - `scripts/deploy.mjs` — Lints, builds, and sideloads to your Roku via `roku-deploy`
 - `scripts/test-deeplink.mjs` — Tests cold (`/launch/dev`) and warm (`/input`) ECP deep links
 - `assets/source/channel62-half-base.jpg` — Clean 62 ½ broadcast test-card base artwork

@@ -49,6 +49,21 @@
               "isLive": false
             },
             {
+              "id": "ch62-live-show",
+              "title": "We Like You! Live — Your Roku Draws It",
+              "category": "FEATURED MUSIC VIDEO",
+              "language": "English",
+              "description": "No film here: your Roku draws all of this itself while the song plays. Pong on the beat, real server calls, the running code. How much can your Roku draw? Up and down: your paddle. OK: hit the beat!",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/live/poster.jpg",
+              "durationLabel": "1:22",
+              "isLive": false,
+              "playAlong": true,
+              "liveShow": true
+            },
+            {
               "id": "ch62-code-visualizer",
               "title": "We Like You! in Code — Play Along",
               "category": "FEATURED MUSIC VIDEO",

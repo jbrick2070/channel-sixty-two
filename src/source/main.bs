@@ -9,6 +9,7 @@ sub showChannelScreen(args as Dynamic)
 
     scene = screen.CreateScene("MainScene")
     screen.Show()
+    scene.observeField("liveShowWanted", port) ' only works after Show()
 
     if args <> invalid and type(args) = "roAssociativeArray"
         contentId = ""
@@ -48,12 +49,20 @@ sub showChannelScreen(args as Dynamic)
         devInfo.EnableLowGeneralMemoryEvent(true)
     end if
 
+    held = [] ' messages that came during the live show
     while true
-        msg = wait(0, port)
+        msg = held.Count() > 0 ? held.Shift() : wait(0, port)
         msgType = type(msg)
 
         if msgType = "roSGScreenEvent"
             if msg.isScreenClosed() then exit while
+        else if msgType = "roSGNodeEvent"
+            if msg.getField() = "liveShowWanted" and msg.getData() = true
+                ' the scene waits underneath and must not be touched before the show is over
+                show = LiveShow({ channelPort: port })
+                held.Append(show.held)
+                scene.liveShowOver = show.started ? "done" : "failed"
+            end if
         else if msgType = "roInputEvent"
             if msg.IsInput()
                 info = msg.GetInfo()

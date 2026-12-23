@@ -471,5 +471,73 @@
         <source>Greek / EN</source>
         <translation>Greco / EN</translation>
     </message>
+    <message>
+        <source>Tuning in</source>
+        <translation>Sintonizzazione</translation>
+    </message>
+    <message>
+        <source>Reading my own code</source>
+        <translation>Leggo il mio codice</translation>
+    </message>
+    <message>
+        <source>Calling our servers</source>
+        <translation>Chiamata ai nostri server</translation>
+    </message>
+    <message>
+        <source>Pong, on the beat</source>
+        <translation>Pong, a tempo</translation>
+    </message>
+    <message>
+        <source>How much can your Roku draw?</source>
+        <translation>Quanto può disegnare il tuo Roku?</translation>
+    </message>
+    <message>
+        <source>The music video, made of code</source>
+        <translation>Il video musicale, fatto di codice</translation>
+    </message>
+    <message>
+        <source>Everybody!</source>
+        <translation>Tutti insieme!</translation>
+    </message>
+    <message>
+        <source>Pong, twice as fast</source>
+        <translation>Pong, veloce il doppio</translation>
+    </message>
+    <message>
+        <source>All of it at once</source>
+        <translation>Tutto in una volta</translation>
+    </message>
+    <message>
+        <source>62 misses!</source>
+        <translation>62 sbaglia!</translation>
+    </message>
+    <message>
+        <source>½ misses!</source>
+        <translation>½ sbaglia!</translation>
+    </message>
+    <message>
+        <source>Up and down move your paddle. OK on the beat!</source>
+        <translation>Su e giù muovono la tua racchetta. OK a tempo!</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>In pausa</translation>
+    </message>
+    <message>
+        <source>{0} drew all of that itself, live.</source>
+        <translation>{0} ha disegnato tutto questo dal vivo.</translation>
+    </message>
+    <message>
+        <source>{0} pictures, {1} late</source>
+        <translation>{0} immagini, {1} in ritardo</translation>
+    </message>
+    <message>
+        <source>Its limit: {0} marigolds at once</source>
+        <translation>Il limite: {0} tageti alla volta</translation>
+    </message>
+    <message>
+        <source>Fastest answer from our servers: {0} ms</source>
+        <translation>Risposta più veloce dei server: {0} ms</translation>
+    </message>
 </context>
 </TS>

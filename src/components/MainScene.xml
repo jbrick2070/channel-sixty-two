@@ -5,6 +5,9 @@
         <field id="deepLinkNode" type="node" alwaysNotify="true" onChange="onDeepLinkChanged" />
         <field id="memoryWarningPercent" type="integer" alwaysNotify="true" onChange="onMemoryWarning" />
         <field id="availableMemoryKb" type="integer" value="-1" />
+        <!-- main.bs draws the live show on top of this scene: the scene asks, main.bs says when it is over -->
+        <field id="liveShowWanted" type="boolean" alwaysNotify="true" />
+        <field id="liveShowOver" type="string" alwaysNotify="true" onChange="onLiveShowOver" />
     </interface>
 
     <children>

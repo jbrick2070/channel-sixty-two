@@ -58,6 +58,7 @@ sub init()
     m.marathonErrorSkips = 0
     m.launchedFromMarathon = false
     m.playAlong = invalid
+    m.liveShowItem = invalid
     m.waitingFeed = invalid
     m.currentPlayingKey = ""
     m.bookmarkSection = CreateObject("roRegistrySection", "Channel62Bookmarks")
@@ -121,7 +122,7 @@ sub applyWaitingFeed()
 end sub
 
 function isPlaying() as Boolean
-    return m.videoPlayer.visible or m.playAlong <> invalid
+    return m.videoPlayer.visible or m.playAlong <> invalid or m.liveShowItem <> invalid
 end function
 
 sub onRemoteFeedDone()
@@ -254,7 +255,7 @@ sub rebuildMarathonCatalog()
                     itemCount = rowNode.getChildCount()
                     for c = 0 to itemCount - 1
                         item = rowNode.getChild(c)
-                        if item <> invalid and item.live <> true
+                        if item <> invalid and item.live <> true and item.liveShow <> true
                             u = item.url <> invalid ? item.url.Trim() : ""
                             if u <> "" and u <> "pkg:/media/channel62_id.mp4" and not seenUrls.DoesExist(u)
                                 seenUrls[u] = true
@@ -530,15 +531,44 @@ sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
     if rowNode = invalid then return
     item = rowNode.getChild(colIndex)
     if item = invalid then return
+    ' the live show was asked for a moment ago and is about to cover this screen
+    if m.liveShowItem <> invalid then return
 
     m.activeSectionIndex = secIndex
     m.activeRowIndex = rowIndex
     m.activeColIndex = colIndex
-    if item.playAlong = true
+    if item.liveShow = true
+        openLiveShow(item)
+    else if item.playAlong = true
         openPlayAlong(item)
     else
         startPlayback(item)
     end if
+end sub
+
+' The Roku draws this show itself, on a screen of its own on top of this one (LiveShow.brs, run by main.bs).
+' Until it is over, nothing here moves. If it can't start, the film of the visualizer plays.
+sub openLiveShow(item as Object)
+    removePlayAlong()
+    if m.videoPlayer.visible
+        saveCurrentBookmark(false)
+        clearPlayer()
+    end if
+    m.errorOverlay.visible = false
+    m.liveShowItem = item
+    m.top.liveShowWanted = true
+end sub
+
+sub onLiveShowOver()
+    item = m.liveShowItem
+    m.liveShowItem = invalid
+    if item <> invalid and m.top.liveShowOver = "failed"
+        openPlayAlong(item)
+        return
+    end if
+    restorePictures()
+    m.rowList.setFocus(true)
+    applyWaitingFeed()
 end sub
 
 ' The code visualizer answers the remote, so it has a screen of its own. When videos play one after another
@@ -761,6 +791,7 @@ sub saveCurrentBookmark(completed as Boolean)
     end if
 end sub
 
+' The live show is left out here and in Watch Everything: its film is a title of its own.
 sub playNextInRow()
     if m.feedRoot = invalid then return
     secNode = m.feedRoot.getChild(m.activeSectionIndex)
@@ -774,7 +805,7 @@ sub playNextInRow()
     nextCol = m.activeColIndex
     for i = 1 to count
         nextCol = (nextCol + 1) mod count
-        if not isStationCard(rowNode.getChild(nextCol)) then exit for
+        if not isStationCard(rowNode.getChild(nextCol)) and rowNode.getChild(nextCol).liveShow <> true then exit for
     end for
 
     m.rowList.jumpToRowItem = [m.activeRowIndex, nextCol]
@@ -913,6 +944,8 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
         end if
         return true
     end if
+
+    if m.liveShowItem <> invalid then return true
 
     if m.playAlong <> invalid
         if key = "back" then closePlayAlong()

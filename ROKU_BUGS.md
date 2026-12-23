@@ -2,7 +2,7 @@
 
 Found on 2026-12-22 by reading the code, the feed and Roku's documentation.
 
-## Fixed in version 1.5.0
+## Fixed in version 1.5.0 (goes out with 1.6.0)
 
 | # | What the viewer noticed | Fix |
 |---|---|---|
