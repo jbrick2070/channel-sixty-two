@@ -55,6 +55,13 @@ test('feed tools', { concurrency: true }, async (t) => {
       assert.equal(feedText(deriveLegacyFeed(readFeed())), s.text('feed.json').replace(/\r\n/g, '\n'));
       assert.equal((await s.run('sync-feed.mjs', '--check')).code, 0);
     }),
+    t.test('titles that need the remote are left out of feed.json only', async (t) => {
+      const s = sandbox(t);
+      const ids = (f) => allItems(s.feed(f)).filter((e) => e.item.playAlong).map((e) => e.item.id);
+      assert.deepEqual(ids('feed-v2.json'), ['ch62-code-visualizer']);
+      assert.deepEqual(ids('feed.json'), []);
+      assert.equal(allItems(s.feed('feed.json')).length, allItems(s.feed()).length - 1);
+    }),
     t.test('sync-feed --check fails on an old feed.json and changes nothing', async (t) => {
       const s = sandbox(t);
       fs.writeFileSync(path.join(s.docs, 'feed.json'), '{}\n');

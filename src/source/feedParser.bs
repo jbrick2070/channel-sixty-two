@@ -98,7 +98,8 @@ namespace ch62
                                     categoryLabel: categoryLabel,
                                     durationLabel: durationLabel,
                                     mediaType: mediaType,
-                                    languageLabel: languageLabel
+                                    languageLabel: languageLabel,
+                                    playAlong: (itemEntry.playAlong = true)
                                 })
                             end if
                         end for

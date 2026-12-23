@@ -31,6 +31,10 @@ export function writeFeed(feedPath, feed) {
 export function deriveLegacyFeed(feed) {
   const legacy = structuredClone(feed);
   legacy.channel.remoteFeedUrl = `${PAGES_BASE}/feed.json`;
+  // Those versions can't answer the remote during a video, so leave out the titles that need it.
+  for (const { row, item } of allItems(legacy)) {
+    if (item.playAlong) row.items.splice(row.items.indexOf(item), 1);
+  }
   const extraTabs = legacy.sections.filter((s) => !LEGACY_TABS.includes(s.id));
   if (extraTabs.length > 0) {
     const demos = legacy.sections.find((s) => s.id === 'demos');

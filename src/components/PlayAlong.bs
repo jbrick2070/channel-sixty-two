@@ -1,0 +1,331 @@
+' The code visualizer. The film is drawn in advance; everything that answers the remote is live.
+' roku-visualizer/ holds the same show as an app of its own, with the scripts that draw the film.
+sub init()
+    m.film = m.top.findNode("film")
+    m.answer = m.top.findNode("answer")
+    m.score = m.top.findNode("score")
+    m.numbers = m.top.findNode("numbers")
+    m.verdict = m.top.findNode("verdict")
+    timing = ParseJson(ReadAsciiFile("pkg:/data/play_along.json"))
+    m.pre = timing.pre
+    m.beats = timing.beats
+    m.watch = CreateObject("roTimespan")
+    m.device = CreateObject("roDeviceInfo")
+    m.effect = invalid
+    m.over = false
+    m.top.findNode("hintLabel").text = tr("Your remote plays along. Hit the beat!")
+    m.top.findNode("scoreHelp").text = tr("OK: play it again        Back: leave")
+    resetCounts()
+    forgetClock()
+    buildBeams()
+    buildFlowers()
+    m.film.observeField("position", "onPosition")
+    m.film.observeField("state", "onFilmState")
+    m.top.findNode("tick").observeField("fire", "onTick")
+end sub
+
+sub onFilmUrl()
+    if m.top.filmUrl <> "" then startShow()
+end sub
+
+sub resetCounts()
+    m.presses = 0
+    m.onBeat = 0
+    m.streak = 0
+    m.best = 0
+    m.closest = 9999
+    m.hinted = false
+end sub
+
+sub startShow()
+    resetCounts()
+    forgetClock()
+    m.over = false
+    m.score.visible = false
+    content = CreateObject("roSGNode", "ContentNode")
+    content.url = m.top.filmUrl
+    content.streamFormat = m.top.filmFormat
+    content.title = "Channel 62 1/2"
+    if m.film.hasField("enableDecoderStats") then m.film.enableDecoderStats = true
+    m.film.content = content
+    m.film.control = "play"
+    m.top.findNode("tick").control = "start"
+end sub
+
+sub stopShow()
+    m.top.findNode("tick").control = "stop"
+    m.film.unobserveField("state")
+    m.film.unobserveField("position")
+    m.film.control = "stop"
+    m.film.content = invalid
+end sub
+
+' ---- One clock. The player says where it is a few times a second; the stopwatch fills in between.
+sub onPosition()
+    if m.film.state <> "playing" then return
+    m.offsets.push(m.film.position - m.watch.TotalMilliseconds() / 1000)
+    if m.offsets.count() > 9 then m.offsets.shift()
+    sorted = []
+    for each reading in m.offsets
+        sorted.push(reading)
+    end for
+    sorted.sort()
+    m.offset = sorted[sorted.count() \ 2]
+end sub
+
+' After a stop, a skip or a wait for the network, the old readings are wrong.
+sub forgetClock()
+    m.offsets = []
+    m.offset = invalid
+end sub
+
+function songTime() as Float
+    if m.offset = invalid or m.film.state <> "playing" then return m.film.position - m.pre
+    return m.watch.TotalMilliseconds() / 1000 + m.offset - m.pre
+end function
+
+function nearestBeat(t as Float) as Float
+    near = -1000.0
+    for each beat in m.beats
+        if Abs(beat - t) < Abs(near - t) then near = beat
+        if beat > t + 1 then exit for
+    end for
+    return near
+end function
+
+' ---- The remote. Each button has one line, and that line is what you see on screen.
+function onKeyEvent(key as String, press as Boolean) as Boolean
+    if key = "back" then return false
+    if not press then return true
+    if m.over
+        if key = "OK" or key = "play" then startShow()
+        return true
+    end if
+    t = songTime()
+    if key = "OK" then throwFlowers()
+    if key = "up" then sweep(0, -1)
+    if key = "down" then sweep(0, 1)
+    if key = "left" then sweep(-1, 0)
+    if key = "right" then sweep(1, 0)
+    if key = "play" then pauseOrGoOn()
+    if key = "replay" then jumpTo(t - 8)
+    if key = "rewind" then jumpTo(t - 8)
+    if key = "fastforward" then jumpTo(t + 8)
+    if key = "options" then showNumbers()
+    judge(key, t)
+    return true
+end function
+
+sub judge(key as String, t as Float)
+    known = { ok: true, up: true, down: true, left: true, right: true, play: true, replay: true, rewind: true, fastforward: true, options: true }
+    if not known.DoesExist(LCase(key)) then return
+    m.top.findNode("codeLine").uri = "pkg:/images/play/line_" + LCase(key) + ".png"
+    lastBeat = m.beats[m.beats.count() - 1]
+    counts = key = "OK" or key = "up" or key = "down" or key = "left" or key = "right"
+    if counts and m.film.state = "playing" and m.offset <> invalid and t > -0.3 and t < lastBeat + 0.3
+        late = Cint((t - nearestBeat(t)) * 1000)
+        m.presses = m.presses + 1
+        if Abs(late) < Abs(m.closest) then m.closest = late
+        if Abs(late) <= 90
+            m.onBeat = m.onBeat + 1
+            m.streak = m.streak + 1
+            if m.streak > m.best then m.best = m.streak
+            cheers = [tr("ON THE BEAT!"), tr("YES!"), "WE LIKE YOU!", tr("GOOD DOG!")]
+            words = cheers[m.onBeat mod cheers.count()] + "   " + signed(late) + " ms"
+            if m.streak > 1 then words = words + "   " + m.streak.ToStr() + " " + tr("in a row")
+            m.verdict.color = "#EBE61E"
+            m.verdict.text = words
+        else
+            m.streak = 0
+            m.verdict.color = "#EBEBEB"
+            m.verdict.text = (late > 0 ? tr("a little late") : tr("a little early")) + "   " + signed(late) + " ms"
+        end if
+    else
+        m.verdict.text = ""
+    end if
+    m.top.findNode("hintFade").control = "stop"
+    m.top.findNode("hint").opacity = 0
+    ' Fade in from where the panel is now. Starting at 0 each time would make it blink.
+    m.top.findNode("answerLight").keyValue = [m.answer.opacity, 1, 1, 0]
+    m.top.findNode("answerFade").control = "start"
+end sub
+
+function signed(n as Integer) as String
+    if n > 0 then return "+" + n.ToStr()
+    return n.ToStr()
+end function
+
+sub pauseOrGoOn()
+    m.film.control = m.film.state = "paused" ? "resume" : "pause"
+    forgetClock()
+end sub
+
+sub jumpTo(t as Float)
+    target = t < 0 ? 0 : t
+    if target > 80
+        if songTime() > 80 then return ' the show is nearly over: let it end
+        target = 80
+    end if
+    forgetClock()
+    m.film.seek = target + m.pre
+end sub
+
+' ---- Light and flowers. A few pictures are made once and used again and again.
+' These come on top of a film that already moves with the beat, and together they may not flash. So the light is faint,
+' the marigolds are few, and there is one effect per beat at most. Every press still counts.
+function tooSoon() as Boolean
+    if m.effect = invalid
+        m.effect = CreateObject("roTimespan")
+        return false
+    end if
+    if m.effect.TotalMilliseconds() < 350 then return true
+    m.effect.Mark()
+    return false
+end function
+
+sub buildBeams()
+    m.beams = []
+    m.nextBeam = 0
+    for i = 0 to 2
+        beam = m.top.findNode("beams").createChild("Poster")
+        beam.id = "beam" + i.ToStr()
+        beam.opacity = 0
+        move = m.top.createChild("Animation")
+        move.duration = 0.62
+        move.easeFunction = "outQuad"
+        slide = move.createChild("Vector2DFieldInterpolator")
+        slide.key = [0, 1]
+        slide.fieldToInterp = beam.id + ".translation"
+        fade = move.createChild("FloatFieldInterpolator")
+        fade.key = [0, 0.1, 0.6, 1]
+        fade.keyValue = [0, 0.3, 0.25, 0]
+        fade.fieldToInterp = beam.id + ".opacity"
+        m.beams.push({ node: beam, move: move, slide: slide })
+    end for
+end sub
+
+sub sweep(x as Integer, y as Integer)
+    if tooSoon() then return
+    beam = m.beams[m.nextBeam]
+    m.nextBeam = (m.nextBeam + 1) mod m.beams.count()
+    beam.move.control = "stop"
+    if x <> 0
+        beam.node.uri = "pkg:/images/play/beam_tall.png"
+        beam.node.width = 360
+        beam.node.height = 1080
+        beam.slide.keyValue = x > 0 ? [[-360, 0], [1920, 0]] : [[1920, 0], [-360, 0]]
+    else
+        beam.node.uri = "pkg:/images/play/beam_wide.png"
+        beam.node.width = 1920
+        beam.node.height = 300
+        beam.slide.keyValue = y > 0 ? [[0, -300], [0, 1080]] : [[0, 1080], [0, -300]]
+    end if
+    beam.move.control = "start"
+end sub
+
+sub buildFlowers()
+    m.bursts = []
+    m.nextBurst = 0
+    for b = 0 to 2
+        flowers = m.top.findNode("flowers").createChild("Group")
+        flowers.id = "burst" + b.ToStr()
+        flowers.opacity = 0
+        fly = m.top.createChild("Animation")
+        fly.duration = 0.95
+        fly.easeFunction = "outCubic"
+        for i = 0 to 5
+            angle = (i + b / 3) * 6.28318 / 6
+            far = 420 + (i * 137 mod 300)
+            size = 84 + (i * 53 mod 72)
+            flower = flowers.createChild("Poster")
+            flower.id = "flower" + b.ToStr() + "_" + i.ToStr()
+            flower.uri = "pkg:/images/play/marigold.png"
+            flower.width = size
+            flower.height = size
+            flower.scaleRotateCenter = [size / 2, size / 2]
+            x = Cos(angle) * far * 1.5
+            y = Sin(angle) * far
+            path = fly.createChild("Vector2DFieldInterpolator")
+            path.key = [0, 1]
+            path.keyValue = [[960 - size / 2 + x / 2, 480 - size / 2 + y / 2], [960 - size / 2 + x, 480 - size / 2 + y]]
+            path.fieldToInterp = flower.id + ".translation"
+            spin = fly.createChild("FloatFieldInterpolator")
+            spin.key = [0, 1]
+            spin.keyValue = [0, 3 - (i mod 3) * 3]
+            spin.fieldToInterp = flower.id + ".rotation"
+        end for
+        fade = fly.createChild("FloatFieldInterpolator")
+        fade.key = [0, 0.02, 0.6, 1]
+        fade.keyValue = [0, 1, 1, 0]
+        fade.fieldToInterp = flowers.id + ".opacity"
+        m.bursts.push(fly)
+    end for
+end sub
+
+sub throwFlowers()
+    if tooSoon() then return
+    m.bursts[m.nextBurst].control = "stop"
+    m.bursts[m.nextBurst].control = "start"
+    m.nextBurst = (m.nextBurst + 1) mod m.bursts.count()
+end sub
+
+' ---- Real numbers from this Roku.
+sub showNumbers()
+    m.numbers.opacity = m.numbers.opacity > 0 ? 0 : 1
+    writeNumbers()
+end sub
+
+function pictures() as Object
+    if m.film.hasField("decoderStats") and m.film.decoderStats <> invalid then return m.film.decoderStats
+    return {}
+end function
+
+sub writeNumbers()
+    stats = pictures()
+    text = m.device.GetModelDisplayName() + "  " + m.device.GetModel()
+    if stats.renderCount <> invalid and stats.frameDropCount <> invalid
+        text = text + Chr(10) + stats.renderCount.ToStr() + " pictures shown, " + stats.frameDropCount.ToStr() + " missed"
+    end if
+    text = text + Chr(10) + "song at " + (Int(songTime() * 10) / 10).ToStr() + " s, " + m.beats.count().ToStr() + " beats"
+    text = text + Chr(10) + m.presses.ToStr() + " presses, " + m.onBeat.ToStr() + " on the beat"
+    m.top.findNode("numbersText").text = text
+end sub
+
+sub onTick()
+    t = songTime()
+    if m.numbers.opacity > 0 then writeNumbers()
+    if not m.hinted and t > 3.4 and t < 6 and m.presses = 0
+        m.hinted = true
+        m.top.findNode("hintFade").control = "start"
+    end if
+end sub
+
+sub onFilmState()
+    forgetClock()
+    if m.film.state = "finished"
+        showScore()
+    else if m.film.state = "error"
+        showEnd(tr("Stream Unavailable"), tr("This stream could not be loaded right now."))
+    end if
+end sub
+
+sub showEnd(title as String, text as String)
+    m.over = true
+    m.top.findNode("tick").control = "stop"
+    m.numbers.opacity = 0
+    m.top.findNode("scoreTitle").text = title
+    m.top.findNode("scoreText").text = text
+    m.score.visible = true
+end sub
+
+sub showScore()
+    if m.presses = 0
+        showEnd("WE LIKE YOU!", tr("Next time, press the buttons on the beat.") + Chr(10) + tr("OK throws marigolds. The arrows sweep light."))
+        return
+    end if
+    title = m.onBeat / m.presses >= 0.8 ? tr("YOU ARE THE DRUMMER!") : "WE LIKE YOU!"
+    text = tr("On the beat") + ": " + m.onBeat.ToStr() + " / " + m.presses.ToStr()
+    text = text + Chr(10) + tr("Longest run") + ": " + m.best.ToStr()
+    text = text + Chr(10) + tr("Closest") + ": " + signed(m.closest) + " ms"
+    showEnd(title, text)
+end sub

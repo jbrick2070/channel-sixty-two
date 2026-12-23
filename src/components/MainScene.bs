@@ -57,6 +57,9 @@ sub init()
     m.marathonActive = false
     m.marathonErrorSkips = 0
     m.launchedFromMarathon = false
+    m.playAlong = invalid
+    m.waitingFeed = invalid
+    m.currentPlayingKey = ""
     m.bookmarkSection = CreateObject("roRegistrySection", "Channel62Bookmarks")
 
     m.hubGrid.observeField("itemFocused", "onHubTabFocused")
@@ -101,9 +104,25 @@ sub onRemoteFeedLoaded()
     remoteRoot = m.feedTask.feedRoot
     if remoteRoot <> invalid
         m.remoteFeedDone = true
-        applyFeed(remoteRoot)
+        if isPlaying() and m.pendingDeepLink = invalid
+            ' The list and the playing video belong to the old feed, so swap them together afterwards.
+            m.waitingFeed = remoteRoot
+        else
+            applyFeed(remoteRoot)
+        end if
     end if
 end sub
+
+sub applyWaitingFeed()
+    if m.waitingFeed = invalid then return
+    feedRoot = m.waitingFeed
+    m.waitingFeed = invalid
+    applyFeed(feedRoot)
+end sub
+
+function isPlaying() as Boolean
+    return m.videoPlayer.visible or m.playAlong <> invalid
+end function
 
 sub onRemoteFeedDone()
     m.remoteFeedDone = true
@@ -116,6 +135,7 @@ sub onRemoteFeedDone()
 end sub
 
 sub applyFeed(feedRoot as Object)
+    place = rememberPlace()
     m.feedRoot = feedRoot
 
     if feedRoot.liveActive = true
@@ -136,10 +156,11 @@ sub applyFeed(feedRoot as Object)
     end if
 
     hubHadFocus = m.hubGrid.isInFocusChain()
-    if not m.videoPlayer.visible
-        selectSection(m.activeSectionIndex, false)
+    if not isPlaying()
+        returnToPlace(place)
         if not m.errorOverlay.visible
             if hubHadFocus
+                m.hubGrid.jumpToItem = place.onMarathonTab and m.marathonTabIndex >= 0 ? m.marathonTabIndex : m.activeSectionIndex
                 m.hubGrid.setFocus(true)
             else
                 m.rowList.setFocus(true)
@@ -154,6 +175,42 @@ sub applyFeed(feedRoot as Object)
     end if
 
     sendLaunchBeaconOnce()
+end sub
+
+' What the viewer has selected, by name, so a new feed doesn't move them back to the first video.
+function rememberPlace() as Object
+    place = { sectionId: "", itemId: "", onMarathonTab: false }
+    if m.feedRoot = invalid then return place
+    place.onMarathonTab = m.marathonTabIndex >= 0 and m.lastHubIndex = m.marathonTabIndex
+    secNode = getCurrentSection()
+    if secNode <> invalid then place.sectionId = secNode.id
+    focused = m.rowList.rowItemFocused
+    if focused <> invalid and focused.Count() >= 2 and (focused[0] > 0 or focused[1] > 0)
+        item = getItemAt(focused[0], focused[1])
+        if item <> invalid then place.itemId = item.id
+    end if
+    return place
+end function
+
+sub returnToPlace(place as Object)
+    secIndex = m.activeSectionIndex
+    for s = 0 to m.feedRoot.getChildCount() - 1
+        if m.feedRoot.getChild(s).id = place.sectionId then secIndex = s
+    end for
+    selectSection(secIndex, false)
+    if place.itemId = "" then return
+
+    secNode = getCurrentSection()
+    for r = 0 to secNode.getChildCount() - 1
+        rowNode = secNode.getChild(r)
+        for c = 0 to rowNode.getChildCount() - 1
+            if rowNode.getChild(c).id = place.itemId
+                m.rowList.jumpToRowItem = [r, c]
+                updateSpotlight(rowNode.getChild(c), r, c)
+                return
+            end if
+        end for
+    end for
 end sub
 
 function parseDurationSeconds(label as String) as Integer
@@ -477,14 +534,52 @@ sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
     m.activeSectionIndex = secIndex
     m.activeRowIndex = rowIndex
     m.activeColIndex = colIndex
-    startPlayback(item)
+    if item.playAlong = true
+        openPlayAlong(item)
+    else
+        startPlayback(item)
+    end if
+end sub
+
+' The code visualizer answers the remote, so it has a screen of its own. When videos play one after another
+' (Watch Everything, or the end of the one before), it plays as an ordinary film and the row goes on.
+sub openPlayAlong(item as Object)
+    if item.url = invalid or item.url = ""
+        showPlaybackError(tr("No stream URL is configured for this title."))
+        return
+    end if
+    removePlayAlong()
+    if m.videoPlayer.visible
+        saveCurrentBookmark(false)
+        clearPlayer()
+    end if
+    m.errorOverlay.visible = false
+    m.playAlong = m.top.createChild("PlayAlong")
+    m.playAlong.filmFormat = item.streamFormat
+    m.playAlong.filmUrl = item.url
+    m.playAlong.setFocus(true)
+end sub
+
+sub removePlayAlong()
+    if m.playAlong = invalid then return
+    m.playAlong.callFunc("stopShow")
+    m.top.removeChild(m.playAlong)
+    m.playAlong = invalid
+end sub
+
+sub closePlayAlong()
+    removePlayAlong()
+    restorePictures()
+    m.rowList.setFocus(true)
+    applyWaitingFeed()
 end sub
 
 sub startPlayback(item as Object)
     if item.url = invalid or item.url = ""
-        showPlaybackError("No stream URL is configured for """ + item.title + """.")
+        showPlaybackError(tr("No stream URL is configured for this title."))
         return
     end if
+    removePlayAlong()
 
     playContent = CreateObject("roSGNode", "ContentNode")
     playContent.id = item.id
@@ -508,13 +603,14 @@ sub startPlayback(item as Object)
     end if
 
     if not playContent.live
-        savedPos = loadBookmark(item.id)
+        savedPos = loadBookmark(item)
         if savedPos > 10
             playContent.playStart = savedPos
         end if
     end if
 
     m.currentPlayingId = item.id
+    m.currentPlayingKey = bookmarkKey(item.url)
     m.currentPlayingIsLive = playContent.live
     m.errorOverlay.visible = false
     applyDefaultCaptionStyle()
@@ -560,17 +656,8 @@ sub stopPlayback()
     clearMarathonState()
     m.launchedFromMarathon = false
 
-    m.videoPlayer.control = "stop"
-    m.videoPlayer.visible = false
-    m.videoPlayer.content = invalid
-    m.currentPlayingId = ""
-    m.currentPlayingIsLive = false
-    if m.bgPoster.uri = ""
-        m.bgPoster.uri = "pkg:/images/ui_bg_fhd.jpg"
-    end if
-    if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
-        m.featuredPoster.uri = m.lastFeaturedPosterUri
-    end if
+    clearPlayer()
+    restorePictures()
 
     if wasMarathonLaunch and m.marathonTabIndex >= 0
         m.hubGrid.jumpToItem = m.marathonTabIndex
@@ -578,6 +665,26 @@ sub stopPlayback()
         showMarathonSpotlight()
     else
         m.rowList.setFocus(true)
+    end if
+    applyWaitingFeed()
+end sub
+
+sub clearPlayer()
+    m.videoPlayer.control = "stop"
+    m.videoPlayer.visible = false
+    m.videoPlayer.content = invalid
+    m.currentPlayingId = ""
+    m.currentPlayingKey = ""
+    m.currentPlayingIsLive = false
+end sub
+
+' Pictures may have been let go of while a video was playing, to free memory.
+sub restorePictures()
+    if m.bgPoster.uri = ""
+        m.bgPoster.uri = "pkg:/images/ui_bg_fhd.jpg"
+    end if
+    if m.featuredPoster.uri = "" and m.lastFeaturedPosterUri <> ""
+        m.featuredPoster.uri = m.lastFeaturedPosterUri
     end if
 end sub
 
@@ -622,12 +729,21 @@ sub playNextMarathonItem()
     startPlayback(m.marathonQueue[m.marathonCursor])
 end sub
 
-function loadBookmark(contentId as String) as Integer
-    if m.bookmarkSection = invalid or contentId = "" then return 0
-    if not m.bookmarkSection.Exists(contentId) then return 0
-    raw = m.bookmarkSection.Read(contentId)
-    if raw = invalid or raw = "" then return 0
-    return Val(raw)
+' One video can sit in several rows under different IDs, so the resume point belongs to its address.
+function bookmarkKey(url as String) as String
+    bytes = CreateObject("roByteArray")
+    bytes.FromAsciiString(url)
+    digest = CreateObject("roEVPDigest")
+    digest.Setup("md5")
+    return "v" + digest.Process(bytes)
+end function
+
+function loadBookmark(item as Object) as Integer
+    if m.bookmarkSection = invalid then return 0
+    key = bookmarkKey(item.url)
+    if not m.bookmarkSection.Exists(key) then key = item.id ' saved by version 1.4 or older
+    if key = "" or not m.bookmarkSection.Exists(key) then return 0
+    return Int(Val(m.bookmarkSection.Read(key)))
 end function
 
 sub saveCurrentBookmark(completed as Boolean)
@@ -635,12 +751,12 @@ sub saveCurrentBookmark(completed as Boolean)
     playPos = Int(m.videoPlayer.position)
     playDur = Int(m.videoPlayer.duration)
     if completed or (playDur > 30 and playPos >= playDur - 15)
-        if m.bookmarkSection.Exists(m.currentPlayingId)
-            m.bookmarkSection.Delete(m.currentPlayingId)
-            m.bookmarkSection.Flush()
-        end if
+        m.bookmarkSection.Delete(m.currentPlayingKey)
+        m.bookmarkSection.Delete(m.currentPlayingId)
+        m.bookmarkSection.Flush()
     else if playPos > 10
-        m.bookmarkSection.Write(m.currentPlayingId, playPos.ToStr())
+        m.bookmarkSection.Write(m.currentPlayingKey, playPos.ToStr())
+        m.bookmarkSection.Delete(m.currentPlayingId)
         m.bookmarkSection.Flush()
     end if
 end sub
@@ -654,14 +770,22 @@ sub playNextInRow()
         return
     end if
 
-    nextCol = m.activeColIndex + 1
-    if nextCol >= rowNode.getChildCount()
-        nextCol = 0
-    end if
+    count = rowNode.getChildCount()
+    nextCol = m.activeColIndex
+    for i = 1 to count
+        nextCol = (nextCol + 1) mod count
+        if not isStationCard(rowNode.getChild(nextCol)) then exit for
+    end for
 
     m.rowList.jumpToRowItem = [m.activeRowIndex, nextCol]
-    playItemAt(m.activeSectionIndex, m.activeRowIndex, nextCol)
+    m.activeColIndex = nextCol
+    startPlayback(rowNode.getChild(nextCol))
 end sub
+
+' The standby card and the station ID with its test tone: fine to choose, but not to land on by surprise.
+function isStationCard(item as Object) as Boolean
+    return item.live <> true and item.url = "pkg:/media/channel62_id.mp4"
+end function
 
 sub showPlaybackError(message as String)
     if not m.launchBeaconSent and not m.preLaunchDialogActive
@@ -721,9 +845,8 @@ sub processDeepLink(node as Object)
         return
     else
         print "Channel 62 1/2: deep link contentId not found (fallback to Home): "; targetId
-        if m.videoPlayer.visible
-            stopPlayback()
-        end if
+        if m.playAlong <> invalid then closePlayAlong()
+        if m.videoPlayer.visible then stopPlayback()
         m.hubGrid.jumpToItem = 0
         selectSection(0, true)
     end if
@@ -734,7 +857,7 @@ sub onMemoryWarning()
     percent = m.top.memoryWarningPercent
     availKb = m.top.availableMemoryKb
     print "Channel 62 1/2: handling memory warning at "; percent; "% (avail KB: "; availKb; ")"
-    if m.videoPlayer.visible
+    if isPlaying()
         m.featuredPoster.uri = ""
         if percent >= 90 or (availKb > 0 and availKb < 16384)
             m.bgPoster.uri = ""
@@ -788,6 +911,11 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
             dismissPlaybackError()
             return true
         end if
+        return true
+    end if
+
+    if m.playAlong <> invalid
+        if key = "back" then closePlayAlong()
         return true
     end if
 

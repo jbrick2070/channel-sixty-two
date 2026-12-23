@@ -367,5 +367,109 @@
         <source>Japanese</source>
         <translation>Japanese</translation>
     </message>
+    <message>
+        <source>Your remote plays along. Hit the beat!</source>
+        <translation>Your remote plays along. Hit the beat!</translation>
+    </message>
+    <message>
+        <source>OK: play it again        Back: leave</source>
+        <translation>OK: play it again        Back: leave</translation>
+    </message>
+    <message>
+        <source>ON THE BEAT!</source>
+        <translation>ON THE BEAT!</translation>
+    </message>
+    <message>
+        <source>YES!</source>
+        <translation>YES!</translation>
+    </message>
+    <message>
+        <source>GOOD DOG!</source>
+        <translation>GOOD DOG!</translation>
+    </message>
+    <message>
+        <source>in a row</source>
+        <translation>in a row</translation>
+    </message>
+    <message>
+        <source>a little late</source>
+        <translation>a little late</translation>
+    </message>
+    <message>
+        <source>a little early</source>
+        <translation>a little early</translation>
+    </message>
+    <message>
+        <source>YOU ARE THE DRUMMER!</source>
+        <translation>YOU ARE THE DRUMMER!</translation>
+    </message>
+    <message>
+        <source>Next time, press the buttons on the beat.</source>
+        <translation>Next time, press the buttons on the beat.</translation>
+    </message>
+    <message>
+        <source>OK throws marigolds. The arrows sweep light.</source>
+        <translation>OK throws marigolds. The arrows sweep light.</translation>
+    </message>
+    <message>
+        <source>On the beat</source>
+        <translation>On the beat</translation>
+    </message>
+    <message>
+        <source>Longest run</source>
+        <translation>Longest run</translation>
+    </message>
+    <message>
+        <source>Closest</source>
+        <translation>Closest</translation>
+    </message>
+    <message>
+        <source>No stream URL is configured for this title.</source>
+        <translation>No stream URL is configured for this title.</translation>
+    </message>
+    <message>
+        <source>MUSIC DOCUMENTARY</source>
+        <translation>MUSIC DOCUMENTARY</translation>
+    </message>
+    <message>
+        <source>Russian</source>
+        <translation>Russian</translation>
+    </message>
+    <message>
+        <source>Punjabi</source>
+        <translation>Punjabi</translation>
+    </message>
+    <message>
+        <source>Français</source>
+        <translation>Français</translation>
+    </message>
+    <message>
+        <source>Español</source>
+        <translation>Español</translation>
+    </message>
+    <message>
+        <source>Italiano</source>
+        <translation>Italiano</translation>
+    </message>
+    <message>
+        <source>Português</source>
+        <translation>Português</translation>
+    </message>
+    <message>
+        <source>English / ES-MX</source>
+        <translation>English / ES-MX</translation>
+    </message>
+    <message>
+        <source>English / ES-MX Subs</source>
+        <translation>English / ES-MX Subs</translation>
+    </message>
+    <message>
+        <source>Spanish (MX) / EN</source>
+        <translation>Spanish (MX) / EN</translation>
+    </message>
+    <message>
+        <source>Greek / EN</source>
+        <translation>Greek / EN</translation>
+    </message>
 </context>
 </TS>

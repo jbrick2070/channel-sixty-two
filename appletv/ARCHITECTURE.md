@@ -16,7 +16,7 @@ The brief assumed the add-a-video tools worked. They didn't, and the Apple TV ap
 | `add-video` doesn't upload to Bunny | It encodes into `docs/media/`, which GitHub Pages serves | Big files would fill GitHub's 1 GB limit |
 | Neither tool can add captions | No caption option in `add-video.mjs` or `media_ops.py` | Captions are added by hand |
 | Running `add-video` again on a video wipes its captions | It replaces the whole entry | Captions vanish without a warning |
-| Studio saves only `docs/feed.json` | `DOCS_FEED_PATH` in `scripts/studio/media_ops.py` | Roku 1.3.2 and older read that file. **Roku 1.4.0 and newer read `feed-v2.json`, so once 1.4.1 is public, Studio's changes and its ON AIR switch stop reaching viewers** |
+| Studio saves only `docs/feed.json` | `DOCS_FEED_PATH` in `scripts/studio/media_ops.py` | Roku 1.3.2 and older read that file. **Roku 1.4.0 and newer read `feed-v2.json`, so once 1.5.0 is public, Studio's changes and its ON AIR switch stop reaching viewers** |
 | Three hand-synced feed files | `docs/feed.json`, `docs/feed-v2.json`, `src/data/feed.json` | They can drift. `feed.json` differs by design: 5 tabs, with Data Media placed first inside App Demos |
 | No check before publishing | Studio pushes straight to `main`, and `pages.yml` deploys whatever arrives | One bad entry reaches viewers |
 
@@ -46,7 +46,7 @@ One command, `npm run publish-check`, runs `sync-feed`, `build-hls` and `validat
 
 GitHub Pages lets browsers and apps keep a file for 10 minutes (`max-age=600`, measured), so a change shows up within about 10 minutes of the deploy.
 
-`src/data/feed.json` is the copy inside the Roku package. It is updated only by `sync-feed --bundle`, which is run when making a Roku release. **Nothing touches it before the Roku release goes out on January 5, 2027.**
+`src/data/feed.json` is the copy inside the Roku package. It is updated only by `sync-feed --bundle`, which is run when making a Roku release. Version 1.5.0 has the feed of December 23, 2026 inside.
 
 ## 4. Feed changes
 
@@ -159,7 +159,7 @@ Size: about 3 MB of scrubbing data plus 2 MB of captions today, and roughly 50 M
 | GitHub Pages is down | No captions, no feed update | Saved feed plus Bunny's plain stream |
 | Bunny adds captions to its own playlists | Nothing breaks | Clear `channel.hls.base` in the feed; no app release |
 
-The same playlists could later give Roku proper HLS captions. That is a Roku change, so it waits until after January 5.
+The same playlists could later give Roku proper HLS captions. That needs a new Roku release.
 
 ## 6. The check before publishing
 
@@ -239,7 +239,7 @@ Example on Cloudflare: a one-hour show with 25 viewers is 1,500 minutes, about $
 
 Moving between providers means changing one line in the feed. After a show, the recording goes into the catalog through Studio like any other video.
 
-**Roku:** v1.4.1 reads the feed only at launch and needs the old on/off switch. ATV-302 makes Studio watch the live address and flip that switch in `feed-v2.json`, so Roku viewers see the show the next time they open the channel.
+**Roku:** v1.5.0 reads the feed only at launch and needs the old on/off switch. ATV-302 makes Studio watch the live address and flip that switch in `feed-v2.json`, so Roku viewers see the show the next time they open the channel.
 
 UNVERIFIED: whether Cloudflare's live-or-idle check works without an access key. [Its documentation](https://developers.cloudflare.com/stream/stream-live/watch-live-stream/) shows one in the example, yet says Cloudflare's own web player makes the same check. If it does need a key, the app checks the video address itself instead, since a key must never ship inside an app.
 

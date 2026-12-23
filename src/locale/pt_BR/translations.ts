@@ -367,5 +367,109 @@
         <source>Japanese</source>
         <translation>Japonês</translation>
     </message>
+    <message>
+        <source>Your remote plays along. Hit the beat!</source>
+        <translation>Seu controle remoto toca junto. Siga o ritmo!</translation>
+    </message>
+    <message>
+        <source>OK: play it again        Back: leave</source>
+        <translation>OK: de novo        Voltar: sair</translation>
+    </message>
+    <message>
+        <source>ON THE BEAT!</source>
+        <translation>NO RITMO!</translation>
+    </message>
+    <message>
+        <source>YES!</source>
+        <translation>SIM!</translation>
+    </message>
+    <message>
+        <source>GOOD DOG!</source>
+        <translation>BOM CACHORRO!</translation>
+    </message>
+    <message>
+        <source>in a row</source>
+        <translation>seguidas</translation>
+    </message>
+    <message>
+        <source>a little late</source>
+        <translation>um pouco tarde</translation>
+    </message>
+    <message>
+        <source>a little early</source>
+        <translation>um pouco cedo</translation>
+    </message>
+    <message>
+        <source>YOU ARE THE DRUMMER!</source>
+        <translation>A BATERIA É VOCÊ!</translation>
+    </message>
+    <message>
+        <source>Next time, press the buttons on the beat.</source>
+        <translation>Na próxima vez, aperte os botões no ritmo.</translation>
+    </message>
+    <message>
+        <source>OK throws marigolds. The arrows sweep light.</source>
+        <translation>OK joga cravos. As setas movem a luz.</translation>
+    </message>
+    <message>
+        <source>On the beat</source>
+        <translation>No ritmo</translation>
+    </message>
+    <message>
+        <source>Longest run</source>
+        <translation>Maior sequência</translation>
+    </message>
+    <message>
+        <source>Closest</source>
+        <translation>Mais perto</translation>
+    </message>
+    <message>
+        <source>No stream URL is configured for this title.</source>
+        <translation>Este título não tem um endereço de vídeo.</translation>
+    </message>
+    <message>
+        <source>MUSIC DOCUMENTARY</source>
+        <translation>DOCUMENTÁRIO MUSICAL</translation>
+    </message>
+    <message>
+        <source>Russian</source>
+        <translation>Russo</translation>
+    </message>
+    <message>
+        <source>Punjabi</source>
+        <translation>Panjabi</translation>
+    </message>
+    <message>
+        <source>Français</source>
+        <translation>Francês</translation>
+    </message>
+    <message>
+        <source>Español</source>
+        <translation>Espanhol</translation>
+    </message>
+    <message>
+        <source>Italiano</source>
+        <translation>Italiano</translation>
+    </message>
+    <message>
+        <source>Português</source>
+        <translation>Português</translation>
+    </message>
+    <message>
+        <source>English / ES-MX</source>
+        <translation>Inglês / ES-MX</translation>
+    </message>
+    <message>
+        <source>English / ES-MX Subs</source>
+        <translation>Inglês / leg. ES-MX</translation>
+    </message>
+    <message>
+        <source>Spanish (MX) / EN</source>
+        <translation>Espanhol (MX) / EN</translation>
+    </message>
+    <message>
+        <source>Greek / EN</source>
+        <translation>Grego / EN</translation>
+    </message>
 </context>
 </TS>

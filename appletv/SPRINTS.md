@@ -27,7 +27,7 @@ Written 2026-12-22. **Nobody has built or run any of this yet**, except the capt
 
 **Rules for every story**
 
-- Don't touch `src/`, the Roku package or the Roku portal until v1.4.1 is out (January 5, 2027).
+- Don't touch `src/`, the Roku package or the Roku portal until v1.5.0 is out. Any change in the portal cancels the scheduled release.
 - Feed changes only add fields.
 - `npm run validate-feed` passes before every push (from ATV-003 on).
 - Never put keys, passwords or signing files in the repository. It is public.
@@ -500,4 +500,4 @@ Neither of these is an Apple TV feature.
 | ID | What | Points | Needs |
 |---|---|---|---|
 | ATV-1001 | iPhone and iPad version | 8 | Its own design |
-| ATV-1002 | Roku uses the same caption playlists | 3 | A new Roku release, after January 5 |
+| ATV-1002 | Roku uses the same caption playlists | 3 | A new Roku release, after 1.5.0 |

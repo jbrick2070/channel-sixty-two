@@ -11,22 +11,27 @@ sub fetchRemoteFeed()
         return
     end if
 
-    xfer = CreateObject("roUrlTransfer")
-    xfer.SetCertificatesFile("common:/certs/ca-bundle.crt")
-    xfer.SetUrl(url)
-
-    port = CreateObject("roMessagePort")
-    xfer.SetMessagePort(port)
-
-    if xfer.AsyncGetToString()
-        msg = wait(5000, port)
-        if type(msg) = "roUrlEvent" and msg.GetResponseCode() = 200
-            rawBody = msg.GetString()
-            parsedRoot = ch62.parseFeedJson(rawBody)
-            if parsedRoot <> invalid
-                m.top.feedRoot = parsedRoot
-            end if
+    rawBody = downloadText(url)
+    if rawBody = "" then rawBody = downloadText(url) ' one more try, for a slow or shaky connection
+    if rawBody <> ""
+        parsedRoot = ch62.parseFeedJson(rawBody)
+        if parsedRoot <> invalid
+            m.top.feedRoot = parsedRoot
         end if
     end if
     m.top.feedDone = true
 end sub
+
+function downloadText(url as String) as String
+    xfer = CreateObject("roUrlTransfer")
+    xfer.SetCertificatesFile("common:/certs/ca-bundle.crt")
+    xfer.EnableEncodings(true) ' the feed is seven times smaller when compressed
+    xfer.SetUrl(url)
+    port = CreateObject("roMessagePort")
+    xfer.SetMessagePort(port)
+    if not xfer.AsyncGetToString() then return ""
+    msg = wait(10000, port)
+    if type(msg) = "roUrlEvent" and msg.GetResponseCode() = 200 then return msg.GetString()
+    xfer.AsyncCancel()
+    return ""
+end function

@@ -367,5 +367,109 @@
         <source>Japanese</source>
         <translation>Japonais</translation>
     </message>
+    <message>
+        <source>Your remote plays along. Hit the beat!</source>
+        <translation>Votre télécommande joue aussi. Suivez le rythme !</translation>
+    </message>
+    <message>
+        <source>OK: play it again        Back: leave</source>
+        <translation>OK : rejouer        Retour : quitter</translation>
+    </message>
+    <message>
+        <source>ON THE BEAT!</source>
+        <translation>EN RYTHME !</translation>
+    </message>
+    <message>
+        <source>YES!</source>
+        <translation>OUI !</translation>
+    </message>
+    <message>
+        <source>GOOD DOG!</source>
+        <translation>BON CHIEN !</translation>
+    </message>
+    <message>
+        <source>in a row</source>
+        <translation>de suite</translation>
+    </message>
+    <message>
+        <source>a little late</source>
+        <translation>un peu tard</translation>
+    </message>
+    <message>
+        <source>a little early</source>
+        <translation>un peu tôt</translation>
+    </message>
+    <message>
+        <source>YOU ARE THE DRUMMER!</source>
+        <translation>LA BATTERIE, C'EST VOUS !</translation>
+    </message>
+    <message>
+        <source>Next time, press the buttons on the beat.</source>
+        <translation>La prochaine fois, appuyez sur les touches en rythme.</translation>
+    </message>
+    <message>
+        <source>OK throws marigolds. The arrows sweep light.</source>
+        <translation>OK lance des soucis. Les flèches font glisser la lumière.</translation>
+    </message>
+    <message>
+        <source>On the beat</source>
+        <translation>En rythme</translation>
+    </message>
+    <message>
+        <source>Longest run</source>
+        <translation>Meilleure série</translation>
+    </message>
+    <message>
+        <source>Closest</source>
+        <translation>Au plus près</translation>
+    </message>
+    <message>
+        <source>No stream URL is configured for this title.</source>
+        <translation>Aucune adresse vidéo n'est définie pour ce titre.</translation>
+    </message>
+    <message>
+        <source>MUSIC DOCUMENTARY</source>
+        <translation>DOCUMENTAIRE MUSICAL</translation>
+    </message>
+    <message>
+        <source>Russian</source>
+        <translation>Russe</translation>
+    </message>
+    <message>
+        <source>Punjabi</source>
+        <translation>Pendjabi</translation>
+    </message>
+    <message>
+        <source>Français</source>
+        <translation>Français</translation>
+    </message>
+    <message>
+        <source>Español</source>
+        <translation>Espagnol</translation>
+    </message>
+    <message>
+        <source>Italiano</source>
+        <translation>Italien</translation>
+    </message>
+    <message>
+        <source>Português</source>
+        <translation>Portugais</translation>
+    </message>
+    <message>
+        <source>English / ES-MX</source>
+        <translation>Anglais / ES-MX</translation>
+    </message>
+    <message>
+        <source>English / ES-MX Subs</source>
+        <translation>Anglais / s.-t. ES-MX</translation>
+    </message>
+    <message>
+        <source>Spanish (MX) / EN</source>
+        <translation>Espagnol (MX) / EN</translation>
+    </message>
+    <message>
+        <source>Greek / EN</source>
+        <translation>Grec / EN</translation>
+    </message>
 </context>
 </TS>

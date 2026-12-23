@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- The code visualizer: a film drawn in advance (see roku-visualizer/), with live answers to the remote on top. -->
+<component name="PlayAlong" extends="Group">
+    <script type="text/brightscript" uri="pkg:/components/PlayAlong.bs" />
+    <interface>
+        <field id="filmUrl" type="string" onChange="onFilmUrl" />
+        <field id="filmFormat" type="string" value="hls" />
+        <function name="stopShow" />
+    </interface>
+    <children>
+        <Rectangle width="1920" height="1080" color="#161616" />
+        <Video
+            id="film"
+            width="1920"
+            height="1080"
+            enableUI="false"
+            enableTrickPlay="false"
+            notificationInterval="0.25" />
+
+        <!-- Light that sweeps the way you press. -->
+        <Group id="beams" />
+        <!-- Marigolds that fly out when you press OK. -->
+        <Group id="flowers" />
+
+        <!-- Your button, the line of code it ran, and how close you were to the beat. -->
+        <Group id="answer" translation="[84, 696]" opacity="0">
+            <Poster uri="pkg:/images/play/panel.png" translation="[-36, -24]" width="1152" height="162" />
+            <Poster id="codeLine" width="1080" height="42" loadDisplayMode="noScale" />
+            <Label id="verdict" translation="[0, 57]" width="1080" color="#EBE61E" font="font:MediumBoldSystemFont" />
+        </Group>
+
+        <Group id="hint" translation="[84, 768]" opacity="0">
+            <Poster uri="pkg:/images/play/panel.png" translation="[-36, -24]" width="1152" height="90" />
+            <Label id="hintLabel" width="1080" color="#EBEBEB" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Group id="numbers" translation="[84, 150]" opacity="0">
+            <Poster uri="pkg:/images/play/panel.png" translation="[-36, -30]" width="930" height="294" />
+            <Label id="numbersText" width="861" wrap="true" lineSpacing="12" color="#8CEB96" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Group id="score" visible="false">
+            <Rectangle width="1920" height="1080" color="#161616" />
+            <Poster uri="pkg:/images/play/logo.png" translation="[696, 126]" width="528" height="240" />
+            <Label id="scoreTitle" translation="[0, 432]" width="1920" horizAlign="center" color="#EBE61E" font="font:ExtraLargeBoldSystemFont" />
+            <Label id="scoreText" translation="[210, 552]" width="1500" horizAlign="center" lineSpacing="15" wrap="true" color="#8CEB96" font="font:MediumSystemFont" />
+            <Label id="scoreHelp" translation="[0, 930]" width="1920" horizAlign="center" color="#EBEBEB" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Animation id="answerFade" duration="1.9" easeFunction="linear">
+            <FloatFieldInterpolator id="answerLight" key="[0, 0.04, 0.75, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="answer.opacity" />
+        </Animation>
+        <Animation id="hintFade" duration="4.2" easeFunction="linear">
+            <FloatFieldInterpolator key="[0, 0.08, 0.88, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="hint.opacity" />
+        </Animation>
+        <Timer id="tick" duration="0.5" repeat="true" />
+    </children>
+</component>

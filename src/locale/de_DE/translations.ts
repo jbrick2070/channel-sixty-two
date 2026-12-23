@@ -367,5 +367,109 @@
         <source>Japanese</source>
         <translation>Japanisch</translation>
     </message>
+    <message>
+        <source>Your remote plays along. Hit the beat!</source>
+        <translation>Deine Fernbedienung spielt mit. Triff den Takt!</translation>
+    </message>
+    <message>
+        <source>OK: play it again        Back: leave</source>
+        <translation>OK: noch einmal        Zurück: verlassen</translation>
+    </message>
+    <message>
+        <source>ON THE BEAT!</source>
+        <translation>IM TAKT!</translation>
+    </message>
+    <message>
+        <source>YES!</source>
+        <translation>JA!</translation>
+    </message>
+    <message>
+        <source>GOOD DOG!</source>
+        <translation>BRAVER HUND!</translation>
+    </message>
+    <message>
+        <source>in a row</source>
+        <translation>in Folge</translation>
+    </message>
+    <message>
+        <source>a little late</source>
+        <translation>etwas zu spät</translation>
+    </message>
+    <message>
+        <source>a little early</source>
+        <translation>etwas zu früh</translation>
+    </message>
+    <message>
+        <source>YOU ARE THE DRUMMER!</source>
+        <translation>DU BIST DAS SCHLAGZEUG!</translation>
+    </message>
+    <message>
+        <source>Next time, press the buttons on the beat.</source>
+        <translation>Drück beim nächsten Mal die Tasten im Takt.</translation>
+    </message>
+    <message>
+        <source>OK throws marigolds. The arrows sweep light.</source>
+        <translation>OK wirft Ringelblumen. Die Pfeile bewegen das Licht.</translation>
+    </message>
+    <message>
+        <source>On the beat</source>
+        <translation>Im Takt</translation>
+    </message>
+    <message>
+        <source>Longest run</source>
+        <translation>Längste Serie</translation>
+    </message>
+    <message>
+        <source>Closest</source>
+        <translation>Am nächsten</translation>
+    </message>
+    <message>
+        <source>No stream URL is configured for this title.</source>
+        <translation>Für diesen Titel ist keine Videoadresse hinterlegt.</translation>
+    </message>
+    <message>
+        <source>MUSIC DOCUMENTARY</source>
+        <translation>MUSIKDOKUMENTATION</translation>
+    </message>
+    <message>
+        <source>Russian</source>
+        <translation>Russisch</translation>
+    </message>
+    <message>
+        <source>Punjabi</source>
+        <translation>Panjabi</translation>
+    </message>
+    <message>
+        <source>Français</source>
+        <translation>Französisch</translation>
+    </message>
+    <message>
+        <source>Español</source>
+        <translation>Spanisch</translation>
+    </message>
+    <message>
+        <source>Italiano</source>
+        <translation>Italienisch</translation>
+    </message>
+    <message>
+        <source>Português</source>
+        <translation>Portugiesisch</translation>
+    </message>
+    <message>
+        <source>English / ES-MX</source>
+        <translation>Englisch / ES-MX</translation>
+    </message>
+    <message>
+        <source>English / ES-MX Subs</source>
+        <translation>Englisch / UT ES-MX</translation>
+    </message>
+    <message>
+        <source>Spanish (MX) / EN</source>
+        <translation>Spanisch (MX) / EN</translation>
+    </message>
+    <message>
+        <source>Greek / EN</source>
+        <translation>Griechisch / EN</translation>
+    </message>
 </context>
 </TS>
