@@ -315,17 +315,18 @@ struct SpeedView: View {
                 .frame(maxWidth: .infinity).padding(.bottom, 44)
             case .rewind:
                 TimelineView(.animation) { _ in
-                    let t = director.time - director.script.time("speed", "rewind"), shots = demo.strip, at = max(0, Double(shots.count - 1) - t * 14)
+                    let t = director.time - director.script.time("speed", "rewind"), shots = demo.strip, last = Double(shots.count - 1)
+                    let at = max(0, last - t * 4), now = max(0, last - (t * 4).rounded(.down))      // the strip steps 4 times a second: sliding would flash
                     ZStack(alignment: .bottom) {
-                        if !shots.isEmpty { Image(uiImage: shots[Int(at)]).resizable().scaledToFill().frame(width: size.width, height: size.height).blur(radius: 14).opacity(0.6) }
+                        if let back = shots.last { Image(uiImage: back).resizable().scaledToFill().frame(width: size.width, height: size.height).blur(radius: 14).opacity(0.6) }
                         HStack(spacing: 16) {
                             ForEach(Array(shots.enumerated()), id: \.offset) { i, shot in
                                 Image(uiImage: shot).resizable().frame(width: 480, height: 270).clipShape(.rect(cornerRadius: 12))
-                                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(.white, lineWidth: abs(Double(i) - at) < 0.5 ? 6 : 0))
-                                    .scaleEffect(abs(Double(i) - at) < 0.5 ? 1.25 : 1).zIndex(abs(Double(i) - at) < 0.5 ? 1 : 0)
+                                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(.white, lineWidth: Double(i) == now ? 6 : 0))
+                                    .scaleEffect(Double(i) == now ? 1.25 : 1).zIndex(Double(i) == now ? 1 : 0)
                             }
                         }
-                        .offset(x: size.width / 2 - 240 - at * 496).frame(width: size.width, alignment: .leading).padding(.bottom, 330)
+                        .offset(x: size.width / 2 - 240 - now * 496).frame(width: size.width, alignment: .leading).padding(.bottom, 330)
                         HStack(spacing: 24) {
                             Image(systemName: "backward.fill")
                             Text(clockLabel(ResumeDemo.clipStart + at * 0.4)).monospacedDigit()
