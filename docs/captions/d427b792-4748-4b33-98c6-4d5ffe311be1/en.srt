@@ -1,0 +1,118 @@
+1
+00:00:00,960 --> 00:00:06,880
+Welcome VJ, I am your genie, your wish,
+real hands-on control of OBS, granted, watch.
+
+2
+00:00:08,880 --> 00:00:14,400
+Here is what you need, OBS Studio, a Stream
+Deck, the plus with its dials if you have one,
+
+3
+00:00:14,400 --> 00:00:22,560
+and if you like an APC40 or any MIDI desk. Hook it
+up, install Fadester for OBS in the Stream Deck app.
+
+4
+00:00:22,560 --> 00:00:31,220
+In OBS, turn on the WebSocket server,
+give the plugin its password, once.
+
+5
+00:00:31,220 --> 00:00:38,240
+Now open a readymade layout, VJRig Plus
+fills the deck and binds to your scenes.
+
+6
+00:00:38,240 --> 00:00:44,660
+Press a scene key, OBS cuts, press the
+next, your show moves with your hand.
+
+7
+00:00:44,660 --> 00:00:51,120
+Turn the scene mixer dial, live
+blends into next, press it take.
+
+8
+00:00:51,120 --> 00:00:56,120
+Fader, one source, a whole
+folder, it plays itself.
+
+9
+00:00:56,120 --> 00:01:00,780
+Drop a file in the watched
+folder, it joins the list.
+
+10
+00:01:00,780 --> 00:01:06,360
+On the deck, next, the key
+shows what OBS reports.
+
+11
+00:01:06,360 --> 00:01:11,260
+Speed is a setting, change
+it and the clip restarts.
+
+12
+00:01:11,260 --> 00:01:17,880
+Got an APC40, MIDI Fadester, the
+crossfader becomes the T-bar, throw it.
+
+13
+00:01:17,880 --> 00:01:22,100
+Add a layer, ride a volume,
+all from the faders.
+
+14
+00:01:22,100 --> 00:01:27,880
+Visual sidechain, add one filter,
+the picture hears the music.
+
+15
+00:01:27,880 --> 00:01:33,660
+On the deck, the look
+keys, press 1, a new look.
+
+16
+00:01:33,660 --> 00:01:38,180
+Ride the effect mix dial, more, less.
+
+17
+00:01:38,180 --> 00:01:43,880
+Too much, panic, one
+press, every shader off.
+
+18
+00:01:43,880 --> 00:01:48,920
+And restore it all comes back.
+
+19
+00:01:48,920 --> 00:01:51,340
+VJster video speed on a dial.
+
+20
+00:01:51,340 --> 00:01:56,700
+In OBS, a browser source runs
+from a quarter speed to double.
+
+21
+00:01:56,700 --> 00:02:00,340
+In Chrome with the extension
+any video, slow it down.
+
+22
+00:02:00,340 --> 00:02:05,400
+Snap to 2x press back to 1.
+
+23
+00:02:05,400 --> 00:02:06,880
+Your language one setting.
+
+24
+00:02:06,880 --> 00:02:12,160
+Nederlands, Deutsch,
+Japanese, keys and dialogues.
+
+25
+00:02:12,160 --> 00:02:13,160
+Now go live.
