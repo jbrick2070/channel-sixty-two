@@ -29,6 +29,10 @@ Found on 2026-12-22 by reading the code, the feed and Roku's documentation. None
 | Two videos with titles in, say, Russian got the same ID, so the second replaced the first | Each gets its own ID |
 | `npm run add-video` crashed | Rewritten, with uploads and captions |
 
-## Waiting for Bunny
+## Damaged videos
 
-64 pieces of 25 videos (of 113,200 pieces in all 142 videos) return error 502, which can stop a video or make it stutter at some quality levels. The likely cause is [Bunny's Frankfurt storage failure](https://status.bunny.net/incidents/xcpqc4l7lx29) of December 15, still being repaired. The full list is in `scripts/damaged-videos.json`. `npm run check-videos` shows which pieces still fail.
+On 2026-12-22, 64 pieces of 25 videos (out of 113,200 pieces in 142 videos) returned error 502, which can stop a video or make it stutter. The likely cause is [Bunny's Frankfurt storage failure](https://status.bunny.net/incidents/xcpqc4l7lx29) of December 15.
+
+All 25 were uploaded again as new videos, 9 from the originals and 16 from the full-length MP4 that Bunny keeps of each video. Every piece of every new copy was checked.
+
+**Don't delete the 25 old videos or their caption folders yet.** The feed inside the Roku 1.4.1 package still uses them when a Roku can't download the current one. They can go after a later Roku release with an updated feed inside.

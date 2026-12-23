@@ -3056,8 +3056,8 @@
               "description": "Late-night LA cycling video art & ambient remix.",
               "mediaType": "short-form",
               "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4de9a780-4346-40ce-8fd9-ee5afc82ad48/thumbnail.jpg",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fe109c8c-482d-43f3-b55d-bc3b5469278c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fe109c8c-482d-43f3-b55d-bc3b5469278c/thumbnail.jpg",
               "durationLabel": "21:13",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/art-night-bike-la.bif"
@@ -3869,8 +3869,8 @@
               "description": "62-minute continuous live visual & electronic set for An Scáthán Digiteach.",
               "mediaType": "movie",
               "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/09d6afee-0a3d-4b46-b3d8-dcaadad43dca/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/09d6afee-0a3d-4b46-b3d8-dcaadad43dca/thumbnail.jpg",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/865a5f69-f72c-487f-9bda-7eb8b4474bf6/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/865a5f69-f72c-487f-9bda-7eb8b4474bf6/thumbnail.jpg",
               "durationLabel": "1:02:27",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-an-scathan-vj.bif"
@@ -3978,8 +3978,8 @@
               "description": "96-minute Detroit techno & kinetic movement marathon visual feature.",
               "mediaType": "movie",
               "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/57312f1a-1c88-4c19-a577-e56e33f2c1d6/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/57312f1a-1c88-4c19-a577-e56e33f2c1d6/thumbnail.jpg",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/9ecd3c38-ec46-4a96-b3a6-05dfcaecb172/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/9ecd3c38-ec46-4a96-b3a6-05dfcaecb172/thumbnail.jpg",
               "durationLabel": "1:35:53",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/deep-detroit-hot-yoga.bif",
@@ -3987,7 +3987,7 @@
                 {
                   "language": "eng",
                   "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/57312f1a-1c88-4c19-a577-e56e33f2c1d6/en.srt"
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/9ecd3c38-ec46-4a96-b3a6-05dfcaecb172/en.srt"
                 }
               ]
             },
@@ -4160,8 +4160,8 @@
               "description": "69-minute 14-track anthology celebrating Nam June Paik, CRT synthesis, and electronic art.",
               "mediaType": "movie",
               "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/aab1886e-a917-4a4d-b627-e252ca3d2347/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/aab1886e-a917-4a4d-b627-e252ca3d2347/thumbnail.jpg",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/13ad91e9-8394-4b26-85a6-24cbd8ef1837/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/13ad91e9-8394-4b26-85a6-24cbd8ef1837/thumbnail.jpg",
               "durationLabel": "1:09:26",
               "isLive": false,
               "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/video-art-paik-pulse.bif",
@@ -4169,7 +4169,7 @@
                 {
                   "language": "eng",
                   "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/aab1886e-a917-4a4d-b627-e252ca3d2347/en.srt"
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/13ad91e9-8394-4b26-85a6-24cbd8ef1837/en.srt"
                 }
               ]
             },
