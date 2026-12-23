@@ -1,0 +1,57 @@
+1
+00:00:00,000 --> 00:00:01,740
+This is London, United Kingdom.
+
+2
+00:00:02,360 --> 00:00:06,100
+It is Sunday, December 20,
+10, 06 a.m. local time.
+
+3
+00:00:06,640 --> 00:00:09,740
+It is 7 degrees and light
+drizzle, feeling like 4 degrees.
+
+4
+00:00:10,240 --> 00:00:14,200
+Wind from the northwest at 10 miles
+per hour, gusting to 22 miles per hour.
+
+5
+00:00:14,700 --> 00:00:16,200
+Humidity is 91%.
+
+6
+00:00:16,200 --> 00:00:18,900
+The air quality index is 27, good.
+
+7
+00:00:19,360 --> 00:00:21,140
+No earthquakes of magnitude 2.
+
+8
+00:00:21,660 --> 00:00:24,400
+Five or more within 300
+kilometers this week.
+
+9
+00:00:25,220 --> 00:00:28,260
+34 aircraft are flying within 50 kilometers.
+
+10
+00:00:28,260 --> 00:00:31,100
+The highest is at 38,000 feet.
+
+11
+00:00:31,760 --> 00:00:34,160
+Sunset is at 3.52 p.m.
+
+12
+00:00:34,660 --> 00:00:37,100
+Live pictures come from
+public cameras nearby.
+
+13
+00:00:37,660 --> 00:00:40,000
+A good day for a warm
+drink and a window seat.

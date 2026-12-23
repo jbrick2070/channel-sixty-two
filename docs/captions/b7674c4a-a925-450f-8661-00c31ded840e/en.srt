@@ -1,0 +1,268 @@
+1
+00:00:00,000 --> 00:00:11,320
+You know the sound. Your computer cooling fan spins up to maximum, the room gets a
+little warmer, and yet the progress bar on your screen sits completely frozen at 0%.
+
+2
+00:00:11,320 --> 00:00:17,460
+In ComfyUI, users running heavy image
+generation pipelines saw exactly this.
+
+3
+00:00:18,040 --> 00:00:24,560
+The job dashboard pointed squarely at an if-else switch
+node, claiming it was the active task causing the holdup.
+
+4
+00:00:24,560 --> 00:00:26,960
+But that switch was completely idle.
+
+5
+00:00:27,960 --> 00:00:36,300
+Somewhere else in the pipeline, a totally different component, the sampler,
+was redlining the GPU, crunching through the heavy math of denoising an image.
+
+6
+00:00:36,960 --> 00:00:42,920
+The processing power was being spent in one place, while the
+software confidently told the user it was being spent in another.
+
+7
+00:00:43,420 --> 00:00:48,800
+To understand why the dashboard got confused, we
+have to look at how an if-else switch operates.
+
+8
+00:00:49,260 --> 00:00:51,700
+It belongs to a category
+known as a lazy node.
+
+9
+00:00:52,380 --> 00:00:53,940
+This flowchart shows a lazy node.
+
+10
+00:00:53,940 --> 00:00:58,360
+It activates, requests data from
+one branch, and immediately pauses.
+
+11
+00:00:59,360 --> 00:01:00,940
+Pulling back, we see the contrast.
+
+12
+00:01:01,620 --> 00:01:06,700
+While the switch sits idle, the sampler actively
+grinds through the massive task of building the image.
+
+13
+00:01:07,340 --> 00:01:14,220
+Even though the sampler is doing all the work, the ComfyUI job
+panel credited 100% of the active status to the resting switch.
+
+14
+00:01:14,860 --> 00:01:17,860
+The system hadn't crashed, and
+the pipeline wasn't bottlenecked.
+
+15
+00:01:17,860 --> 00:01:24,380
+The backend was executing perfectly, but the communication
+channel to the user was telling the wrong story.
+
+16
+00:01:25,100 --> 00:01:30,360
+We can locate the exact millisecond this disconnect
+happens by stepping through the execution code.
+
+17
+00:01:31,040 --> 00:01:33,800
+This execution timeline
+illustrates the order of events.
+
+18
+00:01:34,500 --> 00:01:39,860
+The moment the process reaches the switch, a
+function called startProgress clocks the node in.
+
+19
+00:01:40,500 --> 00:01:42,340
+That function does one specific thing.
+
+20
+00:01:42,720 --> 00:01:46,420
+It pins a bright, running status
+badge straight onto the switch.
+
+21
+00:01:47,260 --> 00:01:50,200
+Looking at the next step on
+the graph, the problem appears.
+
+22
+00:01:50,840 --> 00:01:55,720
+Only then does the system check the node's lazy
+status to see which inputs it actually needs.
+
+23
+00:01:56,360 --> 00:01:59,020
+The switch asks for an input
+that hasn't been computed yet.
+
+24
+00:01:59,480 --> 00:02:01,840
+It yields its processing
+power and sits on the bench.
+
+25
+00:02:02,440 --> 00:02:05,880
+But nothing in the code tells the
+system to take the running badge back.
+
+26
+00:02:06,660 --> 00:02:10,380
+Meanwhile, the front-end dashboard is
+scanning the floor to see what's happening.
+
+27
+00:02:10,660 --> 00:02:15,960
+It uses a strict first-come, first-credited
+logic to pick the current active node.
+
+28
+00:02:16,420 --> 00:02:25,740
+Because the idle switch is still wearing that running badge, the scanner finds it
+first, stops looking, and leaves the actual working sampler completely in the dark.
+
+29
+00:02:26,460 --> 00:02:33,540
+Fixing this required a change to how nodes report their
+state, which arrived in ComfyUI pull request number 18160.
+
+30
+00:02:34,320 --> 00:02:41,320
+The developers added a new function called pending progress.
+It acts as an internal state auditor for the entire process.
+
+31
+00:02:41,840 --> 00:02:44,820
+In this state diagram, we see
+how the new auditor works.
+
+32
+00:02:45,460 --> 00:02:49,340
+When a lazy node asks for an
+uncomputed input and pauses,
+
+33
+00:02:50,040 --> 00:02:52,700
+pending progress intercepts
+the reporting pipeline.
+
+34
+00:02:53,260 --> 00:02:57,760
+The auditor forcefully strips the running badge
+off the node and replaces it with pending.
+
+35
+00:02:58,520 --> 00:03:02,460
+Watching the scanning logic sweep
+across this diagram, the fix is clear.
+
+36
+00:03:03,140 --> 00:03:06,400
+The front end is explicitly
+programmed to ignore pending nodes,
+
+37
+00:03:06,400 --> 00:03:10,920
+so the spotlight sweeps right past it,
+locking directly onto the running sampler.
+
+38
+00:03:11,740 --> 00:03:15,180
+By forcing the waiting node to
+explicitly declare its inactivity,
+
+39
+00:03:15,580 --> 00:03:18,240
+the front end can finally see
+the true source of the work.
+
+40
+00:03:18,960 --> 00:03:22,120
+With the patch merged, the visual
+timeline makes sense to the user.
+
+41
+00:03:22,660 --> 00:03:26,560
+The switch pauses, its command line
+progress bar properly closes out,
+
+42
+00:03:26,860 --> 00:03:29,680
+and the UI dashboard accurately
+points to the sampler.
+
+43
+00:03:30,160 --> 00:03:33,560
+When the sampler finishes its job
+and delivers the required input,
+
+44
+00:03:33,560 --> 00:03:37,320
+the switch clocks back in,
+restarts its running state,
+
+45
+00:03:37,640 --> 00:03:39,640
+and instantly completes its routing task.
+
+46
+00:03:40,400 --> 00:03:45,160
+Watching the progress bar hang at 0% early
+on made it look like the switch was broken,
+
+47
+00:03:45,440 --> 00:03:47,460
+or acting as a bottleneck
+for the whole system.
+
+48
+00:03:48,060 --> 00:03:52,300
+But in asynchronous programming, pausing
+to wait for data isn't a failure.
+
+49
+00:03:53,000 --> 00:03:56,320
+For a lazy node, waiting is the
+exact job it was designed to do.
+
+50
+00:03:56,880 --> 00:03:59,020
+It asks for one branch and steps aside.
+
+51
+00:03:59,700 --> 00:04:02,380
+The switch never slacked off,
+and the hardware never stalled.
+
+52
+00:04:02,440 --> 00:04:06,440
+The flaw was entirely in the limited
+vocabulary of the reporting system.
+
+53
+00:04:06,440 --> 00:04:10,780
+A back-end can execute millions
+of calculations flawlessly.
+
+54
+00:04:11,400 --> 00:04:16,540
+But if the interface lacks the precise state
+vocabulary, like a simple pending badge,
+
+55
+00:04:16,720 --> 00:04:21,500
+to tell the user what's actually happening,
+the software is still effectively lying.

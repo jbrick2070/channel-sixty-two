@@ -1,0 +1,61 @@
+1
+00:00:00,000 --> 00:00:02,000
+This is Helsinki, Finland.
+
+2
+00:00:02,000 --> 00:00:06,000
+It is Sunday, December
+20, 11.10 a.m. local time.
+
+3
+00:00:06,000 --> 00:00:09,000
+It is 4 degrees and light
+drizzle, feeling like 0 degrees.
+
+4
+00:00:09,000 --> 00:00:12,000
+Wind from the south at 17 km per hour.
+
+5
+00:00:12,000 --> 00:00:14,000
+Humidity is 94%.
+
+6
+00:00:14,000 --> 00:00:17,000
+The air quality index is 46, good.
+
+7
+00:00:17,000 --> 00:00:21,000
+Offshore, waves are 0.5 meters
+and the sea is 2 degrees.
+
+8
+00:00:21,000 --> 00:00:24,000
+No earthquakes of magnitude 2.
+
+9
+00:00:24,000 --> 00:00:27,000
+Five or more within 300 km this week.
+
+10
+00:00:27,000 --> 00:00:31,000
+Six aircraft are flying
+within 50 kilometers.
+
+11
+00:00:31,000 --> 00:00:34,000
+The highest is at 31,000 feet.
+
+12
+00:00:34,000 --> 00:00:37,000
+Sunset is at 3, 12 p.m.
+
+13
+00:00:37,000 --> 00:00:40,000
+Live pictures come from
+public cameras nearby.
+
+14
+00:00:40,000 --> 00:00:42,000
+A good day for a warm
+drink and a window seat.

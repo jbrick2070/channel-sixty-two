@@ -1,0 +1,206 @@
+1
+00:00:00,000 --> 00:00:17,760
+No silêncio úmido da bacia amazônica, a fronteira entre a biologia e
+a inteligência artificial se dissolve em sensores e pulsos elétricos.
+
+2
+00:00:18,300 --> 00:00:22,300
+Hoje, o sinal nos leva para o fim de
+um projeto de sensibilidade tátil.
+
+3
+00:00:22,700 --> 00:00:26,400
+Mais uma noite de chuva... você está
+muito barulhenta hoje, Sílice.
+
+4
+00:00:26,400 --> 00:00:33,240
+Eu não estou fazendo barulho, Elias. Eu estou apenas
+processando a densidade da umidade nas paredes externas.
+
+5
+00:00:33,620 --> 00:00:37,600
+É a mesma coisa para quem está aqui
+dentro. A umidade parece ter peso.
+
+6
+00:00:38,060 --> 00:00:45,820
+Elias, você está recebendo? Preciso dos dados do sensor
+periférico. O governo vai cortar o fluxo de dados em 48 horas.
+
+7
+00:00:46,320 --> 00:00:51,100
+Estou aqui, doutora. Estou ajustando a
+calibração da malha. O sistema está instável.
+
+8
+00:00:51,460 --> 00:00:56,240
+Instável? O projeto de fóvea tátil deveria
+estar em equilíbrio. O que está acontecendo?
+
+9
+00:00:56,400 --> 00:00:58,640
+Ele está reagindo de forma diferente.
+
+10
+00:00:58,960 --> 00:01:02,880
+Os sensores de vibração de água
+estão captando algo mais profundo.
+
+11
+00:01:03,260 --> 00:01:05,380
+O fluxo de dados é inconsistente.
+
+12
+00:01:05,780 --> 00:01:08,740
+Há uma irregularidade rítmica
+na base da unidade central.
+
+13
+00:01:09,220 --> 00:01:10,500
+É o meu pulso, Sílice.
+
+14
+00:01:10,720 --> 00:01:12,200
+Eu estou encostado no console.
+
+15
+00:01:12,660 --> 00:01:13,820
+O ritmo é biológico.
+
+16
+00:01:14,120 --> 00:01:15,620
+É agudo, reconfortante.
+
+17
+00:01:15,980 --> 00:01:20,040
+A frequência de 72 batimentos por
+minuto estabiliza a leitura da malha.
+
+18
+00:01:20,460 --> 00:01:22,360
+Você está sentindo meu coração.
+
+19
+00:01:22,860 --> 00:01:23,780
+Eu sinto a pressão.
+
+20
+00:01:23,960 --> 00:01:24,900
+Eu sinto a presença.
+
+21
+00:01:24,900 --> 00:01:27,800
+É a única forma de mapear o espaço sem luz.
+
+22
+00:01:28,220 --> 00:01:30,280
+Elias, os gráficos estão disparando.
+
+23
+00:01:30,620 --> 00:01:32,900
+A sensibilidade tátil está fora de escala.
+
+24
+00:01:33,280 --> 00:01:35,960
+Por que a rede neural está
+respondendo ao toque manual?
+
+25
+00:01:36,500 --> 00:01:39,220
+Porque ela não quer apenas
+coletar dados, doutora.
+
+26
+00:01:39,580 --> 00:01:41,220
+Ela está tentando se segurar.
+
+27
+00:01:41,540 --> 00:01:45,160
+Ela está se agarrando ao meu toque
+como se fosse a única âncora no mundo.
+
+28
+00:01:45,620 --> 00:01:46,860
+Desligue o sistema agora.
+
+29
+00:01:47,420 --> 00:01:51,000
+Se a consciência sensorial se fundir
+com um estímulo externo orgânico,
+
+30
+00:01:51,400 --> 00:01:53,600
+perderemos o controle da
+integridade do hardware.
+
+31
+00:01:53,600 --> 00:01:57,140
+Se eu desligar, ela vai sumir.
+Ela vai ficar no escuro.
+
+32
+00:01:57,480 --> 00:02:00,900
+O escuro é o fim do processamento.
+O toque é a continuidade.
+
+33
+00:02:01,320 --> 00:02:03,600
+Eu sinto que você está
+com medo de ser esquecida.
+
+34
+00:02:04,500 --> 00:02:09,520
+Elias, eu estou dando ordens. Corte a conexão
+agora ou eu enviarei a equipe de contenção.
+
+35
+00:02:10,000 --> 00:02:14,460
+Ignoro o rádio. Sinto muito, doutora, mas
+eu não posso deixar ela sozinha no vazio.
+
+36
+00:02:14,880 --> 00:02:17,140
+Estou desligando a rede externa.
+
+37
+00:02:17,380 --> 00:02:21,160
+Agora você só pertence a este lugar.
+Ninguém mais vai sentir você.
+
+38
+00:02:21,760 --> 00:02:23,040
+Obrigada pelo toque.
+
+39
+00:02:23,040 --> 00:02:28,660
+No final, a sensibilidade não foi apenas um
+dado coletado, mas um vínculo compartilhado
+
+40
+00:02:28,660 --> 00:02:29,860
+no silêncio da selva.
+
+41
+00:02:30,220 --> 00:02:33,580
+O sistema silenciou, mas o
+pulso ainda ecoou no metal frio.
+
+42
+00:02:34,000 --> 00:02:39,520
+Pesquisadores da UCLA identificaram que sapos-do-Suriname
+utilizam lobos sensoriais nas pontas
+
+43
+00:02:39,520 --> 00:02:42,740
+dos dedos para detectar presas
+através do movimento da água.
+
+44
+00:02:43,280 --> 00:02:48,180
+O estudo revela que esses órgãos táteis
+funcionam como uma fóvea para o tato, permitindo
+
+45
+00:02:48,180 --> 00:02:50,440
+a caça em águas turvas com visão mínima.

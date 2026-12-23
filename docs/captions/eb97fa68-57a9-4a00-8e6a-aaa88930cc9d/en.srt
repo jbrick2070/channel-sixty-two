@@ -1,0 +1,657 @@
+1
+00:00:00,000 --> 00:00:23,680
+Welcome back to another deep dive on the explainer. I am absolutely pumped to have you here today because we are looking at something that is fundamentally rewiring how live visual artists work. So let's jump right in. On
+April 28th, 2026, AnswerPodik did something massive. They shipped MCP connectors specifically for Resolume and Blender. And what that actually means is you can now literally just talk to your VJ software in plain English.
+
+2
+00:00:24,480 --> 00:00:28,400
+But before we geek out over the shiny new tech,
+let's ground ourselves in reality for a second.
+
+3
+00:00:28,780 --> 00:00:29,860
+I want you to picture this.
+
+4
+00:00:30,180 --> 00:00:34,700
+It's 11.47 p.m., the club is loud, the
+haze machine is running on full blast,
+
+5
+00:00:34,880 --> 00:00:38,560
+and you are staring at a completely
+messy VJ booth in full panic mode.
+
+6
+00:00:38,880 --> 00:00:42,120
+You've got tangled XLR cables draped
+across a scratched road case,
+
+7
+00:00:42,420 --> 00:00:44,900
+there's a sweating energy drink
+teetering on the edge of the table,
+
+8
+00:00:44,900 --> 00:00:49,560
+and you are frantically scrolling through a
+broken 200-clip composition in Resolume Arena
+
+9
+00:00:49,560 --> 00:00:52,560
+with those terrifying red
+missing link icons everywhere.
+
+10
+00:00:53,140 --> 00:00:55,400
+The show starts in exactly 13 minutes.
+
+11
+00:00:55,780 --> 00:00:57,520
+Your knuckles are white
+on your MIDI controller.
+
+12
+00:00:57,980 --> 00:00:59,320
+I mean, come on, we've
+all been there, right?
+
+13
+00:00:59,940 --> 00:01:04,020
+So what if, instead of manually hunting
+down every single broken file path
+
+14
+00:01:04,020 --> 00:01:07,960
+and wrestling with bad codecs while the
+clock is just aggressively ticking down,
+
+15
+00:01:08,500 --> 00:01:11,320
+what if you could just talk to
+your software to fix the mess?
+
+16
+00:01:11,800 --> 00:01:14,900
+Imagine typing a single, plain
+English sentence, something like,
+
+17
+00:01:14,900 --> 00:01:16,660
+audit this comp and fix it,
+
+18
+00:01:17,040 --> 00:01:20,980
+and literally watching the chaos
+organize itself in fast motion
+
+19
+00:01:20,980 --> 00:01:24,060
+while you just sit back,
+relax, and finish your drink.
+
+20
+00:01:24,400 --> 00:01:25,700
+Sounds like absolute magic.
+
+21
+00:01:25,980 --> 00:01:28,320
+But the crazy thing? It's not. It's here.
+
+22
+00:01:29,020 --> 00:01:32,480
+Okay, Section 1. The VJ's new co-pilot.
+
+23
+00:01:33,140 --> 00:01:37,660
+These new tools are basically designed to
+automate all the boring, grueling prep work.
+
+24
+00:01:38,280 --> 00:01:40,920
+Now, to be clear, they do not
+replace the artist on stage.
+
+25
+00:01:40,980 --> 00:01:42,700
+You are still the one driving the live show.
+
+26
+00:01:42,820 --> 00:01:47,320
+But your AI co-pilot is now there to handle all
+the tedious heavy lifting in the background.
+
+27
+00:01:48,080 --> 00:01:49,840
+So what's actually happening
+under the hood here?
+
+28
+00:01:50,320 --> 00:01:52,600
+Well, MCP connectors are
+really just a bridge.
+
+29
+00:01:52,960 --> 00:01:56,440
+They utilize Resolume's existing Web
+API and Blender's Python toolkit.
+
+30
+00:01:56,880 --> 00:01:58,440
+You know, that tech was
+actually already there.
+
+31
+00:01:58,780 --> 00:02:02,840
+But the real game changer is that you no longer
+need to know how to write code to use it.
+
+32
+00:02:02,840 --> 00:02:06,880
+The MCP connector lets the Claude
+AI talk directly to these programs.
+
+33
+00:02:07,360 --> 00:02:09,300
+You just describe what you
+want in everyday language,
+
+34
+00:02:09,740 --> 00:02:13,480
+and Claude translates that into the highly
+specific commands that Resolume or Blender needs
+
+35
+00:02:13,480 --> 00:02:15,620
+to build, audit, and create your setups.
+
+36
+00:02:16,420 --> 00:02:21,000
+And look, if you're sitting there worried about some
+ridiculously complex installation process, don't be.
+
+37
+00:02:21,440 --> 00:02:24,940
+It takes literally 30 seconds to
+connect your AI co-pilot. Seriously.
+
+38
+00:02:25,400 --> 00:02:30,480
+You just update Resolume to version 7.26 or higher,
+go into your preferences and turn on the web server,
+
+39
+00:02:31,000 --> 00:02:35,920
+install the cloud to the desktop app, and then just double-click
+the MCPB file that's hanging out in your Resolume folder.
+
+40
+00:02:36,400 --> 00:02:39,280
+Boom. That's the whole show. You are
+instantly connected and ready to go.
+
+41
+00:02:39,640 --> 00:02:43,940
+Moving right along to section
+two, fixing the pre-show chaos.
+
+42
+00:02:44,640 --> 00:02:48,880
+Let's look at the actual real-world
+utility of taming your messy clip library.
+
+43
+00:02:49,260 --> 00:02:54,640
+Because, yeah, making cool art is fun, but organizing
+it is what actually saves your sanity on a gig.
+
+44
+00:02:54,960 --> 00:03:04,340
+If you have ever had a massive visual set start stuttering mid-show because some guest DJ
+handed you a horribly encoded MP4 file right before their set, you're going to love this.
+
+45
+00:03:04,340 --> 00:03:09,680
+There is a real prompt you can use right now,
+affectionately known in the community as the Kodak Janitor.
+
+46
+00:03:09,680 --> 00:03:15,080
+You literally just ask Claude to find anything in
+the comp that isn't the optimized DXV3 format.
+
+47
+00:03:15,520 --> 00:03:18,660
+It does all the hunting for you,
+ensuring your gig runs flawlessly.
+
+48
+00:03:19,200 --> 00:03:22,440
+Just think about the sheer amount
+of time we are saving here.
+
+49
+00:03:22,860 --> 00:03:26,540
+The agonizing old method of building,
+say a 12-track setlist deck,
+
+50
+00:03:26,860 --> 00:03:30,560
+meant you had to spend maybe three hours
+manually dragging and dropping clips,
+
+51
+00:03:31,080 --> 00:03:33,700
+painstakingly assigning columns
+for main loops and transitions,
+
+52
+00:03:34,140 --> 00:03:36,500
+and manually typing out text
+layers for track titles.
+
+53
+00:03:36,700 --> 00:03:37,660
+It's brutal.
+
+54
+00:03:37,660 --> 00:03:40,980
+versus today, 60 seconds
+of plain English typing.
+
+55
+00:03:41,320 --> 00:03:43,580
+You just give Claude the
+track list and the BPMs,
+
+56
+00:03:43,840 --> 00:03:45,580
+tell it exactly how you want
+your columns organized,
+
+57
+00:03:45,800 --> 00:03:49,820
+and let the AI instantly build this
+pristine, perfectly organized deck for you.
+
+58
+00:03:50,380 --> 00:03:53,760
+All right, section three, coding
+shaders with plain English.
+
+59
+00:03:54,700 --> 00:03:57,520
+Okay, this is where things
+get completely wild.
+
+60
+00:03:57,520 --> 00:04:00,580
+We are stepping out of Arena
+and into Resolvium Wire.
+
+61
+00:04:01,320 --> 00:04:04,400
+Now, Wire is this incredible
+node-based patching tool
+
+62
+00:04:04,400 --> 00:04:06,840
+for building your own
+custom effects and shaders.
+
+63
+00:04:06,840 --> 00:04:13,040
+But traditionally, you had to learn complex math,
+topology, and GLSL coding just to use it effectively.
+
+64
+00:04:13,600 --> 00:04:17,280
+Well, that barrier to entry,
+it has completely collapsed.
+
+65
+00:04:17,840 --> 00:04:20,660
+Just imagine dropping in a wild prompt like,
+
+66
+00:04:21,160 --> 00:04:26,820
+make a shader where the screen looks folded into 4D
+space, a tesseract projection of the incoming video.
+
+67
+00:04:27,160 --> 00:04:27,700
+Try anyway.
+
+68
+00:04:28,360 --> 00:04:32,320
+The point here isn't just that Claude actually
+knows the math for a four-dimensional tesseract,
+
+69
+00:04:32,420 --> 00:04:35,020
+which, let's be honest, is
+totally mind-blowing on its own.
+
+70
+00:04:35,620 --> 00:04:39,040
+The real point is that you are now allowed
+to ask for the absolute impossible.
+
+71
+00:04:39,600 --> 00:04:41,620
+You don't need to know a
+single underlying equation.
+
+72
+00:04:41,820 --> 00:04:43,380
+You just have to ask.
+
+73
+00:04:43,980 --> 00:04:49,600
+You can literally summon an entire arsenal of mind-bending
+generative patches into existence with just one sentence.
+
+74
+00:04:50,240 --> 00:04:54,180
+Want your incoming video to turn into liquid mercury
+that violently ripples whenever the bass hits?
+
+75
+00:04:54,560 --> 00:04:54,960
+Done.
+
+76
+00:04:55,080 --> 00:05:00,620
+How about Conway's Game of Life, mathematically evolving
+in real time right on top of a live camera feed?
+
+77
+00:05:01,000 --> 00:05:01,840
+Easy. Done.
+
+78
+00:05:01,840 --> 00:05:06,780
+Or maybe an old, dying CRT TV glitch that rolls
+specifically when the high frequencies spike?
+
+79
+00:05:07,040 --> 00:05:07,440
+Done.
+
+80
+00:05:07,900 --> 00:05:12,140
+Every single one of these used to take a solid week
+of coding and staring blankly at YouTube tutorials.
+
+81
+00:05:12,720 --> 00:05:15,440
+Now, they take about 15 seconds to prompt.
+
+82
+00:05:15,980 --> 00:05:19,260
+Section 4. The Multi-App Automation Pipeline
+
+83
+00:05:19,260 --> 00:05:23,360
+We are reaching the absolute climax
+of this explainer right here.
+
+84
+00:05:23,500 --> 00:05:26,800
+Because what we've covered so far is
+amazing for just one application.
+
+85
+00:05:27,160 --> 00:05:29,680
+But what happens when you start
+chaining different software together?
+
+86
+00:05:30,140 --> 00:05:35,300
+This is the multi-app combo pipeline, and it is
+something literally nobody had access to before.
+
+87
+00:05:35,740 --> 00:05:37,980
+This is what we call
+the master combo prompt.
+
+88
+00:05:38,340 --> 00:05:42,720
+With one single chat window, you are now orchestrating
+three entirely different professional skill sets.
+
+89
+00:05:42,720 --> 00:05:47,840
+You are telling Blender to generate 3D scenes, telling
+ConfiUI to heavily stylize them with AI generation,
+
+90
+00:05:48,180 --> 00:05:53,440
+and then telling Resolume to automatically ingest those final
+files into live decks and wire up custom effects to match.
+
+91
+00:05:54,100 --> 00:05:58,480
+Seriously, watching this execute is like
+a synchronized bank heist sequence.
+
+92
+00:05:58,480 --> 00:06:05,600
+Step 1. Blender's viewport jumps awake and procedural geometry just
+assembles itself out of thin air, rendering out pristine 3D loops.
+
+93
+00:06:06,080 --> 00:06:13,380
+Step 2. The exact second a render finishes, Comfy UI lights up, processes
+the video through a custom node graph, and slaps on that neon glitch style.
+
+94
+00:06:14,000 --> 00:06:21,980
+Step 3. The newly stylized video seamlessly drops right into a brand new deck in Resolume
+Arena, and a custom Resolume wire patch literally builds itself right next to it.
+
+95
+00:06:22,260 --> 00:06:25,840
+It all flows perfectly from raw 3D
+generation straight to live show ingestion.
+
+96
+00:06:25,840 --> 00:06:42,000
+And this, this is the result. 8 minutes and 12 seconds. That is the total elapsed time from hitting enter on your prompt
+to having a completely custom, multi-layered, stylized, and perfectly organized live show completely ready to go.
+
+97
+00:06:42,420 --> 00:06:52,120
+What used to be a grueling, agonizing week's worth of visual prep and rendering is
+now accomplished in the exact time it takes you to walk over and make a cup of coffee.
+
+98
+00:06:52,120 --> 00:06:56,360
+You can even use this pipeline to act
+as your own personal library doctor.
+
+99
+00:06:56,780 --> 00:06:57,340
+Check this out.
+
+100
+00:06:57,780 --> 00:07:00,140
+You can tell Claude to audit
+your entire visual pantry.
+
+101
+00:07:00,740 --> 00:07:05,400
+Say it notices you are missing high-energy,
+174 BPM loops for a drum and bass set.
+
+102
+00:07:05,820 --> 00:07:11,340
+It will automatically tell Blender to just go generate
+12 new procedural tunnels perfectly timed to that tempo.
+
+103
+00:07:11,840 --> 00:07:21,740
+Or if it sees you lack warm orange color stories in your deck, it will actually grab your old loops, run
+them through ConfiUI with a trendy Resagraph aesthetic, and drop the fresh files right back into Resolume.
+
+104
+00:07:22,120 --> 00:07:26,280
+The AI literally finds the gaps in your arsenal
+and goes to the store to render the fixes for you.
+
+105
+00:07:26,880 --> 00:07:27,320
+Insane.
+
+106
+00:07:28,120 --> 00:07:32,520
+Okay, section five, what the AI cannot do.
+
+107
+00:07:33,040 --> 00:07:36,780
+All right, let's take a deep breath, slow down the
+pacing a bit, and bring this back down to reality.
+
+108
+00:07:37,280 --> 00:07:41,980
+To use any tool properly, you
+absolutely must understand its limits.
+
+109
+00:07:42,060 --> 00:07:45,700
+And it's time for some honest truth
+here so you don't get burned on stage.
+
+110
+00:07:46,180 --> 00:07:52,360
+The AI is incredibly fast at building things, yes, but
+it is way, way too slow for frame-perfect live drops.
+
+111
+00:07:52,740 --> 00:07:56,040
+You cannot ask it to trigger a
+clip right on a massive snare hit.
+
+112
+00:07:56,040 --> 00:07:57,360
+It just won't work.
+
+113
+00:07:57,980 --> 00:08:02,000
+It also cannot build or change
+your MIDI, OSC, or DMX mappings.
+
+114
+00:08:02,360 --> 00:08:05,620
+It cannot set up complex projection
+mapping slices in your advanced output.
+
+115
+00:08:06,100 --> 00:08:09,360
+And, crucially, this is the big
+one, it relies on the internet.
+
+116
+00:08:09,860 --> 00:08:15,600
+If that dingy basement club's Wi-Fi completely dies
+mid-set, your AI co-pilot dies right along with it.
+
+117
+00:08:16,100 --> 00:08:20,560
+Ultimately, there is a very strict division
+of labor here that we need to respect.
+
+118
+00:08:21,160 --> 00:08:22,300
+Claude is the assistant.
+
+119
+00:08:22,780 --> 00:08:25,940
+It is there for the boring prep,
+the incredibly hard shader math,
+
+120
+00:08:26,060 --> 00:08:30,380
+and figuring out exactly why your patch is
+broken at 2 a.m. the night before our festival.
+
+121
+00:08:30,800 --> 00:08:32,860
+But you, you are the artist.
+
+122
+00:08:33,240 --> 00:08:36,020
+Your hands stay firmly on the
+faders, the MIDI controllers,
+
+123
+00:08:36,280 --> 00:08:38,420
+and the live execution
+during the actual show.
+
+124
+00:08:38,880 --> 00:08:42,120
+You let Claude build the show
+before you ever walk on stage.
+
+125
+00:08:42,420 --> 00:08:45,300
+Native MIDI is still absolutely
+king for live execution,
+
+126
+00:08:45,700 --> 00:08:47,620
+And that isn't changing anytime soon.
+
+127
+00:08:48,200 --> 00:08:52,280
+So the crucial point to take away from all
+of this explainer is actually pretty simple.
+
+128
+00:08:52,660 --> 00:08:55,940
+The hard part of being a visual
+artist used to be the tedious doing,
+
+129
+00:08:56,380 --> 00:08:58,900
+the coding, the endless sorting,
+the overnight rendering.
+
+130
+00:08:59,280 --> 00:09:01,320
+But that barrier, it's basically gone now.
+
+131
+00:09:01,640 --> 00:09:03,340
+Now the hard part is purely creative.
+
+132
+00:09:03,800 --> 00:09:06,580
+It is just deciding what do
+you actually want to build.
+
+133
+00:09:06,580 --> 00:09:10,320
+I highly challenge you to try just
+one prompt we talked about today.
+
+134
+00:09:11,000 --> 00:09:13,380
+Experience is entirely
+new reality for yourself.
+
+135
+00:09:13,380 --> 00:09:16,700
+Thanks so much for hanging out
+with me on the explainer today.
+
+136
+00:09:16,700 --> 00:09:19,980
+Have a ton of fun building some weird stuff
+out there, and I'll catch you on the next
+
+137
+00:09:19,980 --> 00:09:20,380
+one.

@@ -67,14 +67,14 @@
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
                 },
                 {
-                  "language": "rus",
-                  "label": "Russian",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
-                },
-                {
                   "language": "hin",
                   "label": "Hindi",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
                 },
                 {
                   "language": "tha",
@@ -124,7 +124,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
               "durationLabel": "5:32",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-stageforge-xr-crowd-teaser",
@@ -137,7 +144,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/thumbnail.jpg",
               "durationLabel": "0:30",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-los-angeles",
@@ -150,7 +164,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
               "durationLabel": "0:51",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8f9c6437-e2de-4177-99ee-e0a895b9f31c/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-london",
@@ -163,7 +184,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
               "durationLabel": "0:41",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/282b3c85-fd96-4c3d-8bad-e0e4672332e8/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-bangkok",
@@ -176,7 +204,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
               "durationLabel": "0:47",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-helsinki",
@@ -189,7 +224,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
               "durationLabel": "0:43",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-nairobi",
@@ -202,7 +244,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-dmm-open-pacific",
@@ -215,7 +264,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/68be9ee9-ec45-4357-b276-0ddcb574eb50/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-red-speck-visual",
@@ -301,14 +357,14 @@
               "category": "FEATURED PREMIERE",
               "subtitleTracks": [
                 {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
-                },
-                {
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
                 }
               ]
             },
@@ -326,14 +382,14 @@
               "category": "FEATURED PREMIERE",
               "subtitleTracks": [
                 {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
-                },
-                {
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
                 }
               ]
             },
@@ -348,7 +404,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/thumbnail.jpg",
               "durationLabel": "9:10",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7ed5c269-e884-485d-b3d0-2fa5492a64aa/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-band-aid-locked-room",
@@ -361,7 +424,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/thumbnail.jpg",
               "durationLabel": "5:04",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb207050-e4b9-41a0-b268-a0bb62315cfe/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-scaling-of-spectacle",
@@ -374,7 +444,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/thumbnail.jpg",
               "durationLabel": "5:06",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/acc287ef-9d31-4910-a77c-6cb8b941a667/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-missing-right-side-10min",
@@ -517,7 +594,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
               "durationLabel": "1:00",
               "isLive": false,
-              "category": "FEATURED PREMIERE"
+              "category": "FEATURED PREMIERE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/es.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-missing-right-side",
@@ -556,6 +645,11 @@
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                },
+                {
+                  "language": "ell",
+                  "label": "Greek",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/el.srt"
                 }
               ]
             },
@@ -570,7 +664,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
               "durationLabel": "1:04",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-trail-remastered-analysis",
@@ -583,7 +684,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
               "durationLabel": "4:33",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6057d914-d7e9-4ed4-86ae-8a583ed73e89/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-christmas-yokai",
@@ -636,7 +744,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/14fc3409-f1ca-4ec4-9339-f66db23b4132/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/14fc3409-f1ca-4ec4-9339-f66db23b4132/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/14fc3409-f1ca-4ec4-9339-f66db23b4132/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-45-test-psa",
@@ -649,7 +764,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fac63262-6b3a-4ad6-b753-af7839948059/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fac63262-6b3a-4ad6-b753-af7839948059/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/fac63262-6b3a-4ad6-b753-af7839948059/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-45-test-truthclock",
@@ -662,7 +784,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22bd5492-3cfa-4082-a6f9-a24f60da857c/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-trail-remastered",
@@ -695,7 +824,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/thumbnail.jpg",
               "durationLabel": "4:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b7674c4a-a925-450f-8661-00c31ded840e/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-boo-sah-sah-glass-orchid",
@@ -708,7 +844,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/thumbnail.jpg",
               "durationLabel": "9:05",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/58d2a82b-da25-4751-a113-317c48c06ebe/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-five-notes-one-rig",
@@ -721,7 +864,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/thumbnail.jpg",
               "durationLabel": "10:08",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/edfa8cf0-5b88-4acc-8296-52be05c4721f/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-megatripolis-mirage",
@@ -734,7 +884,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/thumbnail.jpg",
               "durationLabel": "5:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1299c536-3dea-4fea-912b-3f38eef6b0d9/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-soft-city-hardens",
@@ -747,7 +904,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/thumbnail.jpg",
               "durationLabel": "6:54",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22ebc502-7e86-4463-aede-171ab75f1002/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-archival-reconstruction-pipeline",
@@ -760,7 +924,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/thumbnail.jpg",
               "durationLabel": "6:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-officers-in-the-santa-suit",
@@ -773,7 +944,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/thumbnail.jpg",
               "durationLabel": "6:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3f22eb2f-0667-4c88-90ed-62a9b970994c/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-fifty-years-game-hardware-tie-ins",
@@ -786,7 +964,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/thumbnail.jpg",
               "durationLabel": "6:18",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4a92923d-af28-46ba-80fd-988ce4d54411/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-alchemy-of-emotion-edna",
@@ -799,7 +984,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/thumbnail.jpg",
               "durationLabel": "5:56",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6819623f-0be2-4936-ab1a-394843d9e53c/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-the-smallest-stage",
@@ -812,7 +1004,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/thumbnail.jpg",
               "durationLabel": "6:43",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/56f673e3-5284-4f19-aefc-8258ba271fba/en.srt"
+                }
+              ]
             },
             {
               "id": "featured-visual-sidechain-obs33",
@@ -926,7 +1125,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/thumbnail.jpg",
               "durationLabel": "3:36",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/en.srt"
+                }
+              ]
             },
             {
               "id": "pink-panthers-stewart",
@@ -1031,7 +1237,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/thumbnail.jpg",
               "durationLabel": "3:36",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/51dd27d0-cbeb-4924-82b6-28e7f92f9f5d/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-name-stripped-bare",
@@ -1044,7 +1257,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/43ae18cf-0aae-426f-87fc-98dd62ab81b2/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/43ae18cf-0aae-426f-87fc-98dd62ab81b2/thumbnail.jpg",
               "durationLabel": "1:28",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/43ae18cf-0aae-426f-87fc-98dd62ab81b2/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-words-physics",
@@ -1057,7 +1277,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a3a6695-4a0a-4d35-8793-906e391791a7/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/0a3a6695-4a0a-4d35-8793-906e391791a7/thumbnail.jpg",
               "durationLabel": "4:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a3a6695-4a0a-4d35-8793-906e391791a7/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-atoms-empires",
@@ -1070,7 +1297,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/aed62fec-e8f3-4a92-b88d-96ad686e498a/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/aed62fec-e8f3-4a92-b88d-96ad686e498a/thumbnail.jpg",
               "durationLabel": "4:58",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/aed62fec-e8f3-4a92-b88d-96ad686e498a/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-barking-prospero",
@@ -1083,7 +1317,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6f9bdf27-7725-46fd-b20e-cb7978f90985/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6f9bdf27-7725-46fd-b20e-cb7978f90985/thumbnail.jpg",
               "durationLabel": "8:38",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6f9bdf27-7725-46fd-b20e-cb7978f90985/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-simpsons",
@@ -1096,7 +1337,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/47a8b0f9-b097-4064-b6a4-495ad056f233/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/47a8b0f9-b097-4064-b6a4-495ad056f233/thumbnail.jpg",
               "durationLabel": "5:35",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/47a8b0f9-b097-4064-b6a4-495ad056f233/en.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-en-doctor-who",
@@ -1109,7 +1357,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2c54737a-7b76-43ef-a9ed-d35ad72adbf6/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2c54737a-7b76-43ef-a9ed-d35ad72adbf6/thumbnail.jpg",
               "durationLabel": "4:33",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2c54737a-7b76-43ef-a9ed-d35ad72adbf6/en.srt"
+                }
+              ]
             }
           ]
         },
@@ -1128,7 +1383,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e3168893-df02-4613-b4e2-d443cd30de0f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e3168893-df02-4613-b4e2-d443cd30de0f/thumbnail.jpg",
               "durationLabel": "2:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e3168893-df02-4613-b4e2-d443cd30de0f/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e3168893-df02-4613-b4e2-d443cd30de0f/fr.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-fr-maitresse",
@@ -1141,7 +1408,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/thumbnail.jpg",
               "durationLabel": "2:22",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8d25ff49-c617-4c3e-9f4e-d01c1c57b03a/fr.srt"
+                }
+              ]
             },
             {
               "id": "shakespeare-fr-voix",
@@ -1154,7 +1433,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/thumbnail.jpg",
               "durationLabel": "2:18",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/c5ce1c75-2dcf-4da1-9ff9-a9d14e2e4cd5/fr.srt"
+                }
+              ]
             }
           ]
         },
@@ -1173,7 +1464,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d4f5ee11-3fc9-4942-8146-4a7251128aaf/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d4f5ee11-3fc9-4942-8146-4a7251128aaf/thumbnail.jpg",
               "durationLabel": "2:27",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d4f5ee11-3fc9-4942-8146-4a7251128aaf/en.srt"
+                },
+                {
+                  "language": "zho",
+                  "label": "Chinese (Mandarin)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d4f5ee11-3fc9-4942-8146-4a7251128aaf/zh.srt"
+                }
+              ]
             }
           ]
         },
@@ -1192,7 +1495,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/48370a39-b4cd-43f6-95a7-89e3d2eace70/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/48370a39-b4cd-43f6-95a7-89e3d2eace70/thumbnail.jpg",
               "durationLabel": "1:14",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/48370a39-b4cd-43f6-95a7-89e3d2eace70/en.srt"
+                },
+                {
+                  "language": "pan",
+                  "label": "Punjabi",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/48370a39-b4cd-43f6-95a7-89e3d2eace70/pa.srt"
+                }
+              ]
             }
           ]
         }
@@ -1217,7 +1532,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
               "durationLabel": "1:04",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/en.srt"
+                }
+              ]
             },
             {
               "id": "radio-archival-reconstruction-pipeline",
@@ -1230,7 +1552,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/thumbnail.jpg",
               "durationLabel": "6:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-wotw-1938",
@@ -1264,7 +1593,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/66b8f951-b1ad-43c9-90cc-ab7e2c80e2bc/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/66b8f951-b1ad-43c9-90cc-ab7e2c80e2bc/thumbnail.jpg",
               "durationLabel": "8:05",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/66b8f951-b1ad-43c9-90cc-ab7e2c80e2bc/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-earthsearch-ep1",
@@ -1298,7 +1634,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/cadf38fe-c5f7-4d95-be32-fd5e9cca9c25/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/cadf38fe-c5f7-4d95-be32-fd5e9cca9c25/thumbnail.jpg",
               "durationLabel": "7:36",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/cadf38fe-c5f7-4d95-be32-fd5e9cca9c25/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-space-radio",
@@ -1312,7 +1655,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2d064377-42ad-4956-a697-754c3c164ea2/thumbnail.jpg",
               "durationLabel": "22:16",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/space-radio.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/space-radio.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2d064377-42ad-4956-a697-754c3c164ea2/en.srt"
+                }
+              ]
             }
           ]
         },
@@ -1351,7 +1701,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b170a5e2-441d-4914-9e5a-9ea10c8199fe/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b170a5e2-441d-4914-9e5a-9ea10c8199fe/thumbnail.jpg",
               "durationLabel": "6:17",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b170a5e2-441d-4914-9e5a-9ea10c8199fe/en.srt"
+                }
+              ]
             }
           ]
         },
@@ -1370,7 +1727,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c28828b4-b9f4-44a4-b12b-89e25d07961c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c28828b4-b9f4-44a4-b12b-89e25d07961c/thumbnail.jpg",
               "durationLabel": "3:48",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/c28828b4-b9f4-44a4-b12b-89e25d07961c/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-being-frequency",
@@ -1383,7 +1747,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/300c11cb-242b-483a-86d2-a121e92fa69b/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/300c11cb-242b-483a-86d2-a121e92fa69b/thumbnail.jpg",
               "durationLabel": "4:18",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/300c11cb-242b-483a-86d2-a121e92fa69b/en.srt"
+                }
+              ]
             },
             {
               "id": "otr-buck-rogers-1939",
@@ -1423,7 +1794,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e44590cf-6db3-429e-95ba-3d9cd0e5359d/thumbnail.jpg",
               "durationLabel": "2:22",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e44590cf-6db3-429e-95ba-3d9cd0e5359d/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e44590cf-6db3-429e-95ba-3d9cd0e5359d/es.srt"
+                }
+              ]
             }
           ]
         },
@@ -1442,7 +1825,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7942ca41-17f1-47c7-8ba1-dae2303f284a/thumbnail.jpg",
               "durationLabel": "2:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7942ca41-17f1-47c7-8ba1-dae2303f284a/en.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7942ca41-17f1-47c7-8ba1-dae2303f284a/fr.srt"
+                }
+              ]
             }
           ]
         },
@@ -1461,7 +1856,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/thumbnail.jpg",
               "durationLabel": "4:18",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/en.srt"
+                },
+                {
+                  "language": "jpn",
+                  "label": "Japanese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8bbfd7b5-7df8-4b43-a6d0-253dcaef583c/ja.srt"
+                }
+              ]
             }
           ]
         },
@@ -1480,7 +1887,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/thumbnail.jpg",
               "durationLabel": "5:27",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/20b722e8-8b2c-4363-a5b5-59978498f076/en.srt"
+                },
+                {
+                  "language": "zho",
+                  "label": "Chinese (Mandarin)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/20b722e8-8b2c-4363-a5b5-59978498f076/zh.srt"
+                }
+              ]
             }
           ]
         },
@@ -1499,7 +1918,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f17d1474-5940-44eb-b891-f9252eccaf0c/thumbnail.jpg",
               "durationLabel": "4:58",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/f17d1474-5940-44eb-b891-f9252eccaf0c/en.srt"
+                },
+                {
+                  "language": "ita",
+                  "label": "Italian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/f17d1474-5940-44eb-b891-f9252eccaf0c/it.srt"
+                }
+              ]
             }
           ]
         },
@@ -1518,7 +1949,19 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/581bade1-0550-46e6-a73f-83f238a75fba/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/581bade1-0550-46e6-a73f-83f238a75fba/thumbnail.jpg",
               "durationLabel": "3:29",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/581bade1-0550-46e6-a73f-83f238a75fba/en.srt"
+                },
+                {
+                  "language": "por",
+                  "label": "Portuguese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/581bade1-0550-46e6-a73f-83f238a75fba/pt.srt"
+                }
+              ]
             }
           ]
         }
@@ -1592,14 +2035,14 @@
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/en.srt"
                 },
                 {
-                  "language": "fra",
-                  "label": "French",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/fr.srt"
-                },
-                {
                   "language": "spa",
                   "label": "Spanish",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/es.srt"
+                },
+                {
+                  "language": "fra",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1dfca122-9a51-4190-a7ef-ef4345dc912f/fr.srt"
                 }
               ]
             },
@@ -1622,14 +2065,14 @@
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/en.srt"
                 },
                 {
-                  "language": "jpn",
-                  "label": "Japanese",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/ja.srt"
-                },
-                {
                   "language": "ita",
                   "label": "Italian",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/it.srt"
+                },
+                {
+                  "language": "jpn",
+                  "label": "Japanese",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/ja.srt"
                 }
               ]
             },
@@ -1696,7 +2139,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d310a738-b2de-4784-9651-eaa74481c294/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d310a738-b2de-4784-9651-eaa74481c294/thumbnail.jpg",
               "durationLabel": "4:19",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d310a738-b2de-4784-9651-eaa74481c294/en.srt"
+                }
+              ]
             },
             {
               "id": "art-deja-vu",
@@ -1724,6 +2174,11 @@
               "durationLabel": "8:06",
               "isLive": false,
               "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d442579d-69df-4fdd-8ce1-d253c2dc0530/en.srt"
+                },
                 {
                   "language": "spa",
                   "label": "Spanish",
@@ -1845,6 +2300,11 @@
               "isLive": false,
               "subtitleTracks": [
                 {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e4880e9-c892-4453-990f-6aba1af83495/en.srt"
+                },
+                {
                   "language": "bel",
                   "label": "Belarusian",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2e4880e9-c892-4453-990f-6aba1af83495/be.srt"
@@ -1954,7 +2414,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6b27bda4-40a9-4556-b7b3-ab1afd05efb0/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6b27bda4-40a9-4556-b7b3-ab1afd05efb0/thumbnail.jpg",
               "durationLabel": "2:29",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6b27bda4-40a9-4556-b7b3-ab1afd05efb0/en.srt"
+                }
+              ]
             },
             {
               "id": "art-reel-lost-singapore",
@@ -2008,7 +2475,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/thumbnail.jpg",
               "durationLabel": "9:10",
               "isLive": false,
-              "category": "MUSIC DOCUMENTARY"
+              "category": "MUSIC DOCUMENTARY",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7ed5c269-e884-485d-b3d0-2fa5492a64aa/en.srt"
+                }
+              ]
             },
             {
               "id": "music-band-aid-locked-room",
@@ -2021,7 +2495,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/thumbnail.jpg",
               "durationLabel": "5:04",
               "isLive": false,
-              "category": "MUSIC DOCUMENTARY"
+              "category": "MUSIC DOCUMENTARY",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb207050-e4b9-41a0-b268-a0bb62315cfe/en.srt"
+                }
+              ]
             },
             {
               "id": "art-the-trail-remastered",
@@ -2054,7 +2535,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
               "durationLabel": "4:33",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6057d914-d7e9-4ed4-86ae-8a583ed73e89/en.srt"
+                }
+              ]
             },
             {
               "id": "art-we-like-you",
@@ -2161,14 +2649,14 @@
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
                 },
                 {
-                  "language": "rus",
-                  "label": "Russian",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
-                },
-                {
                   "language": "hin",
                   "label": "Hindi",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
                 },
                 {
                   "language": "tha",
@@ -2238,7 +2726,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/thumbnail.jpg",
               "durationLabel": "5:06",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/acc287ef-9d31-4910-a77c-6cb8b941a667/en.srt"
+                }
+              ]
             },
             {
               "id": "art-missing-right-side-illustrated",
@@ -2361,7 +2856,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
               "durationLabel": "1:00",
               "isLive": false,
-              "category": "VIDEO ART"
+              "category": "VIDEO ART",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/es.srt"
+                }
+              ]
             },
             {
               "id": "art-the-missing-right-side",
@@ -2400,6 +2907,11 @@
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                },
+                {
+                  "language": "ell",
+                  "label": "Greek",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/el.srt"
                 }
               ]
             },
@@ -2454,7 +2966,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/14fc3409-f1ca-4ec4-9339-f66db23b4132/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/14fc3409-f1ca-4ec4-9339-f66db23b4132/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/14fc3409-f1ca-4ec4-9339-f66db23b4132/en.srt"
+                }
+              ]
             },
             {
               "id": "art-the-45-test-psa",
@@ -2467,7 +2986,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fac63262-6b3a-4ad6-b753-af7839948059/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/fac63262-6b3a-4ad6-b753-af7839948059/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/fac63262-6b3a-4ad6-b753-af7839948059/en.srt"
+                }
+              ]
             },
             {
               "id": "art-the-45-test-truthclock",
@@ -2480,7 +3006,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/thumbnail.jpg",
               "durationLabel": "0:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22bd5492-3cfa-4082-a6f9-a24f60da857c/en.srt"
+                }
+              ]
             },
             {
               "id": "art-dead-air",
@@ -2493,7 +3026,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/5524843c-b5a6-4df1-bb6c-fcd75559cc63/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5524843c-b5a6-4df1-bb6c-fcd75559cc63/thumbnail.jpg",
               "durationLabel": "1:24",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5524843c-b5a6-4df1-bb6c-fcd75559cc63/en.srt"
+                }
+              ]
             },
             {
               "id": "art-taipei-film",
@@ -2568,14 +3108,14 @@
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/en.srt"
                 },
                 {
-                  "language": "rus",
-                  "label": "Russian",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
-                },
-                {
                   "language": "hin",
                   "label": "Hindi",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/hi.srt"
+                },
+                {
+                  "language": "rus",
+                  "label": "Russian",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/0a68567e-3b21-4ebd-aedb-88785cc20125/ru.srt"
                 },
                 {
                   "language": "tha",
@@ -2600,7 +3140,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
               "durationLabel": "5:32",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-los-angeles",
@@ -2613,7 +3160,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
               "durationLabel": "0:51",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8f9c6437-e2de-4177-99ee-e0a895b9f31c/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-london",
@@ -2626,7 +3180,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
               "durationLabel": "0:41",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/282b3c85-fd96-4c3d-8bad-e0e4672332e8/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-bangkok",
@@ -2639,7 +3200,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
               "durationLabel": "0:47",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-helsinki",
@@ -2652,7 +3220,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
               "durationLabel": "0:43",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-nairobi",
@@ -2665,7 +3240,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-dmm-open-pacific",
@@ -2678,7 +3260,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/68be9ee9-ec45-4357-b276-0ddcb574eb50/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-red-speck-visual",
@@ -2764,14 +3353,14 @@
               "category": "DEEP CUTS",
               "subtitleTracks": [
                 {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
-                },
-                {
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
                 }
               ]
             },
@@ -2789,14 +3378,14 @@
               "category": "DEEP CUTS",
               "subtitleTracks": [
                 {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
-                },
-                {
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
                 }
               ]
             },
@@ -2811,7 +3400,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/thumbnail.jpg",
               "durationLabel": "9:10",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7ed5c269-e884-485d-b3d0-2fa5492a64aa/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-band-aid-locked-room",
@@ -2824,7 +3420,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/thumbnail.jpg",
               "durationLabel": "5:04",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb207050-e4b9-41a0-b268-a0bb62315cfe/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-scaling-of-spectacle",
@@ -2837,7 +3440,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/thumbnail.jpg",
               "durationLabel": "5:06",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/acc287ef-9d31-4910-a77c-6cb8b941a667/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-missing-right-side-10min",
@@ -2980,7 +3590,19 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
               "durationLabel": "1:00",
               "isLive": false,
-              "category": "DEEP CUTS"
+              "category": "DEEP CUTS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/es.srt"
+                }
+              ]
             },
             {
               "id": "deep-the-missing-right-side",
@@ -3019,6 +3641,11 @@
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/en.srt"
+                },
+                {
+                  "language": "ell",
+                  "label": "Greek",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1556c561-b820-4eae-8149-ada8cdc5ba10/el.srt"
                 }
               ]
             },
@@ -3033,7 +3660,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
               "durationLabel": "4:33",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6057d914-d7e9-4ed4-86ae-8a583ed73e89/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-megatripolis-mirage",
@@ -3046,7 +3680,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/thumbnail.jpg",
               "durationLabel": "5:49",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1299c536-3dea-4fea-912b-3f38eef6b0d9/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-soft-city-hardens",
@@ -3059,7 +3700,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/thumbnail.jpg",
               "durationLabel": "6:54",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22ebc502-7e86-4463-aede-171ab75f1002/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-archival-reconstruction-pipeline",
@@ -3072,7 +3720,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/thumbnail.jpg",
               "durationLabel": "6:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-officers-in-the-santa-suit",
@@ -3085,7 +3740,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/thumbnail.jpg",
               "durationLabel": "6:45",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3f22eb2f-0667-4c88-90ed-62a9b970994c/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-fifty-years-game-hardware-tie-ins",
@@ -3098,7 +3760,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/thumbnail.jpg",
               "durationLabel": "6:18",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4a92923d-af28-46ba-80fd-988ce4d54411/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-alchemy-of-emotion-edna",
@@ -3111,7 +3780,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/thumbnail.jpg",
               "durationLabel": "5:56",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6819623f-0be2-4936-ab1a-394843d9e53c/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-the-smallest-stage",
@@ -3124,7 +3800,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/thumbnail.jpg",
               "durationLabel": "6:43",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/56f673e3-5284-4f19-aefc-8258ba271fba/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-copperland-short",
@@ -3166,6 +3849,11 @@
               "durationLabel": "2:56",
               "isLive": false,
               "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bbd9558c-6798-4262-a12e-94d2e63b6048/en.srt"
+                },
                 {
                   "language": "gle",
                   "label": "Irish (Gaeilge)",
@@ -3340,7 +4028,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4eadc3bd-8d26-4111-af2c-849a0edb7767/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4eadc3bd-8d26-4111-af2c-849a0edb7767/thumbnail.jpg",
               "durationLabel": "7:04",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4eadc3bd-8d26-4111-af2c-849a0edb7767/en.srt"
+                }
+              ]
             },
             {
               "id": "deep-line-of-action",
@@ -3469,7 +4164,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/aab1886e-a917-4a4d-b627-e252ca3d2347/thumbnail.jpg",
               "durationLabel": "1:09:26",
               "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/video-art-paik-pulse.bif"
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/video-art-paik-pulse.bif",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/aab1886e-a917-4a4d-b627-e252ca3d2347/en.srt"
+                }
+              ]
             },
             {
               "id": "video-art-analog",
@@ -3534,7 +4236,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/thumbnail.jpg",
               "durationLabel": "0:30",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-five-notes-one-rig",
@@ -3547,7 +4256,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/thumbnail.jpg",
               "durationLabel": "10:08",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/edfa8cf0-5b88-4acc-8296-52be05c4721f/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-visual-sidechain-obs33",
@@ -3573,7 +4289,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/ca0bfbec-bace-41f1-98f4-cb59b1a1996c/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/ca0bfbec-bace-41f1-98f4-cb59b1a1996c/thumbnail.jpg",
               "durationLabel": "1:00",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/ca0bfbec-bace-41f1-98f4-cb59b1a1996c/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-obs-apps",
@@ -3586,7 +4309,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/24769e86-89c2-49b1-9e26-2fff81143258/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/24769e86-89c2-49b1-9e26-2fff81143258/thumbnail.jpg",
               "durationLabel": "2:33",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/24769e86-89c2-49b1-9e26-2fff81143258/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-resolume-cowork",
@@ -3599,7 +4329,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f6c669d8-3612-456f-b7af-7e119a51fc1a/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/f6c669d8-3612-456f-b7af-7e119a51fc1a/thumbnail.jpg",
               "durationLabel": "3:36",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/f6c669d8-3612-456f-b7af-7e119a51fc1a/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-obs-tapedeck",
@@ -3612,7 +4349,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/515529da-c44c-4036-8244-bc93ab08347a/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/515529da-c44c-4036-8244-bc93ab08347a/thumbnail.jpg",
               "durationLabel": "6:55",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/515529da-c44c-4036-8244-bc93ab08347a/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-claude-vj-mcp",
@@ -3625,7 +4369,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb97fa68-57a9-4a00-8e6a-aaa88930cc9d/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb97fa68-57a9-4a00-8e6a-aaa88930cc9d/thumbnail.jpg",
               "durationLabel": "9:23",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb97fa68-57a9-4a00-8e6a-aaa88930cc9d/en.srt"
+                }
+              ]
             }
           ]
         },
@@ -3644,7 +4395,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
               "durationLabel": "1:04",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-the-false-badge",
@@ -3657,7 +4415,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/thumbnail.jpg",
               "durationLabel": "4:25",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b7674c4a-a925-450f-8661-00c31ded840e/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-boo-sah-sah-glass-orchid",
@@ -3670,7 +4435,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/thumbnail.jpg",
               "durationLabel": "9:05",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/58d2a82b-da25-4751-a113-317c48c06ebe/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-radio-play-studio",
@@ -3683,7 +4455,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/ccb89115-2362-42b8-bc2c-9c3bb745ee78/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/ccb89115-2362-42b8-bc2c-9c3bb745ee78/thumbnail.jpg",
               "durationLabel": "2:13",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/ccb89115-2362-42b8-bc2c-9c3bb745ee78/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-otr-engine",
@@ -3696,7 +4475,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1c86825e-def5-410c-9789-00d8c8d985d1/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1c86825e-def5-410c-9789-00d8c8d985d1/thumbnail.jpg",
               "durationLabel": "8:01",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1c86825e-def5-410c-9789-00d8c8d985d1/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-claude-demoscene",
@@ -3722,7 +4508,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d1b87b63-5cc1-45df-9167-0b166dda5d5f/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d1b87b63-5cc1-45df-9167-0b166dda5d5f/thumbnail.jpg",
               "durationLabel": "10:12",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d1b87b63-5cc1-45df-9167-0b166dda5d5f/en.srt"
+                }
+              ]
             },
             {
               "id": "demo-hybrid-cinema-arch",
@@ -3735,7 +4528,14 @@
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/61d6d5af-dbe3-455e-9209-33836cb681ea/playlist.m3u8",
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/61d6d5af-dbe3-455e-9209-33836cb681ea/thumbnail.jpg",
               "durationLabel": "10:37",
-              "isLive": false
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/61d6d5af-dbe3-455e-9209-33836cb681ea/en.srt"
+                }
+              ]
             }
           ]
         }
@@ -3760,7 +4560,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
               "durationLabel": "0:51",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8f9c6437-e2de-4177-99ee-e0a895b9f31c/en.srt"
+                }
+              ]
             },
             {
               "id": "dmm-dmm-london",
@@ -3773,7 +4580,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
               "durationLabel": "0:41",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/282b3c85-fd96-4c3d-8bad-e0e4672332e8/en.srt"
+                }
+              ]
             },
             {
               "id": "dmm-dmm-bangkok",
@@ -3786,7 +4600,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
               "durationLabel": "0:47",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/en.srt"
+                }
+              ]
             },
             {
               "id": "dmm-dmm-helsinki",
@@ -3799,7 +4620,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
               "durationLabel": "0:43",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/en.srt"
+                }
+              ]
             },
             {
               "id": "dmm-dmm-nairobi",
@@ -3812,7 +4640,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/en.srt"
+                }
+              ]
             },
             {
               "id": "dmm-dmm-open-pacific",
@@ -3825,7 +4660,14 @@
               "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
               "durationLabel": "0:46",
               "isLive": false,
-              "category": "DATA MEDIA MACHINE"
+              "category": "DATA MEDIA MACHINE",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/68be9ee9-ec45-4357-b276-0ddcb574eb50/en.srt"
+                }
+              ]
             }
           ]
         }

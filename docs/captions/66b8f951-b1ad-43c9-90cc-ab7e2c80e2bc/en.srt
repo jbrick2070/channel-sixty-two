@@ -1,0 +1,523 @@
+1
+00:00:00,000 --> 00:00:09,400
+On October 30, 1938, the Mercury Theater on the Air interrupted
+a Sunday evening music broadcast with news of a Martian invasion.
+
+2
+00:00:10,280 --> 00:00:12,400
+The performance birthed a cultural legend.
+
+3
+00:00:13,060 --> 00:00:14,460
+A panicked United States.
+
+4
+00:00:15,000 --> 00:00:16,900
+Terrified citizens fleeing into the streets.
+
+5
+00:00:17,400 --> 00:00:20,220
+A nation completely fooled by a radio play.
+
+6
+00:00:21,120 --> 00:00:23,380
+The print media quickly
+solidified this narrative.
+
+7
+00:00:24,120 --> 00:00:27,380
+Newspapers across the country
+printed stories of mass hysteria,
+
+8
+00:00:27,900 --> 00:00:32,060
+elevating a single radio broadcast
+into an alleged nationwide emergency.
+
+9
+00:00:32,860 --> 00:00:37,120
+To understand the actual scale of the event, we
+have to look at this breakdown of the audience.
+
+10
+00:00:37,800 --> 00:00:41,060
+A ratings survey that evening
+reached about 5,000 households.
+
+11
+00:00:41,660 --> 00:00:44,280
+Roughly 2% reported listening
+to the Wells program.
+
+12
+00:00:45,020 --> 00:00:50,900
+Furthermore, the survey measured who had tuned in, not
+who actually believed the broadcast or took action.
+
+13
+00:00:51,180 --> 00:00:54,600
+A large headline can easily
+describe a small audience.
+
+14
+00:00:54,600 --> 00:00:59,520
+A little over 10 years later, the story
+aired again, this time in Ecuador.
+
+15
+00:01:00,280 --> 00:01:04,080
+Radio Quito staged its own
+invasion on February 12, 1949,
+
+16
+00:01:04,740 --> 00:01:07,840
+complete with local place names
+and official-sounding voices.
+
+17
+00:01:08,600 --> 00:01:10,600
+When the station announced
+the invasion was a fiction,
+
+18
+00:01:11,200 --> 00:01:15,760
+a crowd gathered outside the building shared by
+the radio station and the newspaper El Comercio.
+
+19
+00:01:16,500 --> 00:01:20,420
+The mob attacked, the building burned,
+and people trapped inside died.
+
+20
+00:01:21,140 --> 00:01:25,040
+The death toll remains disputed, but
+the fatal outcome is a documented fact.
+
+21
+00:01:25,800 --> 00:01:28,000
+Two broadcasts, separated by a decade.
+
+22
+00:01:28,620 --> 00:01:31,080
+One generated a lasting myth of mass panic.
+
+23
+00:01:31,500 --> 00:01:33,340
+The other ended in a fatal fire.
+
+24
+00:01:34,180 --> 00:01:40,080
+Both events trace directly back to a single
+text, H.G. Wells' 1897 serialized novel.
+
+25
+00:01:40,460 --> 00:01:46,420
+These radically different outcomes require more explanation
+than simply swapping Woking for New Jersey or Quito.
+
+26
+00:01:47,080 --> 00:01:49,800
+We have to look closely at the
+mechanics of the story itself,
+
+27
+00:01:49,800 --> 00:01:53,520
+and what happens to an audience
+when those mechanics change hands.
+
+28
+00:01:54,220 --> 00:01:59,580
+The 1938 radio adaptation succeeded by impersonating
+the ordinary furniture of broadcasting.
+
+29
+00:02:00,300 --> 00:02:04,880
+It used weather reports, dance music,
+and sudden, interrupted bulletins
+
+30
+00:02:04,880 --> 00:02:09,100
+to shrink the distance between a
+fictional event and a live microphone.
+
+31
+00:02:09,940 --> 00:02:12,560
+The actors knew exactly what
+an emergency sounded like.
+
+32
+00:02:13,260 --> 00:02:18,400
+Frank Reddick, playing the doomed reporter,
+studied recorded audio of the Hindenburg disaster
+
+33
+00:02:18,400 --> 00:02:24,560
+to manufacture the authentic cadence of a person
+watching a catastrophe unfold in real time.
+
+34
+00:02:25,360 --> 00:02:29,880
+Move the story to a physical stage, and the
+psychological contract changes completely.
+
+35
+00:02:30,660 --> 00:02:35,520
+In live theater, the audience watches a Foley
+artist smash a cabbage or rattle sheet metal.
+
+36
+00:02:36,220 --> 00:02:38,980
+The listener is no longer
+blindly trapped in an emergency.
+
+37
+00:02:39,620 --> 00:02:42,280
+They are invited to watch
+the illusion being built.
+
+38
+00:02:42,560 --> 00:02:47,860
+In 2017, an opera in Los Angeles connected
+the stage directly to the street.
+
+39
+00:02:48,400 --> 00:02:53,980
+The performance bridged the Walt Disney Concert Hall
+with three former air raid siren sites around the city.
+
+40
+00:02:54,560 --> 00:02:58,060
+The audience's institution of
+reassurance became part of the staging,
+
+41
+00:02:58,660 --> 00:03:02,780
+using the city's actual defunct
+emergency system to narrate the attack.
+
+42
+00:03:03,200 --> 00:03:06,220
+A comic book hands the controls
+directly to the consumer.
+
+43
+00:03:06,780 --> 00:03:12,740
+A single panel can make a fighting machine massive,
+while the page turn acts as a physical delay mechanism.
+
+44
+00:03:13,500 --> 00:03:18,120
+The reader decides how long a city remains in
+danger, simply by choosing when to flip the page.
+
+45
+00:03:18,400 --> 00:03:21,680
+The choice of medium dictates
+the terms of engagement.
+
+46
+00:03:22,240 --> 00:03:26,560
+It decides whether the audience is a helpless
+victim waiting for the next radio bulletin,
+
+47
+00:03:26,560 --> 00:03:32,300
+a spectator analyzing a theatrical illusion,
+or the operator controlling the pacing.
+
+48
+00:03:32,940 --> 00:03:35,320
+Every adaptation has to
+answer a central question.
+
+49
+00:03:35,860 --> 00:03:36,760
+Who can act?
+
+50
+00:03:37,420 --> 00:03:43,040
+Giving a character a front-row seat to the destruction is
+entirely different from giving them the power to stop it.
+
+51
+00:03:43,700 --> 00:03:47,320
+Wells handed his original narrative
+to an unnamed civilian writer.
+
+52
+00:03:47,320 --> 00:03:50,880
+He possessed no military authority
+and no scientific expertise.
+
+53
+00:03:51,620 --> 00:03:57,680
+His only available actions were to observe the ruin
+of Surrey, lose his family in the chaos, and run.
+
+54
+00:03:58,380 --> 00:04:03,660
+The 1953 film adaptation upgraded the protagonist
+to a scientist backed by the military.
+
+55
+00:04:04,380 --> 00:04:07,540
+They analyze the alien blood
+and deploy atomic weapons.
+
+56
+00:04:08,140 --> 00:04:09,800
+The result is identical.
+
+57
+00:04:10,440 --> 00:04:16,380
+Even with the highest level of human technology, the defenders
+remain entirely helpless against the Martian shields.
+
+58
+00:04:17,240 --> 00:04:23,840
+Steven Spielberg's 2005 film shrank the viewpoint back down to
+a single, unreliable father trying to protect his children.
+
+59
+00:04:24,620 --> 00:04:32,240
+Set against a distinctly post-9-11 landscape of ash and missing
+person flyers, the goal is no longer defeating the enemy.
+
+60
+00:04:32,780 --> 00:04:35,740
+The goal is keeping two kids
+alive on a blocked highway.
+
+61
+00:04:36,120 --> 00:04:42,720
+To see how drastically this agency can shift, look
+at this interface from a 1998 PC strategy game.
+
+62
+00:04:42,720 --> 00:04:48,660
+The player is no longer a fleeing civilian.
+They are handed a command cursor and an army,
+
+63
+00:04:49,200 --> 00:04:53,840
+tasked with managing resources, directing
+troops, and actively destroying the invaders.
+
+64
+00:04:54,480 --> 00:04:59,780
+By changing who holds the camera, adapters
+rewrite the core vulnerability of the premise.
+
+65
+00:05:00,460 --> 00:05:05,180
+A story engineered to demonstrate human
+powerlessness easily converts into a fantasy
+
+66
+00:05:05,180 --> 00:05:10,380
+of strategic control. The story contains
+a second highly variable component,
+
+67
+00:05:10,380 --> 00:05:12,800
+The mechanism that ends the invasion.
+
+68
+00:05:13,640 --> 00:05:16,960
+In 1898, Wells killed his
+Martians with Earth's bacteria.
+
+69
+00:05:17,700 --> 00:05:23,280
+He explained this sudden biological reprieve by combining
+religious language with the mechanics of natural selection,
+
+70
+00:05:23,820 --> 00:05:27,920
+attributing survival to humanity's long
+evolutionary history of disease exposure.
+
+71
+00:05:28,480 --> 00:05:33,480
+This side-by-side comparison shows how
+the 1953 film edited that explanation.
+
+72
+00:05:34,020 --> 00:05:38,700
+The microbes still defeat the aliens, but the
+film deletes the Darwinian passage entirely.
+
+73
+00:05:38,700 --> 00:05:46,580
+The camera lingers on churches and prayers, using the exact same
+bacteria to deliver a story of pure providential intervention.
+
+74
+00:05:47,460 --> 00:05:49,480
+Other versions discard
+the bacteria altogether.
+
+75
+00:05:50,140 --> 00:05:54,400
+Television series place the aliens in dormancy
+so they can return for another season.
+
+76
+00:05:55,120 --> 00:05:57,920
+Comic books introduce
+human-engineered biological weapons.
+
+77
+00:05:58,560 --> 00:06:01,500
+Video games demand traditional
+military campaign victories.
+
+78
+00:06:02,080 --> 00:06:04,680
+The famous conclusion is a mechanical part.
+
+79
+00:06:05,100 --> 00:06:07,880
+swapped in and out to satisfy
+the requirements of a franchise,
+
+80
+00:06:08,260 --> 00:06:12,900
+or to validate whatever a specific era
+believes about biology, faith, and survival.
+
+81
+00:06:13,740 --> 00:06:18,020
+In 1940, H.G. Wells and Orson
+Welles met in San Antonio
+
+82
+00:06:18,020 --> 00:06:22,700
+to discuss the massive, sprawling mythology
+that had grown out of their separate works.
+
+83
+00:06:23,500 --> 00:06:25,720
+We can map that mythology on this matrix.
+
+84
+00:06:26,300 --> 00:06:30,260
+By plotting the different agents—the
+civilian, the scientist, the player—
+
+85
+00:06:30,260 --> 00:06:33,720
+against the altered endings, we
+see the true utility of the story.
+
+86
+00:06:34,420 --> 00:06:38,100
+The parts can be retained,
+exchanged, or inverted entirely.
+
+87
+00:06:39,120 --> 00:06:44,780
+The critic Darko Suvin used the term cognitive
+estrangement to describe how science fiction operates.
+
+88
+00:06:45,340 --> 00:06:47,840
+It takes a familiar world
+and makes it strange,
+
+89
+00:06:48,360 --> 00:06:52,940
+forcing the audience to re-examine the rules,
+causes, and consequences of their own society.
+
+90
+00:06:53,400 --> 00:06:56,620
+The Matrix proves the durability
+of that estrangement.
+
+91
+00:06:57,280 --> 00:07:02,280
+The exact same alien tripods have been deployed
+to argue that imperialism is monstrous,
+
+92
+00:07:02,280 --> 00:07:07,680
+that military technology is useless, and that
+humanity can shoot its way out of an apocalypse.
+
+93
+00:07:08,480 --> 00:07:11,300
+The story accommodates all of
+these incompatible claims.
+
+94
+00:07:12,300 --> 00:07:14,240
+We are tracking three separate clocks.
+
+95
+00:07:14,920 --> 00:07:18,560
+The original magazine serial has
+been in the world for 129 years.
+
+96
+00:07:19,120 --> 00:07:20,780
+The published book is 128.
+
+97
+00:07:21,700 --> 00:07:26,560
+In October 2026, the Orson Welles
+broadcast marks its 88th anniversary.
+
+98
+00:07:27,520 --> 00:07:31,120
+At the end of the novel, the narrator
+finds his wife alive and returns home.
+
+99
+00:07:31,680 --> 00:07:33,440
+But he remains permanently haunted,
+
+100
+00:07:33,920 --> 00:07:37,640
+walking the populated streets of London
+and remembering them completely empty.
+
+101
+00:07:38,420 --> 00:07:41,500
+The trauma does not erase itself
+just because the enemy is dead.
+
+102
+00:07:41,980 --> 00:07:43,440
+The timeline is not closed.
+
+103
+00:07:44,080 --> 00:07:47,220
+Development schedules for video
+games, concert tours, and films
+
+104
+00:07:47,220 --> 00:07:49,140
+continue to advertise new landings.
+
+105
+00:07:49,660 --> 00:07:51,120
+The outlines wait on the horizon.
+
+106
+00:07:51,880 --> 00:07:53,360
+A story survives this long
+
+107
+00:07:53,360 --> 00:07:56,700
+because generations keep finding
+a different part unresolved.
+
+108
+00:07:57,460 --> 00:07:58,660
+The city is still there.
+
+109
+00:07:59,240 --> 00:08:00,700
+And the cylinders keep falling.

@@ -1,0 +1,22 @@
+1
+00:00:01,000 --> 00:00:08,800
+Eight and a half months of hard-boiled Python, 7,400
+commits, and a rainbow rookie who strolled right past it.
+
+2
+00:00:13,000 --> 00:00:17,300
+7,400 commits, 316 Python files.
+
+3
+00:00:18,100 --> 00:00:23,540
+Oi, Governor, I passed every bleeding unit test.
+Tell them I'm spotless, boss. Zero finding.
+
+4
+00:00:30,000 --> 00:00:48,260
+Hang on, you knocked up 707 nodes in
+one night with four lines of Python.
+
+5
+00:00:48,260 --> 00:00:51,880
+Zero Python, darling. Pure core JSON.

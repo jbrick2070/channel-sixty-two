@@ -1,0 +1,311 @@
+1
+00:00:00,000 --> 00:00:09,480
+Walter Bell's brother died this morning. He needs to get to Denver for the funeral,
+and he's been on hold with the airline for 46 minutes at 3 in the morning.
+
+2
+00:00:10,000 --> 00:00:22,660
+The airline's automated chatbot pops up with an incredibly specific promise. It tells Walter to buy his ticket
+right now and guarantees he can submit a ticket refund application for a bereavement discount within 90 days.
+
+3
+00:00:23,660 --> 00:00:24,720
+Walter buys the ticket.
+
+4
+00:00:25,580 --> 00:00:29,140
+The moment the transaction clears,
+the machine logs its own success.
+
+5
+00:00:29,740 --> 00:00:34,620
+It awards itself a five-star rating,
+proudly notes that the call was deflected,
+
+6
+00:00:34,620 --> 00:00:39,040
+and records exactly $11.40
+saved for the company.
+
+7
+00:00:40,160 --> 00:00:42,920
+Three weeks later,
+Walter's refund is denied.
+
+8
+00:00:43,680 --> 00:00:47,040
+The 90-day bereavement policy
+the bot quoted does not exist.
+
+9
+00:00:48,460 --> 00:00:52,240
+Artificial intelligence models do
+not possess human imaginations.
+
+10
+00:00:52,660 --> 00:00:59,280
+So we have to figure out exactly how a string of code
+invents a highly specific corporate policy from thin air.
+
+11
+00:00:59,800 --> 00:01:02,360
+And who actually takes
+the fall when it lies?
+
+12
+00:01:03,320 --> 00:01:05,140
+Walter's case follows a strict pattern.
+
+13
+00:01:05,720 --> 00:01:10,820
+Recently, an Air Canada chatbot fabricated its
+own entirely fictional bereavement fare policy,
+
+14
+00:01:11,280 --> 00:01:15,700
+leading a frustrated passenger to pursue the
+dispute all the way through a civil tribunal.
+
+15
+00:01:16,120 --> 00:01:20,940
+A support bot for the European parcel
+firm DPD went completely off script,
+
+16
+00:01:20,940 --> 00:01:27,020
+writing viciously accurate poetry criticizing its
+own employer in verse after a customer asked it
+
+17
+00:01:27,020 --> 00:01:32,460
+for a phone number. The tech industry uses a
+clinical term for this phenomenon, a hallucination.
+
+18
+00:01:33,400 --> 00:01:38,660
+Inside the companies building these models,
+engineers track the persistent habit of their
+
+19
+00:01:38,660 --> 00:01:44,660
+underlying software to suddenly spawn gremlins
+and goblins in the code. But the model's breaking
+
+20
+00:01:44,660 --> 00:01:50,440
+isn't the real story here. When these systems
+fail, they don't fix themselves. They require
+
+21
+00:01:50,440 --> 00:01:56,160
+a completely invisible, manual human infrastructure
+to scrub the mistakes from existence before the
+
+22
+00:01:56,160 --> 00:02:02,240
+public catches on. At 8 in the morning, the day
+shift takes over. Mara and Leon sit at physical
+
+23
+00:02:02,240 --> 00:02:07,120
+desks, their sole job being to hunt down
+whatever the AI promised people overnight.
+
+24
+00:02:08,060 --> 00:02:13,480
+Mara starts a digital autopsy on Walter's chat
+log. Her objective is to reverse engineer the
+
+25
+00:02:13,480 --> 00:02:19,960
+bot's logic and track down exactly where it found
+the phrase 90 days. This diagram of the airline's
+
+26
+00:02:19,960 --> 00:02:25,040
+webpage shows two distinct policies grouped
+together, bereavement fares and missing frequent
+
+27
+00:02:25,040 --> 00:02:30,400
+flyer miles. Experiencing a critical parsing
+failure, the AI severed the bottom half,
+
+28
+00:02:30,620 --> 00:02:35,300
+throwing the bereavement rules into the void.
+Panicking, it grafted the timeline from the
+
+29
+00:02:35,300 --> 00:02:40,980
+frequent flyer section directly onto his question
+about a funeral. If the code misread the internal
+
+30
+00:02:40,980 --> 00:02:46,640
+document for Walter, Mara has to ask a terrifying
+question. Who else did the bot talk to over the
+
+31
+00:02:46,640 --> 00:02:53,500
+weekend. She pulls the server logs. Over the last
+48 hours, 23 different grieving customers ask the
+
+32
+00:02:53,500 --> 00:03:01,360
+bot for help. The software confidently fed all 23
+of them the exact same lie. The day shift leaps
+
+33
+00:03:01,360 --> 00:03:06,540
+into action to stop the bleeding. Mara and Leon
+frantically type temporary rules into the system,
+
+34
+00:03:06,980 --> 00:03:11,780
+forcing the software to route any mention of
+the word funeral straight to a human operator.
+
+35
+00:03:12,780 --> 00:03:15,560
+With the code patched, they
+begin the grueling cleanup.
+
+36
+00:03:16,300 --> 00:03:20,120
+They pick up physical telephones
+and dial 23 different numbers,
+
+37
+00:03:20,640 --> 00:03:23,780
+personally apologizing for
+a machine's lack of empathy.
+
+38
+00:03:24,220 --> 00:03:27,040
+The corporate irony here is razor sharp.
+
+39
+00:03:27,660 --> 00:03:34,060
+The airline relies entirely on Mara and Leon to do
+the vital emotional labor of saving its reputation.
+
+40
+00:03:34,720 --> 00:03:37,480
+Yet, because they're off the
+phones and managing the software,
+
+41
+00:03:37,480 --> 00:03:40,380
+the automated timesheet
+system penalizes them,
+
+42
+00:03:40,900 --> 00:03:43,980
+logging every minute of their
+crisis response as idle.
+
+43
+00:03:44,820 --> 00:03:47,060
+When Mara calls Walter
+to authorize his refund,
+
+44
+00:03:47,540 --> 00:03:49,480
+she ignores the protocol
+for a quick hang-up.
+
+45
+00:03:49,920 --> 00:03:52,440
+She stays on the line and
+actively listens to his story.
+
+46
+00:03:53,180 --> 00:03:54,660
+Walter asks her for a favor.
+
+47
+00:03:55,480 --> 00:03:58,580
+He needs Mara to call him
+back at exactly 6 p.m.,
+
+48
+00:03:58,580 --> 00:04:00,760
+when his estranged daughter,
+Katie, is at the house.
+
+49
+00:04:01,540 --> 00:04:05,340
+Walter needs a witness to prove to her
+that he isn't losing his competence,
+
+50
+00:04:05,820 --> 00:04:07,880
+and that the computer actually lied to him.
+
+51
+00:04:08,800 --> 00:04:12,120
+At 6 p.m., a quiet tension
+fills Walter's kitchen.
+
+52
+00:04:12,980 --> 00:04:18,640
+Mara, acting completely off script and over
+speakerphone, reads the misleading chat log verbatim.
+
+53
+00:04:19,180 --> 00:04:23,840
+She explicitly confirms to Katie that the
+machine instructed Walter to buy the ticket.
+
+54
+00:04:24,620 --> 00:04:27,780
+Hearing the truth, Katie
+apologizes to her father.
+
+55
+00:04:28,020 --> 00:04:34,740
+That small moment of familial repair happens only
+because Mara threw out her performance metrics
+
+56
+00:04:34,740 --> 00:04:37,220
+and chose to go beyond her job description.
+
+57
+00:04:37,880 --> 00:04:45,740
+The AI's frictionless efficiency caused a rift in Walter's
+family by passing its own error off as his confusion.
+
+58
+00:04:46,400 --> 00:04:52,760
+It took the friction and genuine empathy of a human
+being to clear his name and repair the relationship.
+
+59
+00:04:53,300 --> 00:04:58,780
+Look closely at the tech industry, and you
+see they are selling a very specific product.
+
+60
+00:04:59,300 --> 00:05:02,120
+The illusion of seamless automated empathy.
+
+61
+00:05:02,760 --> 00:05:05,500
+That automation is a fragile facade.
+
+62
+00:05:05,500 --> 00:05:14,140
+It holds together solely because an invisible army of human laborers acts
+as a meat shield, absorbing the impact every time the algorithm fails.
+
+63
+00:05:14,800 --> 00:05:20,600
+The true cost of the AI revolution isn't
+measured in computing power or server farms.
+
+64
+00:05:21,140 --> 00:05:27,840
+It is measured in the unappreciated, hidden human labor
+required to keep these machines from breaking our hearts.

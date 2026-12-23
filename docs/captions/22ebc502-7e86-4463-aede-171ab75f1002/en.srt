@@ -1,0 +1,374 @@
+1
+00:00:00,160 --> 00:00:05,280
+Somewhere in the literature on postmodernism,
+there's supposed to be a passage about people
+
+2
+00:00:05,280 --> 00:00:10,720
+getting knifed on their way home from the theater.
+Money, apparently, had very little to do with it.
+
+3
+00:00:11,400 --> 00:00:17,260
+The source was Jonathan Rabin's 1974 account of
+London, where he ranked the floodlit concrete of
+
+4
+00:00:17,260 --> 00:00:23,060
+the South Bank Arts Complex as a prime spot for
+unprovoked assaults. The usual explanation for
+
+5
+00:00:23,060 --> 00:00:28,880
+these attacks was robbery, but Rabin offered a
+different motive. Unfortunately, the extract in
+
+6
+00:00:28,880 --> 00:00:33,640
+the research notes stopped exactly as he was
+getting to it. To understand Rabin's London,
+
+7
+00:00:33,880 --> 00:00:40,180
+we have to look at this 3D wireframe map. Rabin
+called his book Soft City. He argued that the
+
+8
+00:00:40,180 --> 00:00:45,560
+real layout of a metropolis isn't found in a
+census or on a grid, but in the psychological
+
+9
+00:00:45,560 --> 00:00:50,440
+map you carry in your head. He lived near
+Islington, and dropping in on friends six
+
+10
+00:00:50,440 --> 00:00:56,840
+miles away was casual. But visiting friends in
+Clapham, just three miles away, felt like a proper
+
+11
+00:00:56,840 --> 00:01:02,780
+journey because it required crossing the River
+Thames. On his private map, London ended at the
+
+12
+00:01:02,780 --> 00:01:08,800
+water. That subjective geography meant habit
+and myth could stretch an evening out by miles.
+
+13
+00:01:09,620 --> 00:01:14,620
+When someone steps out of a play, they are softened
+by the performance. They step onto a pavement
+
+14
+00:01:14,620 --> 00:01:21,080
+where everyone gets to decide what face to show.
+A theater program held in a stranger's hand acts
+
+15
+00:01:21,080 --> 00:01:26,700
+as a prop, signaling who they are trying to be
+and dictating how you read their intentions in
+
+16
+00:01:26,700 --> 00:01:32,940
+the dark. A person arrived in the capital, chose
+a persona, and the streets gradually set around
+
+17
+00:01:32,940 --> 00:01:38,980
+that choice like a mold. The ground yielded
+to whoever walked across it. 15 years later,
+
+18
+00:01:38,980 --> 00:01:44,580
+the Marxist geographer David Harvey looked
+underneath that same pavement. By 1989,
+
+19
+00:01:45,120 --> 00:01:49,800
+the post-war boom had collapsed. Instead of
+pedestrians freely choosing their styles,
+
+20
+00:01:50,320 --> 00:01:55,400
+Harvey saw factories closing, replaced by
+shorter production runs and temporary contracts.
+
+21
+00:01:56,160 --> 00:02:01,200
+From the factory floor, you see exactly how
+little time a worker has to finish a sleeve
+
+22
+00:02:01,200 --> 00:02:04,280
+before the next fashion
+trend arrives just in time.
+
+23
+00:02:05,040 --> 00:02:10,840
+This diagram highlights a specific edit on page 6 of
+Harvey's textbook, The Condition of Postmodernity.
+
+24
+00:02:11,440 --> 00:02:15,640
+Harvey quotes Rabin heavily, using him as
+a seismograph for the changing economy.
+
+25
+00:02:15,940 --> 00:02:20,640
+But right in the middle of a quotation about
+people failing to read each other on the street,
+
+26
+00:02:21,200 --> 00:02:24,100
+Harvey inserts the word
+violence in square brackets,
+
+27
+00:02:24,500 --> 00:02:27,480
+framing the interaction entirely
+around economic conflict.
+
+28
+00:02:28,100 --> 00:02:32,940
+If you try to track down that remembered paragraph about
+the murdered theatergoer from the beginning of our story,
+
+29
+00:02:33,320 --> 00:02:34,440
+you run into a problem.
+
+30
+00:02:35,080 --> 00:02:37,320
+It isn't actually in any of these texts.
+
+31
+00:02:38,140 --> 00:02:41,260
+Rabin describes the South Bank
+Theater and mentions wallets.
+
+32
+00:02:41,800 --> 00:02:43,680
+Harvey adds the concept of violence.
+
+33
+00:02:43,840 --> 00:02:47,600
+To find an actual victim, you
+have to pull a third book.
+
+34
+00:02:48,140 --> 00:02:49,920
+Stuart Hall's Policing the Crisis.
+
+35
+00:02:49,920 --> 00:02:55,920
+which documents the 1972 stabbing of a widower
+named Arthur Hills near Waterloo Station.
+
+36
+00:02:56,680 --> 00:03:02,540
+On the shelf, these are completely different
+projects—an urban memoir, a Marxist economic
+
+37
+00:03:02,540 --> 00:03:09,420
+critique, and a study of police racism. But if
+you slide the books together, your mind naturally
+
+38
+00:03:09,420 --> 00:03:15,580
+stitches Hall's victim, Rabin's location, and
+Harvey's structural violence into one seamless
+
+39
+00:03:15,580 --> 00:03:21,740
+story. We invent a single concrete memory of
+a historical event from authors who were each
+
+40
+00:03:21,740 --> 00:03:26,940
+looking at a different fragment of the street.
+Hall's team tracked the Arthur Hills case into
+
+41
+00:03:26,940 --> 00:03:31,800
+the Daily Mirror. The paper described Hills
+fighting back against his attackers, but there
+
+42
+00:03:31,800 --> 00:03:37,540
+were no eyewitnesses. The only verifiable fact
+was that an elderly man had died on the street.
+
+43
+00:03:38,080 --> 00:03:43,820
+The police supplied the press with a phrase, a
+mugging gone wrong. The word mugging had just
+
+44
+00:03:43,820 --> 00:03:49,760
+traveled over from America, carrying a heavy load
+of prepackaged scenery. It helped turn young black
+
+45
+00:03:49,760 --> 00:03:54,640
+men into the public face of crime during an
+economic crisis. By the time the next young
+
+46
+00:03:54,640 --> 00:04:00,580
+pedestrians stepped onto the pavement, the media
+had already written his script. Theoretical maps
+
+47
+00:04:00,580 --> 00:04:06,600
+have their own blind spots. In 1991, geographer
+Doreen Massey noticed a pattern in how Harvey
+
+48
+00:04:06,600 --> 00:04:12,060
+wrote about movement. In his cultural examples,
+male characters get to travel back and forth
+
+49
+00:04:12,060 --> 00:04:17,840
+between different worlds. They get a journey. The
+women simply get to be places for the men to visit.
+
+50
+00:04:18,780 --> 00:04:23,720
+If we follow a woman leaving the theater, her
+choices are different. She might want to take
+
+51
+00:04:23,720 --> 00:04:28,420
+the scenic route along the river with a friend,
+but if someone expects her back by 10 o'clock,
+
+52
+00:04:28,420 --> 00:04:34,100
+she turns toward the station. You have to follow
+her inside her home to find the clock that actually
+
+53
+00:04:34,100 --> 00:04:40,760
+made the decision. The soft city Robin described
+in the 70s was giving way. Media panics and
+
+54
+00:04:40,760 --> 00:04:45,760
+domestic schedules acted as invisible walls,
+narrowing the possibilities of the street and
+
+55
+00:04:45,760 --> 00:04:52,060
+locking pedestrians into rigid, predetermined
+paths. Fast forward to the South Bank in 2026.
+
+56
+00:04:52,740 --> 00:04:58,040
+A restaurant, a gig economy delivery writer, and
+a hungry customer all find each other on the exact
+
+57
+00:04:58,040 --> 00:05:04,420
+same digital map, coordinated by what researchers
+call platform urbanism. This animation illustrates
+
+58
+00:05:04,420 --> 00:05:10,180
+the reality of that transaction. On the customer's
+phone, a glowing dot glides smoothly along an
+
+59
+00:05:10,180 --> 00:05:15,920
+optimized route. The algorithm assumes a
+frictionless world. But down in the freezing rain,
+
+60
+00:05:16,340 --> 00:05:21,780
+the rider has to find a place to lock the bicycle,
+navigate a wet paper bag, and figure out which of
+
+61
+00:05:21,780 --> 00:05:27,180
+two identical unmarked doors belongs to the stage
+door. The dot has been standing completely still
+
+62
+00:05:27,180 --> 00:05:33,100
+for two minutes. According to the interface,
+the job is effectively over. The person that dot
+
+63
+00:05:33,100 --> 00:05:38,960
+represents has been working the entire time,
+trying to force the physical world to match the
+
+64
+00:05:38,960 --> 00:05:44,680
+digital promise. The environment no longer bends
+to the person walking through it. The interface
+
+65
+00:05:44,680 --> 00:05:50,920
+calculates the route, estimates the time, and
+lights up the turn on the screen. The city has
+
+66
+00:05:50,920 --> 00:05:55,440
+hardened entirely, predicting your movement
+before your foot even touches the curb.
+
+67
+00:05:56,220 --> 00:06:02,420
+Which brings us back to that broken page of
+research from 1974. Finding a complete copy
+
+68
+00:06:02,420 --> 00:06:08,660
+of Rabban's book reveals what David Harvey cut
+out. In the exact spot where Harvey inserted
+
+69
+00:06:08,660 --> 00:06:15,680
+violence to fit his economic model, Rabban had
+originally written The Envies. Rabban wondered
+
+70
+00:06:15,680 --> 00:06:19,500
+if the people coming out of the theater were
+targeted simply because they looked like they
+
+71
+00:06:19,500 --> 00:06:26,080
+had enjoyed themselves. A good evening shows on a
+person's face. He suspected that raw, subjective
+
+72
+00:06:26,080 --> 00:06:32,180
+envy was a far stronger motive for a street
+assault than simple financial greed. We know
+
+73
+00:06:32,180 --> 00:06:37,180
+exactly who benefits in Harvey's structural
+model. But in Rabanne's version, we can actually
+
+74
+00:06:37,180 --> 00:06:43,200
+ask who the envies are. Algorithms and academic
+theories are excellent at mapping aggregate
+
+75
+00:06:43,200 --> 00:06:48,320
+human behavior. But if you want to know why
+a stranger on the pavement is smiling, you
+
+76
+00:06:48,320 --> 00:06:50,120
+still have to walk over and ask.

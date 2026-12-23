@@ -1,0 +1,769 @@
+1
+00:00:00,000 --> 00:00:04,820
+Welcome to The Explainer. So glad you're joining
+us today. We're going to be unpacking a really
+
+2
+00:00:04,820 --> 00:00:08,860
+fascinating architectural blueprint for the
+future of cinema. We're talking about a brand
+
+3
+00:00:08,860 --> 00:00:13,160
+new exhibition model, a structural solution
+that's designed to give the absolute explosion
+
+4
+00:00:13,160 --> 00:00:18,880
+of generative AI film a permanent, physical, and
+crucially sustainable home. Let's just jump right
+
+5
+00:00:18,880 --> 00:00:24,760
+in. Okay, let's dive into this because we're
+looking at a pretty stark paradox here. On one
+
+6
+00:00:24,760 --> 00:00:29,180
+hand, you have these fully equipped, massive
+physical cinemas sitting right in the middle
+
+7
+00:00:29,180 --> 00:00:35,200
+of Los Angeles, with, say, 240 completely empty
+seats. I mean, the lease is active, the popcorn
+
+8
+00:00:35,200 --> 00:00:41,240
+machine is literally warm, but the room itself?
+Totally unused. And then, on the exact opposite
+
+9
+00:00:41,240 --> 00:00:46,040
+end of the spectrum, maybe just a few miles
+away, you have this massive flood of unscreened,
+
+10
+00:00:46,040 --> 00:00:51,340
+wild, incredibly innovative short films being
+rendered out on laptops by a huge community of
+
+11
+00:00:51,340 --> 00:00:55,800
+independent creators. To really wrap our
+heads around the scale we're dealing with,
+
+12
+00:00:55,800 --> 00:00:57,780
+Just consider the number 50,000.
+
+13
+00:00:58,240 --> 00:01:04,700
+That is the estimated number of AI-generated short films
+that were submitted to festivals just between 2024 and 2025.
+
+14
+00:01:05,400 --> 00:01:06,360
+Over 50,000!
+
+15
+00:01:07,000 --> 00:01:09,860
+Generative tools have completely
+collapsed the cost of production.
+
+16
+00:01:10,300 --> 00:01:10,780
+It's wild.
+
+17
+00:01:11,260 --> 00:01:13,660
+What used to take a massive
+crew and a six-figure budget?
+
+18
+00:01:14,160 --> 00:01:17,560
+Yeah, that can now be made by one
+visionary sitting on a couch with a laptop.
+
+19
+00:01:18,200 --> 00:01:18,940
+But here's the catch.
+
+20
+00:01:19,360 --> 00:01:24,100
+Despite this massive creative explosion, these
+films completely lack a permanent exhibition home.
+
+21
+00:01:24,720 --> 00:01:27,440
+Sure, they're being screened at
+temporary rented pop-up festivals,
+
+22
+00:01:27,740 --> 00:01:29,680
+but they just don't have a
+dedicated room of their own.
+
+23
+00:01:30,240 --> 00:01:31,240
+So what does this all mean?
+
+24
+00:01:31,680 --> 00:01:34,120
+Well, it brings us to the core
+question we have to figure out.
+
+25
+00:01:34,460 --> 00:01:37,680
+How do we actually connect that
+empty room to the unscreened film?
+
+26
+00:01:38,240 --> 00:01:41,140
+Now, economists would call this a
+classic market inefficiency, right?
+
+27
+00:01:41,340 --> 00:01:43,480
+You've got supply on one
+side, demand on the other,
+
+28
+00:01:43,480 --> 00:01:45,600
+but there's a massive
+wall right in the middle.
+
+29
+00:01:46,220 --> 00:01:48,640
+And that wall, it's
+basically built by policy.
+
+30
+00:01:49,420 --> 00:01:52,900
+Just to give you an example, traditional
+gatekeepers like AMC Theatres,
+
+31
+00:01:52,900 --> 00:01:56,160
+They recently declined to screen
+an award-winning AI animated film.
+
+32
+00:01:56,880 --> 00:01:58,780
+And look, it's not totally
+irrational on their part.
+
+33
+00:01:58,880 --> 00:02:01,640
+It's honestly just how traditional
+institutional risk models operate
+
+34
+00:02:01,640 --> 00:02:04,860
+when they're faced with tricky labor
+narratives or brand association risks.
+
+35
+00:02:05,140 --> 00:02:06,620
+But the end result is the same.
+
+36
+00:02:06,900 --> 00:02:08,420
+It's a locked door for these creators.
+
+37
+00:02:08,980 --> 00:02:13,860
+To solve this, we're going to break down a
+concrete roadmap covering four main pillars today.
+
+38
+00:02:14,260 --> 00:02:15,520
+One, the hybrid engine.
+
+39
+00:02:15,980 --> 00:02:17,180
+Two, the cooperative spine.
+
+40
+00:02:17,540 --> 00:02:18,560
+Three, the money flows.
+
+41
+00:02:18,880 --> 00:02:20,420
+And four, the LA playbook.
+
+42
+00:02:20,980 --> 00:02:28,600
+All right, kicking things off with section one, the hybrid engine,
+looking at physical validation combined with digital scale.
+
+43
+00:02:28,720 --> 00:02:36,300
+So the whole premise here is that neither a physical space nor a digital
+platform can really survive on its own in this totally new landscape.
+
+44
+00:02:36,720 --> 00:02:39,840
+They absolutely need each other.
+It's a dual engine strategy.
+
+45
+00:02:40,400 --> 00:02:43,280
+You've got a physical node, right?
+Think of an L.A. microcinema.
+
+46
+00:02:43,520 --> 00:02:46,000
+This provides the prestige,
+the real world validation.
+
+47
+00:02:46,000 --> 00:02:50,440
+And to do this, you can either sign a commercial
+lease or use a tactic called four-walling,
+
+48
+00:02:50,680 --> 00:02:53,460
+which essentially means renting an
+existing room out night by night.
+
+49
+00:02:53,860 --> 00:02:59,040
+But as you probably know, a 240-seat theater has a
+very hard ceiling on how much revenue it can generate.
+
+50
+00:02:59,400 --> 00:03:01,680
+That's exactly why it has to be
+paired with the Digital Twin,
+
+51
+00:03:01,980 --> 00:03:04,880
+a global streaming platform that
+can scale the audience worldwide.
+
+52
+00:03:05,340 --> 00:03:07,460
+But let me tell you, the
+math here is unforgiving.
+
+53
+00:03:07,920 --> 00:03:13,740
+To survive, this model requires a strict working
+capital floor of $300,000 just to weather the launch.
+
+54
+00:03:14,040 --> 00:03:14,440
+Why?
+
+55
+00:03:14,280 --> 00:03:21,600
+Because the base operational floor, you know, to pay fair wages, cover
+rent, and keep the lights on, is sitting at roughly $83,000 a month.
+
+56
+00:03:22,100 --> 00:03:24,460
+So how on earth do you
+afford this digital twin?
+
+57
+00:03:24,980 --> 00:03:31,740
+Well, buying a white label over-the-top or OTT software is far,
+far cheaper than trying to build some custom app from scratch.
+
+58
+00:03:32,020 --> 00:03:36,340
+If we compare two major providers, we can
+actually see a really strategic choice emerge.
+
+59
+00:03:36,920 --> 00:03:41,420
+Take Vimeo Starter. It scales linearly at just $1
+per subscriber. Super cheap at the start, right?
+
+60
+00:03:41,420 --> 00:03:45,260
+But then look at Uscreen Pro,
+which charges a flat $399 a month.
+
+61
+00:03:45,540 --> 00:03:48,640
+The financial crossover point between
+the two happens right at 400 subscribers.
+
+62
+00:03:49,140 --> 00:03:50,180
+But here's the tricky part.
+
+63
+00:03:50,480 --> 00:03:53,360
+If you start on Vimeo and decide
+to migrate platforms later on,
+
+64
+00:03:53,600 --> 00:03:56,760
+you're looking at a pretty brutal
+20-30% subscriber turn penalty.
+
+65
+00:03:57,240 --> 00:03:59,640
+This blueprint actually
+anticipates that exact friction,
+
+66
+00:04:00,080 --> 00:04:03,580
+meaning it deliberately budgets the working
+capital needed to survive that specific dip.
+
+67
+00:04:04,160 --> 00:04:06,140
+Moving right along to Section 2,
+
+68
+00:04:06,480 --> 00:04:09,600
+the cooperative spine dealing
+with ownership and governance.
+
+69
+00:04:10,380 --> 00:04:15,160
+Now, what's really interesting about this next part
+is how we pivot from the tech side to the human side.
+
+70
+00:04:15,500 --> 00:04:18,000
+Let's look at the formal definition
+of a platform cooperative.
+
+71
+00:04:18,560 --> 00:04:25,580
+It's an autonomous association united voluntarily to meet common needs
+through a jointly owned and democratically controlled enterprise.
+
+72
+00:04:26,000 --> 00:04:26,980
+I know, a bit wordy.
+
+73
+00:04:26,980 --> 00:04:36,100
+But if you strip away all that legal jargon, it simply means that the people who do the
+work, supply the art, and actually watch the films, they are the ones who own the platform.
+
+74
+00:04:36,100 --> 00:04:39,620
+And this isn't just some wildly
+untested idea we're throwing around.
+
+75
+00:04:39,940 --> 00:04:43,440
+It actually builds directly on some
+really solid historical precedents.
+
+76
+00:04:43,820 --> 00:04:47,540
+It inherits the worker-owned success we've
+seen in modern platforms like Means TV,
+
+77
+00:04:47,940 --> 00:04:52,100
+as well as the artist-first bylaws
+of the 1962 Filmmakers Cooperative.
+
+78
+00:04:52,820 --> 00:04:54,140
+So how does it function?
+
+79
+00:04:54,500 --> 00:04:58,140
+The cooperative is structured around
+three distinct classes of member owners.
+
+80
+00:04:58,720 --> 00:05:00,280
+First up, you have the worker owners.
+
+81
+00:05:00,560 --> 00:05:04,940
+These are your projectionists, curators, and
+developers who are literally keeping the lights on.
+
+82
+00:05:05,400 --> 00:05:08,300
+Second, the creator owners,
+the AI filmmakers themselves,
+
+83
+00:05:08,500 --> 00:05:11,660
+who crucially retain 100% of
+their non-exclusive rights.
+
+84
+00:05:12,040 --> 00:05:13,400
+And third, the patron owners.
+
+85
+00:05:13,880 --> 00:05:15,480
+And I really want to emphasize this.
+
+86
+00:05:15,800 --> 00:05:19,200
+Patron owners aren't just casually buying movie
+tickets or picking up a streaming subscription.
+
+87
+00:05:19,580 --> 00:05:23,880
+They are actively funding a movement to give a
+completely new avant-garde its own physical room.
+
+88
+00:05:23,880 --> 00:05:26,280
+And they even hold voting rights
+on curation along the way.
+
+89
+00:05:26,560 --> 00:05:27,140
+How cool is that?
+
+90
+00:05:27,860 --> 00:05:30,200
+Let's move to section three
+and see how this builds,
+
+91
+00:05:30,560 --> 00:05:33,260
+the money flows, and deleting
+the extractive waterfall.
+
+92
+00:05:33,260 --> 00:05:42,160
+Okay, let's talk numbers, because there is an incredibly stark contrast between
+the traditional Hollywood distribution waterfall and this cooperative model.
+
+93
+00:05:42,440 --> 00:05:46,320
+In the legacy system, revenue flows down
+through an endless series of deductions.
+
+94
+00:05:46,820 --> 00:05:50,620
+You know, studio overhead, marketing
+costs, various middlemen taking their cut.
+
+95
+00:05:51,160 --> 00:05:57,320
+By the time that money hits the bottom, the actual filmmaker is lucky to
+see maybe 2%, and they're often waiting quarters just to get a check.
+
+96
+00:05:57,820 --> 00:06:00,940
+The cooperative model? It completely
+deletes that, just wipes it out.
+
+97
+00:06:00,940 --> 00:06:07,380
+It flattens the math into an immediate, non-exclusive 50-50 split
+for the artists, and they get paid out that exact same week.
+
+98
+00:06:07,840 --> 00:06:08,760
+Talk about a game changer.
+
+99
+00:06:09,640 --> 00:06:13,380
+But wait, there is also a secondary
+financial mechanism at play here.
+
+100
+00:06:13,840 --> 00:06:18,880
+What actually happens if there's profit left over at
+year-end, after all the bills and baseline wages are sorted?
+
+101
+00:06:19,300 --> 00:06:21,900
+Well, it definitely doesn't go to
+some outside venture capitalists.
+
+102
+00:06:22,300 --> 00:06:23,980
+Instead, it splits internally.
+
+103
+00:06:24,460 --> 00:06:27,920
+70% goes to the worker owners,
+20% to contractor members,
+
+104
+00:06:28,260 --> 00:06:31,380
+and 10% funnels right back
+into a creator owner's pool.
+
+105
+00:06:31,380 --> 00:06:36,200
+So it explicitly rewards absolutely everyone
+who actually built and sustained the platform.
+
+106
+00:06:37,040 --> 00:06:41,160
+And I love this next point because it's just
+a fantastic dose of gritty financial realism.
+
+107
+00:06:41,780 --> 00:06:43,280
+Concessions underwrite the overhead.
+
+108
+00:06:43,660 --> 00:06:45,200
+The overhead underwrites the art.
+
+109
+00:06:45,660 --> 00:06:47,780
+Because the cooperative is
+working directly with the creators
+
+110
+00:06:47,780 --> 00:06:50,860
+and they aren't bleeding cash to
+pay massive studio licensing fees,
+
+111
+00:06:51,280 --> 00:06:53,000
+they get to retain half of the box office.
+
+112
+00:06:53,000 --> 00:07:09,720
+But the true, absolute lifeline here? It's the concession stand. High-margin items like your classic popcorn and sodas, they cross-subsidize those fixed costs.
+Literally, by buying a soda, you are directly offsetting the financial risk of projecting an experimental avant-garde AI film. It's a perfect ecosystem.
+
+113
+00:07:09,720 --> 00:07:14,080
+But of course, a business can't run
+on just tickets and popcorn alone.
+
+114
+00:07:14,500 --> 00:07:18,440
+There are actually five distinct revenue
+pillars keeping this cooperative afloat.
+
+115
+00:07:19,000 --> 00:07:20,860
+Programmed screenings
+are obviously the core.
+
+116
+00:07:21,300 --> 00:07:21,920
+But think about it.
+
+117
+00:07:22,100 --> 00:07:25,000
+Theaters mostly sit completely
+empty during the day, right?
+
+118
+00:07:25,320 --> 00:07:27,040
+So they run educational classes.
+
+119
+00:07:27,500 --> 00:07:28,760
+Then there are venue rentals.
+
+120
+00:07:29,080 --> 00:07:31,420
+And here is an absolutely brilliant detail.
+
+121
+00:07:31,760 --> 00:07:35,780
+They can rent out their massive 2K
+projector and 5.1 surround sound system
+
+122
+00:07:35,780 --> 00:07:40,740
+for $375 private gaming sessions
+during those dead daytime hours.
+
+123
+00:07:41,160 --> 00:07:44,660
+Add in global digital subscriptions,
+plus grants and archive licensing,
+
+124
+00:07:45,020 --> 00:07:49,600
+and suddenly you have this incredibly
+resilient, highly diversified financial engine.
+
+125
+00:07:50,260 --> 00:07:56,220
+Which brings us to our final section, the LA
+Playbook, focusing on execution and scale.
+
+126
+00:07:56,620 --> 00:08:01,380
+To pull this off, first and foremost, you
+need absolutely incredible programming.
+
+127
+00:08:01,940 --> 00:08:05,340
+But the curators here, they aren't
+acting as defensive gatekeepers.
+
+128
+00:08:05,780 --> 00:08:10,100
+Instead, they are more like explorers out
+looking for impossible aesthetics that can
+
+129
+00:08:10,100 --> 00:08:13,060
+pass four very strict curatorial gates.
+
+130
+00:08:13,060 --> 00:08:17,700
+First, the runtime must be under five minutes,
+mostly because this new visual density is
+
+131
+00:08:17,700 --> 00:08:19,860
+just so intense for viewers.
+
+132
+00:08:19,860 --> 00:08:22,900
+Second, the authorial
+intent has to be legible.
+
+133
+00:08:22,900 --> 00:08:28,100
+Third, the visual drift, which is pretty typical
+of AI generation, has to be bounded so the
+
+134
+00:08:28,100 --> 00:08:29,940
+image actually holds its shape.
+
+135
+00:08:29,940 --> 00:08:33,860
+And fourth, the creator's constraint
+must be highly visible in the work.
+
+136
+00:08:33,860 --> 00:08:39,320
+Basically, they are looking for filmmakers who truly
+control the tool rather than letting the tool control them.
+
+137
+00:08:39,880 --> 00:08:46,920
+But, you know, to survive in the real world, we also have to ground
+ourselves in the somewhat mundane but absolutely vital legal realities.
+
+138
+00:08:47,400 --> 00:08:50,480
+The cooperative essentially has
+to run a regulatory gauntlet.
+
+139
+00:08:50,880 --> 00:08:57,440
+They've got to secure an MPLC blanket license so they can safely exhibit
+copyrighted material without pulling their hair out over constant reporting.
+
+140
+00:08:57,920 --> 00:09:02,520
+And absolutely crucially, they have to lock
+down a conditional use permit to sell alcohol.
+
+141
+00:09:02,520 --> 00:09:10,880
+In a city like L.A., that requires deep, ongoing neighborhood engagement to
+prove their legitimate community asset and not just another loud bar moving in.
+
+142
+00:09:11,240 --> 00:09:13,680
+So how does this actually
+roll out in real life?
+
+143
+00:09:14,020 --> 00:09:17,160
+It follows a really
+pragmatic 36-month timeline.
+
+144
+00:09:17,720 --> 00:09:23,760
+Months 0 to 6 are all about validation, forming the LLC
+and hosting those four-walling events we talked about.
+
+145
+00:09:24,240 --> 00:09:28,720
+They want to validate the real-world demand before they
+ever sign their names to a permanent commercial lease.
+
+146
+00:09:29,240 --> 00:09:31,720
+Then, months 6 to 18 are the build phase.
+
+147
+00:09:32,160 --> 00:09:37,040
+That's when they migrate the digital platform and rely on those
+cash reserves we mentioned to survive the subscriber turn.
+
+148
+00:09:37,420 --> 00:09:40,500
+And finally, months 18 to
+36 are the anchor phase.
+
+149
+00:09:40,900 --> 00:09:45,560
+That's when they finally sign that long-term commercial
+lease and scale up into a true permanent home.
+
+150
+00:09:45,680 --> 00:09:49,480
+So the crucial point to take away
+from all of this is right here.
+
+151
+00:09:49,940 --> 00:09:51,580
+The AI is a skeleton key.
+
+152
+00:09:51,960 --> 00:09:54,760
+The curators decide which
+doors are worth opening.
+
+153
+00:09:55,380 --> 00:09:56,420
+Generative tools are amazing.
+
+154
+00:09:56,820 --> 00:10:01,120
+They unlock impossible visuals, bizarre
+dream logic, and entirely new aesthetics.
+
+155
+00:10:01,120 --> 00:10:07,400
+But without the cooperative actually stepping up and building
+the physical room, those doors just open out into an empty void.
+
+156
+00:10:07,860 --> 00:10:10,600
+The cooperative is what
+actually builds the stage.
+
+157
+00:10:11,160 --> 00:10:18,080
+Which leaves us here. The blueprint is drafted. The mass,
+as we saw, checks out. The room is sitting there, waiting.
+
+158
+00:10:18,480 --> 00:10:23,140
+So the only question left is, are you ready
+to buy a ticket to the new avant-garde?
+
+159
+00:10:23,520 --> 00:10:25,700
+Thank you so much for
+joining me on this explainer.
+
+160
+00:10:25,700 --> 00:10:31,680
+I really hope this sparked your curiosity and leaves you inspired to
+seek out and support this incredible emerging cinematic movement.
+
+161
+00:10:32,260 --> 00:10:34,180
+Keep exploring, and we'll
+catch you on the next one.

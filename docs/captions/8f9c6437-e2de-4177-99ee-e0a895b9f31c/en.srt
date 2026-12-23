@@ -1,0 +1,58 @@
+1
+00:00:00,000 --> 00:00:02,360
+This is Los Angeles, United States.
+
+2
+00:00:03,000 --> 00:00:06,760
+It is Sunday, December
+20, 2, 15 a.m. local time.
+
+3
+00:00:07,340 --> 00:00:11,920
+It is 52 degrees and clear, wind from
+the northeast at 6 miles per hour.
+
+4
+00:00:12,480 --> 00:00:14,200
+Humidity is 79%.
+
+5
+00:00:14,200 --> 00:00:17,220
+The air quality index is 73, moderate.
+
+6
+00:00:18,220 --> 00:00:22,500
+Offshore, waves are 1.2 meters,
+and the sea is 70 degrees.
+
+7
+00:00:23,280 --> 00:00:28,720
+Seven earthquakes of magnitude 2.5 or
+more within 300 kilometers this week.
+
+8
+00:00:28,720 --> 00:00:34,580
+The largest was magnitude 3.8,
+7 km SSE of Parkfield, Ka.
+
+9
+00:00:35,320 --> 00:00:38,360
+Seven aircraft are flying
+within 50 kilometers.
+
+10
+00:00:38,900 --> 00:00:41,740
+The highest is at 13,700 feet.
+
+11
+00:00:42,380 --> 00:00:45,140
+Sunrise is at 6, 53 a.m.
+
+12
+00:00:45,660 --> 00:00:48,120
+Live pictures come from
+public cameras nearby.
+
+13
+00:00:48,720 --> 00:00:50,000
+That is the picture right now.

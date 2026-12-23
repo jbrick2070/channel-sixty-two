@@ -1,0 +1,248 @@
+1
+00:00:00,320 --> 00:00:07,120
+Mapping 91 distinct shortcuts on a physical VJ
+controller usually requires hours of clicking,
+
+2
+00:00:07,120 --> 00:00:13,680
+assigning, and testing each individual button
+by hand. We can skip that entire manual process
+
+3
+00:00:13,680 --> 00:00:20,240
+by using a configuration file generated entirely
+by an AI. To execute this pipeline, you need three
+
+4
+00:00:20,240 --> 00:00:28,400
+tools – Resolume version 7, the Claude AI agent, and
+a supported physical controller, like the APC40 MK2.
+
+5
+00:00:28,400 --> 00:00:33,720
+By letting the AI handle the tedious data
+entry of button assignments, you spend your
+
+6
+00:00:33,720 --> 00:00:38,220
+time designing the visual performance
+rather than programming the hardware.
+
+7
+00:00:38,220 --> 00:00:41,700
+Before we touch the software, let's
+look at the physical workspace.
+
+8
+00:00:41,700 --> 00:00:44,040
+The order of operations is strict here.
+
+9
+00:00:44,040 --> 00:00:48,780
+You must plug in your physical controller
+first before launching any software.
+
+10
+00:00:48,780 --> 00:00:52,500
+If you have a digital audio workstation
+running in the background, close it.
+
+11
+00:00:52,500 --> 00:00:57,060
+Those programs will grab the controller's
+MIDI connection, locking Resolume out.
+
+12
+00:00:57,060 --> 00:01:02,300
+Once the hardware is connected and the background
+is clear, open Resolume to a completely blank
+
+13
+00:01:02,300 --> 00:01:03,840
+composition.
+
+14
+00:01:03,840 --> 00:01:08,660
+Establishing this physical hardware priority
+ensures the digital side has a clear, uninterrupted
+
+15
+00:01:08,660 --> 00:01:11,760
+path to receive the AI's configuration.
+
+16
+00:01:11,760 --> 00:01:17,180
+Now set your screen up with Claude AI running
+directly alongside the Resolume interface.
+
+17
+00:01:17,180 --> 00:01:21,700
+Navigate to the project repository, copy the
+text from the first contact prompt, and paste
+
+18
+00:01:21,700 --> 00:01:23,500
+it straight into Claude.
+
+19
+00:01:23,500 --> 00:01:28,740
+This prompt commands Claude to use a Model
+Context Protocol, or MCP, to look at your
+
+20
+00:01:28,740 --> 00:01:32,240
+active Resolume workspace
+and read its current state.
+
+21
+00:01:32,240 --> 00:01:33,740
+Read Claude's response.
+
+22
+00:01:33,740 --> 00:01:38,120
+If the text lists the exact decks and layers
+you see on your screen, the connection is
+
+23
+00:01:38,120 --> 00:01:39,120
+active.
+
+24
+00:01:39,120 --> 00:01:42,320
+This confirms the agent isn't
+guessing based on training data.
+
+25
+00:01:42,320 --> 00:01:45,580
+It is directly reading your
+live performance environment.
+
+26
+00:01:45,580 --> 00:01:50,340
+With the connection proven, the AI can generate
+a complete composition file with dozens of
+
+27
+00:01:50,340 --> 00:01:53,840
+decks and layers, alongside
+a custom LIDI preset.
+
+28
+00:01:53,840 --> 00:01:58,540
+To install that preset, open your
+computer's standard documents folder.
+
+29
+00:01:58,540 --> 00:02:03,580
+Find and open the specific folder labeled
+Resolume Avenue or Resolume Arita.
+
+30
+00:02:03,580 --> 00:02:06,580
+Inside that, click into
+the shortcuts directory.
+
+31
+00:02:06,580 --> 00:02:09,360
+Finally, open the folder labeled MIDI.
+
+32
+00:02:09,360 --> 00:02:12,660
+This is where you will drop
+the XML file Claude generated.
+
+33
+00:02:12,660 --> 00:02:17,960
+If you don't see a MIDI folder, go back to
+Resolume, press Ctrl-M, and then hit Escape.
+
+34
+00:02:17,960 --> 00:02:20,340
+The folder will automatically generate.
+
+35
+00:02:20,340 --> 00:02:24,540
+For Windows users, make sure you are
+checking your local document folder.
+
+36
+00:02:24,540 --> 00:02:29,640
+Cloud backups like OneDrive often create
+duplicate pathways that Resolume won't read.
+
+37
+00:02:29,640 --> 00:02:35,100
+Dropping the file in this exact location instantly
+applies an entire grid of controller logic,
+
+38
+00:02:35,100 --> 00:02:38,360
+bypassing the need to assign
+those controls manually.
+
+39
+00:02:38,360 --> 00:02:41,440
+Return to Resolume and open
+the main preferences menu.
+
+40
+00:02:41,440 --> 00:02:44,800
+Click over to the MIDI tab to
+view your connected devices.
+
+41
+00:02:44,800 --> 00:02:49,240
+Find your controller in the device list and
+check both the input and the output boxes.
+
+42
+00:02:49,240 --> 00:02:54,680
+The input lets the controller trigger clips,
+but enabling the output is what tells Resolume
+
+43
+00:02:54,680 --> 00:02:57,780
+to send color commands
+back to the physical pads.
+
+44
+00:02:57,780 --> 00:03:04,580
+Now, click the preset drop-down menu and select
+the AI-generated XML file you installed earlier.
+
+45
+00:03:04,580 --> 00:03:09,420
+Routing data in both directions locks the
+digital composition and your physical hardware
+
+46
+00:03:09,420 --> 00:03:10,800
+together.
+
+47
+00:03:10,800 --> 00:03:15,240
+Close the preferences window and within seconds,
+the hardware grid lights up, matching the
+
+48
+00:03:15,240 --> 00:03:17,920
+exact column colors on your screen.
+
+49
+00:03:17,920 --> 00:03:20,180
+Press the bottom left pad to verify.
+
+50
+00:03:20,180 --> 00:03:25,400
+You will see the first clip launch while the
+corresponding physical fader controls its opacity.
+
+51
+00:03:25,400 --> 00:03:30,660
+With this pipeline established, you can command
+the AI to map, color, and wire entirely new
+
+52
+00:03:30,660 --> 00:03:35,000
+visual ecosystems, scaling your performance
+without scaling your setup time.

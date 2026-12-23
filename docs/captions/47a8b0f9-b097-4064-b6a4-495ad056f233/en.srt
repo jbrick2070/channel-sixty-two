@@ -1,0 +1,337 @@
+1
+00:00:00,000 --> 00:00:05,180
+For centuries, the works of William Shakespeare
+have been firmly positioned at the absolute
+
+2
+00:00:05,180 --> 00:00:10,780
+pinnacle of high art. Walk through the Tudor-style
+streets of Stratford-upon-Avon, and you are
+
+3
+00:00:10,780 --> 00:00:15,920
+surrounded by an academic reverence for a
+playwright whose dense, poetic language is
+
+4
+00:00:15,920 --> 00:00:21,020
+often treated as impenetrable to the casual
+reader. Sitcoms, on the other hand, usually
+
+5
+00:00:21,020 --> 00:00:26,280
+sit on the opposite end of the cultural spectrum.
+Modern animated television is frequently dismissed
+
+6
+00:00:26,280 --> 00:00:31,320
+as disposable pop culture, designed for quick
+laughs and short attention spans, then quickly
+
+7
+00:00:31,320 --> 00:00:37,240
+forgotten. Yet The Simpsons, arguably the defining
+television artifact of the late 20th century,
+
+8
+00:00:37,700 --> 00:00:43,080
+harbors a profound, decades-long obsession with
+the Bard, which raises a mechanical question.
+
+9
+00:00:43,620 --> 00:00:49,020
+How exactly does a cartoon about a dysfunctional
+family effectively translate the English language's
+
+10
+00:00:49,020 --> 00:00:54,620
+most complex literature for a Friday night mass
+audience? The writing staff achieved this through
+
+11
+00:00:54,620 --> 00:00:59,980
+a methodical progression, starting with quick,
+surface-level gags, before eventually letting
+
+12
+00:00:59,980 --> 00:01:05,320
+the bard's plots drive the entire show. This
+integration begins at its most basic level,
+
+13
+00:01:05,860 --> 00:01:10,860
+using the playwright purely as a surface-level
+punchline. The show drops a heavy literary
+
+14
+00:01:10,860 --> 00:01:16,880
+reference into a totally mundane or ridiculous
+situation to create instant friction. We see
+
+15
+00:01:16,880 --> 00:01:21,880
+this clearly in the episode Last Exit to
+Springfield. This diagram illustrates the infinite
+
+16
+00:01:21,880 --> 00:01:27,060
+monkey theorem, a mathematical concept suggesting
+that an infinite number of monkeys with typewriters
+
+17
+00:01:27,060 --> 00:01:31,540
+will eventually produce the complete works of
+Shakespeare. The show turns this high-minded
+
+18
+00:01:31,540 --> 00:01:37,020
+statistical theory into a visual gag about
+Mr. Burns' basement. In A Star is Burns,
+
+19
+00:01:37,020 --> 00:01:42,860
+the writers pull a similar trick. Barney Gumbel's
+surprisingly artistic independent film, Pucahontas,
+
+20
+00:01:42,860 --> 00:01:47,400
+abruptly features a direct quote from the
+tragedy of Othello. The comedic mechanics here
+
+21
+00:01:47,400 --> 00:01:49,100
+are highly specific.
+
+22
+00:01:49,100 --> 00:01:53,780
+The joke lands because of the sharp contrast
+between the elite reputation of the source
+
+23
+00:01:53,780 --> 00:01:58,660
+material and the complete absurdity
+of the character delivering it.
+
+24
+00:01:58,660 --> 00:02:03,360
+These fast gags succeed because the audience
+intrinsically understands Shakespeare's
+
+25
+00:02:03,360 --> 00:02:05,240
+massive cultural weight.
+
+26
+00:02:05,240 --> 00:02:10,380
+The writers use our own academic reverence as
+the setup, and the absurdity of Springfield
+
+27
+00:02:10,380 --> 00:02:12,080
+as the punchline.
+
+28
+00:02:12,080 --> 00:02:17,260
+Beyond these quick gags, the writers began
+weaving Shakespeare directly into the structural
+
+29
+00:02:17,260 --> 00:02:23,340
+DNA of the episodes to frame entirely new
+narratives. Season 7's Much Ado About Nothing
+
+30
+00:02:23,340 --> 00:02:29,540
+is a perfect example. On the surface, the title
+looks like a clever pun, but the entire episode
+
+31
+00:02:29,540 --> 00:02:35,620
+operates by lifting the comedic engine of the
+original play. This side-by-side flowchart maps
+
+32
+00:02:35,620 --> 00:02:40,920
+the core plot points of Much Ado About Nothing
+against the episode's narrative. Where Shakespeare
+
+33
+00:02:40,920 --> 00:02:45,740
+used compounding misunderstandings to
+drive a 16th-century romantic comedy,
+
+34
+00:02:45,740 --> 00:02:51,240
+the Simpsons writers use those exact same
+structural beats to explore modern immigration
+
+35
+00:02:51,240 --> 00:02:57,740
+and societal bias. They repeat this technique in
+A Midsummer's Nice Dream. The episode actively
+
+36
+00:02:57,740 --> 00:03:03,540
+mirrors the surreal, twisting logic of Shakespeare's
+forest, utilizing the dreamlike humor of the
+
+37
+00:03:03,540 --> 00:03:09,120
+source text to ground their own absurd visual
+gags. By recycling these specific theatrical
+
+38
+00:03:09,120 --> 00:03:13,820
+frameworks, the episodes demonstrate that
+400-year-old structural comedy templates
+
+39
+00:03:13,820 --> 00:03:18,100
+are still perfectly engineered to
+process 20th century social issues.
+
+40
+00:03:18,640 --> 00:03:22,540
+The final stage of this progression
+moves into full character integration,
+
+41
+00:03:23,060 --> 00:03:26,460
+filtering heavy tragedies straight
+through the show's established cast.
+
+42
+00:03:27,060 --> 00:03:32,060
+Interestingly, this thematic borrowing started
+immediately in season one with The Telltale Head.
+
+43
+00:03:32,580 --> 00:03:37,400
+The episode uses this man, Edgar Allan Toe,
+and his famous short story for the title,
+
+44
+00:03:37,880 --> 00:03:39,580
+setting up a clever bait-and-switch.
+
+45
+00:03:39,580 --> 00:03:45,040
+The actual plot, featuring a protagonist driven
+to madness by the guilt of a severed head,
+
+46
+00:03:45,420 --> 00:03:51,360
+is a direct thematic translation of Macbeth.
+By season 13's Tales from the Public Domain,
+
+47
+00:03:51,360 --> 00:03:57,360
+they tackle the texts head-on. Casting Bart in
+the role of Prince Hamlet forces the writers to
+
+48
+00:03:57,360 --> 00:04:02,920
+simplify the original play, turning deep
+existential dread into sharp, accessible satire.
+
+49
+00:04:03,740 --> 00:04:08,440
+Later, Marge steps into the role of Lady
+Macbeth in Four Great Women and a Manicure.
+
+50
+00:04:09,100 --> 00:04:13,900
+Here, bloody royal ambition is reinterpreted
+through the intense, microscopic politics
+
+51
+00:04:13,900 --> 00:04:16,100
+of a suburban housewife trying to get ahead.
+
+52
+00:04:16,920 --> 00:04:21,980
+Stripping away the complex Elizabethan vocabulary
+actually distills the emotional core of these
+
+53
+00:04:21,980 --> 00:04:22,380
+plays.
+
+54
+00:04:23,020 --> 00:04:28,460
+The Sipsons proves that the heavy themes of
+human nature—guilt, ambition, and betrayal—do
+
+55
+00:04:28,460 --> 00:04:30,660
+not require a literature
+degree to understand.
+
+56
+00:04:31,360 --> 00:04:36,260
+We began by placing Shakespeare on an elite
+academic pedestal and animated television
+
+57
+00:04:36,260 --> 00:04:38,180
+in the realm of disposable entertainment.
+
+58
+00:04:38,440 --> 00:04:42,960
+But the historical reality of the Globe
+Theater looks remarkably different.
+
+59
+00:04:43,580 --> 00:04:46,600
+Shakespeare did not write for
+silent academics in a library.
+
+60
+00:04:46,600 --> 00:04:51,960
+He wrote for the Groundlings, a loud,
+working-class crowd demanding body humor,
+
+61
+00:04:52,400 --> 00:04:55,040
+dramatic violence, and
+relatable family dysfunction.
+
+62
+00:04:56,000 --> 00:04:59,480
+In this light, the show becomes
+Shakespeare's modern successor,
+
+63
+00:05:00,040 --> 00:05:04,980
+delivering complex social satire to the exact
+kind of mass audience he originally commanded.
+
+64
+00:05:05,860 --> 00:05:08,160
+Pulling these specific
+cultural references apart,
+
+65
+00:05:08,440 --> 00:05:13,440
+gives us a cleaner look at both properties. It
+reveals that Shakespeare's original works are
+
+66
+00:05:13,440 --> 00:05:18,340
+packed with a sharper wit than most high school
+curriculum suggest, and that Springfield was built
+
+67
+00:05:18,340 --> 00:05:24,100
+by writers deeply invested in literary history.
+Bridging the gap between 16th century high
+
+68
+00:05:24,100 --> 00:05:30,040
+literature and 20th century pop culture leaves
+us with a reassuring conclusion. Human nature
+
+69
+00:05:30,040 --> 00:05:33,780
+and the specific things that make us
+laugh remain completely timeless.

@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:05,840
+This is Bangkok, Thailand. It is Sunday,
+December 20, 4.56 p.m. local time.
+
+2
+00:00:06,460 --> 00:00:10,060
+It is 31 degrees and light
+drizzle, feeling like 34 degrees.
+
+3
+00:00:10,580 --> 00:00:14,800
+Wind from the east at 10 kilometers per
+hour, gusting to 31 kilometers per hour.
+
+4
+00:00:15,320 --> 00:00:19,640
+Humidity is 59%. The air
+quality index is 82, moderate.
+
+5
+00:00:20,220 --> 00:00:25,220
+No earthquakes of magnitude 2. Five or
+more within 300 kilometers this week.
+
+6
+00:00:25,220 --> 00:00:31,220
+GDACS lists a green alert
+earthquake 626 kilometers away.
+
+7
+00:00:31,220 --> 00:00:34,220
+17 aircraft are flying within 50 kilometers.
+
+8
+00:00:34,220 --> 00:00:37,220
+The highest is at 14,100 feet.
+
+9
+00:00:37,220 --> 00:00:40,220
+Sunset is in 58 minutes.
+
+10
+00:00:40,220 --> 00:00:44,220
+There is no live camera nearby, so
+the pictures are drawn from the data.
+
+11
+00:00:44,220 --> 00:00:46,000
+Stay hydrated out there.

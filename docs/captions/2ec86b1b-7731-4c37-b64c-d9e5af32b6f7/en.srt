@@ -1,0 +1,385 @@
+1
+00:00:00,000 --> 00:00:03,020
+A quarter to twelve in a
+restaurant on the Strand.
+
+2
+00:00:03,600 --> 00:00:05,000
+A woman has ordered coffee.
+
+3
+00:00:05,620 --> 00:00:07,960
+She is waiting for a man she has never seen.
+
+4
+00:00:08,580 --> 00:00:11,360
+Right now, we cannot see
+if she is facing the door.
+
+5
+00:00:12,120 --> 00:00:17,980
+We know the details of this scene from a
+BBC broadcast listing dated June 4, 1938.
+
+6
+00:00:18,820 --> 00:00:23,540
+Vivian Chatterton played the woman, Florence
+Kippings, alongside six other actors.
+
+7
+00:00:24,080 --> 00:00:27,560
+But a clearance search for that
+exact broadcast returns nothing.
+
+8
+00:00:27,560 --> 00:00:31,360
+There is no physical recording of
+that performance in the archives.
+
+9
+00:00:32,220 --> 00:00:37,640
+Seven people stood in a studio, so audiences
+could hear one woman thinking over coffee.
+
+10
+00:00:38,180 --> 00:00:40,620
+But we have lost the
+timing of their delivery.
+
+11
+00:00:41,380 --> 00:00:47,660
+Without the audio, we cannot hear exactly where Chatterton
+paused or how she paced her internal monologue.
+
+12
+00:00:48,360 --> 00:00:54,300
+When a historical broadcast lacks a surviving
+disk, it exists only as silent metadata.
+
+13
+00:00:55,140 --> 00:00:59,220
+Experiencing that moment today requires
+a completely new method of recovery.
+
+14
+00:01:00,080 --> 00:01:07,960
+While that specific 1938 audio is gone, the underlying
+printed page from 1931 has survived perfectly intact.
+
+15
+00:01:08,540 --> 00:01:14,740
+Playwrights like Tyrone Guthrie and Eldugard Peach
+explicitly engineered their works for the dark of the radio.
+
+16
+00:01:15,260 --> 00:01:18,860
+But they wanted those auditory
+experiences to last in print.
+
+17
+00:01:19,620 --> 00:01:25,440
+They published eight specific microphone plays in
+1931 through Cobden Sanderson and George Noons.
+
+18
+00:01:26,000 --> 00:01:35,800
+A contemporary review from that same year confirmed that anyone reading these
+plays could fully recover their intended auditory effects directly from the page.
+
+19
+00:01:35,960 --> 00:01:45,600
+These printed texts are functional, legally surviving blueprints, giving
+us the exact parameters needed to reconstruct a lost auditory reality.
+
+20
+00:01:45,600 --> 00:01:51,060
+In the United States, a published book
+carries a 95-year copyright term.
+
+21
+00:01:51,640 --> 00:01:57,120
+For a text printed in 1931, that
+term expires on January 1, 2027.
+
+22
+00:01:57,540 --> 00:02:00,020
+This illustrates a statutory friction.
+
+23
+00:02:00,640 --> 00:02:09,840
+The 95-year dial opens the paper door for a 1931 text,
+but the 100-year dial keeps a 1926 disc door bolted.
+
+24
+00:02:09,840 --> 00:02:15,460
+You can perform public domain words, but an
+original recording remains federally protected.
+
+25
+00:02:15,600 --> 00:02:20,100
+unpublished audio could remain
+protected through 2067.
+
+26
+00:02:20,100 --> 00:02:23,920
+The Internet Archive's 2027
+Public Domain Film Contest
+
+27
+00:02:23,920 --> 00:02:28,320
+navigates this gap by imposing
+strict mechanical constraints.
+
+28
+00:02:28,320 --> 00:02:30,660
+Submissions must be four minutes or less,
+
+29
+00:02:30,660 --> 00:02:34,220
+feature at least one
+qualifying work from 1931,
+
+30
+00:02:34,220 --> 00:02:36,080
+and include a soundtrack.
+
+31
+00:02:36,080 --> 00:02:38,140
+This specific statutory gap
+
+32
+00:02:38,140 --> 00:02:41,600
+legally blocks the use of
+period archival sound.
+
+33
+00:02:41,600 --> 00:02:43,840
+Instead, it forces modern producers
+
+34
+00:02:43,840 --> 00:02:47,140
+to engineer a completely
+new human performance.
+
+35
+00:02:47,140 --> 00:02:51,020
+To separate documented history
+from modern interpretation,
+
+36
+00:02:51,020 --> 00:02:54,540
+we apply a strict visual data convention.
+
+37
+00:02:54,540 --> 00:02:58,920
+Solid valve amber indicates
+verified historical material,
+
+38
+00:02:58,920 --> 00:03:02,540
+while dashed carrier teal
+represents modern choices
+
+39
+00:03:02,540 --> 00:03:03,660
+made by the performer.
+
+40
+00:03:04,520 --> 00:03:07,520
+Consider a modern voiceover
+reading exactly six words
+
+41
+00:03:07,520 --> 00:03:11,780
+from page 59 of Tyrone
+Guthrie's Squirrel's Cage.
+
+42
+00:03:11,780 --> 00:03:14,080
+This maps the precise
+timing of the new audio.
+
+43
+00:03:15,060 --> 00:03:19,040
+A dashed teal railway tie lifts from
+the bass line on each spoken syllable.
+
+44
+00:03:19,800 --> 00:03:21,960
+Tickets, please. Show your tickets, please.
+
+45
+00:03:22,780 --> 00:03:26,920
+During a brief pause in the performance,
+the dashed teal ties settle back down,
+
+46
+00:03:27,300 --> 00:03:29,580
+keeping the historical
+text completely legible.
+
+47
+00:03:30,180 --> 00:03:33,920
+This dashed teal logic extends
+to constructing visual sets.
+
+48
+00:03:34,220 --> 00:03:37,580
+For matrimonial news, it draws
+Florence's rehearsal table.
+
+49
+00:03:37,580 --> 00:03:42,700
+And for the Mary Celeste, it outlines the
+empty deck as a missing captain's voice echoes.
+
+50
+00:03:43,820 --> 00:03:53,460
+By applying strict visual metadata rules, an audience can instantly separate the
+historical public domain artifact from the new copyrighted performance built on top.
+
+51
+00:03:54,340 --> 00:03:59,640
+Bringing these texts to life requires navigating
+four specific legal and editorial traps.
+
+52
+00:04:00,320 --> 00:04:02,240
+First, standard acting editions.
+
+53
+00:04:02,240 --> 00:04:09,160
+Later revisions often project past the original 1931
+page, carrying entirely new copyright protections.
+
+54
+00:04:09,920 --> 00:04:11,600
+Second, embedded music.
+
+55
+00:04:12,400 --> 00:04:16,880
+If a play contains a printed song
+cue, that notation must be isolated,
+
+56
+00:04:17,400 --> 00:04:21,300
+and the underlying musical composition
+cleared separately from the play itself.
+
+57
+00:04:22,380 --> 00:04:24,460
+Third, delayed issue dates.
+
+58
+00:04:24,460 --> 00:04:34,940
+A physical shellac disc cut in a studio in December 1926, but not issued
+until January 1927, misses the public domain cutoff by a full year.
+
+59
+00:04:35,840 --> 00:04:37,980
+The fourth trap requires a content audit.
+
+60
+00:04:38,920 --> 00:04:43,560
+Archival plays like Ingredient X rely
+heavily on colonial and minstrel stereotypes.
+
+61
+00:04:44,300 --> 00:04:47,400
+We make the objective editorial
+choice to leave those on the shelf.
+
+62
+00:04:48,100 --> 00:04:52,480
+Archival multimedia curation demands
+active, defensive regal screening
+
+63
+00:04:52,480 --> 00:04:56,100
+and the deliberate exclusion of material
+that fails the clearance process.
+
+64
+00:04:57,100 --> 00:05:00,660
+Submitting a finished film requires
+precise digital provenance.
+
+65
+00:05:01,320 --> 00:05:04,420
+The archive upload panel
+mandates exact metadata fields,
+
+66
+00:05:04,800 --> 00:05:09,380
+demanding direct source lengths and a full
+disclosure of any AI tools used in production.
+
+67
+00:05:10,240 --> 00:05:14,000
+You must also apply a Creative Commons
+Zero license to your new performance.
+
+68
+00:05:14,980 --> 00:05:18,720
+This legally returns your modern
+interpretive work back to the public domain.
+
+69
+00:05:19,360 --> 00:05:25,040
+The digital waveform uploaded alongside the film serves
+as undeniable proof of the new performers' choices.
+
+70
+00:05:25,840 --> 00:05:31,860
+The physical gap in the audio file maps exactly to the human
+pacing, measuring the pause left after the first pleas.
+
+71
+00:05:32,940 --> 00:05:41,000
+Rigorous metadata and an explicit rights surrender are what separate a
+legally valid archival reconstruction from an untraceable internet remix.
+
+72
+00:05:41,580 --> 00:05:44,880
+We return to Florence, waiting
+in the restaurant on the Strand.
+
+73
+00:05:45,420 --> 00:05:50,440
+The room is now fully visualized through the
+dashed teal lines of modern interpretation.
+
+74
+00:05:51,460 --> 00:05:53,500
+Setting the scene forces
+a subjective choice.
+
+75
+00:05:54,080 --> 00:05:57,480
+I initially wanted to see the man
+arrive, but in the final frame,
+
+76
+00:05:57,740 --> 00:06:01,400
+I chose to orient Florence's
+chair so her back is to the door.
+
+77
+00:06:01,720 --> 00:06:05,620
+The final output anchors itself
+with the required source citations,
+
+78
+00:06:06,100 --> 00:06:08,080
+securing the legal
+framework of the submission.
+
+79
+00:06:08,080 --> 00:06:16,200
+The 1931 paper survived as a perfect factual
+blueprint, but its final execution will always
+
+80
+00:06:16,200 --> 00:06:21,040
+be dictated by the subjective choices of
+the modern performer stepping up to the mic.

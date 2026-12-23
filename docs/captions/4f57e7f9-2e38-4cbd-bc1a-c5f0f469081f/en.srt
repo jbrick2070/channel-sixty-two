@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:06,660
+This is Nairobi, Kenya. It is Sunday,
+December 20, 12, 26 p.m. local time.
+
+2
+00:00:07,220 --> 00:00:12,760
+It is 24 degrees and light drizzle. Wind from
+the northeast at 16 kilometers per hour,
+
+3
+00:00:13,100 --> 00:00:20,600
+gusting to 40 kilometers per hour. Humidity is
+57 percent. The air quality index is 37. Good.
+
+4
+00:00:21,180 --> 00:00:28,740
+The UV index is 13. No earthquakes of magnitude
+2.5 or more within 300 kilometers this week.
+
+5
+00:00:28,740 --> 00:00:34,340
+GDACS lists a green alert
+wildfire 925 kilometers away.
+
+6
+00:00:35,500 --> 00:00:37,860
+Sunset is at 6.35 p.m.
+
+7
+00:00:37,940 --> 00:00:42,180
+There is no live camera nearby, so
+the pictures are drawn from the data.
+
+8
+00:00:42,820 --> 00:00:45,000
+A good day for a warm
+drink and a window seat.
