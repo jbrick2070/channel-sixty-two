@@ -517,11 +517,42 @@ sub startPlayback(item as Object)
     m.currentPlayingId = item.id
     m.currentPlayingIsLive = playContent.live
     m.errorOverlay.visible = false
+    applyDefaultCaptionStyle()
     m.videoPlayer.content = playContent
     m.videoPlayer.visible = true
     m.videoPlayer.setFocus(true)
     m.videoPlayer.control = "play"
 end sub
+
+sub applyDefaultCaptionStyle()
+    di = CreateObject("roDeviceInfo")
+    if di = invalid then return
+
+    style = {}
+    if isDefaultCaptionOption(di.GetCaptionsOption("Text/Font"))
+        style["Text/Font"] = "Proportional Sans Serif"
+    end if
+    if isDefaultCaptionOption(di.GetCaptionsOption("Text/Effect"))
+        style["Text/Effect"] = "Drop shadow (right)"
+    end if
+    if isDefaultCaptionOption(di.GetCaptionsOption("Background/Color"))
+        style["Background/Color"] = "Black"
+    end if
+    if isDefaultCaptionOption(di.GetCaptionsOption("Background/Opacity"))
+        style["Background/Opacity"] = "50%"
+    end if
+    if isDefaultCaptionOption(di.GetCaptionsOption("Window/Opacity"))
+        style["Window/Opacity"] = "Off"
+    end if
+
+    m.videoPlayer.captionStyle = style
+end sub
+
+function isDefaultCaptionOption(val as Dynamic) as Boolean
+    if val = invalid then return true
+    s = LCase(val.ToStr().Trim())
+    return (s = "" or s = "default")
+end function
 
 sub stopPlayback()
     saveCurrentBookmark(false)
