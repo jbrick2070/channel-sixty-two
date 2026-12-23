@@ -1,0 +1,18 @@
+# Private: these stay on Jeffrey's PC
+/RISKS.md
+/source/
+# Recordings of the intro: large, and easy to make again
+/channel62-intro*.mp4
+# Xcode
+xcuserdata/
+build/
+DerivedData/
+*.xcuserstate
+# Signing and secrets
+*.p8
+*.p12
+*.mobileprovision
+.env
+.DS_Store
+Thumbs.db
+__pycache__/

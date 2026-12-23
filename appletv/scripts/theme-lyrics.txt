@@ -1,0 +1,50 @@
+# "Channel Sixty-Two (We Like You!)": the words the intro sings, from Jeffrey's lyric sheet.
+# One screen line per row. Each word has the second it is sung at in the music video.
+# To fix a word, change it here and run: node appletv/scripts/make-theme.mjs
+55.60 Turn 56.26 the 56.48 static 56.84 into 57.18 sunshine!
+57.66 Let 57.90 the 58.06 lonely 58.35 dial 58.76 glow!
+59.12 When 59.51 the 59.65 world 59.91 forgets 60.45 its 60.52 kindness,
+60.90 we've 61.16 got 61.26 one 61.54 more 61.95 show!
+62.32 Stay 62.64 tuned! 63.10 Stay 63.43 tuned!
+63.80 We've 64.13 got 64.26 a 64.40 little 64.53 love 64.78 for 65.09 you!
+65.50 And 65.88 it's 66.12 coming 66.35 through 66.68 the 66.86 speakers
+67.24 on 67.55 Channel 68.10 Sixty-Two!
+69.03 Sixty-Two! 70.15 We 70.45 like 70.68 you!
+71.06 Sixty-Two! 71.67 We 72.05 like 72.33 you!
+72.64 Don't 72.91 touch 73.09 that 73.29 dial!
+73.66 Stay 73.82 another 74.24 little 74.75 while!
+81.75 Conan 82.30 wears 82.62 a 82.82 jeweled 83.14 headband,
+83.48 leather 83.62 vest 83.82 and 84.02 library 84.28 shoes,
+84.62 stamping 85.55 overdue 86.24 romances
+86.77 with 86.96 barbarian 87.72 reviews!
+87.98 “Shhh!” 88.38 he 88.70 whispers, 89.10 flexing 89.60 biceps,
+90.03 “Knowledge 90.32 is 90.60 the 90.72 thing 91.00 we 91.16 slay!”
+91.42 Then 91.54 Spatula 91.93 City 92.12 flips 92.30 a 92.42 pancake
+92.64 clear 93.00 across 93.27 the 93.62 Milky 93.88 Way!
+94.25 Pink 94.55 and 94.72 purple 95.10 neon 95.44 buzzing,
+95.88 batter 96.20 soaring 96.68 through 96.92 the 97.08 blue,
+97.28 hear 97.68 the 97.86 whole 98.16 street 98.52 chanting—
+99.55 WE 99.70 LIKE 100.14 YOU!
+100.50 WE 100.68 LIKE 100.98 YOU!
+101.42 WE 101.70 LIKE 101.88 YOU!
+102.13 YES, 102.34 EVEN 102.62 YOU!
+102.95 WE 103.25 LIKE 103.48 YOU!
+103.70 WE 103.89 LIKE 104.18 YOU!
+104.58 WE 104.82 LIKE 105.04 YOU!
+105.37 CHANNEL 105.75 SIXTY-TWO!
+106.70 Round 107.05 wire 107.31 glasses 107.66 catch 108.04 the 108.24 headlights;
+108.62 silver 109.32 bumpers 109.86 gleam,
+110.17 step 110.38 into 110.64 the 110.98 pouring 111.26 rain
+111.63 and 111.87 trade 112.08 the 112.28 anger 112.60 for 112.84 a 112.96 dream!
+113.24 No 113.62 more 113.80 scowling 114.33 at 114.48 the 114.54 neighbors,
+114.93 no 115.20 more 115.40 shouting 115.90 in 116.07 the 116.16 street—
+116.47 Someone 116.90 brought 117.24 a 117.46 marching 117.71 band!
+118.22 The 118.35 revolution 118.67 has 119.21 a 119.44 beat!
+119.72 Drop 120.05 the 120.24 nightstick 120.61 for 120.84 a 121.04 trumpet!
+121.45 Let 121.62 the 121.81 silver 122.12 bubbles 122.51 fly!
+122.88 Marigolds 123.59 on 123.91 every 124.18 shoulder,
+124.59 with 124.84 the 124.94 storm 125.16 clouds 125.46 rolling 125.80 by!
+126.08 Stay 126.40 tuned! 126.96 Stay 127.22 tuned!
+127.60 WE 127.84 LIKE 128.14 YOU! 128.56 WE 128.70 LIKE 128.98 YOU!
+129.34 Gandhi 129.76 Two 130.04 is 130.30 doing 130.54 disco
+130.98 on 131.32 Channel 131.80 Sixty-Two!
