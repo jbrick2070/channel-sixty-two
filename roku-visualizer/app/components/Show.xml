@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="Show" extends="Scene">
+    <interface>
+        <field id="leave" type="boolean" value="false" alwaysNotify="true" />
+        <field id="freeMemory" type="integer" value="0" />
+    </interface>
+    <script type="text/brightscript" uri="Show.brs" />
+    <children>
+        <Rectangle width="1920" height="1080" color="0x000000FF" />
+        <Video id="video" width="1920" height="1080" enableUI="false" enableTrickPlay="false" notificationInterval="0.25" />
+
+        <!-- Light that sweeps the way you press. -->
+        <Group id="beams" />
+        <!-- Marigolds that fly out when you press OK. -->
+        <Group id="flowers" />
+
+        <!-- Your button, the line of code it ran, and how close you were to the beat. -->
+        <Group id="answer" translation="[84, 696]" opacity="0">
+            <Poster id="answerBack" uri="pkg:/images/panel.png" translation="[-36, -24]" width="1152" height="162" />
+            <Poster id="codeLine" width="1080" height="42" loadDisplayMode="noScale" />
+            <Label id="verdict" translation="[0, 57]" width="1080" color="0xEBE61EFF" font="font:MediumBoldSystemFont" />
+        </Group>
+
+        <Group id="hint" translation="[84, 768]" opacity="0">
+            <Poster uri="pkg:/images/panel.png" translation="[-36, -24]" width="840" height="90" />
+            <Label text="Your remote plays along. Hit the beat!" color="0xEBEBEBFF" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Group id="numbers" translation="[84, 150]" opacity="0">
+            <Poster uri="pkg:/images/panel.png" translation="[-36, -30]" width="930" height="345" />
+            <Label id="numbersText" width="860" wrap="true" lineSpacing="12" color="0x8CFF96FF" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Group id="score" visible="false">
+            <Rectangle width="1920" height="1080" color="0x000000FF" />
+            <Poster uri="pkg:/images/logo.png" translation="[696, 126]" width="528" height="240" />
+            <Label id="scoreTitle" translation="[0, 432]" width="1920" horizAlign="center" color="0xEBE61EFF" font="font:ExtraLargeBoldSystemFont" />
+            <Label id="scoreText" translation="[210, 552]" width="1500" horizAlign="center" lineSpacing="15" wrap="true" color="0x8CFF96FF" font="font:MediumSystemFont" />
+            <Label text="OK: play it again        Back: leave" translation="[0, 930]" width="1920" horizAlign="center" color="0xEBEBEBFF" font="font:SmallBoldSystemFont" />
+        </Group>
+
+        <Animation id="answerFade" duration="1.9" easeFunction="linear">
+            <FloatFieldInterpolator key="[0, 0.04, 0.75, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="answer.opacity" />
+        </Animation>
+        <Animation id="hintFade" duration="4.2" easeFunction="linear">
+            <FloatFieldInterpolator key="[0, 0.08, 0.88, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="hint.opacity" />
+        </Animation>
+        <Timer id="tick" duration="0.5" repeat="true" />
+    </children>
+</component>

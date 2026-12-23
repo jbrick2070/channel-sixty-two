@@ -1,0 +1,13 @@
+{
+ "ok": "pkg:/images/line_ok.png",
+ "up": "pkg:/images/line_up.png",
+ "down": "pkg:/images/line_down.png",
+ "left": "pkg:/images/line_left.png",
+ "right": "pkg:/images/line_right.png",
+ "play": "pkg:/images/line_play.png",
+ "replay": "pkg:/images/line_replay.png",
+ "rewind": "pkg:/images/line_rewind.png",
+ "fastforward": "pkg:/images/line_fastforward.png",
+ "options": "pkg:/images/line_options.png",
+ "end": "pkg:/images/line_end.png"
+}
