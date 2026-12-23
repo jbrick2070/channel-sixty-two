@@ -36,11 +36,11 @@
             <Poster uri="pkg:/images/logo.png" translation="[696, 126]" width="528" height="240" />
             <Label id="scoreTitle" translation="[0, 432]" width="1920" horizAlign="center" color="0xEBE61EFF" font="font:ExtraLargeBoldSystemFont" />
             <Label id="scoreText" translation="[210, 552]" width="1500" horizAlign="center" lineSpacing="15" wrap="true" color="0x8CFF96FF" font="font:MediumSystemFont" />
-            <Label text="OK: play it again        Back: leave" translation="[0, 930]" width="1920" horizAlign="center" color="0xEBEBEBFF" font="font:SmallBoldSystemFont" />
+            <Label id="scoreHelp" text="OK: play it again        Back: leave" translation="[0, 930]" width="1920" horizAlign="center" color="0xEBEBEBFF" font="font:SmallBoldSystemFont" />
         </Group>
 
         <Animation id="answerFade" duration="1.9" easeFunction="linear">
-            <FloatFieldInterpolator key="[0, 0.04, 0.75, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="answer.opacity" />
+            <FloatFieldInterpolator id="answerLight" key="[0, 0.04, 0.75, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="answer.opacity" />
         </Animation>
         <Animation id="hintFade" duration="4.2" easeFunction="linear">
             <FloatFieldInterpolator key="[0, 0.08, 0.88, 1]" keyValue="[0, 1, 1, 0]" fieldToInterp="hint.opacity" />

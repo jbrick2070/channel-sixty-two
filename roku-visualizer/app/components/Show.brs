@@ -5,20 +5,25 @@ sub init()
     m.lines = ParseJson(ReadAsciiFile("pkg:/data/lines.json"))
     m.watch = CreateObject("roTimespan")
     m.device = CreateObject("roDeviceInfo")
-    m.offsets = []
+    forgetClock()
     buildBeams()
     buildFlowers()
     m.video.observeField("position", "onPosition")
     m.video.observeField("state", "onState")
     m.top.findNode("tick").observeField("fire", "onTick")
-    m.top.findNode("tick").control = "start"
     m.top.setFocus(true)
+    if m.show = invalid
+        showProblem("No film yet", "Run roku-visualizer/render/parts.py on your computer," + Chr(10) + "then put this app on the Roku again.")
+        m.top.findNode("scoreHelp").text = "Back: leave"
+        return
+    end if
+    m.top.findNode("tick").control = "start"
     startShow()
 end sub
 
 sub startShow()
     m.presses = 0 : m.onBeat = 0 : m.streak = 0 : m.best = 0 : m.closest = 9999 : m.hinted = false : m.over = false : m.tested = 0 : m.testTicks = 0
-    m.offsets = []
+    forgetClock()
     m.top.findNode("score").visible = false
     content = CreateObject("roSGNode", "ContentNode")
     content.url = m.show.url
@@ -31,6 +36,7 @@ end sub
 
 ' ---- One clock. The player says where it is a few times a second; the stopwatch fills in between.
 sub onPosition()
+    if m.video.state <> "playing" then return
     seen = m.video.position - m.watch.TotalMilliseconds() / 1000
     m.offsets.push(seen)
     if m.offsets.count() > 9 then m.offsets.shift()
@@ -38,6 +44,12 @@ sub onPosition()
     for each x in m.offsets : sorted.push(x) : end for
     sorted.sort()
     m.offset = sorted[sorted.count() \ 2]
+end sub
+
+' After a stop, a skip or a wait for the network, the old readings are wrong.
+sub forgetClock()
+    m.offsets = []
+    m.offset = invalid
 end sub
 
 function songTime() as Float
@@ -58,11 +70,11 @@ end function
 function onKeyEvent(key as String, press as Boolean) as Boolean
     if not press then return false
     if key = "back" then return false
-    t = songTime()
     if m.over
-        if key = "OK" or key = "play" then startShow()
+        if m.show <> invalid and (key = "OK" or key = "play") then startShow()
         return true
     end if
+    t = songTime()
     if key = "OK" then throwFlowers()
     if key = "up" then sweep(0, -1)
     if key = "down" then sweep(0, 1)
@@ -83,7 +95,7 @@ sub judge(key as String, t as Float)
     m.top.findNode("codeLine").uri = line
     verdict = m.top.findNode("verdict")
     lastBeat = m.show.beats[m.show.beats.count() - 1]
-    playing = m.video.state = "playing" and t > -0.3 and t < lastBeat + 0.3
+    playing = m.video.state = "playing" and m.offset <> invalid and t > -0.3 and t < lastBeat + 0.3
     if playing and (key = "OK" or key = "up" or key = "down" or key = "left" or key = "right")
         late = Cint((t - nearestBeat(t)) * 1000)
         m.presses = m.presses + 1
@@ -105,6 +117,8 @@ sub judge(key as String, t as Float)
     end if
     m.top.findNode("hintFade").control = "stop"
     m.top.findNode("hint").opacity = 0
+    ' Fade in from where the panel is now. Starting at 0 each time would make it blink.
+    m.top.findNode("answerLight").keyValue = [m.answer.opacity, 1, 1, 0]
     m.top.findNode("answerFade").control = "start"
 end sub
 
@@ -119,18 +133,22 @@ end function
 
 sub pauseOrGoOn()
     if m.video.state = "paused" then m.video.control = "resume" else m.video.control = "pause"
-    m.offsets = []
+    forgetClock()
 end sub
 
 sub jumpTo(t as Float)
     if t < 0 then t = 0
-    if t > 80 then t = 80
-    m.offsets = []
+    if t > 80
+        if songTime() > 80 then return      ' the show is nearly over: let it end
+        t = 80
+    end if
+    forgetClock()
     m.video.seek = t + m.show.pre
 end sub
 
 ' ---- Light and flowers. A few pictures are made once and used again and again.
-' One effect per beat at most, so pressing very fast can't make the screen flash. Every press still counts.
+' These come on top of a film that already moves with the beat, and together they may not flash. So the light is faint,
+' the marigolds are few, and there is one effect per beat at most. Every press still counts.
 function tooSoon() as Boolean
     if m.effect = invalid
         m.effect = CreateObject("roTimespan")
@@ -151,7 +169,7 @@ sub buildBeams()
         slide = move.createChild("Vector2DFieldInterpolator")
         slide.key = [0, 1]
         fade = move.createChild("FloatFieldInterpolator")
-        fade.key = [0, 0.1, 0.6, 1] : fade.keyValue = [0, 1, 0.85, 0]
+        fade.key = [0, 0.1, 0.6, 1] : fade.keyValue = [0, 0.3, 0.25, 0]
         beam.id = "beam" + i.ToStr()
         slide.fieldToInterp = beam.id + ".translation"
         fade.fieldToInterp = beam.id + ".opacity"
@@ -176,13 +194,13 @@ end sub
 
 sub buildFlowers()
     m.bursts = [] : m.nextBurst = 0
-    for b = 0 to 1
+    for b = 0 to 2
         flowers = m.top.findNode("flowers").createChild("Group")
         flowers.id = "burst" + b.ToStr() : flowers.opacity = 0
         fly = m.top.createChild("Animation")
         fly.duration = 0.95 : fly.easeFunction = "outCubic"
-        for i = 0 to 13
-            angle = i * 6.28318 / 14 + b * 0.22
+        for i = 0 to 5
+            angle = (i + b / 3) * 6.28318 / 6
             far = 420 + (i * 137 mod 300)
             flower = flowers.createChild("Poster")
             flower.id = "flower" + b.ToStr() + "_" + i.ToStr()
@@ -191,7 +209,8 @@ sub buildFlowers()
             flower.width = size : flower.height = size : flower.scaleRotateCenter = [size / 2, size / 2]
             path = fly.createChild("Vector2DFieldInterpolator")
             path.key = [0, 1]
-            path.keyValue = [[960 - size / 2, 480 - size / 2], [960 - size / 2 + Cos(angle) * far * 1.5, 480 - size / 2 + Sin(angle) * far]]
+            x = Cos(angle) * far * 1.5 : y = Sin(angle) * far
+            path.keyValue = [[960 - size / 2 + x / 2, 480 - size / 2 + y / 2], [960 - size / 2 + x, 480 - size / 2 + y]]
             path.fieldToInterp = flower.id + ".translation"
             spin = fly.createChild("FloatFieldInterpolator")
             spin.key = [0, 1] : spin.keyValue = [0, 3 - (i mod 3) * 3] : spin.fieldToInterp = flower.id + ".rotation"
@@ -246,13 +265,16 @@ end sub
 
 sub onState()
     if m.show.test = true then print "SHOW state "; m.video.state; " "; m.video.errorMsg
+    forgetClock()
     if m.video.state = "finished" then showScore()
-    if m.video.state = "error"
-        m.top.findNode("scoreTitle").text = "The film didn't load"
-        m.top.findNode("scoreText").text = m.video.errorMsg + Chr(10) + "Check that this Roku is online, then press OK to try again."
-        m.over = true
-        m.top.findNode("score").visible = true
-    end if
+    if m.video.state = "error" then showProblem("The film didn't load", m.video.errorMsg + Chr(10) + "Check that this Roku is online, then press OK to try again.")
+end sub
+
+sub showProblem(title as String, text as String)
+    m.over = true
+    m.top.findNode("scoreTitle").text = title
+    m.top.findNode("scoreText").text = text
+    m.top.findNode("score").visible = true
 end sub
 
 sub showScore()

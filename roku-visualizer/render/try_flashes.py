@@ -9,5 +9,7 @@ def one(job):
     s.WORK = Path(job[1]); cv2.setNumThreads(1); return cv2.resize(s.frame(job[0]), (96, 54), interpolation=cv2.INTER_AREA)[..., ::-1]
 if __name__ == '__main__':
     work = sys.argv[sys.argv.index('--work') + 1]; parts = [tuple(map(float, x.split('-'))) for x in sys.argv[3:]]
+    s.WORK = Path(work); s.prepare(); over = False
     with Pool(18) as p:
-        for a, b in parts: core.report(np.array(p.map(one, [(a + i / 30, work) for i in range(int((b - a) * 30))], chunksize=4)), a, f'{a:g} to {b:g} s')
+        for a, b in parts: over |= core.report(np.array(p.map(one, [(a + i / core.FPS, work) for i in range(int((b - a) * core.FPS))], chunksize=4)), a, f'{a:g} to {b:g} s')
+    sys.exit(1 if over else 0)

@@ -1,6 +1,6 @@
-"""Counts flashing light in small pictures (96x54, 30 a second), after WCAG 2.3.1."""
+"""Counts flashing light in small pictures (96x54, 60 a second), after WCAG 2.3.1."""
 import numpy as np
-FPS = 30
+FPS = 60          # as fast as the film: at 30, a flash on every other picture can't be seen
 
 
 def turns(x, step, dark):
@@ -22,7 +22,7 @@ def worst_block(cells):
 
 def report(v, start, name):
     """True when, in some second, more than a quarter of a 10-degree field of view flashes more than 3 times."""
-    v = v.reshape(len(v), -1, 3) / 255.0; lin = np.where(v <= 0.04045, v / 12.92, ((v + 0.055) / 1.055) ** 2.4); total = lin.sum(2)
+    v = v.reshape(len(v), -1, 3).astype(np.float32) / 255; lin = np.where(v <= 0.04045, v / 12.92, ((v + 0.055) / 1.055) ** 2.4); total = lin.sum(2)
     light = lin @ np.array([0.2126, 0.7152, 0.0722]); bad = False
     red = np.where((total > 1e-3) & (lin[..., 0] / np.maximum(total, 1e-3) >= 0.8), np.clip(lin[..., 0] - lin[..., 1] - lin[..., 2], 0, None) * 320, 0)
     for kind, x, step, dark in (('light', light, 0.10, 0.80), ('red', red, 20, 1e9)):

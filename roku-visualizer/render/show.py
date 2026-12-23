@@ -147,9 +147,12 @@ def vivid(img):
     return cv2.addWeighted(img, 1.55, g, -0.55, 0)
 
 
+def load(path): return cv2.imdecode(np.fromfile(path, np.uint8), cv2.IMREAD_COLOR)      # cv2.imread can't open a path with an é in it on Windows
+
+
 @lru_cache(6)
 def still(n, plain=False):
-    img = cv2.resize(cv2.imread(str(WORK / 'src' / f'{n:05d}.jpg')), (W, H), interpolation=cv2.INTER_LINEAR)
+    img = cv2.resize(load(WORK / 'src' / f'{n:05d}.jpg'), (W, H), interpolation=cv2.INTER_LINEAR)
     return img if plain else vivid(img)
 
 
@@ -160,7 +163,7 @@ def film(v, plain=False):
 
 
 @lru_cache(None)
-def art(name): return cv2.resize(cv2.imread(str(APP / name)), (W, H), interpolation=cv2.INTER_AREA)
+def art(name): return cv2.resize(load(APP / name), (W, H), interpolation=cv2.INTER_AREA)
 
 
 # ---------------------------------------------------------------- drawing
@@ -391,7 +394,7 @@ def tunnel(t, start=18.4, stop=26.63):
     u, v = (a / (2 * math.pi) % 1.0 * W * 4 % W).astype(np.float32), (along * 3.2 % H).astype(np.float32)
     m = cv2.remap(page(1), u, v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
     ring = along / 620; one = ring.astype(int); part = np.clip((ring - one - 0.8) * 5, 0, 1)[..., None]      # wide rings: colours may not flash
-    c = np.array(TESTCARD, np.float32); c[0], c[5] = (185, 185, 185), (40, 140, 250); color = (c[one % 7] * (1 - part) + c[(one + 1) % 7] * part).astype(np.uint8)
+    c = np.array(TESTCARD, np.float32); c[0], c[5] = (185, 185, 185), (60, 170, 250); color = (c[one % 7] * (1 - part) + c[(one + 1) % 7] * part).astype(np.uint8)
     near = np.clip((d - 40) / 520, 0, 1) ** 0.8
     img = light(ink(color, m, 0.52, 1.12), near * (0.66 + 0.06 * pulse(t)))
     r = 46 * math.exp(math.log(1250 / 46) * max(0.0, k) ** 2.6); inside = np.clip((r - d) / 6 + 0.5, 0, 1)
@@ -453,7 +456,7 @@ def street(t):
 def mountains(t):
     """Every letter stands as high as its picture is bright, and jumps with the drums."""
     pic = film(84.2 + (t - 58.1) * 1.15); rows = 46; img = np.zeros((H, W, 3), np.uint8)
-    rise = ease(ramp(t, 58.0, 59.0)) * (1 - ease(ramp(t, 65.9, 66.4))); power = rise * (0.8 + 0.3 * pulse(t, 3))
+    rise = ease(ramp(t, 58.0, 59.0)) * (1 - ease(ramp(t, 65.9, 66.4))); power = rise * (0.9 + 0.1 * pulse(t, 3))
     small = cv2.resize(pic, (COLS, rows), interpolation=cv2.INTER_AREA); tall = cv2.GaussianBlur(small.max(2).astype(np.float32) / 255, (0, 0), 1.0)
     tall += np.repeat(bands(t), 5)[None] * 0.12; wide = cv2.resize(pic, (W, rows * CH), interpolation=cv2.INTER_LINEAR)
     body = ink(wide, lay(letters()[0][:rows], 1), 0.42, 1.55); xs = np.arange(W)
@@ -523,8 +526,8 @@ def disco(t):
     """A mirror ball. Each mirror shows a piece of the dance."""
     pic = film(98.5 + (t - 74.2) * 1.3); x, y = grid(); cx, cy, r = W / 2, 350, 235
     a = np.arctan2(y - cy, x - cx); d = np.hypot(x - cx, y - cy); beams = np.clip(np.cos(a * 9 + t * 1.6) * 0.5 + np.cos(a * 5 - t * 1.1) * 0.5, 0, 1) ** 2 * np.clip(1.15 - d / 1500, 0, 1)
-    hue = (a / (2 * math.pi) * 180 + t * 40) % 180; tone = cv2.cvtColor(np.dstack([hue.astype(np.uint8), np.full((H, W), 150, np.uint8), (beams * 235).astype(np.uint8)]), cv2.COLOR_HSV2BGR)
-    img = cv2.add(coded(pic, t, 1 + 0.03 * pulse(t)), ink(tone, page(1), 0.28, 1.1))
+    hue = (a / (2 * math.pi) * 180 + t * 40) % 180; tone = cv2.cvtColor(np.dstack([hue.astype(np.uint8), np.full((H, W), 150, np.uint8), (beams * 120).astype(np.uint8)]), cv2.COLOR_HSV2BGR)
+    img = cv2.add(coded(pic, t), ink(tone, page(1), 0.28, 1.1))      # soft beams, no zoom on the beat: together they flashed
     nx, ny = (x - cx) / r, (y - cy) / r; q = nx * nx + ny * ny; inside = q < 1; nz = np.sqrt(np.clip(1 - q, 0, 1))
     lat = np.arcsin(np.clip(ny, -1, 1)); lon = np.arctan2(nx, nz) + t * 0.28; i, j = np.floor(lat * 7.2), np.floor(lon * 7.2); n = noise(i.ravel(), j.ravel()).reshape(H, W)
     edge = np.minimum(np.minimum(lat * 7.2 % 1, 1 - lat * 7.2 % 1), np.minimum(lon * 7.2 % 1, 1 - lon * 7.2 % 1)) > 0.06
@@ -687,18 +690,19 @@ def part(job):
 def main():
     global WORK
     a = argparse.ArgumentParser(); a.add_argument('--work', required=True); a.add_argument('--still', nargs='*', type=float); a.add_argument('--fps', type=int, default=60); a.add_argument('--out'); a.add_argument('--jobs', type=int, default=18); o = a.parse_args()
-    WORK = Path(o.work); prepare()
+    if o.still == [] or not (o.still or o.out): a.error('say what to make: --out <film>, or --still with one or more seconds')
+    WORK = Path(o.work).resolve(); prepare()
     if o.still:
         import time
         for t in o.still:
-            s = time.time(); img = frame(t); cv2.imwrite(str(WORK / f'still_{t:06.2f}.jpg'), img, [cv2.IMWRITE_JPEG_QUALITY, 92]); print(f'{t:.2f} {1000 * (time.time() - s):.0f} ms')
+            s = time.time(); img = frame(t); cv2.imencode('.jpg', img, [cv2.IMWRITE_JPEG_QUALITY, 92])[1].tofile(WORK / f'still_{t:06.2f}.jpg'); print(f'{t:.2f} {1000 * (time.time() - s):.0f} ms')
         return
     from multiprocessing import Pool
     total = round((PRE + SONG + TAIL) * o.fps); size = 60; jobs = [(n, i, min(total, i + size), o.fps, str(WORK)) for n, i in enumerate(range(0, total, size))]
     with Pool(o.jobs) as pool:
         done = pool.map(part, jobs, chunksize=1)
     if any(code for code, _ in done): sys.exit('A part failed')
-    (WORK / 'parts.txt').write_text(''.join(f"file '{Path(p).as_posix()}'\n" for _, p in done))
+    (WORK / 'parts.txt').write_text(''.join("file '" + Path(p).as_posix().replace("'", "'\\''") + "'\n" for _, p in done), encoding='utf-8')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(WORK / 'parts.txt'), '-c', 'copy', o.out], check=True, stdin=subprocess.DEVNULL); print(total, 'frames')
 
 

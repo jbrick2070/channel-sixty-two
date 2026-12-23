@@ -37,6 +37,8 @@ python roku-visualizer/render/try_flashes.py --work <folder> 18-27 34-37        
 
 The limit comes from the web accessibility rules (WCAG 2.3.1): no more than three flashes in any second over a quarter of the central view. This check is our own script, not a certified test.
 
+The check looks at the film only. The light and the marigolds from your remote come on top, so the app keeps them faint and few. If you make them brighter, leave more time between them.
+
 ## Make your own version
 
 Change `scene()` in `render/show.py`. It lists every part of the show with its second in the song. The jokes are in `TALK`.
