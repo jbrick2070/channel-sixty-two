@@ -530,7 +530,7 @@ sub applyDefaultCaptionStyle()
 
     style = {}
     if isDefaultCaptionOption(di.GetCaptionsOption("Text/Font"))
-        style["Text/Font"] = "Proportional Sans Serif"
+        style["Text/Font"] = "Sans Serif Proportional"
     end if
     if isDefaultCaptionOption(di.GetCaptionsOption("Text/Effect"))
         style["Text/Effect"] = "Drop shadow (right)"
