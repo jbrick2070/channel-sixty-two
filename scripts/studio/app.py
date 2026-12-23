@@ -46,9 +46,14 @@ class Channel62StudioApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
         self.root.title("Channel 62 1/2 Studio")
-        self.root.geometry("1280x860")
-        self.root.minsize(1080, 720)
+        # Text grows with the Windows display scale, so the window has to grow with it.
+        self.scale = max(1.0, self.root.winfo_fpixels("1i") / 96)
+        max_w, max_h = self.root.winfo_screenwidth() - 40, self.root.winfo_screenheight() - 120
+        self.root.geometry(f"{min(self._px(1280), max_w)}x{min(self._px(900), max_h)}+20+20")
+        self.root.minsize(min(self._px(1080), max_w), min(self._px(720), max_h))
         self.root.configure(bg=BG_DARK)
+        # Studio runs without a console, so an error nobody shows would go unnoticed.
+        self.root.report_callback_exception = self._show_callback_error
 
         self.log_queue: queue.Queue[str] = queue.Queue()
         self.ui_queue: queue.Queue[object] = queue.Queue()
@@ -58,6 +63,7 @@ class Channel62StudioApp:
         self.selected_row_id = tk.StringVar()
         self.selected_item_index: int | None = None
         self._target_map: dict[str, tuple[str, str, str]] = {}
+        self.add_captions_chosen: dict[str, Path] = {}
         self.preview_photo: ImageTk.PhotoImage | None = None
         self.otr_art_photo: ImageTk.PhotoImage | None = None
         self.icon_photo: ImageTk.PhotoImage | None = None
@@ -79,6 +85,9 @@ class Channel62StudioApp:
         self._refresh_statuses_async()
 
         self.root.after(100, self._poll_queues)
+
+    def _px(self, size: int) -> int:
+        return int(size * self.scale)
 
     def _set_window_icon(self) -> None:
         icon_path = ops.ROOT_DIR / "src" / "images" / "icon_focus_hd.png"
@@ -156,14 +165,15 @@ class Channel62StudioApp:
 
         left_panel = tk.Frame(main_pane, bg=BG_PANEL, padx=12, pady=12, highlightbackground="#483670", highlightthickness=1)
         right_panel = tk.Frame(main_pane, bg=BG_DARK)
-        main_pane.add(left_panel, minsize=400, width=450)
-        main_pane.add(right_panel, minsize=560)
+        main_pane.add(left_panel, minsize=self._px(400), width=self._px(450))
+        main_pane.add(right_panel, minsize=self._px(560))
 
         self._build_left_lineup(left_panel)
         self._build_right_tabs(right_panel)
 
         log_frame = tk.Frame(self.root, bg=BG_PANEL, padx=12, pady=8, highlightbackground="#483670", highlightthickness=1)
-        log_frame.pack(fill="x", padx=12, pady=(4, 10))
+        # Placed before the main area, or a tall tab would push the log off the window.
+        log_frame.pack(side="bottom", fill="x", padx=12, pady=(4, 10), before=main_pane)
 
         log_hdr = tk.Frame(log_frame, bg=BG_PANEL)
         log_hdr.pack(fill="x", pady=(0, 4))
@@ -195,7 +205,9 @@ class Channel62StudioApp:
 
         sec_bar = tk.Frame(parent, bg=BG_PANEL)
         sec_bar.pack(fill="x", pady=(8, 6))
-        for sec in ops.list_sections(self.feed):
+        for col in range(3):
+            sec_bar.columnconfigure(col, weight=1, uniform="sections")
+        for idx, sec in enumerate(ops.list_sections(self.feed)):
             short = sec["title"].replace("Radio Playlists", "Radio").replace("Featured & Live", "Featured").replace("Video Art", "Film & Art")
             btn = tk.Radiobutton(
                 sec_bar,
@@ -213,7 +225,7 @@ class Channel62StudioApp:
                 pady=4,
                 relief="flat",
             )
-            btn.pack(side="left", expand=True, fill="x", padx=2)
+            btn.grid(row=idx // 3, column=idx % 3, sticky="ew", padx=2, pady=2)
 
         row_pick = tk.Frame(parent, bg=BG_PANEL)
         row_pick.pack(fill="x", pady=(0, 6))
@@ -263,7 +275,11 @@ class Channel62StudioApp:
         tk.Label(preview_card, text="Stream URL", bg=BG_CARD, fg=TEXT_MUTED, font=("Segoe UI", 8, "bold")).pack(anchor="w")
         ttk.Entry(preview_card, textvariable=self.edit_url_var).pack(fill="x", pady=(2, 6))
 
-        ttk.Button(preview_card, text="Save Item Changes", style="Cyan.TButton", command=self._save_selected_edits).pack(fill="x")
+        card_btns = tk.Frame(preview_card, bg=BG_CARD)
+        card_btns.pack(fill="x")
+        ttk.Button(card_btns, text="Save Item Changes", style="Cyan.TButton", command=self._save_selected_edits).pack(side="left", expand=True, fill="x", padx=(0, 3))
+        self.captions_btn = ttk.Button(card_btns, text="Add Captions...", command=self._add_captions_to_selected)
+        self.captions_btn.pack(side="left", expand=True, fill="x", padx=(3, 0))
 
         gauge = tk.Frame(parent, bg=BG_PANEL)
         gauge.pack(fill="x")
@@ -362,7 +378,13 @@ class Channel62StudioApp:
         ttk.Entry(self.add_meta_anchor, textvariable=self.add_title_var).pack(fill="x", pady=(3, 8))
 
         ttk.Label(self.add_meta_anchor, text="Description").pack(anchor="w")
-        ttk.Entry(self.add_meta_anchor, textvariable=self.add_desc_var).pack(fill="x", pady=(3, 14))
+        ttk.Entry(self.add_meta_anchor, textvariable=self.add_desc_var).pack(fill="x", pady=(3, 8))
+
+        cap_row = ttk.Frame(self.add_meta_anchor, style="Panel.TFrame")
+        cap_row.pack(fill="x", pady=(0, 14))
+        ttk.Button(cap_row, text="Choose Captions (.srt)...", command=self._choose_add_captions).pack(side="left")
+        self.add_captions_label = ttk.Label(cap_row, text="No captions (optional)", style="Muted.TLabel")
+        self.add_captions_label.pack(side="left", padx=(10, 0))
 
         self.add_submit_btn = ttk.Button(
             self.add_meta_anchor,
@@ -569,6 +591,8 @@ class Channel62StudioApp:
             return
         title = name.strip()
         row_id = ops.slugify(title)
+        if ops.feed_changed_on_disk():
+            self.feed = ops.load_feed()
         ops.ensure_row(self.feed, sec["id"], row_id, title)
         ops.save_feed(self.feed)
         self.selected_row_id.set(row_id)
@@ -659,6 +683,8 @@ class Channel62StudioApp:
         self.preview_img_label.configure(image=self.preview_photo, text="")
 
     def _move_selected(self, delta: int) -> None:
+        if self._reloaded_newer_feed():
+            return
         row = ops.get_row(self.feed, self.selected_section_id.get(), self.selected_row_id.get())
         if not row or self.selected_item_index is None:
             return
@@ -673,13 +699,15 @@ class Channel62StudioApp:
         self._log(f"Moved item in {row.get('title')} to position {new_idx + 1}.")
 
     def _remove_selected(self) -> None:
+        if self._reloaded_newer_feed():
+            return
         row = ops.get_row(self.feed, self.selected_section_id.get(), self.selected_row_id.get())
         if not row or self.selected_item_index is None:
             return
         items = row.get("items", [])
         idx = self.selected_item_index
         target = items[idx]
-        if not messagebox.askyesno("Remove Item", f"Remove \"{target.get('title')}\" from feed.json?"):
+        if not messagebox.askyesno("Remove Item", f"Remove \"{target.get('title')}\" from the lineup?"):
             return
         items.pop(idx)
         ops.save_feed(self.feed)
@@ -687,6 +715,8 @@ class Channel62StudioApp:
         self._log(f"Removed {target.get('id')} from {row.get('id')}.")
 
     def _save_selected_edits(self) -> None:
+        if self._reloaded_newer_feed():
+            return
         row = ops.get_row(self.feed, self.selected_section_id.get(), self.selected_row_id.get())
         if not row or self.selected_item_index is None:
             return
@@ -698,6 +728,92 @@ class Channel62StudioApp:
         ops.save_feed(self.feed)
         self._refresh_lineup(select_idx=self.selected_item_index)
         self._log(f"Saved edits for {item.get('id')}.")
+
+    def _reloaded_newer_feed(self) -> bool:
+        """Something else changed the feed while Studio was open: load it instead of overwriting it."""
+        if not ops.feed_changed_on_disk():
+            return False
+        self.feed = ops.load_feed()
+        self._sync_row_dropdown()
+        self._refresh_target_dropdowns()
+        self._refresh_lineup(select_idx=self.selected_item_index)
+        messagebox.showinfo(
+            "Lineup Reloaded",
+            "The lineup was changed outside Studio, so the newer version is now loaded. Please make your change again.",
+        )
+        return True
+
+    # ---- Captions ----
+
+    def _pick_captions(self) -> dict[str, Path]:
+        paths = filedialog.askopenfilenames(title="Choose Caption Files", filetypes=[("Captions", "*.srt")])
+        return self._ask_caption_languages([Path(p) for p in paths]) if paths else {}
+
+    def _ask_caption_languages(self, paths: list[Path]) -> dict[str, Path]:
+        labels = {info["label"]: code for code, info in ops.CAPTION_LANGUAGES.items()}
+        chosen: dict[str, Path] = {}
+        win = tk.Toplevel(self.root, bg=BG_PANEL, padx=16, pady=14)
+        win.title("Caption Languages")
+        win.transient(self.root)
+        choices: list[tuple[Path, tk.StringVar]] = []
+        for idx, path in enumerate(paths):
+            guess = ops.guess_caption_language(path)
+            var = tk.StringVar(value=ops.CAPTION_LANGUAGES[guess]["label"] if guess else "")
+            ttk.Label(win, text=path.name).grid(row=idx, column=0, sticky="w", padx=(0, 12), pady=4)
+            ttk.Combobox(win, textvariable=var, values=sorted(labels), state="readonly", width=24).grid(row=idx, column=1, pady=4)
+            choices.append((path, var))
+
+        def accept() -> None:
+            picked = [labels.get(var.get(), "") for _path, var in choices]
+            if "" in picked or len(set(picked)) != len(picked):
+                messagebox.showerror("Caption Languages", "Give every file its own language.", parent=win)
+                return
+            chosen.update({code: path for code, (path, _var) in zip(picked, choices)})
+            win.destroy()
+
+        ttk.Button(win, text="Use These Captions", style="Primary.TButton", command=accept).grid(
+            row=len(paths), column=0, columnspan=2, sticky="ew", pady=(12, 0)
+        )
+        win.grab_set()
+        self.root.wait_window(win)
+        return chosen
+
+    def _choose_add_captions(self) -> None:
+        self._set_add_captions(self._pick_captions())
+
+    def _set_add_captions(self, captions: dict[str, Path]) -> None:
+        self.add_captions_chosen = captions
+        names = ", ".join(ops.CAPTION_LANGUAGES[code]["label"] for code in captions)
+        self.add_captions_label.configure(text=names or "No captions (optional)")
+
+    def _add_captions_to_selected(self) -> None:
+        if self._reloaded_newer_feed():
+            return
+        row = ops.get_row(self.feed, self.selected_section_id.get(), self.selected_row_id.get())
+        if not row or self.selected_item_index is None:
+            return
+        item_id = row["items"][self.selected_item_index]["id"]
+        captions = self._pick_captions()
+        if captions:
+            self._attach_captions(item_id, captions)
+            self._refresh_lineup(select_idx=self.selected_item_index)
+
+    def _attach_captions(self, item_id: str, captions: dict[str, Path]) -> None:
+        self._log(ops.add_captions(item_id, captions))
+        self.feed = ops.load_feed()
+
+    def _add_item(self, sec_id: str, row_id: str, item: dict, captions: dict[str, Path]) -> None:
+        """Add to the newest feed on disk, so a long upload can't undo a change made meanwhile."""
+        self.feed = ops.load_feed()
+        ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
+        ops.save_feed(self.feed)
+        if captions:
+            try:
+                self._attach_captions(item["id"], captions)
+            except RuntimeError as exc:
+                raise RuntimeError(f"The video was added, but its captions weren't. {exc}") from exc
+            finally:
+                self._set_add_captions({})
 
     def _refresh_storage_gauge(self) -> None:
         count, mb = ops.get_docs_media_stats()
@@ -780,6 +896,7 @@ class Channel62StudioApp:
         title = self.add_title_var.get().strip()
         desc = self.add_desc_var.get().strip()
         lang = self.add_lang_var.get().strip() or "English"
+        captions = dict(self.add_captions_chosen)
 
         if mode == "url":
             url = self.add_url_var.get().strip()
@@ -795,15 +912,14 @@ class Channel62StudioApp:
                 "category": sec_title.upper(),
                 "language": lang,
                 "description": desc or f"{title} on Channel 62 1/2.",
-                "mediaType": "live" if is_hls else "short-form",
+                "mediaType": "episode" if sec_id in ("shakespeare", "playlists") else "short-form",
                 "streamFormat": "hls" if is_hls else "mp4",
                 "streamUrl": url,
                 "posterUrl": "pkg:/images/poster_id.jpg",
                 "durationLabel": self.add_duration_var.get().strip() or ("HLS" if is_hls else "VOD"),
                 "isLive": False,
             }
-            ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
-            ops.save_feed(self.feed)
+            self._add_item(sec_id, row_id, item, captions)
             self._select_target_in_lineup(sec_id, row_id)
             return
 
@@ -832,9 +948,7 @@ class Channel62StudioApp:
                     "durationLabel": self.add_duration_var.get().strip() or dur_label,
                     "isLive": False,
                 }
-                ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
-                ops.save_feed(self.feed)
-                self.ui_queue.put(("after_media_add", sec_id, row_id, uploaded["sizeMb"], True))
+                self.ui_queue.put(("media_ready", sec_id, row_id, uploaded["sizeMb"], True, item, captions))
 
             self._run_worker("Importing YouTube → Bunny...", yt_work)
             return
@@ -862,9 +976,7 @@ class Channel62StudioApp:
                     "durationLabel": self.add_duration_var.get().strip() or uploaded["durationLabel"],
                     "isLive": False,
                 }
-                ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
-                ops.save_feed(self.feed)
-                self.ui_queue.put(("after_media_add", sec_id, row_id, uploaded["sizeMb"], True))
+                self.ui_queue.put(("media_ready", sec_id, row_id, uploaded["sizeMb"], True, item, captions))
 
             self._run_worker(f"Uploading {src_path.name} to Bunny...", bunny_work)
             return
@@ -884,9 +996,7 @@ class Channel62StudioApp:
                 "durationLabel": dur_label,
                 "isLive": False,
             }
-            ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
-            ops.save_feed(self.feed)
-            self.ui_queue.put(("after_media_add", sec_id, row_id, size_mb, False))
+            self.ui_queue.put(("media_ready", sec_id, row_id, size_mb, False, item, captions))
 
         self._run_worker(f"Encoding {src_path.name}...", gh_work)
 
@@ -924,9 +1034,7 @@ class Channel62StudioApp:
                 "durationLabel": dur_label,
                 "isLive": False,
             }
-            ops.upsert_feed_item(self.feed, sec_id, row_id, item, prepend=True)
-            ops.save_feed(self.feed)
-            self.ui_queue.put(("after_media_add", sec_id, row_id, size_mb, True))
+            self.ui_queue.put(("media_ready", sec_id, row_id, size_mb, True, item, {}))
 
         self._run_worker(f"Building & uploading {audio_path.name}...", work)
 
@@ -955,6 +1063,8 @@ class Channel62StudioApp:
         if live_active and not hls_url:
             messagebox.showerror("Missing Stream URL", "Paste an HTTPS HLS (.m3u8) URL before going ON AIR LIVE.")
             return
+        if ops.feed_changed_on_disk():
+            self.feed = ops.load_feed()
         ops.update_live_channel_config(
             self.feed,
             live_active,
@@ -1012,6 +1122,10 @@ class Channel62StudioApp:
 
         threading.Thread(target=runner, daemon=True).start()
 
+    def _show_callback_error(self, _kind: object, exc: BaseException, _trace: object) -> None:
+        self._log(f"ERROR: {exc}")
+        messagebox.showerror("Channel 62 1/2 Studio", str(exc))
+
     def _log(self, msg: str) -> None:
         self.log_queue.put(msg)
 
@@ -1030,8 +1144,13 @@ class Channel62StudioApp:
                 self._show_preview_image(event[1])
             elif kind == "preview_text":
                 self.preview_img_label.configure(image="", text=event[1])
-            elif kind == "after_media_add":
-                sec_id, row_id, size_mb, is_bunny = event[1], event[2], event[3], event[4]
+            elif kind == "media_ready":
+                sec_id, row_id, size_mb, is_bunny, item, captions = event[1:]
+                try:
+                    self._add_item(sec_id, row_id, item, captions)
+                except Exception as exc:
+                    self._log(f"ERROR: {exc}")
+                    messagebox.showerror("Channel 62 1/2 Studio", str(exc))
                 self._select_target_in_lineup(sec_id, row_id)
                 self._refresh_storage_gauge()
                 if not is_bunny and size_mb > ops.GITHUB_HARD_FILE_MB:

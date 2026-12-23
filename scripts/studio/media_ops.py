@@ -14,8 +14,10 @@ from pathlib import Path
 from typing import Callable
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
-DOCS_DIR = ROOT_DIR / "docs"
-DOCS_FEED_PATH = DOCS_DIR / "feed.json"
+# Tests set CH62_DOCS_DIR so they never touch the real docs/ folder.
+DOCS_DIR = Path(os.environ.get("CH62_DOCS_DIR") or ROOT_DIR / "docs")
+# The one feed to edit. scripts/sync-feed.mjs writes feed.json (for Roku 1.3.2 and older) from it.
+DOCS_FEED_PATH = DOCS_DIR / "feed-v2.json"
 DOCS_MEDIA_DIR = DOCS_DIR / "media"
 DEFAULT_TESTCARD = ROOT_DIR / "assets" / "source" / "channel62-testcard.jpg"
 ENV_PATH = ROOT_DIR / ".env"
@@ -23,15 +25,20 @@ PAGES_BASE = "https://jbrick2070.github.io/channel-sixty-two"
 BUNNY_CLI = Path(r"C:\Users\jeffr\.gemini\config\plugins\bunny-stream\skills\bunny-stream\bunny.js")
 BUNNY_LIBRARY_ID = 825880
 BUNNY_CDN_HOST = "vz-7a3163dd-09e.b-cdn.net"
+CAPTION_LANGUAGES: dict[str, dict] = json.loads(
+    (ROOT_DIR / "scripts" / "lib" / "caption-languages.json").read_text(encoding="utf-8")
+)
 GITHUB_SOFT_FILE_MB = 48.0
 GITHUB_HARD_FILE_MB = 95.0
 
 LogFn = Callable[[str], None]
+_feed_text_seen = ""
 
 
 def slugify(value: str) -> str:
     cleaned = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
-    return cleaned[:48] or "channel62-item"
+    # A title with no Latin letters still needs an ID of its own, or it would replace another film.
+    return cleaned[:48] or f"item-{int(time.time() * 1000)}"
 
 
 def format_duration(seconds: float) -> str:
@@ -55,12 +62,58 @@ def normalize_feed_structure(feed: dict) -> dict:
 
 
 def load_feed() -> dict:
-    data = json.loads(DOCS_FEED_PATH.read_text(encoding="utf-8"))
-    return normalize_feed_structure(data)
+    global _feed_text_seen
+    _feed_text_seen = DOCS_FEED_PATH.read_text(encoding="utf-8")
+    return normalize_feed_structure(json.loads(_feed_text_seen))
+
+
+def feed_changed_on_disk() -> bool:
+    """True if add-video, git or an editor changed the feed since Studio last read or saved it."""
+    return DOCS_FEED_PATH.read_text(encoding="utf-8") != _feed_text_seen
 
 
 def save_feed(feed: dict) -> None:
-    DOCS_FEED_PATH.write_text(f"{json.dumps(feed, indent=2)}\n", encoding="utf-8")
+    global _feed_text_seen
+    text = f"{json.dumps(feed, indent=2, ensure_ascii=False)}\n"
+    tmp = DOCS_FEED_PATH.with_name(f"{DOCS_FEED_PATH.name}.tmp")
+    with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    os.replace(tmp, DOCS_FEED_PATH)
+    _feed_text_seen = text
+    sync_legacy_feed()
+
+
+def _run_node(args: list[str]) -> str:
+    result = subprocess.run(
+        [shutil.which("node") or "node", *args],
+        cwd=str(ROOT_DIR),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        creationflags=_no_window_flag(),
+    )
+    if result.returncode != 0:
+        raise RuntimeError((result.stderr or result.stdout).strip())
+    return result.stdout.strip()
+
+
+def sync_legacy_feed() -> None:
+    _run_node(["scripts/sync-feed.mjs"])
+
+
+def guess_caption_language(srt_path: Path) -> str:
+    """Read the language from names like en.srt, film.es.srt or film_es-mx.srt."""
+    tail = re.split(r"[._ ]", srt_path.stem.lower())[-1]
+    return tail if tail in CAPTION_LANGUAGES else ""
+
+
+def add_captions(item_id: str, captions: dict[str, Path]) -> str:
+    """Add .srt files to a video already in the feed. add-video holds the one set of caption rules."""
+    args = ["scripts/add-video.mjs", "--id", item_id]
+    for code, srt_path in captions.items():
+        args += ["--captions", f"{code}={srt_path}"]
+    return _run_node(args)
 
 
 def list_sections(feed: dict) -> list[dict]:
@@ -420,6 +473,9 @@ def upsert_feed_item(feed: dict, section_id: str, row_id: str, item: dict, prepe
     items = row.setdefault("items", [])
     for idx, existing in enumerate(items):
         if existing.get("id") == item.get("id"):
+            # Adding a video again must not wipe its captions.
+            if existing.get("subtitleTracks") and not item.get("subtitleTracks"):
+                item = {**item, "subtitleTracks": existing["subtitleTracks"]}
             items[idx] = item
             return feed
     if prepend:
@@ -469,10 +525,15 @@ def update_live_channel_config(
         live_slot["isLive"] = False
         if hls_url.strip():
             live_slot["savedLiveUrl"] = hls_url.strip()
+        # Off air, the slot goes back to the end of the row. Otherwise a STANDBY card would stay first.
+        items.remove(live_slot)
+        station_idx = next((i for i, it in enumerate(items) if it.get("id") == "ch62-station-id"), len(items))
+        items.insert(station_idx, live_slot)
     return feed
 
 
 def publish_docs_to_github(commit_message: str, log: LogFn) -> None:
+    sync_legacy_feed()
     log("Staging docs/ changes...")
     rc = run_logged_command(["git", "add", "docs"], ROOT_DIR, log)
     if rc != 0:
@@ -496,7 +557,7 @@ def publish_docs_to_github(commit_message: str, log: LogFn) -> None:
     rc = run_logged_command(["git", "push", "origin", "main"], ROOT_DIR, log)
     if rc != 0:
         raise RuntimeError("git push origin main failed")
-    log("Pushed docs/ to GitHub. GitHub Pages workflow will refresh feed.json shortly.")
+    log("Pushed docs/ to GitHub. Viewers get it within about 10 minutes, the next time they open the channel.")
 
 
 def deploy_to_roku(log: LogFn) -> None:
@@ -524,7 +585,7 @@ def query_roku_status(host: str) -> dict[str, str]:
 
 
 def check_pages_feed() -> tuple[int, str]:
-    url = f"{PAGES_BASE}/feed.json?nocache={int(time.time())}"
+    url = f"{PAGES_BASE}/{DOCS_FEED_PATH.name}?nocache={int(time.time())}"
     try:
         with urllib.request.urlopen(url, timeout=5) as resp:
             data = normalize_feed_structure(json.loads(resp.read().decode("utf-8")))

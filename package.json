@@ -13,6 +13,9 @@
     "assets": "python scripts/generate_assets.py",
     "locales": "python scripts/generate_locales.py",
     "add-video": "node scripts/add-video.mjs",
+    "sync-feed": "node scripts/sync-feed.mjs",
+    "check-videos": "node scripts/check-videos.mjs",
+    "test:tools": "node --test scripts/feed-tools.test.mjs && python scripts/studio/test_studio.py",
     "studio": "pythonw scripts/studio/app.py"
   },
   "repository": {

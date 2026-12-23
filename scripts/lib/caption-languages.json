@@ -1,0 +1,21 @@
+{
+  "be": { "language": "bel", "label": "Belarusian" },
+  "de": { "language": "ger", "label": "German" },
+  "el": { "language": "gre", "label": "Greek" },
+  "en": { "language": "eng", "label": "English" },
+  "es": { "language": "spa", "label": "Spanish" },
+  "es-mx": { "language": "spa", "label": "Spanish (MX)", "file": "es" },
+  "fr": { "language": "fre", "label": "French" },
+  "ga": { "language": "gle", "label": "Irish (Gaeilge)" },
+  "hi": { "language": "hin", "label": "Hindi" },
+  "it": { "language": "ita", "label": "Italian" },
+  "ja": { "language": "jpn", "label": "Japanese" },
+  "ko": { "language": "kor", "label": "Korean" },
+  "pa": { "language": "pan", "label": "Punjabi" },
+  "pt": { "language": "por", "label": "Portuguese" },
+  "ru": { "language": "rus", "label": "Russian" },
+  "th": { "language": "tha", "label": "Thai" },
+  "zh": { "language": "chi", "label": "Chinese (Simplified)" },
+  "zht": { "language": "chi", "label": "Chinese (Traditional)" },
+  "zu": { "language": "zul", "label": "isiZulu" }
+}

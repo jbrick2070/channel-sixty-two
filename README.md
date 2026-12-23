@@ -16,7 +16,7 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 - `src/components/FeedTask.xml|bs` — Background HTTPS feed refresh from `remoteFeedUrl`
 - `src/components/RailItem.xml|bs` — 16:9 poster tile component
 - `src/data/feed.json` — Bundled instant-boot catalog (with local `pkg:/media/channel62_id.mp4` station ID clip)
-- `docs/` — GitHub Pages static site (`feed.json` + public-store `privacy.html`)
+- `docs/` — GitHub Pages static site (`feed-v2.json`, generated `feed.json`, captions, public-store `privacy.html`)
 - `scripts/deploy.mjs` — Lints, builds, and sideloads to your Roku via `roku-deploy`
 - `scripts/test-deeplink.mjs` — Tests cold (`/launch/dev`) and warm (`/input`) ECP deep links
 - `assets/source/channel62-half-base.jpg` — Clean 62 ½ broadcast test-card base artwork
@@ -45,22 +45,28 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 
 Double-click [Channel62-Studio.cmd](file:///d:/channel-sixty-two/Channel62-Studio.cmd) or run `npm run studio` to open the standalone Windows desktop app (**Channel 62 1/2 Studio**) for:
 - Reordering, editing, or deleting items in your channel rows with thumbnail previews
-- Encoding local videos or adding external HTTPS / Cloudflare R2 / HLS URLs
+- Uploading local videos to Bunny Stream, or adding external HTTPS / HLS URLs
+- Adding `.srt` captions to a new or existing video
 - Building Old-Time Radio MP4s from audio + cover art
 - Flipping the **ON AIR LIVE** switch for `.m3u8` livestreams
 - One-click publishing `docs/` to GitHub Pages and sideloading builds to your Roku
 
 ## Updating Content Without Rebuilding the App
 
-Enable **GitHub Pages** on `docs/` (or point `remoteFeedUrl` in `src/data/feed.json` to your CDN/object storage). Whenever you add H.264/AAC `.mp4` videos, `.m3u8` HLS livestreams, and `640×360` poster images to `docs/feed.json`, the channel picks up the changes automatically on launch.
-
-Or use the built-in helper to encode a local video, extract a `640×360` poster, and prepend it to `docs/feed.json`:
+`docs/feed-v2.json` is the only feed file to edit. Roku 1.4.0 and newer read it. `docs/feed.json`, for older versions, is generated from it: Studio and `add-video` do that by themselves, and after editing by hand you run `npm run sync-feed`. Viewers get the change after the next push to `main`.
 
 ```bash
-npm run add-video -- --file "C:\path\to\video.mp4" --row art --title "My Video"
-# or link an externally hosted MP4 / HLS stream:
-npm run add-video -- --url "https://cdn.example.com/episode.mp4" --row otr --title "Radio Show" --duration "28:30"
+# upload a video to Bunny, with captions, and put it first in a row
+npm run add-video -- --file "C:\path\to\video.mp4" --row visual-shorts --title "My Video" --captions "en=C:\path\en.srt,es=C:\path\es.srt"
+# link a video that is already online
+npm run add-video -- --url "https://cdn.example.com/episode.mp4" --row radio-features --title "Radio Show" --duration "28:30"
+# add captions to a video that is already in the feed
+npm run add-video -- --id my-video --captions "de=C:\path\de.srt"
 ```
+
+A wrong `--row` prints the list of rows. `npm run test:tools` tests both tools on copies of the feed. `npm run check-videos` re-checks the video pieces that failed last time (`-- --all` checks the whole catalog, about 10 minutes).
+
+The copy inside the Roku package, `src/data/feed.json`, changes only when making a Roku release: `npm run sync-feed -- --bundle --roku-release`.
 
 ### Converting Audio + Art to Roku-Ready MP4 with FFmpeg
 
