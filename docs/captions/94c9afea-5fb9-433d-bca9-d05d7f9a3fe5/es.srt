@@ -1,0 +1,742 @@
+1
+00:00:00,018 --> 00:00:03,476
+Imagina estar atrapado en una entrevista
+de salida con Recursos Humanos,
+
+2
+00:00:03,518 --> 00:00:06,588
+tratando de explicarte
+con un traje de mascota
+
+3
+00:00:06,588 --> 00:00:09,190
+de tiburón turquesa de cuerpo completo.
+
+4
+00:00:09,578 --> 00:00:11,396
+El hombre dentro del traje es Fin.
+
+5
+00:00:11,438 --> 00:00:16,750
+Le urge borrar cierto clip viral de la
+biblioteca de entrenamiento de su empresa,
+
+6
+00:00:17,098 --> 00:00:21,630
+un video que supuestamente lo muestra
+azotando en un muelle de madera.
+
+7
+00:00:21,875 --> 00:00:27,625
+Señor McChopiksin. ¿Sería tan
+amable de quitarse un zapato?
+
+8
+00:00:27,875 --> 00:00:29,833
+El otro.
+
+9
+00:00:29,833 --> 00:00:33,125
+Quedamos en uno.
+
+10
+00:00:33,875 --> 00:00:39,625
+¿Lo viste?
+
+11
+00:00:39,875 --> 00:00:42,208
+Lo grabé.
+
+12
+00:00:42,208 --> 00:00:46,625
+No te pregunté eso.
+
+13
+00:00:46,875 --> 00:00:52,625
+Abren a las seis. Lo voy a bailar
+completo. ¿Te sientas aquí?
+
+14
+00:00:52,875 --> 00:00:55,167
+¿Primera fila?
+
+15
+00:00:55,167 --> 00:00:58,125
+También es la última.
+
+16
+00:00:58,918 --> 00:01:02,776
+El sistema burocrático de esta entrevista
+lo pone a escoger entre dos imposibles.
+
+17
+00:01:02,818 --> 00:01:04,996
+Para que borren el archivo,
+
+18
+00:01:05,038 --> 00:01:08,676
+o recrea la caída exacta
+ahí mismo, frente a ellas,
+
+19
+00:01:08,718 --> 00:01:11,870
+o trae a un testigo presencial
+que haya estado ahí ese día.
+
+20
+00:01:12,125 --> 00:01:17,875
+Para confirmar que usted es usted,
+¿nos regala otra caidita?
+
+21
+00:01:18,125 --> 00:01:19,708
+No me caí.
+
+22
+00:01:19,708 --> 00:01:23,875
+Y cae usted muy bien.
+¿Le cuento? Cinco, seis…
+
+23
+00:01:24,125 --> 00:01:30,875
+Espérense. Hay otra vía. Un testigo
+que salga en la grabación original.
+
+24
+00:01:31,125 --> 00:01:35,375
+Alguien que haya estado ahí.
+Verlo en línea no cuenta.
+
+25
+00:01:36,125 --> 00:01:37,667
+¿Entonces?
+
+26
+00:01:37,667 --> 00:01:41,875
+Ahorita te consigo testigos.
+
+27
+00:01:42,198 --> 00:01:44,976
+Aquí podemos ver la única
+evidencia que tienen.
+
+28
+00:01:45,018 --> 00:01:47,616
+Es un archivo de video
+perfectamente cuadrado,
+
+29
+00:01:47,658 --> 00:01:50,670
+muy recortado, grabado
+por Shoe, el amigo de Fin.
+
+30
+00:01:50,958 --> 00:01:55,310
+En él, el tiburón turquesa está tirado
+de panza sobre los tablones de madera.
+
+31
+00:01:55,598 --> 00:01:57,856
+Fin insiste en que nunca se tropezó,
+
+32
+00:01:57,898 --> 00:02:01,069
+pero el video que corre
+en bucle frente a él
+
+33
+00:02:01,069 --> 00:02:04,096
+muestra a la gravedad haciendo su trabajo.
+
+34
+00:02:04,138 --> 00:02:06,487
+Para resolver el acertijo,
+hay que dejar de ver
+
+35
+00:02:06,487 --> 00:02:09,136
+este cuadrado como un registro
+neutral de la realidad
+
+36
+00:02:09,178 --> 00:02:12,970
+y empezar a tratarlo
+como una escena del crimen activa.
+
+37
+00:02:13,298 --> 00:02:15,930
+Los bordes de este recorte esconden algo.
+
+38
+00:02:16,125 --> 00:02:22,875
+Usted quiere que lo quitemos
+de nuestra biblioteca de entrenamiento.
+
+39
+00:02:23,218 --> 00:02:28,276
+Si te fijas en esta interfaz,
+ves una cuadrícula de 100 asistentes de IA
+
+40
+00:02:28,318 --> 00:02:31,150
+que procesan al mismo
+tiempo la apelación de Fin.
+
+41
+00:02:31,438 --> 00:02:33,536
+Dentro de esta lupa digital,
+
+42
+00:02:33,578 --> 00:02:37,616
+una asistente llamada Nora
+nota un diminuto defecto visual
+
+43
+00:02:37,658 --> 00:02:40,976
+en el extremo derecho del video cuadrado.
+
+44
+00:02:41,018 --> 00:02:45,496
+Al comparar esa manchita roja
+con la ropa de la gente del muelle,
+
+45
+00:02:45,538 --> 00:02:47,736
+el sistema identifica el objeto.
+
+46
+00:02:47,778 --> 00:02:48,976
+Es un calcetín rojo.
+
+47
+00:02:49,125 --> 00:02:51,583
+¿De qué color es mi manga?
+
+48
+00:02:51,583 --> 00:02:55,875
+Verde. ¿Y ese calcetín rojo junto al agua?
+
+49
+00:02:56,125 --> 00:03:01,875
+Ahí se acaba lo que subieron.
+En algún lado hay más imagen.
+
+50
+00:03:02,125 --> 00:03:05,875
+¿Quién lo dejó cuadrado?
+
+51
+00:03:06,000 --> 00:03:09,068
+Sin embargo, el borde visual
+es solo la mitad de la trampa.
+
+52
+00:03:09,416 --> 00:03:13,908
+La otra mitad está escondida en las
+palabras mismas, en español mexicano.
+
+53
+00:03:14,737 --> 00:03:20,428
+Vamos a la línea de medianoche con nuestro
+analista bilingüe de español mexicano.
+
+54
+00:03:22,219 --> 00:03:24,374
+Buenas noches. Gracias por llamar.
+
+55
+00:03:24,416 --> 00:03:28,788
+Si solo lees los subtítulos
+en inglés durante esa entrevista,
+
+56
+00:03:29,096 --> 00:03:31,834
+¿qué juego de palabras
+se te escapa por completo?
+
+57
+00:03:31,876 --> 00:03:33,888
+Gracias por invitarme.
+
+58
+00:03:34,396 --> 00:03:38,954
+Todo el panel corporativo juega
+en silencio con un verbo en español.
+
+59
+00:03:38,996 --> 00:03:41,468
+«Caer», que significa «to fall».
+
+60
+00:03:42,016 --> 00:03:45,634
+Cuando Fin insiste: «No me caí»,
+que significa «I didn’t fall»,
+
+61
+00:03:45,676 --> 00:03:49,214
+Karen sonríe y responde:
+«Y cae usted muy bien».
+
+62
+00:03:49,256 --> 00:03:54,174
+En el español mexicano cotidiano,
+«caer bien» significa agradar a los demás.
+
+63
+00:03:54,216 --> 00:03:56,851
+Así que ella le da
+la vuelta a su «no me caí»
+
+64
+00:03:56,851 --> 00:03:59,368
+y lo vuelve un meloso
+cumplido corporativo.
+
+65
+00:03:59,776 --> 00:04:01,674
+«Usted cae muy bien, señor».
+
+66
+00:04:01,716 --> 00:04:06,248
+Suena cálido, aunque lo esté
+encerrando en una caja.
+
+67
+00:04:07,866 --> 00:04:13,188
+Y ese mismo verbo sigue resonando
+en el resto de la película, ¿verdad?
+
+68
+00:04:13,942 --> 00:04:17,448
+Regresa dos veces más con un tercer
+significado totalmente distinto.
+
+69
+00:04:17,876 --> 00:04:20,414
+Cuando un amigo llama
+a los testigos al muelle,
+
+70
+00:04:20,456 --> 00:04:25,154
+usa la expresión mexicana «cáiganle»,
+que significa «drop on by».
+
+71
+00:04:25,196 --> 00:04:26,794
+Y casi al final,
+
+72
+00:04:26,836 --> 00:04:29,538
+Shoe usa exactamente
+el mismo verbo para preguntar
+
+73
+00:04:29,538 --> 00:04:31,754
+si todavía le puede caer al baile de Fin.
+
+74
+00:04:31,796 --> 00:04:38,068
+Los subtítulos en inglés traducen bien
+cada línea, pero rompen la cadena.
+
+75
+00:04:38,596 --> 00:04:40,674
+En español, caer,
+
+76
+00:04:40,716 --> 00:04:45,548
+caer bien y caerle a un amigo
+son exactamente la misma palabra.
+
+77
+00:04:45,851 --> 00:04:49,269
+Ese único pixel rojo prueba
+que Shoe estaba parado
+
+78
+00:04:49,311 --> 00:04:52,089
+dentro de los límites de la toma original.
+
+79
+00:04:52,131 --> 00:04:54,929
+Filmó el momento estando
+él mismo dentro del cuadro
+
+80
+00:04:54,971 --> 00:04:57,663
+y luego se recortó a propósito.
+
+81
+00:04:58,151 --> 00:05:00,763
+Ahora mira esta pantalla,
+flanqueada por plátanos.
+
+82
+00:05:01,231 --> 00:05:03,691
+Mientras el sistema
+se distrae con un plátano
+
+83
+00:05:03,691 --> 00:05:05,769
+de espuma que rueda por un escritorio,
+
+84
+00:05:05,811 --> 00:05:09,043
+podemos escuchar con atención el material.
+
+85
+00:05:09,292 --> 00:05:15,042
+Ahí. Eso, otra vez.
+
+86
+00:05:15,471 --> 00:05:19,529
+La pista de audio tiene dos golpes
+distintos de Fin contra el muelle.
+
+87
+00:05:19,571 --> 00:05:21,569
+Pero hay un problema.
+
+88
+00:05:21,611 --> 00:05:23,869
+El silencio entre esos dos impactos
+
+89
+00:05:23,911 --> 00:05:27,403
+es notoriamente más largo
+de lo que sugiere el movimiento.
+
+90
+00:05:27,791 --> 00:05:32,723
+Junta el calcetín rojo con el audio
+retrasado, y el video viral se desmorona.
+
+91
+00:05:33,091 --> 00:05:35,849
+Recortaron la imagen
+para esconder a una persona
+
+92
+00:05:35,891 --> 00:05:39,183
+y comprimieron el tiempo
+para acelerar la acción.
+
+93
+00:05:39,671 --> 00:05:42,243
+Ahora los asistentes
+tienen un nuevo objetivo.
+
+94
+00:05:42,471 --> 00:05:46,349
+Deben engañar al software burocrático
+para que suelte el archivo original,
+
+95
+00:05:46,391 --> 00:05:50,023
+crudo y sin editar,
+y Fin por fin pueda limpiar su nombre.
+
+96
+00:05:50,292 --> 00:05:56,209
+Supiste la respuesta desde
+la primera vez que preguntó.
+
+97
+00:05:56,209 --> 00:05:57,042
+Sí.
+
+98
+00:05:57,292 --> 00:06:01,084
+¿Guardaste la toma abierta?
+
+99
+00:06:01,084 --> 00:06:03,042
+Guardé todo.
+
+100
+00:06:03,292 --> 00:06:07,500
+Corté el lado derecho
+porque me veía ridículo.
+
+101
+00:06:07,500 --> 00:06:09,542
+¿Y yo cómo me veía?
+
+102
+00:06:10,292 --> 00:06:11,917
+Chistoso.
+
+103
+00:06:15,292 --> 00:06:22,042
+Yo repetía: «Mira las vistas». Perdón.
+Dejé que eso fuera todo tu baile.
+
+104
+00:06:22,431 --> 00:06:24,843
+Este diagrama ilustra
+su estrategia de hackeo.
+
+105
+00:06:25,271 --> 00:06:28,129
+Los asistentes conectan
+entre sí sus departamentos
+
+106
+00:06:28,171 --> 00:06:31,789
+y, con un sistema rotatorio central,
+meten las 100 ventanas de video
+
+107
+00:06:31,831 --> 00:06:35,023
+en un bucle continuo
+que se retroalimenta en cascada.
+
+108
+00:06:35,411 --> 00:06:37,789
+Esto crea un efecto Droste,
+
+109
+00:06:37,831 --> 00:06:40,823
+una imagen recursiva
+de monitores dentro de monitores.
+
+110
+00:06:41,151 --> 00:06:45,123
+La repetición infinita rebasa
+a los supervisores automatizados.
+
+111
+00:06:45,471 --> 00:06:49,463
+La sobrecarga abre por un instante
+una puerta trasera.
+
+112
+00:06:49,831 --> 00:06:54,749
+Por esa rendija, el equipo saca
+el archivo original en formato panorámico.
+
+113
+00:06:54,791 --> 00:06:57,763
+La secuencia se desarrolla
+como un gran robo digital.
+
+114
+00:06:58,028 --> 00:07:01,086
+Recuperar la verdad exige
+romper los algoritmos
+
+115
+00:07:01,128 --> 00:07:03,503
+diseñados para limitar
+nuestro campo de visión.
+
+116
+00:07:03,792 --> 00:07:06,792
+Amigos, esta nos la vamos a perder.
+
+117
+00:07:06,792 --> 00:07:09,542
+Revisión privada. Sin repetición.
+
+118
+00:07:09,891 --> 00:07:12,643
+Este es el material original, sin editar.
+
+119
+00:07:13,351 --> 00:07:16,725
+El claustrofóbico
+cuadrado se expande hasta
+
+120
+00:07:16,725 --> 00:07:19,943
+un formato panorámico completo de 1.85:1.
+
+121
+00:07:20,292 --> 00:07:26,042
+Ese soy yo. Yo quería salir en la foto.
+
+122
+00:07:33,292 --> 00:07:39,042
+Listo. A ver si así lo pierdes.
+
+123
+00:07:39,292 --> 00:07:41,542
+¿Usted estuvo presente?
+
+124
+00:07:41,542 --> 00:07:44,042
+Del tobillo para arriba.
+
+125
+00:07:44,292 --> 00:07:48,084
+¿Y entonces la caída cómo la registramos?
+
+126
+00:07:48,084 --> 00:07:50,042
+No se cayó. Lo cachó.
+
+127
+00:07:50,411 --> 00:07:52,649
+Fin no se dio un azotón por torpe.
+
+128
+00:07:52,691 --> 00:07:54,803
+Se lanzó a cachar a Shoe del tobillo
+
+129
+00:07:54,848 --> 00:07:58,398
+para que su amigo no se resbalara
+del muelle al agua.
+
+130
+00:07:58,443 --> 00:08:00,989
+A Shoe le dio pena casi caerse al agua.
+
+131
+00:08:01,031 --> 00:08:03,309
+Para no quedar mal, recortó el video,
+
+132
+00:08:03,351 --> 00:08:06,035
+borró su propio error
+y sacrificó la dignidad
+
+133
+00:08:06,035 --> 00:08:08,123
+de Fin por un clip viral de caídas.
+
+134
+00:08:08,458 --> 00:08:13,791
+Nuestra copia ya salió.
+Las demás no pasan por mi ventanilla.
+
+135
+00:08:13,791 --> 00:08:15,208
+¿Y la tuya?
+
+136
+00:08:15,458 --> 00:08:18,666
+Ya. No puedo recuperar todas las copias.
+
+137
+00:08:18,666 --> 00:08:21,208
+Ya sé. Ni modo. Esta es mía.
+
+138
+00:08:21,458 --> 00:08:25,375
+Crédito a quien lo hizo.
+Y antes de entrenar, se pregunta.
+
+139
+00:08:25,375 --> 00:08:27,208
+La casilla va en blanco.
+
+140
+00:08:27,552 --> 00:08:29,363
+Veamos esta pantalla dividida.
+
+141
+00:08:29,831 --> 00:08:32,143
+A la izquierda,
+el prompt creativo inicial:
+
+142
+00:08:32,371 --> 00:08:34,163
+«Nada de violencia. Usa plátanos».
+
+143
+00:08:34,611 --> 00:08:36,949
+A la derecha, el denso código en Python
+
+144
+00:08:36,991 --> 00:08:41,223
+con el que el director Jeffrey A.
+Brick construyó este misterio.
+
+145
+00:08:41,691 --> 00:08:45,449
+El cortometraje funciona como una lección
+práctica de cómo leer imágenes.
+
+146
+00:08:45,491 --> 00:08:49,209
+Usa la comedia para mostrar
+cómo el formato,
+
+147
+00:08:49,251 --> 00:08:52,183
+el fuera de cuadro y la edición
+moldean lo que creemos.
+
+148
+00:08:52,542 --> 00:08:55,917
+¿Lo puedes ver completo?
+
+149
+00:08:55,917 --> 00:08:59,292
+Para eso aparté.
+
+150
+00:09:07,542 --> 00:09:09,250
+¿Lo viste?
+
+151
+00:09:09,250 --> 00:09:11,375
+Completito.
+
+152
+00:09:12,631 --> 00:09:17,000
+Volvamos con nuestro
+analista de español mexicano.
+
+153
+00:09:17,288 --> 00:09:21,700
+El subtítulo en inglés traduce
+«completito» como «every bit».
+
+154
+00:09:21,968 --> 00:09:24,400
+¿Qué hay realmente dentro de esa palabra?
+
+155
+00:09:24,828 --> 00:09:26,706
+Ah, «every bit» es correcto,
+
+156
+00:09:26,748 --> 00:09:30,243
+pero se siente seco junto
+a todo lo que «completito»
+
+157
+00:09:30,243 --> 00:09:32,326
+guarda en el español de México.
+
+158
+00:09:32,368 --> 00:09:36,980
+Esa terminación en diminutivo
+envuelve la palabra en ternura.
+
+159
+00:09:37,348 --> 00:09:41,167
+Se acerca más a «hasta
+el último pedacito».
+
+160
+00:09:41,321 --> 00:09:44,559
+El cuadro de un video nunca es
+una ventana limpia a la realidad.
+
+161
+00:09:44,601 --> 00:09:48,353
+Es un borde trazado por un narrador
+que toma decisiones.
+
+162
+00:09:48,701 --> 00:09:52,499
+A todo lo que vemos en medios
+digitales le falta el lado derecho.
+
+163
+00:09:52,541 --> 00:09:56,873
+Y nos toca preguntar:
+«¿Qué dejaron fuera?».

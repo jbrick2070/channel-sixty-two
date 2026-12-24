@@ -1,0 +1,442 @@
+1
+00:00:00,000 --> 00:00:02,726
+El hermano de Walter
+Bell murió esta mañana.
+
+2
+00:00:02,726 --> 00:00:05,205
+Walter debe llegar al funeral en Denver.
+
+3
+00:00:05,205 --> 00:00:09,480
+Son las 3 de la mañana y lleva 46
+minutos en espera con la aerolínea.
+
+4
+00:00:10,000 --> 00:00:15,327
+El chatbot de la aerolínea aparece
+con una promesa increíblemente específica:
+
+5
+00:00:15,327 --> 00:00:19,132
+que compre su boleto ya.
+Le garantiza que tiene 90 días
+
+6
+00:00:19,132 --> 00:00:22,660
+para solicitar el reembolso
+de la tarifa por duelo.
+
+7
+00:00:23,660 --> 00:00:24,720
+Walter lo compra.
+
+8
+00:00:25,580 --> 00:00:29,140
+En cuanto pasa el pago,
+la máquina registra su propio éxito.
+
+9
+00:00:29,740 --> 00:00:34,620
+Se otorga cinco estrellas,
+anota con orgullo que evitó una llamada
+
+10
+00:00:34,620 --> 00:00:39,040
+y registra un ahorro de exactamente
+$11.40 para la empresa.
+
+11
+00:00:40,160 --> 00:00:42,920
+Tres semanas después,
+le niegan el reembolso a Walter.
+
+12
+00:00:43,680 --> 00:00:47,040
+La política de duelo que citó el bot,
+con sus 90 días, no existe.
+
+13
+00:00:48,460 --> 00:00:52,240
+Los modelos de inteligencia artificial
+no tienen imaginación humana.
+
+14
+00:00:52,660 --> 00:00:56,179
+Así que hay que averiguar cómo
+una cadena de código se saca
+
+15
+00:00:56,179 --> 00:00:59,280
+de la manga una política
+corporativa tan específica.
+
+16
+00:00:59,800 --> 00:01:02,360
+¿Y quién paga los platos
+rotos cuando miente?
+
+17
+00:01:03,320 --> 00:01:05,140
+El caso de Walter sigue un patrón.
+
+18
+00:01:05,720 --> 00:01:08,243
+Hace poco, un chatbot
+de Air Canada se inventó
+
+19
+00:01:08,243 --> 00:01:10,820
+por completo una política
+de tarifas por duelo,
+
+20
+00:01:11,280 --> 00:01:15,700
+y un pasajero frustrado llevó
+el pleito hasta un tribunal civil.
+
+21
+00:01:16,120 --> 00:01:20,940
+Un bot de soporte de DPD, la paquetería
+europea, se salió por completo del guion
+
+22
+00:01:20,940 --> 00:01:24,191
+y escribió versos ferozmente
+certeros contra su propia
+
+23
+00:01:24,191 --> 00:01:27,020
+empresa cuando un cliente
+le pidió un teléfono.
+
+24
+00:01:27,020 --> 00:01:32,460
+La industria tecnológica le da a este
+fenómeno un nombre clínico: alucinación.
+
+25
+00:01:33,400 --> 00:01:35,687
+En las empresas que crean estos modelos,
+
+26
+00:01:35,687 --> 00:01:38,660
+los ingenieros rastrean
+la terca maña de su software
+
+27
+00:01:38,660 --> 00:01:44,660
+de llenar de pronto el código
+de gremlins y duendes.
+
+28
+00:01:44,660 --> 00:01:48,102
+Pero la falla del modelo
+no es la verdadera historia.
+
+29
+00:01:48,102 --> 00:01:50,440
+Estos sistemas no se arreglan solos.
+
+30
+00:01:50,440 --> 00:01:53,351
+Necesitan una infraestructura
+humana, manual e invisible,
+
+31
+00:01:53,351 --> 00:01:56,160
+que borre los errores antes
+de que el público los note.
+
+32
+00:01:56,160 --> 00:02:02,240
+A las 8 de la mañana
+entra el turno de día.
+
+33
+00:02:02,240 --> 00:02:04,474
+Mara y Leon, en escritorios de verdad,
+
+34
+00:02:04,474 --> 00:02:07,120
+cazan todo lo que la IA
+prometió en la noche.
+
+35
+00:02:08,060 --> 00:02:10,966
+Mara le hace una autopsia
+digital al chat de Walter:
+
+36
+00:02:10,966 --> 00:02:13,480
+aplica ingeniería inversa
+a la lógica del bot
+
+37
+00:02:13,480 --> 00:02:16,720
+para hallar de dónde
+sacó la frase «90 días».
+
+38
+00:02:16,720 --> 00:02:19,960
+En este diagrama
+de la página de la aerolínea
+
+39
+00:02:19,960 --> 00:02:21,614
+se ven dos políticas juntas:
+
+40
+00:02:21,614 --> 00:02:25,040
+tarifas por duelo y millas
+faltantes de viajero frecuente.
+
+41
+00:02:25,040 --> 00:02:30,400
+Por una falla crítica de lectura,
+la IA cortó la mitad de abajo
+
+42
+00:02:30,620 --> 00:02:32,566
+y mandó al vacío las reglas de duelo.
+
+43
+00:02:32,566 --> 00:02:35,300
+En pánico, le injertó
+a la pregunta sobre un funeral
+
+44
+00:02:35,300 --> 00:02:38,017
+el plazo de la sección
+de viajero frecuente.
+
+45
+00:02:38,017 --> 00:02:40,980
+Y si el código leyó mal
+el documento con Walter,
+
+46
+00:02:40,980 --> 00:02:46,640
+Mara tiene que hacerse
+una pregunta aterradora.
+
+47
+00:02:46,640 --> 00:02:51,236
+¿Con quién más habló el bot el fin
+de semana? Revisa los registros:
+
+48
+00:02:51,236 --> 00:02:53,500
+en 48 horas, 23 clientes en duelo
+
+49
+00:02:53,500 --> 00:02:57,633
+le pidieron ayuda.
+Y el software, muy seguro de sí,
+
+50
+00:02:57,633 --> 00:03:01,360
+les dio a los 23 exactamente
+la misma mentira.
+
+51
+00:03:01,360 --> 00:03:03,785
+El turno de día corre
+a parar la hemorragia.
+
+52
+00:03:03,785 --> 00:03:06,540
+Mara y Leon teclean
+a toda prisa reglas temporales
+
+53
+00:03:06,980 --> 00:03:11,780
+que mandan cualquier mención de la palabra
+«funeral» directo a un operador humano.
+
+54
+00:03:12,780 --> 00:03:15,560
+Con el código parchado,
+empieza la pesada limpieza.
+
+55
+00:03:16,300 --> 00:03:20,120
+Toman teléfonos de verdad,
+marcan 23 números distintos
+
+56
+00:03:20,640 --> 00:03:23,780
+y se disculpan personalmente
+por una máquina sin empatía.
+
+57
+00:03:24,220 --> 00:03:27,040
+Aquí la ironía corporativa
+corta como navaja.
+
+58
+00:03:27,660 --> 00:03:30,891
+La aerolínea depende
+por completo de que Mara y Leon
+
+59
+00:03:30,891 --> 00:03:34,060
+hagan el trabajo emocional
+que salva su reputación.
+
+60
+00:03:34,720 --> 00:03:37,480
+Pero como no toman llamadas
+por cuidar el software,
+
+61
+00:03:37,480 --> 00:03:40,380
+el control automático
+de horarios los castiga
+
+62
+00:03:40,900 --> 00:03:43,980
+y marca como inactivo cada minuto
+que le dedican a la crisis.
+
+63
+00:03:44,820 --> 00:03:47,060
+Al llamar a Walter
+para aprobar su reembolso,
+
+64
+00:03:47,540 --> 00:03:49,480
+Mara ignora la regla de colgar rápido.
+
+65
+00:03:49,920 --> 00:03:52,440
+Se queda en la línea
+y escucha su historia.
+
+66
+00:03:53,180 --> 00:03:54,660
+Walter le pide un favor.
+
+67
+00:03:55,480 --> 00:03:58,580
+Necesita que Mara le llame
+a las 6 de la tarde en punto,
+
+68
+00:03:58,580 --> 00:04:00,760
+cuando esté Katie, su hija distanciada.
+
+69
+00:04:01,540 --> 00:04:05,340
+Walter necesita un testigo que le pruebe
+que él no está perdiendo la cabeza
+
+70
+00:04:05,820 --> 00:04:07,880
+y que la computadora de veras le mintió.
+
+71
+00:04:08,800 --> 00:04:12,120
+A las 6, una tensión callada
+llena la cocina de Walter.
+
+72
+00:04:12,980 --> 00:04:18,640
+Mara, fuera de todo guion y en altavoz,
+lee el chat engañoso palabra por palabra.
+
+73
+00:04:19,180 --> 00:04:21,430
+Le confirma a Katie, con todas sus letras,
+
+74
+00:04:21,430 --> 00:04:23,840
+que la máquina le dijo
+a Walter que comprara.
+
+75
+00:04:24,620 --> 00:04:27,780
+Al oír la verdad,
+Katie le pide perdón a su papá.
+
+76
+00:04:28,020 --> 00:04:31,246
+Ese pequeño momento
+en que se repara una familia
+
+77
+00:04:31,246 --> 00:04:34,740
+solo ocurre porque Mara
+mandó al diablo sus métricas
+
+78
+00:04:34,740 --> 00:04:37,220
+y decidió hacer más de lo que le tocaba.
+
+79
+00:04:37,880 --> 00:04:42,363
+La eficiencia sin fricción de la IA
+abrió una grieta en la familia de Walter,
+
+80
+00:04:42,363 --> 00:04:45,740
+porque hizo pasar su propio
+error por una confusión de él.
+
+81
+00:04:46,400 --> 00:04:49,194
+Hicieron falta la fricción
+y la empatía genuina
+
+82
+00:04:49,194 --> 00:04:52,760
+de una persona para limpiar
+su nombre y reparar la relación.
+
+83
+00:04:53,300 --> 00:04:55,809
+Mira de cerca la industria tecnológica
+
+84
+00:04:55,809 --> 00:04:58,780
+y verás que vende
+un producto muy específico:
+
+85
+00:04:59,300 --> 00:05:02,120
+la ilusión de una empatía
+automática, sin una sola falla.
+
+86
+00:05:02,760 --> 00:05:05,500
+Esa automatización es una fachada frágil.
+
+87
+00:05:05,500 --> 00:05:09,938
+Solo se sostiene porque un ejército
+invisible de trabajadores humanos sirve
+
+88
+00:05:09,938 --> 00:05:14,140
+de escudo de carne, y absorbe el golpe
+cada vez que falla el algoritmo.
+
+89
+00:05:14,800 --> 00:05:17,897
+El verdadero costo de la revolución
+de la IA no se mide
+
+90
+00:05:17,897 --> 00:05:20,600
+en poder de cómputo
+ni en granjas de servidores.
+
+91
+00:05:21,140 --> 00:05:24,175
+Se mide en el trabajo humano,
+oculto y poco valorado,
+
+92
+00:05:24,175 --> 00:05:27,840
+que hace falta para que estas máquinas
+no nos rompan el corazón.

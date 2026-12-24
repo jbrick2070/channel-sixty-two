@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:02,360
+Esto es Los Ángeles, Estados Unidos.
+
+2
+00:00:03,000 --> 00:00:06,760
+Es domingo 20 de diciembre,
+2:15 a. m., hora local.
+
+3
+00:00:07,340 --> 00:00:11,920
+52 grados Fahrenheit y cielo despejado.
+Viento del noreste a 6 millas por hora.
+
+4
+00:00:12,480 --> 00:00:14,200
+La humedad es de 79%.
+
+5
+00:00:14,200 --> 00:00:17,220
+El índice de calidad
+del aire es de 73, moderado.
+
+6
+00:00:18,220 --> 00:00:22,500
+Mar adentro, las olas miden 1.2 metros
+y el agua está a 70 grados Fahrenheit.
+
+7
+00:00:23,280 --> 00:00:28,720
+Siete sismos de magnitud 2.5 o mayor
+en un radio de 300 kilómetros esta semana.
+
+8
+00:00:28,720 --> 00:00:30,767
+El mayor fue de magnitud 3.8,
+
+9
+00:00:30,767 --> 00:00:34,580
+a 7 kilómetros al sursureste
+de Parkfield, California.
+
+10
+00:00:35,320 --> 00:00:38,360
+Siete aeronaves vuelan
+en un radio de 50 kilómetros.
+
+11
+00:00:38,900 --> 00:00:41,740
+La más alta va a 13,700 pies.
+
+12
+00:00:42,380 --> 00:00:45,140
+El sol sale a las 6:53 a. m.
+
+13
+00:00:45,660 --> 00:00:48,120
+Imágenes en vivo de cámaras
+públicas cercanas.
+
+14
+00:00:48,720 --> 00:00:50,000
+Así se ve ahora mismo.

@@ -1,0 +1,370 @@
+1
+00:00:00,000 --> 00:00:04,823
+Conoces el sonido: el ventilador
+de tu computadora se acelera al máximo,
+
+2
+00:00:04,823 --> 00:00:07,569
+el cuarto se calienta un poco y, aun así,
+
+3
+00:00:07,569 --> 00:00:11,320
+la barra de progreso sigue
+congelada por completo en 0%.
+
+4
+00:00:11,320 --> 00:00:14,496
+En ComfyUI, quienes
+corrían pipelines pesados
+
+5
+00:00:14,496 --> 00:00:17,460
+de generación de imágenes veían justo eso.
+
+6
+00:00:18,040 --> 00:00:21,409
+El panel de trabajos señalaba
+directo a un nodo switch if/else
+
+7
+00:00:21,409 --> 00:00:24,560
+y aseguraba que era la tarea
+activa que causaba el atorón.
+
+8
+00:00:24,560 --> 00:00:26,960
+Pero ese switch no estaba haciendo nada.
+
+9
+00:00:27,960 --> 00:00:31,233
+En otro lugar del pipeline,
+un componente totalmente distinto,
+
+10
+00:00:31,233 --> 00:00:34,083
+el sampler, traía la GPU
+al límite con las matemáticas
+
+11
+00:00:34,083 --> 00:00:36,300
+pesadas de quitarle el ruido a una imagen.
+
+12
+00:00:36,960 --> 00:00:38,947
+La potencia se gastaba en un lugar,
+
+13
+00:00:38,947 --> 00:00:42,920
+mientras el software te aseguraba
+muy confiado que se gastaba en otro.
+
+14
+00:00:43,420 --> 00:00:46,110
+Para entender por qué
+se confundió el panel,
+
+15
+00:00:46,110 --> 00:00:48,800
+hay que ver cómo funciona
+un switch if/else.
+
+16
+00:00:49,260 --> 00:00:51,700
+Es de los llamados lazy
+nodes: nodos flojos.
+
+17
+00:00:52,380 --> 00:00:53,940
+Aquí vemos un lazy node.
+
+18
+00:00:53,940 --> 00:00:58,360
+Se activa, pide datos de una rama
+y se detiene de inmediato.
+
+19
+00:00:59,360 --> 00:01:00,940
+De lejos se ve el contraste.
+
+20
+00:01:01,620 --> 00:01:06,700
+Mientras el switch descansa, el sampler
+se parte el lomo construyendo la imagen.
+
+21
+00:01:07,340 --> 00:01:09,775
+Aunque el sampler hacía todo el trabajo,
+
+22
+00:01:09,775 --> 00:01:14,220
+el panel de ComfyUI le daba el 100%
+del crédito al switch que descansaba.
+
+23
+00:01:14,860 --> 00:01:17,860
+El sistema no se había caído
+ni había un cuello de botella.
+
+24
+00:01:17,860 --> 00:01:20,033
+El backend funcionaba a la perfección,
+
+25
+00:01:20,033 --> 00:01:24,380
+pero el canal de comunicación con el
+usuario contaba la historia equivocada.
+
+26
+00:01:25,100 --> 00:01:27,252
+Podemos ubicar el milisegundo exacto
+
+27
+00:01:27,252 --> 00:01:30,360
+de la desconexión si seguimos
+el código paso a paso.
+
+28
+00:01:31,040 --> 00:01:33,800
+Esta línea de tiempo muestra
+el orden de los hechos.
+
+29
+00:01:34,500 --> 00:01:36,656
+En cuanto el proceso llega al switch,
+
+30
+00:01:36,656 --> 00:01:39,860
+una función llamada start_progress
+le checa la entrada.
+
+31
+00:01:40,500 --> 00:01:42,340
+Esa función hace una sola cosa:
+
+32
+00:01:42,720 --> 00:01:46,420
+le pone al switch una insignia
+brillante que dice «RUNNING».
+
+33
+00:01:47,260 --> 00:01:50,200
+En el siguiente paso
+de la gráfica aparece el problema.
+
+34
+00:01:50,840 --> 00:01:53,182
+Apenas entonces el sistema
+revisa el estado lazy
+
+35
+00:01:53,182 --> 00:01:55,720
+del nodo para ver qué
+entradas necesita en realidad.
+
+36
+00:01:56,360 --> 00:01:59,020
+El switch pide una entrada
+que aún no se ha calculado.
+
+37
+00:01:59,480 --> 00:02:01,840
+Cede su potencia y se sienta en la banca.
+
+38
+00:02:02,440 --> 00:02:05,880
+Pero nada en el código le dice
+al sistema que le quite la insignia.
+
+39
+00:02:06,660 --> 00:02:10,380
+Mientras tanto, el panel recorre
+el taller para ver qué está pasando.
+
+40
+00:02:10,660 --> 00:02:13,767
+Usa una lógica estricta
+para elegir el nodo activo:
+
+41
+00:02:13,767 --> 00:02:15,960
+al primero que ve, le da el crédito.
+
+42
+00:02:16,420 --> 00:02:20,171
+Como el switch inactivo todavía
+trae puesta la insignia «RUNNING»,
+
+43
+00:02:20,171 --> 00:02:21,989
+el escáner lo encuentra primero,
+
+44
+00:02:21,989 --> 00:02:25,740
+ya no busca más y deja a oscuras
+al sampler, que es quien trabaja.
+
+45
+00:02:26,460 --> 00:02:30,186
+Arreglarlo exigió cambiar cómo
+los nodos reportan su estado,
+
+46
+00:02:30,186 --> 00:02:33,540
+y eso llegó a ComfyUI
+en el pull request número 18160.
+
+47
+00:02:34,320 --> 00:02:37,987
+Los desarrolladores agregaron
+una función nueva, pending_progress,
+
+48
+00:02:37,987 --> 00:02:41,320
+que actúa como auditor interno
+de estado de todo el proceso.
+
+49
+00:02:41,840 --> 00:02:44,820
+En este diagrama vemos cómo
+trabaja el nuevo auditor.
+
+50
+00:02:45,460 --> 00:02:49,340
+Cuando un lazy node pide una entrada
+sin calcular y se detiene,
+
+51
+00:02:50,040 --> 00:02:52,700
+pending_progress intercepta el reporte.
+
+52
+00:02:53,260 --> 00:02:55,741
+El auditor le arranca
+la insignia «RUNNING»
+
+53
+00:02:55,741 --> 00:02:57,760
+al nodo y le pone una de «PENDING».
+
+54
+00:02:58,520 --> 00:03:02,460
+Al ver el escaneo recorrer este diagrama,
+el arreglo queda claro.
+
+55
+00:03:03,140 --> 00:03:06,400
+El frontend está programado
+para ignorar los nodos pendientes,
+
+56
+00:03:06,400 --> 00:03:08,738
+así que el reflector
+pasa de largo y se clava
+
+57
+00:03:08,738 --> 00:03:10,920
+directo en el sampler que está trabajando.
+
+58
+00:03:11,740 --> 00:03:15,180
+Si el nodo en espera tiene
+que declararse inactivo,
+
+59
+00:03:15,580 --> 00:03:18,240
+el frontend por fin ve
+quién hace el trabajo.
+
+60
+00:03:18,960 --> 00:03:22,120
+Con el parche integrado,
+la línea de tiempo ya tiene sentido.
+
+61
+00:03:22,660 --> 00:03:26,560
+El switch se detiene, su barra
+de progreso en la terminal se cierra bien
+
+62
+00:03:26,860 --> 00:03:29,680
+y el panel señala al sampler,
+como debe ser.
+
+63
+00:03:30,160 --> 00:03:33,560
+Cuando el sampler termina
+y entrega la entrada que faltaba,
+
+64
+00:03:33,560 --> 00:03:37,320
+el switch vuelve a checar entrada,
+reinicia su estado de ejecución
+
+65
+00:03:37,640 --> 00:03:39,640
+y completa su ruteo al instante.
+
+66
+00:03:40,400 --> 00:03:42,837
+Al ver la barra atorada
+en 0% al principio,
+
+67
+00:03:42,837 --> 00:03:45,160
+parecía que el switch estaba descompuesto
+
+68
+00:03:45,440 --> 00:03:47,460
+o que era el cuello de botella de todo.
+
+69
+00:03:48,060 --> 00:03:52,300
+Pero en la programación asíncrona,
+detenerse a esperar datos no es una falla.
+
+70
+00:03:53,000 --> 00:03:56,320
+Para un nodo flojo, esperar es
+justo el trabajo que le toca.
+
+71
+00:03:56,880 --> 00:03:59,020
+Pide una rama y se hace a un lado.
+
+72
+00:03:59,700 --> 00:04:02,380
+El switch nunca flojeó
+y el hardware nunca se detuvo.
+
+73
+00:04:02,440 --> 00:04:04,769
+La falla estaba por completo
+en el vocabulario
+
+74
+00:04:04,769 --> 00:04:06,440
+limitado del sistema de reportes.
+
+75
+00:04:06,440 --> 00:04:10,780
+Un backend puede ejecutar millones
+de cálculos sin un solo error.
+
+76
+00:04:11,400 --> 00:04:14,417
+Pero si a la interfaz le faltan
+las palabras precisas,
+
+77
+00:04:14,417 --> 00:04:16,540
+como una simple insignia de «PENDING»,
+
+78
+00:04:16,720 --> 00:04:19,214
+para decirle al usuario
+lo que pasa en realidad,
+
+79
+00:04:19,214 --> 00:04:21,500
+el software, en los hechos,
+sigue mintiendo.

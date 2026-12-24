@@ -1,0 +1,293 @@
+1
+00:00:00,320 --> 00:00:07,120
+Mapear 91 atajos en un controlador físico
+de VJ suele costar horas de hacer clic,
+
+2
+00:00:07,120 --> 00:00:13,680
+asignar y probar cada botón a mano.
+Podemos saltarnos todo ese proceso
+
+3
+00:00:13,680 --> 00:00:18,265
+con un archivo de configuración
+generado por completo por una IA.
+
+4
+00:00:18,265 --> 00:00:20,240
+Necesitas tres herramientas:
+
+5
+00:00:20,240 --> 00:00:23,810
+Resolume versión 7, el agente de IA Claude
+
+6
+00:00:23,810 --> 00:00:28,400
+y un controlador físico compatible,
+como el APC40 MK2.
+
+7
+00:00:28,400 --> 00:00:32,320
+Si la IA se encarga de la tediosa
+asignación de botones,
+
+8
+00:00:32,320 --> 00:00:33,720
+tú dedicas el tiempo
+
+9
+00:00:33,720 --> 00:00:38,220
+a diseñar el espectáculo visual,
+no a programar el hardware.
+
+10
+00:00:38,220 --> 00:00:41,700
+Antes de tocar el software,
+veamos el espacio de trabajo físico.
+
+11
+00:00:41,700 --> 00:00:44,040
+Aquí el orden de los pasos es estricto.
+
+12
+00:00:44,040 --> 00:00:48,780
+Conecta primero el controlador físico,
+antes de abrir cualquier programa.
+
+13
+00:00:48,780 --> 00:00:52,500
+Si tienes un programa de audio
+(DAW) abierto de fondo, ciérralo.
+
+14
+00:00:52,500 --> 00:00:57,060
+Esos programas acaparan la conexión MIDI
+del controlador y dejan fuera a Resolume.
+
+15
+00:00:57,060 --> 00:01:00,488
+Con el hardware conectado
+y lo demás cerrado,
+
+16
+00:01:00,488 --> 00:01:03,840
+abre Resolume con una
+composición en blanco.
+
+17
+00:01:03,840 --> 00:01:08,660
+Darle prioridad al hardware asegura
+que el lado digital tenga el camino libre
+
+18
+00:01:08,660 --> 00:01:11,760
+para recibir la configuración de la IA.
+
+19
+00:01:11,760 --> 00:01:13,418
+Ahora acomoda tu pantalla:
+
+20
+00:01:13,418 --> 00:01:17,180
+Claude AI abierto justo al lado
+de la interfaz de Resolume.
+
+21
+00:01:17,180 --> 00:01:21,700
+Entra al repositorio del proyecto, copia
+el texto del prompt de primer contacto
+
+22
+00:01:21,700 --> 00:01:23,500
+y pégalo directo en Claude.
+
+23
+00:01:23,500 --> 00:01:28,740
+Ese prompt le ordena a Claude usar
+el Model Context Protocol, o MCP, para ver
+
+24
+00:01:28,740 --> 00:01:32,240
+tu espacio de trabajo activo
+en Resolume y leer su estado actual.
+
+25
+00:01:32,240 --> 00:01:33,740
+Lee la respuesta de Claude.
+
+26
+00:01:33,740 --> 00:01:36,400
+Si enumera exactamente
+los decks y las capas
+
+27
+00:01:36,400 --> 00:01:39,120
+que ves en pantalla,
+la conexión está activa.
+
+28
+00:01:39,120 --> 00:01:42,320
+Eso confirma que no adivina
+a partir de su entrenamiento:
+
+29
+00:01:42,320 --> 00:01:45,580
+está leyendo directamente
+tu entorno de presentación en vivo.
+
+30
+00:01:45,580 --> 00:01:47,110
+Con la conexión comprobada,
+
+31
+00:01:47,110 --> 00:01:50,340
+la IA puede generar una composición
+completa, con docenas
+
+32
+00:01:50,340 --> 00:01:53,840
+de decks y capas,
+más un preset MIDI a la medida.
+
+33
+00:01:53,840 --> 00:01:58,540
+Para instalar ese preset, abre la carpeta
+de documentos de tu computadora.
+
+34
+00:01:58,540 --> 00:02:03,580
+Busca y abre la carpeta llamada
+«Resolume Avenue» o «Resolume Arena».
+
+35
+00:02:03,580 --> 00:02:06,580
+Ahí dentro, abre la carpeta «Shortcuts».
+
+36
+00:02:06,580 --> 00:02:09,360
+Por último,
+abre la carpeta llamada «MIDI».
+
+37
+00:02:09,360 --> 00:02:12,660
+Ahí vas a poner el archivo
+XML que generó Claude.
+
+38
+00:02:12,660 --> 00:02:17,960
+Si no ves la carpeta «MIDI», vuelve
+a Resolume, oprime Ctrl-M y luego Escape.
+
+39
+00:02:17,960 --> 00:02:20,340
+La carpeta se creará sola.
+
+40
+00:02:20,340 --> 00:02:24,540
+Si usas Windows, asegúrate de revisar
+tu carpeta local de documentos.
+
+41
+00:02:24,540 --> 00:02:26,807
+Los respaldos en la nube, como OneDrive,
+
+42
+00:02:26,807 --> 00:02:29,640
+suelen crear rutas duplicadas
+que Resolume no lee.
+
+43
+00:02:29,640 --> 00:02:31,726
+Con el archivo justo en ese lugar,
+
+44
+00:02:31,726 --> 00:02:35,100
+se aplica al instante
+toda una cuadrícula de controles,
+
+45
+00:02:35,100 --> 00:02:38,360
+sin tener que asignarlos uno por uno.
+
+46
+00:02:38,360 --> 00:02:41,440
+Vuelve a Resolume y abre el menú
+principal de preferencias.
+
+47
+00:02:41,440 --> 00:02:44,800
+Ve a la pestaña MIDI para ver
+tus dispositivos conectados.
+
+48
+00:02:44,800 --> 00:02:49,240
+Busca tu controlador en la lista y marca
+las casillas de entrada y de salida.
+
+49
+00:02:49,240 --> 00:02:52,137
+La entrada deja
+que el controlador dispare clips,
+
+50
+00:02:52,137 --> 00:02:54,680
+pero la salida es
+la que le dice a Resolume
+
+51
+00:02:54,680 --> 00:02:57,780
+que mande los colores
+de vuelta a los pads físicos.
+
+52
+00:02:57,780 --> 00:03:00,984
+Ahora abre el menú
+desplegable de presets y elige
+
+53
+00:03:00,984 --> 00:03:04,580
+el archivo XML generado
+por la IA que instalaste antes.
+
+54
+00:03:04,580 --> 00:03:07,353
+Enviar datos en ambas direcciones une
+
+55
+00:03:07,353 --> 00:03:10,800
+la composición digital
+con tu hardware físico.
+
+56
+00:03:10,800 --> 00:03:15,240
+Cierra las preferencias y, en segundos,
+la cuadrícula del controlador se enciende
+
+57
+00:03:15,240 --> 00:03:17,920
+con los mismos colores
+de las columnas en tu pantalla.
+
+58
+00:03:17,920 --> 00:03:20,180
+Compruébalo con el pad inferior izquierdo.
+
+59
+00:03:20,180 --> 00:03:22,903
+Verás que se lanza el primer
+clip y que el fader
+
+60
+00:03:22,903 --> 00:03:25,400
+físico correspondiente
+controla su opacidad.
+
+61
+00:03:25,400 --> 00:03:30,660
+Con este pipeline listo, puedes pedirle
+a la IA que mapee, coloree y conecte
+
+62
+00:03:30,660 --> 00:03:35,000
+ecosistemas visuales nuevos:
+crece tu show, no tu tiempo de montaje.

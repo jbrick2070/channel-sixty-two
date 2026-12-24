@@ -1,0 +1,883 @@
+1
+00:00:00,000 --> 00:00:03,620
+Esta es una demostración de software
+con capacidad sin límites.
+
+2
+00:00:04,460 --> 00:00:07,420
+Todas las luminarias
+simuladas disparan a la vez.
+
+3
+00:00:08,000 --> 00:00:10,290
+Decenas de haces barren el escenario,
+
+4
+00:00:10,290 --> 00:00:13,260
+se enciman y compiten
+por tu atención sin parar.
+
+5
+00:00:13,980 --> 00:00:17,429
+La aplicación muestra todo lo
+que sabe hacer, todo el tiempo,
+
+6
+00:00:17,429 --> 00:00:20,200
+y el resultado es
+una sobrecarga sensorial total.
+
+7
+00:00:21,000 --> 00:00:23,380
+Cuando el creador publicó
+esta demo en línea,
+
+8
+00:00:23,380 --> 00:00:26,660
+un crítico de un foro de la industria
+no se anduvo con rodeos.
+
+9
+00:00:27,300 --> 00:00:30,780
+Dijo que parecía que el operador
+tenía una emergencia médica.
+
+10
+00:00:31,260 --> 00:00:34,720
+Lo útil viene justo
+después de ese insulto.
+
+11
+00:00:34,720 --> 00:00:38,387
+El crítico dio cinco notas
+de arquitectura que detallaban
+
+12
+00:00:38,387 --> 00:00:42,440
+exactamente por qué la demostración
+no comunicaba su intención.
+
+13
+00:00:43,240 --> 00:00:47,060
+Esas cinco notas son el plano de un
+refactor completo de la arquitectura.
+
+14
+00:00:47,820 --> 00:00:50,640
+Con límites estrictos
+y moderación intencional,
+
+15
+00:00:51,160 --> 00:00:54,400
+un desarrollador puede tomar
+una maraña de integraciones
+
+16
+00:00:54,400 --> 00:00:57,320
+y reconstruirla como una herramienta
+clara para enseñar.
+
+17
+00:00:58,180 --> 00:00:59,240
+Apaga todo.
+
+18
+00:00:59,900 --> 00:01:02,698
+Ese vacío absoluto es
+el requisito indispensable
+
+19
+00:01:02,698 --> 00:01:04,680
+para diseñar un sistema funcional.
+
+20
+00:01:05,340 --> 00:01:07,680
+El proyecto en cuestión es StageForge 3D.
+
+21
+00:01:07,680 --> 00:01:10,811
+Es un diseñador de escenarios
+y sandbox de previsualización,
+
+22
+00:01:10,811 --> 00:01:12,220
+gratis y de código abierto.
+
+23
+00:01:13,140 --> 00:01:16,660
+Su ambición es unir tecnologías
+separadas en un solo espacio de trabajo
+
+24
+00:01:16,660 --> 00:01:18,720
+donde la gente aprenda cómo interactúan.
+
+25
+00:01:19,400 --> 00:01:22,820
+Por dentro, React maneja
+la lógica de la interfaz.
+
+26
+00:01:23,380 --> 00:01:27,480
+Three.js y WebGL2 dibujan la geometría
+tridimensional del escenario.
+
+27
+00:01:28,300 --> 00:01:31,420
+En escritorio, Electron
+empaqueta el renderizador
+
+28
+00:01:31,420 --> 00:01:35,280
+y da los servicios de red directos
+que un navegador normal tiene bloqueados.
+
+29
+00:01:35,820 --> 00:01:39,540
+Podemos trazar las cinco críticas
+sobre este mismo espacio.
+
+30
+00:01:40,260 --> 00:01:44,440
+Cada tramo oscuro del truss sobre
+el escenario representa una de las notas.
+
+31
+00:01:44,440 --> 00:01:46,859
+Seguiremos las respuestas
+del desarrollador
+
+32
+00:01:46,859 --> 00:01:49,560
+con un sistema visual
+de evidencia muy estricto.
+
+33
+00:01:50,220 --> 00:01:51,397
+Ámbar tungsteno sólido:
+
+34
+00:01:51,397 --> 00:01:54,620
+la función está implementada
+y documentada en el código fuente.
+
+35
+00:01:55,360 --> 00:01:58,373
+Las líneas cian punteadas
+indican una inferencia analítica,
+
+36
+00:01:58,373 --> 00:02:01,080
+o una meta declarada
+del creador que sigue pendiente.
+
+37
+00:02:02,000 --> 00:02:05,648
+Este lenguaje visual tan rígido
+nos permite separar la ejecución
+
+38
+00:02:05,648 --> 00:02:08,840
+de código verificada
+de la ambición creativa sin probar.
+
+39
+00:02:09,680 --> 00:02:11,540
+Nombrar un problema no es resolverlo.
+
+40
+00:02:11,540 --> 00:02:16,120
+Un tramo del truss solo se enciende cuando
+el código da una respuesta con evidencia.
+
+41
+00:02:17,260 --> 00:02:22,360
+La primera revisión deja atrás la salida
+caótica y establece un estado base.
+
+42
+00:02:23,200 --> 00:02:25,300
+Dos haces cálidos apuntan al piso.
+
+43
+00:02:26,260 --> 00:02:29,380
+Este esquema detalla cómo
+la aplicación procesa el sonido.
+
+44
+00:02:30,120 --> 00:02:35,420
+La Web Audio API analiza la pista
+y la separa en valores discretos:
+
+45
+00:02:36,080 --> 00:02:38,920
+graves, medios, agudos y energía general.
+
+46
+00:02:38,920 --> 00:02:42,360
+El sistema asigna esas
+bandas de frecuencia
+
+47
+00:02:42,360 --> 00:02:44,920
+a grupos aislados de luminarias.
+
+48
+00:02:44,920 --> 00:02:47,754
+Las unidades de piso
+tienen su propia secuencia,
+
+49
+00:02:47,754 --> 00:02:49,880
+luego los washes, luego el muro LED.
+
+50
+00:02:49,880 --> 00:02:52,214
+Un cue de luces o un pulso que reacciona
+
+51
+00:02:52,214 --> 00:02:54,840
+al audio solo significa
+algo si el espectador
+
+52
+00:02:54,840 --> 00:02:57,620
+puede compararlo con la oscuridad previa.
+
+53
+00:02:57,620 --> 00:02:59,930
+Con las familias de luminarias aisladas,
+
+54
+00:02:59,930 --> 00:03:02,760
+un momento musical tranquilo
+tiene dónde suceder.
+
+55
+00:03:02,760 --> 00:03:04,800
+El rig completo aún tiene un propósito.
+
+56
+00:03:04,800 --> 00:03:09,140
+Hay un clímax musical de cuatro compases
+en el que disparan todas las luminarias.
+
+57
+00:03:09,140 --> 00:03:12,337
+Esa secuencia impacta
+justamente porque los minutos
+
+58
+00:03:12,337 --> 00:03:15,220
+anteriores guardaron
+esos recursos en reserva.
+
+59
+00:03:15,220 --> 00:03:17,300
+Se enciende el primer tramo.
+
+60
+00:03:17,300 --> 00:03:19,823
+El código fuente registra una coreografía
+
+61
+00:03:19,823 --> 00:03:22,900
+reconstruida que da prioridad
+al espacio negativo.
+
+62
+00:03:22,900 --> 00:03:26,320
+Programar la ausencia es un requisito
+estricto tanto en el diseño
+
+63
+00:03:26,320 --> 00:03:29,320
+de iluminación como en el mapeo
+de funciones de software.
+
+64
+00:03:29,320 --> 00:03:31,868
+La aplicación aún puede encender todo,
+
+65
+00:03:31,868 --> 00:03:35,220
+pero ahora la arquitectura
+obliga a elegir cuándo.
+
+66
+00:03:35,220 --> 00:03:38,320
+La segunda crítica señaló
+que la interfaz original
+
+67
+00:03:38,320 --> 00:03:41,420
+intentaba ser cuatro
+productos distintos a la vez.
+
+68
+00:03:41,420 --> 00:03:45,900
+El usuario se topaba con un muro de
+controles sin un punto de partida claro.
+
+69
+00:03:45,900 --> 00:03:49,679
+El refactor lo resuelve escondiendo
+funciones secundarias complejas,
+
+70
+00:03:49,679 --> 00:03:51,180
+como los editores de patch,
+
+71
+00:03:51,180 --> 00:03:53,100
+el control del show y los presupuestos.
+
+72
+00:03:53,100 --> 00:03:57,018
+Quedan detrás de un solo cajón
+llamado «Pro Tools & I/O»,
+
+73
+00:03:57,018 --> 00:04:00,180
+lo que reduce de inmediato
+la carga cognitiva.
+
+74
+00:04:00,180 --> 00:04:02,780
+Lo que queda son tres acciones sólidas.
+
+75
+00:04:02,780 --> 00:04:05,840
+Construir, iluminar, recorrer en VR.
+
+76
+00:04:05,840 --> 00:04:09,540
+Estos comandos por defecto imponen
+un flujo secuencial y accionable.
+
+77
+00:04:09,540 --> 00:04:10,880
+Crea el espacio.
+
+78
+00:04:10,880 --> 00:04:12,780
+Explora qué le hace la luz.
+
+79
+00:04:12,780 --> 00:04:14,340
+Entra al entorno.
+
+80
+00:04:14,340 --> 00:04:15,948
+Se enciende el segundo tramo,
+
+81
+00:04:15,948 --> 00:04:19,220
+lo que confirma el commit
+de la interfaz en el repositorio.
+
+82
+00:04:19,220 --> 00:04:21,840
+Entrar paso a paso resuelve
+el bloqueo cognitivo.
+
+83
+00:04:21,840 --> 00:04:26,520
+Guía al usuario por un flujo lógico
+y construye su comprensión del espacio
+
+84
+00:04:26,520 --> 00:04:30,100
+antes de mostrarle configuraciones
+de API más profundas.
+
+85
+00:04:30,100 --> 00:04:33,519
+El crítico original elogió
+la capacidad del software
+
+86
+00:04:33,519 --> 00:04:36,280
+de extruir un plano 2D en un escenario 3D.
+
+87
+00:04:36,280 --> 00:04:38,778
+La debilidad estructural
+era la lógica torpe
+
+88
+00:04:38,778 --> 00:04:41,220
+para colocar objetos
+dentro de ese espacio.
+
+89
+00:04:41,220 --> 00:04:44,140
+El problema de ingeniería
+de fondo es que un diseño
+
+90
+00:04:44,140 --> 00:04:46,660
+de escenario no existe
+como un solo archivo.
+
+91
+00:04:46,660 --> 00:04:49,596
+Es una suma de tipos
+de datos muy dispares,
+
+92
+00:04:49,596 --> 00:04:52,600
+y cada uno lleva
+información muy específica.
+
+93
+00:04:52,600 --> 00:04:55,900
+Mira cómo cae este modelo 3D
+personalizado en el recinto.
+
+94
+00:04:55,900 --> 00:04:59,340
+Las etiquetas son formatos distintos
+que hacen trabajos distintos.
+
+95
+00:04:59,340 --> 00:05:04,520
+GLB lleva una malla 3D estática.
+DXF exporta un plano CAD editable.
+
+96
+00:05:05,280 --> 00:05:07,520
+MVR lleva el montaje
+del rig y las posiciones.
+
+97
+00:05:08,240 --> 00:05:11,580
+GDTF describe los canales
+y capacidades de cada luminaria.
+
+98
+00:05:12,640 --> 00:05:16,020
+El reto matemático del backend
+es unificar estos formatos.
+
+99
+00:05:16,780 --> 00:05:19,134
+Una posición en un formato
+puede significar
+
+100
+00:05:19,134 --> 00:05:20,940
+algo totalmente distinto en otro,
+
+101
+00:05:20,940 --> 00:05:24,240
+porque usan estándares
+de unidades y ejes incompatibles.
+
+102
+00:05:25,280 --> 00:05:29,100
+StageForge trabaja de forma nativa
+en metros, con el eje Y hacia arriba.
+
+103
+00:05:29,340 --> 00:05:34,620
+El estándar de intercambio MVR usa
+milímetros, con el eje Z hacia arriba.
+
+104
+00:05:34,620 --> 00:05:37,827
+La aplicación hace una traducción
+matemática precisa:
+
+105
+00:05:37,827 --> 00:05:39,340
+convierte las coordenadas
+
+106
+00:05:39,340 --> 00:05:42,115
+entre unidades y ejes
+para que cada lugar conserve
+
+107
+00:05:42,115 --> 00:05:45,000
+su significado físico
+en todas las representaciones.
+
+108
+00:05:45,000 --> 00:05:46,920
+Se enciende el tercer tramo.
+
+109
+00:05:46,920 --> 00:05:49,729
+El código establece
+una interfaz de transformación
+
+110
+00:05:49,729 --> 00:05:53,100
+localizada y un manejo explícito
+de los archivos importados.
+
+111
+00:05:53,100 --> 00:05:55,940
+Se necesitan límites de formato
+estrictos y traducciones
+
+112
+00:05:55,940 --> 00:05:58,780
+explícitas para conciliar
+sin riesgo datos tan dispares.
+
+113
+00:05:58,780 --> 00:06:01,489
+Sin ellos, combinar
+estos componentes en un solo
+
+114
+00:06:01,489 --> 00:06:03,860
+pipeline de WebGL colapsaría la geometría.
+
+115
+00:06:03,860 --> 00:06:06,907
+La cuarta crítica señaló
+que ver un espacio
+
+116
+00:06:06,907 --> 00:06:09,600
+en realidad virtual sin alta fidelidad
+
+117
+00:06:09,600 --> 00:06:14,780
+corre el riesgo de quedarse
+en un truco engorroso.
+
+118
+00:06:15,440 --> 00:06:19,340
+Esta secuencia muestra el puente
+técnico que opera bajo el visor.
+
+119
+00:06:19,340 --> 00:06:21,440
+El tiempo de reproducción del audio
+
+120
+00:06:21,440 --> 00:06:24,256
+se cruza con el tempo
+para hallar una sección musical,
+
+121
+00:06:24,256 --> 00:06:26,760
+y esa sección activa
+una iluminación específica.
+
+122
+00:06:26,760 --> 00:06:30,915
+El renderizador de Three.js calcula
+la imagen resultante y WebXR
+
+123
+00:06:30,915 --> 00:06:34,680
+conecta esa salida con los controles
+espaciales del visor.
+
+124
+00:06:35,540 --> 00:06:38,138
+La aplicación lo prueba
+repitiendo siete pistas
+
+125
+00:06:38,138 --> 00:06:40,680
+en una serie de entornos
+3D que van cambiando.
+
+126
+00:06:41,420 --> 00:06:43,901
+Entre actos, la lógica
+reemplaza la geometría
+
+127
+00:06:43,901 --> 00:06:45,720
+del recinto alrededor del usuario
+
+128
+00:06:46,240 --> 00:06:48,294
+y conserva las coordenadas de su asiento,
+
+129
+00:06:48,294 --> 00:06:50,900
+siempre que ese lugar siga
+libre en el nuevo modelo.
+
+130
+00:06:51,540 --> 00:06:55,840
+Se enciende el cuarto tramo:
+mitad ámbar sólido, mitad cian punteado.
+
+131
+00:06:55,840 --> 00:06:59,440
+Los mecanismos del sistema,
+el análisis de audio y las rutas
+
+132
+00:06:59,440 --> 00:07:02,500
+de conexión WebXR,
+están documentados en el código.
+
+133
+00:07:03,020 --> 00:07:05,832
+Pero el creador aclara
+que aún no ha probado
+
+134
+00:07:05,832 --> 00:07:08,580
+en persona la experiencia
+de VR resultante.
+
+135
+00:07:09,500 --> 00:07:13,262
+Separar los mecanismos de API
+documentados de la experiencia humana
+
+136
+00:07:13,262 --> 00:07:16,800
+subjetiva es crucial para una
+arquitectura de software honesta.
+
+137
+00:07:17,540 --> 00:07:19,780
+El código ejecuta
+una secuencia de concierto.
+
+138
+00:07:20,440 --> 00:07:23,840
+La gente dirá si de verdad
+es divertido estar ahí.
+
+139
+00:07:24,720 --> 00:07:26,458
+La última crítica, la más severa,
+
+140
+00:07:26,458 --> 00:07:29,460
+trató de las consecuencias
+del software en el mundo real:
+
+141
+00:07:30,200 --> 00:07:33,560
+la necesidad de extremar precauciones
+con los protocolos de red,
+
+142
+00:07:34,020 --> 00:07:36,560
+los perfiles de luminarias
+y el hardware en vivo.
+
+143
+00:07:37,560 --> 00:07:40,079
+Esta es la frontera entre la simulación
+
+144
+00:07:40,079 --> 00:07:42,920
+interna y la activación
+de hardware externo.
+
+145
+00:07:43,300 --> 00:07:45,688
+Un cable de datos va
+de la luminaria al borde
+
+146
+00:07:45,688 --> 00:07:48,500
+del escenario y se detiene
+en un interruptor abierto.
+
+147
+00:07:49,340 --> 00:07:52,720
+Varios protocolos se encargan
+de transmitir valores de iluminación.
+
+148
+00:07:52,720 --> 00:07:57,168
+La aplicación de escritorio puede
+enviar su salida por Art-Net 4,
+
+149
+00:07:57,168 --> 00:07:59,700
+sACN o una conexión Web Serial local.
+
+150
+00:08:00,480 --> 00:08:02,840
+Otros protocolos llevan
+otro tipo de órdenes.
+
+151
+00:08:03,480 --> 00:08:05,876
+OSC y MIDI transmiten
+los gestos del operador
+
+152
+00:08:05,876 --> 00:08:07,740
+y las acciones de control del show.
+
+153
+00:08:08,480 --> 00:08:10,960
+PosiStageNet da coordenadas
+de rastreo espacial.
+
+154
+00:08:11,620 --> 00:08:16,520
+El Model Context Protocol, o MCP,
+se conecta con clientes de IA externos.
+
+155
+00:08:17,140 --> 00:08:19,840
+Revisa el estado del show
+y propone cambios de datos.
+
+156
+00:08:19,840 --> 00:08:22,620
+No ejecuta esos cambios directamente.
+
+157
+00:08:22,720 --> 00:08:26,500
+Una persona revisa la propuesta antes
+de que el sistema absorba los cambios.
+
+158
+00:08:27,480 --> 00:08:29,960
+Todo se detiene, a propósito,
+en el interruptor.
+
+159
+00:08:30,800 --> 00:08:33,421
+La salida física en vivo
+sigue siendo experimental,
+
+160
+00:08:33,421 --> 00:08:35,580
+limitada a pruebas con receptores locales.
+
+161
+00:08:36,300 --> 00:08:38,692
+Las versiones de escritorio
+no están firmadas,
+
+162
+00:08:38,692 --> 00:08:40,720
+y faltan pruebas con luminarias reales.
+
+163
+00:08:41,540 --> 00:08:45,080
+Se enciende el quinto tramo y confirma
+esos límites en el repositorio.
+
+164
+00:08:45,680 --> 00:08:47,500
+El interruptor sigue abierto.
+
+165
+00:08:48,400 --> 00:08:51,760
+Generar paquetes de control
+válidos en una simulación local
+
+166
+00:08:51,760 --> 00:08:54,294
+es algo totalmente distinto de certificar
+
+167
+00:08:54,294 --> 00:08:57,260
+una salida física segura
+hacia hardware en vivo.
+
+168
+00:08:58,040 --> 00:09:01,200
+Una sola aplicación puede
+conectar todos estos protocolos,
+
+169
+00:09:01,680 --> 00:09:04,980
+siempre que mantenga límites
+estrictos sobre su propia autoridad.
+
+170
+00:09:06,260 --> 00:09:08,220
+Cinco notas transformaron este proyecto.
+
+171
+00:09:08,500 --> 00:09:11,705
+Tomaron una demo caótica
+y la reconstruyeron
+
+172
+00:09:11,705 --> 00:09:14,400
+como una secuencia pedagógica guiada.
+
+173
+00:09:15,040 --> 00:09:16,020
+La luz decide.
+
+174
+00:09:16,020 --> 00:09:18,360
+La interfaz ofrece un punto de entrada.
+
+175
+00:09:18,780 --> 00:09:20,760
+El constructor concilia formatos.
+
+176
+00:09:21,680 --> 00:09:24,940
+Y al explicar los protocolos queda
+claro quién manda en el hardware.
+
+177
+00:09:25,740 --> 00:09:27,390
+Con esas respuestas en su lugar,
+
+178
+00:09:27,390 --> 00:09:30,380
+podemos definir con claridad
+los límites de la aplicación.
+
+179
+00:09:31,180 --> 00:09:33,291
+Es un sandbox gratis, en el navegador,
+
+180
+00:09:33,291 --> 00:09:37,180
+para bocetar y enseñar cómo se conectan
+las tecnologías de producción.
+
+181
+00:09:37,800 --> 00:09:39,760
+También podemos definir lo que no es.
+
+182
+00:09:40,200 --> 00:09:42,460
+No promete fotometría calibrada.
+
+183
+00:09:42,460 --> 00:09:46,200
+Y una pestaña del navegador no sustituye
+el hardware crítico de un show.
+
+184
+00:09:47,100 --> 00:09:50,200
+El recinto regresa
+a su estado base: dos haces.
+
+185
+00:09:51,940 --> 00:09:55,280
+La ingeniería de software compleja
+se apoya en límites intencionales.
+
+186
+00:09:56,080 --> 00:09:58,120
+Los límites de arquitectura y la mesura
+
+187
+00:09:58,120 --> 00:10:02,440
+son los mecanismos que convierten
+una enorme maraña de integraciones de API
+
+188
+00:10:02,440 --> 00:10:04,440
+en una herramienta útil de verdad.

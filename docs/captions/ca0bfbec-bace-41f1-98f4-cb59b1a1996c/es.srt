@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:02,000
+Esto es VJster
+
+2
+00:00:04,400 --> 00:00:07,180
+Una perilla, la velocidad de tu video
+
+3
+00:00:09,620 --> 00:00:11,800
+Súbele; púlsala y vuelve a su lugar
+
+4
+00:00:15,560 --> 00:00:19,360
+Bájale hasta 144; púlsala
+una vez y regresa por más
+
+5
+00:00:22,260 --> 00:00:27,340
+Más rápido que el menú… o en cámara lenta
+
+6
+00:00:30,000 --> 00:00:34,220
+Ahora, dos pantallas
+
+7
+00:00:34,220 --> 00:00:36,080
+Dos pantallas
+
+8
+00:00:36,080 --> 00:00:37,960
+Una mano
+
+9
+00:00:37,960 --> 00:00:40,000
+Sincronízalas
+
+10
+00:00:40,620 --> 00:00:41,740
+VJster
+
+11
+00:00:41,740 --> 00:00:45,000
+Congela una, deja la otra
+
+12
+00:00:45,560 --> 00:00:49,180
+Media velocidad
+
+13
+00:00:49,180 --> 00:00:53,000
+De vuelta a uno. VJster
+
+14
+00:00:53,000 --> 00:00:56,340
+Gratis, de código abierto, todo local

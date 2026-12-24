@@ -1,0 +1,401 @@
+1
+00:00:00,000 --> 00:00:02,087
+Jeffrey A. Brick, el director,
+
+2
+00:00:02,087 --> 00:00:06,260
+quería hacer una épica
+con un reparto enorme: todo internet.
+
+3
+00:00:06,940 --> 00:00:08,904
+Reclutó a varios agentes de IA,
+
+4
+00:00:08,904 --> 00:00:12,580
+les dio acceso a memes viejos
+y puso dos reglas rarísimas.
+
+5
+00:00:13,140 --> 00:00:15,240
+Nada de violencia y usar plátanos.
+
+6
+00:00:16,100 --> 00:00:18,560
+Los algoritmos devolvieron
+un absurdo total.
+
+7
+00:00:19,060 --> 00:00:22,950
+Una entrevista de salida en Recursos
+Humanos con un bailarín llamado Fin,
+
+8
+00:00:22,950 --> 00:00:26,040
+vestido de tiburón turquesa,
+que quiere limpiar su nombre.
+
+9
+00:00:26,760 --> 00:00:28,240
+El problema es este video.
+
+10
+00:00:29,100 --> 00:00:31,445
+Con el encuadre perfecto
+para redes sociales,
+
+11
+00:00:31,445 --> 00:00:35,300
+muestra a Fin azotando de panza
+en los tablones de un muelle de Manhattan.
+
+12
+00:00:36,080 --> 00:00:37,331
+Su propio amigo, Shoe,
+
+13
+00:00:37,331 --> 00:00:41,140
+grabó exactamente este recorte
+y lo subió para que todos lo vieran.
+
+14
+00:00:41,840 --> 00:00:45,420
+Internet vive justo de este tipo
+de vergüenza aislada.
+
+15
+00:00:46,000 --> 00:00:51,440
+Una torpeza sin su contexto es
+perfecta para cosechar vistas y burlas.
+
+16
+00:00:51,820 --> 00:00:56,460
+Pero si pausas el video y te fijas
+bien en el borde derecho del cuadro,
+
+17
+00:00:56,960 --> 00:00:58,900
+hay una rayita de rojo brillante.
+
+18
+00:00:59,580 --> 00:01:02,120
+Al abrir a la toma original, sin recorte,
+
+19
+00:01:02,600 --> 00:01:05,020
+esa marca roja resulta
+ser un calcetín tejido.
+
+20
+00:01:05,700 --> 00:01:08,220
+En realidad, Shoe se va
+de espaldas al agua
+
+21
+00:01:08,560 --> 00:01:11,360
+y Fin se lanza a los tablones
+para cacharlo del tobillo.
+
+22
+00:01:12,240 --> 00:01:14,294
+Shoe editó así el video porque pensó que,
+
+23
+00:01:14,294 --> 00:01:16,900
+casi cayéndose, se veía
+ridículo en la toma abierta.
+
+24
+00:01:16,980 --> 00:01:20,800
+Para cuidar su orgullo,
+convirtió a su salvador en el chiste.
+
+25
+00:01:21,560 --> 00:01:24,700
+Fin aguanta la humillación
+pública de un azotón viral,
+
+26
+00:01:24,700 --> 00:01:27,493
+pero la traición de fondo es personal.
+
+27
+00:01:27,493 --> 00:01:31,020
+Él se estiró para salvar
+a su amigo, y ese amigo
+
+28
+00:01:31,020 --> 00:01:34,453
+sacrificó el rescate real
+por una mejor publicación.
+
+29
+00:01:34,453 --> 00:01:37,160
+Shoe estaba tan metido en pulir contenido
+
+30
+00:01:37,160 --> 00:01:41,880
+para su público digital que ignoró
+por completo a quien, desde el piso,
+
+31
+00:01:41,880 --> 00:01:44,211
+lo estaba sosteniendo. Para arreglarlo,
+
+32
+00:01:44,211 --> 00:01:47,260
+Brick tomó el audio de 30
+minutos sobre su película
+
+33
+00:01:47,260 --> 00:01:49,375
+y se lo dio a varios modelos de IA.
+
+34
+00:01:49,375 --> 00:01:52,940
+Les pidió nuevos estilos visuales:
+en el fondo, un misterio
+
+35
+00:01:52,940 --> 00:01:56,530
+que hiciera caer al público
+en la cuenta del calcetín rojo.
+
+36
+00:01:56,530 --> 00:01:58,660
+Un agente de IA convirtió el muelle
+
+37
+00:01:58,660 --> 00:02:01,726
+en una cruda serigrafía
+pop art de los años 60.
+
+38
+00:02:01,726 --> 00:02:05,380
+En esta versión, la escena
+se deshace en puntos de tinta
+
+39
+00:02:05,680 --> 00:02:08,400
+y ese detallito rojo es
+imposible de ignorar.
+
+40
+00:02:08,400 --> 00:02:11,180
+Otro modelo tomó un camino
+totalmente distinto
+
+41
+00:02:11,640 --> 00:02:14,579
+y llevó el muelle
+neoyorquino a un tiernísimo
+
+42
+00:02:14,579 --> 00:02:17,060
+teatro infantil de títeres de fieltro.
+
+43
+00:02:17,620 --> 00:02:20,420
+Esta versión trae un juego:
+Encuentra la Pista.
+
+44
+00:02:21,120 --> 00:02:24,002
+Los personajes dejan
+de hablar y miran al público
+
+45
+00:02:24,002 --> 00:02:27,120
+en un silencio angustiante
+de cinco segundos enteros,
+
+46
+00:02:27,700 --> 00:02:30,000
+exigiéndole que señale la pantalla.
+
+47
+00:02:30,460 --> 00:02:33,625
+La IA hasta tomó la absurda
+regla inicial de Brick,
+
+48
+00:02:33,625 --> 00:02:37,100
+usar plátanos, y la volvió
+una de las preguntas sorpresa
+
+49
+00:02:37,560 --> 00:02:39,700
+para ver si el público seguía atento.
+
+50
+00:02:40,500 --> 00:02:44,200
+En el fondo, estos cambios estéticos
+son trampas para osos, pero digitales.
+
+51
+00:02:44,200 --> 00:02:47,990
+El director diseñó estas variaciones
+para agarrar del cuello
+
+52
+00:02:47,990 --> 00:02:52,160
+al espectador distraído y obligarlo
+a mirar de verdad lo que pasa.
+
+53
+00:02:52,840 --> 00:02:56,085
+Debajo de todos estos experimentos
+visuales hay un acertijo
+
+54
+00:02:56,085 --> 00:02:59,220
+de lenguaje en torno al verbo
+«caer» en español mexicano.
+
+55
+00:02:59,960 --> 00:03:04,389
+En su nivel más básico y literal,
+«caer» es irse al suelo:
+
+56
+00:03:04,389 --> 00:03:07,520
+justo lo que hace Fin sobre los tablones.
+
+57
+00:03:08,240 --> 00:03:13,300
+Pero cuando los agentes de IA reempacan la
+historia, la palabra cambia de contexto.
+
+58
+00:03:14,100 --> 00:03:17,060
+En la frase «caer bien», como se ve aquí,
+
+59
+00:03:17,440 --> 00:03:20,920
+de pronto significa dar buena
+impresión, ser simpático.
+
+60
+00:03:21,060 --> 00:03:26,360
+La misma palabra que describe un error
+humillante se vuelve un cumplido sincero.
+
+61
+00:03:27,400 --> 00:03:32,120
+Después, Shoe usa una tercera variante,
+«caerle», que es llegar de visita.
+
+62
+00:03:32,700 --> 00:03:35,400
+La usa para preguntarle
+a Fin si siguen siendo amigos
+
+63
+00:03:35,680 --> 00:03:38,180
+y si aún es bienvenido
+después de lo que hizo.
+
+64
+00:03:39,080 --> 00:03:42,180
+Un algoritmo cambia del inglés
+al español en milisegundos.
+
+65
+00:03:42,180 --> 00:03:45,830
+Pero hace falta un esfuerzo
+humano, intenso y vulnerable,
+
+66
+00:03:45,830 --> 00:03:48,647
+para convertir una caída
+dolorosa en un lazo
+
+67
+00:03:48,647 --> 00:03:51,080
+capaz de volver a unir a dos personas.
+
+68
+00:03:51,780 --> 00:03:55,668
+Al final, Brick quita las generaciones
+de IA, la tinta de serigrafía
+
+69
+00:03:55,668 --> 00:04:00,300
+y los títeres de fieltro, y nos deja de
+vuelta en la realidad callada del muelle.
+
+70
+00:04:00,920 --> 00:04:04,760
+Para su última función, Fin pone
+una sola silla plegable de metal.
+
+71
+00:04:05,260 --> 00:04:08,080
+Es la primera fila y también es la última.
+
+72
+00:04:09,080 --> 00:04:09,660
+Baila.
+
+73
+00:04:10,380 --> 00:04:15,580
+Y cuando termina, la película se queda
+en silencio ocho segundos enteros
+
+74
+00:04:16,000 --> 00:04:19,340
+solo para ver a un hombre,
+Shoe, aplaudir el esfuerzo.
+
+75
+00:04:19,780 --> 00:04:24,420
+El detalle más importante
+de toda la escena es lo que no ves.
+
+76
+00:04:25,100 --> 00:04:27,580
+Las manos de Shoe están
+completamente vacías.
+
+77
+00:04:28,200 --> 00:04:30,460
+Por fin guardó el teléfono.
+
+78
+00:04:31,680 --> 00:04:34,420
+Fin mira a su amigo
+y pregunta por última vez:
+
+79
+00:04:35,340 --> 00:04:37,020
+«¿Lo viste?».
+
+80
+00:04:37,020 --> 00:04:42,280
+Y Shoe contesta: «Completito».
+Hasta el último pedacito.
+
+81
+00:04:43,180 --> 00:04:46,094
+Tenemos la tecnología
+para generar espectáculo infinito
+
+82
+00:04:46,094 --> 00:04:49,060
+para millones de desconocidos
+con solo apretar un botón.
+
+83
+00:04:49,900 --> 00:04:54,140
+Pero el mayor triunfo creativo de esta
+historia es totalmente microscópico.
+
+84
+00:04:55,060 --> 00:04:58,925
+Mover una máquina digital
+enorme solo para que un amigo
+
+85
+00:04:58,925 --> 00:05:02,580
+levante la vista,
+ponga atención y de verdad te vea.

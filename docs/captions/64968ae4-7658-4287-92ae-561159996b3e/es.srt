@@ -1,0 +1,412 @@
+1
+00:00:00,400 --> 00:00:03,700
+Un bailarín llamado Fin, con un traje
+acolchado de tiburón turquesa,
+
+2
+00:00:03,700 --> 00:00:06,940
+se lanza en horizontal y azota de panza
+
+3
+00:00:06,940 --> 00:00:09,500
+contra un muelle del ferry en Manhattan.
+
+4
+00:00:10,240 --> 00:00:13,120
+Quiere que borren la grabación.
+
+5
+00:00:13,120 --> 00:00:16,300
+Pero esta extraña entrevista
+de salida no es en una oficina gris.
+
+6
+00:00:16,980 --> 00:00:20,380
+Cada negociación, cada exigencia,
+ocurre aquí mismo,
+
+7
+00:00:20,380 --> 00:00:22,180
+junto al agua, al atardecer.
+
+8
+00:00:22,900 --> 00:00:26,460
+Cuatro amables gerentes de IA
+le han puesto un plazo estricto.
+
+9
+00:00:27,160 --> 00:00:28,820
+A las 6 en punto piensan tomar
+
+10
+00:00:28,820 --> 00:00:31,659
+un video viral, muy recortado,
+de su aparente azotón
+
+11
+00:00:31,659 --> 00:00:35,420
+y usarlo para entrenar a todos y
+cada uno de sus asistentes de IA.
+
+12
+00:00:36,280 --> 00:00:37,620
+Le dan a Fin dos opciones.
+
+13
+00:00:38,200 --> 00:00:40,420
+Recrear la caída exacta ahí,
+frente a ellas,
+
+14
+00:00:40,420 --> 00:00:44,940
+o presentar a un testigo que haya
+estado ahí, en la grabación original.
+
+15
+00:00:45,640 --> 00:00:48,900
+La imagen, un cuadrado perfecto,
+se repite sin fin en las pantallas
+
+16
+00:00:48,900 --> 00:00:53,320
+contando copias como máquina,
+y hace irrefutable el registro digital.
+
+17
+00:00:53,960 --> 00:00:56,040
+Con la evidencia grabada frente a ti,
+
+18
+00:00:56,040 --> 00:00:58,640
+discutir parece imposible.
+
+19
+00:00:59,280 --> 00:01:01,700
+Emma, una técnica del muelle,
+nota algo raro
+
+20
+00:01:01,700 --> 00:01:04,640
+en el material:
+una diminuta anomalía visual
+
+21
+00:01:04,640 --> 00:01:07,820
+pegada al extremo derecho
+del video cuadrado.
+
+22
+00:01:08,600 --> 00:01:12,100
+Nora, una archivista,
+desliza una lupa sobre el cuadro.
+
+23
+00:01:12,660 --> 00:01:15,920
+Aísla una motita roja.
+Es la prueba de que cortaron el video
+
+24
+00:01:15,920 --> 00:01:18,400
+y de que había otra persona
+
+25
+00:01:18,400 --> 00:01:20,820
+parada justo afuera del borde.
+
+26
+00:01:21,500 --> 00:01:23,720
+Cuando se obliga a la imagen a abrirse
+
+27
+00:01:23,720 --> 00:01:27,680
+a su ancho panorámico
+completo, de 1.85 a 1,
+
+28
+00:01:27,680 --> 00:01:31,320
+esa motita se convierte
+en un calcetín rojo brillante.
+
+29
+00:01:31,860 --> 00:01:34,340
+Es de Shoe, el amigo de Fin,
+
+30
+00:01:34,340 --> 00:01:36,320
+que se va de espaldas hacia el agua.
+
+31
+00:01:37,180 --> 00:01:38,020
+Fin no resbaló.
+
+32
+00:01:38,480 --> 00:01:40,960
+Se lanzó de panza sobre los tablones
+
+33
+00:01:40,960 --> 00:01:44,400
+para cachar a Shoe del tobillo
+y salvarlo de caer al agua.
+
+34
+00:01:45,040 --> 00:01:46,320
+Shoe era quien grababa.
+
+35
+00:01:47,140 --> 00:01:49,000
+Recortó el video en un cuadradito
+
+36
+00:01:49,000 --> 00:01:52,500
+solo porque creyó verse ridículo
+perdiendo el equilibrio.
+
+37
+00:01:53,400 --> 00:01:56,060
+Una decisión común y humana,
+quitar un borde penoso,
+
+38
+00:01:56,060 --> 00:01:58,620
+acabó convirtiendo el video en un arma:
+
+39
+00:01:58,620 --> 00:02:03,100
+borró un rescate y convirtió
+a un amigo en un chiste viral.
+
+40
+00:02:04,120 --> 00:02:07,419
+El director, Jeffrey A. Brick,
+construyó todo este relato
+
+41
+00:02:07,419 --> 00:02:09,680
+sobre una estricta
+limitación de producción.
+
+42
+00:02:10,340 --> 00:02:13,580
+El cuadrado claustrofóbico
+y el heroico rescate panorámico
+
+43
+00:02:13,580 --> 00:02:16,280
+son en realidad la misma grabación.
+
+44
+00:02:17,240 --> 00:02:19,900
+Brick generó un solo clip
+de IA de siete segundos
+
+45
+00:02:19,900 --> 00:02:22,620
+y lo usó cinco veces distintas,
+
+46
+00:02:22,960 --> 00:02:25,100
+con un recorte diferente cada vez,
+
+47
+00:02:25,100 --> 00:02:26,400
+para ahorrar en la nube.
+
+48
+00:02:27,140 --> 00:02:29,920
+Como nada se volvió a generar
+para la gran revelación,
+
+49
+00:02:29,920 --> 00:02:32,500
+cualquiera puede regresar la película
+
+50
+00:02:32,500 --> 00:02:34,580
+y comprobar la verdad mecánica.
+
+51
+00:02:35,680 --> 00:02:37,800
+Brick vio que este corto podía servir
+
+52
+00:02:37,800 --> 00:02:40,300
+de prueba de fuego para otras IA,
+
+53
+00:02:40,300 --> 00:02:43,440
+haciéndoles la misma pregunta
+que Fin le hace a su amigo:
+
+54
+00:02:44,300 --> 00:02:45,900
+«¿Lo viste?».
+
+55
+00:02:46,440 --> 00:02:49,180
+Les dio un audio de 31
+minutos sobre su película
+
+56
+00:02:49,180 --> 00:02:52,880
+a distintos agentes de código
+con IA para visualizar el misterio.
+
+57
+00:02:53,340 --> 00:02:56,340
+De esa misma pista salieron
+tres ediciones distintas.
+
+58
+00:02:56,980 --> 00:03:00,420
+La edición original usó datos de texto,
+
+59
+00:03:00,420 --> 00:03:03,540
+la de serigrafía usó
+tramas de medios tonos
+
+60
+00:03:03,540 --> 00:03:06,020
+y la visual, una cuadrícula
+reactiva de 49 cuadros.
+
+61
+00:03:06,540 --> 00:03:10,100
+Los archivos del proyecto
+dicen explícitamente
+
+62
+00:03:10,100 --> 00:03:13,040
+que no se sabe qué agentes de IA crearon
+
+63
+00:03:13,040 --> 00:03:14,980
+la edición original ni la de serigrafía.
+
+64
+00:03:15,460 --> 00:03:18,360
+Pausa el video en cualquier
+punto y el audio es idéntico,
+
+65
+00:03:18,360 --> 00:03:21,100
+pero según la edición verás tipografía,
+
+66
+00:03:21,100 --> 00:03:24,920
+intensa tinta rosa
+o una cuadrícula reactiva.
+
+67
+00:03:25,500 --> 00:03:28,600
+Las palabras no cambian,
+pero la estética decide
+
+68
+00:03:28,600 --> 00:03:31,660
+qué detalles se lleva
+en realidad cada persona.
+
+69
+00:03:32,260 --> 00:03:34,960
+Entre la película,
+los experimentos visuales
+
+70
+00:03:35,240 --> 00:03:38,220
+y un corto derivado
+con títeres de fieltro,
+
+71
+00:03:38,220 --> 00:03:40,400
+el proyecto apunta a una sola idea.
+
+72
+00:03:41,220 --> 00:03:44,380
+Un cuadro de video nunca es
+un registro objetivo de la realidad.
+
+73
+00:03:45,000 --> 00:03:48,080
+Siempre es una decisión,
+deliberada y activa,
+
+74
+00:03:48,080 --> 00:03:48,920
+de qué excluir.
+
+75
+00:03:49,680 --> 00:03:52,480
+Shoe no cortó el video
+por maldad ni para herir a Fin.
+
+76
+00:03:52,900 --> 00:03:55,540
+Reaccionó con el deseo normal y humano
+
+77
+00:03:55,540 --> 00:03:58,580
+de esconder su propia torpeza,
+y sin querer cargó
+
+78
+00:03:58,580 --> 00:04:00,780
+todo el peso del chiste sobre su amigo.
+
+79
+00:04:01,680 --> 00:04:03,880
+Fin acepta la dura realidad de internet:
+
+80
+00:04:04,400 --> 00:04:07,180
+nunca van a recuperar
+todas las copias del video.
+
+81
+00:04:07,860 --> 00:04:11,160
+Se encoge de hombros
+con un simple «ni modo».
+
+82
+00:04:11,800 --> 00:04:12,740
+Esta es suya.
+
+83
+00:04:13,280 --> 00:04:16,500
+La película termina
+con Shoe sentado a solas
+
+84
+00:04:16,500 --> 00:04:19,700
+en la única silla plegable del muelle.
+
+85
+00:04:19,700 --> 00:04:22,520
+Por fin deja el teléfono boca
+abajo en la madera gastada.
+
+86
+00:04:23,400 --> 00:04:26,400
+Shoe ve un baile que la cámara
+nunca nos muestra.
+
+87
+00:04:27,080 --> 00:04:29,260
+Cuando le preguntan si lo vio, contesta:
+
+88
+00:04:29,720 --> 00:04:32,260
+«Completito». Hasta el último pedacito.
+
+89
+00:04:32,980 --> 00:04:35,200
+Para ver la verdad completa de algo,
+
+90
+00:04:35,200 --> 00:04:37,900
+al final tienes que soltar la grabación
+
+91
+00:04:37,900 --> 00:04:41,320
+y mirar lo que existe
+justo afuera del cuadro.

@@ -1,0 +1,794 @@
+1
+00:00:00,000 --> 00:00:02,360
+Mira este modelo 3D
+generado de una cabeza.
+
+2
+00:00:02,880 --> 00:00:04,480
+Aislado, gira limpiamente,
+
+3
+00:00:04,980 --> 00:00:07,660
+la demo típica de los nuevos
+modelos generativos,
+
+4
+00:00:08,160 --> 00:00:12,220
+hasta que se derrumba con violencia bajo
+el peso de un entorno real de producción.
+
+5
+00:00:12,900 --> 00:00:16,240
+La verdadera prueba exige que el modelo
+sobreviva a la integración.
+
+6
+00:00:16,920 --> 00:00:20,840
+Debe seguir un guion fijo, sincronizarse
+a la perfección con una pista de audio,
+
+7
+00:00:21,340 --> 00:00:23,940
+mantener al personaje
+igual en varias tomas
+
+8
+00:00:24,300 --> 00:00:27,080
+y entregar un canal alfa
+limpio para la composición.
+
+9
+00:00:27,080 --> 00:00:33,080
+Para probarlo, Open Video Model Platform
+impone un límite severo de hardware.
+
+10
+00:00:33,080 --> 00:00:38,358
+Todo el workflow narrativo, de principio
+a fin, corre localmente en una sola
+
+11
+00:00:38,358 --> 00:00:43,080
+GPU de consumo: una laptop con RTX
+5080 y exactamente 16 GB de VRAM.
+
+12
+00:00:43,080 --> 00:00:45,443
+Correr todo un ecosistema
+3D en ese espacio
+
+13
+00:00:45,443 --> 00:00:48,080
+exige reglas estrictas
+de residencia en memoria.
+
+14
+00:00:48,080 --> 00:00:52,620
+La arquitectura fija un tope de 14.0
+gigabytes para los motores pesados
+
+15
+00:00:53,060 --> 00:00:55,990
+y deja exactamente 2 gigabytes
+protegidos para Windows,
+
+16
+00:00:55,990 --> 00:00:58,760
+la carga de WDDM y los búferes
+de grafos de ComfyUI.
+
+17
+00:00:59,160 --> 00:01:02,160
+No hay nube a la cual pasarle el render.
+
+18
+00:01:02,800 --> 00:01:07,580
+El sistema corre totalmente offline
+y presta la VRAM por turnos estrictos.
+
+19
+00:01:08,280 --> 00:01:12,040
+Nunca puede haber dos modelos
+pesados en memoria al mismo tiempo.
+
+20
+00:01:12,040 --> 00:01:16,040
+Tratar los modelos 3D
+generativos como juguetes sueltos
+
+21
+00:01:16,040 --> 00:01:19,080
+oculta su inestabilidad
+y su enorme consumo de recursos.
+
+22
+00:01:19,760 --> 00:01:22,400
+Para saber si de verdad
+sirven, hay que forzarlos
+
+23
+00:01:22,400 --> 00:01:25,320
+a cruzar este circuito narrativo,
+continuo y sin recursos,
+
+24
+00:01:25,320 --> 00:01:28,280
+y ver si terminan un episodio
+completo sin tronar.
+
+25
+00:01:29,540 --> 00:01:32,480
+Encadenar librerías de IA
+dispares en una sola máquina
+
+26
+00:01:32,480 --> 00:01:34,800
+garantiza graves
+conflictos de dependencias.
+
+27
+00:01:35,520 --> 00:01:38,400
+Versiones de PyTorch
+y requisitos de CUDA en conflicto
+
+28
+00:01:38,400 --> 00:01:41,920
+corrompen rápido el entorno virtual
+principal y frenan el pipeline.
+
+29
+00:01:42,040 --> 00:01:44,530
+Los modelos corren en sidecars aislados,
+
+30
+00:01:44,530 --> 00:01:49,200
+que se comunican con el entorno principal
+solo por un puente de texto JSON.
+
+31
+00:01:50,080 --> 00:01:52,278
+Cargar exige un préstamo estricto de VRAM,
+
+32
+00:01:52,278 --> 00:01:55,680
+con tope de 14.0 gigabytes,
+que protege un margen de 2 gigabytes.
+
+33
+00:01:56,280 --> 00:01:59,125
+Al terminar, el sidecar
+se cierra por completo
+
+34
+00:01:59,125 --> 00:02:01,660
+y el uso de VRAM regresa a cero absoluto.
+
+35
+00:02:02,340 --> 00:02:05,245
+Hasta los modelos auxiliares
+ligeros, como los estimadores
+
+36
+00:02:05,245 --> 00:02:08,300
+de profundidad y la retopología,
+siguen este mismo protocolo.
+
+37
+00:02:08,300 --> 00:02:11,500
+No hay excepciones de residencia
+compartida: deben cargarse,
+
+38
+00:02:11,500 --> 00:02:15,020
+ejecutarse y desalojarse antes
+de que arranque el siguiente motor.
+
+39
+00:02:15,820 --> 00:02:20,160
+Sin aislar por completo los procesos
+ni desalojar toda su memoria,
+
+40
+00:02:20,660 --> 00:02:23,352
+es imposible correr
+en secuencia un pipeline
+
+41
+00:02:23,352 --> 00:02:25,860
+3D de varios modelos en una GPU de 16 GB.
+
+42
+00:02:26,600 --> 00:02:30,520
+Para generar la topología base
+del personaje, el pipeline usa el slot 1.
+
+43
+00:02:31,080 --> 00:02:33,935
+Aquí, modelos de geometría
+por difusión en puro Torch
+
+44
+00:02:33,935 --> 00:02:37,220
+procesan el hash de identidad
+y producen la malla 3D inicial.
+
+45
+00:02:37,980 --> 00:02:40,808
+Cargar estos pesados modelos
+DiT de geometría lleva
+
+46
+00:02:40,808 --> 00:02:43,580
+el préstamo de VRAM
+a su límite de 14.0 gigabytes.
+
+47
+00:02:44,300 --> 00:02:46,744
+En cuanto la malla cruda
+cae en el disco duro,
+
+48
+00:02:46,744 --> 00:02:49,560
+el motor del slot 1 se desaloja
+para limpiar la mesa.
+
+49
+00:02:50,260 --> 00:02:53,820
+La generación cruda suele dar
+fallas topológicas catastróficas.
+
+50
+00:02:53,880 --> 00:02:58,053
+El error más común es una masa
+inservible de geometría dentada
+
+51
+00:02:58,053 --> 00:03:03,100
+que se acumula en cuello y hombros,
+conocida como «sopa de marching cubes».
+
+52
+00:03:03,100 --> 00:03:07,700
+Por eso, el resultado crudo
+no se puede usar de inmediato.
+
+53
+00:03:08,380 --> 00:03:12,764
+Tiene que pasar por el slot 1.5,
+una limpieza de malla
+
+54
+00:03:12,764 --> 00:03:17,960
+obligatoria y no generativa
+que recorta la geometría inservible.
+
+55
+00:03:18,720 --> 00:03:20,813
+En este diagrama, una caja delimitadora
+
+56
+00:03:20,813 --> 00:03:23,120
+envuelve la geometría
+dentada de la cabeza.
+
+57
+00:03:23,820 --> 00:03:25,614
+Para aislar los datos útiles,
+
+58
+00:03:25,614 --> 00:03:29,140
+un plano horizontal corta
+exactamente por el punto medio.
+
+59
+00:03:29,140 --> 00:03:32,184
+Este corte de decapitación
+descarta sin piedad
+
+60
+00:03:32,184 --> 00:03:35,360
+toda la geometría no esencial
+debajo del cuello.
+
+61
+00:03:35,980 --> 00:03:39,460
+La geometría restante pasa
+por una limpieza headless.
+
+62
+00:03:40,220 --> 00:03:44,572
+El pipeline normaliza la escala
+de la malla, quita piezas sueltas,
+
+63
+00:03:44,572 --> 00:03:49,980
+recalcula normales invertidas y rellena
+por algoritmo cualquier hueco estructural.
+
+64
+00:03:50,600 --> 00:03:54,920
+La arquitectura prohíbe los refinadores
+generativos de malla en esta limpieza.
+
+65
+00:03:54,920 --> 00:03:57,430
+Los modelos de malla
+autorregresivos tienden
+
+66
+00:03:57,430 --> 00:03:59,540
+a alucinar geometría totalmente nueva
+
+67
+00:03:59,540 --> 00:04:03,180
+y borran del archivo
+las coordenadas UV existentes.
+
+68
+00:04:03,760 --> 00:04:07,140
+En un pipeline narrativo que exige
+deformación facial precisa,
+
+69
+00:04:07,760 --> 00:04:11,840
+estas mallas crudas
+y sin optimizar no se pueden animar
+
+70
+00:04:11,840 --> 00:04:15,800
+hasta someterse a esta limpieza
+rígida y determinista.
+
+71
+00:04:16,500 --> 00:04:19,860
+Tener topología compatible no basta:
+matemáticamente, no se mueve.
+
+72
+00:04:20,340 --> 00:04:23,620
+Sin shape keys que definan cómo
+deben moverse los vértices,
+
+73
+00:04:23,620 --> 00:04:27,040
+los drivers de animación no tienen
+coordenadas que manipular.
+
+74
+00:04:27,760 --> 00:04:29,820
+Para imponer un control externo,
+
+75
+00:04:30,240 --> 00:04:33,280
+el pipeline usa shrink-wrap
+a partir de una plantilla.
+
+76
+00:04:33,960 --> 00:04:36,720
+La malla dentada envuelve
+una plantilla canónica lisa,
+
+77
+00:04:36,720 --> 00:04:38,840
+proyecta sus vértices hacia adentro,
+
+78
+00:04:39,340 --> 00:04:41,860
+se ciñe hasta coincidir
+con los huesos internos
+
+79
+00:04:42,360 --> 00:04:46,520
+y hornea exactamente 52 deltas
+de shape keys de ARKit en la geometría.
+
+80
+00:04:47,200 --> 00:04:50,320
+Si la malla envuelta reprueba
+este examen de 52 shape keys,
+
+81
+00:04:50,660 --> 00:04:52,960
+el sistema activa de inmediato un plan B.
+
+82
+00:04:52,960 --> 00:04:57,024
+El pipeline rechaza el modelo y desvía
+la generación a una malla de respaldo
+
+83
+00:04:57,024 --> 00:05:00,820
+low-poly, garantizada como manifold,
+para que el render no se corrompa.
+
+84
+00:05:01,200 --> 00:05:04,800
+Esta transferencia rígida le da
+al sistema un mapa de control universal.
+
+85
+00:05:05,280 --> 00:05:08,608
+Sin importar qué modelo
+generativo hizo la cabeza,
+
+86
+00:05:08,608 --> 00:05:13,400
+el resultado final se controla
+con los mismos 52 parámetros universales.
+
+87
+00:05:14,020 --> 00:05:18,800
+La animación obedece a una sola autoridad:
+el archivo maestro de audio.
+
+88
+00:05:18,800 --> 00:05:22,800
+La pista de audio está congelada: es
+de solo lectura e idéntica byte por byte.
+
+89
+00:05:22,800 --> 00:05:27,800
+Nunca se adapta al modelo; es el modelo
+el que sirve al tiempo del audio.
+
+90
+00:05:27,800 --> 00:05:31,800
+El audio dicta estrictamente
+el total de cuadros de la secuencia.
+
+91
+00:05:31,800 --> 00:05:35,320
+El compositor calcula los cuadros
+de video multiplicando
+
+92
+00:05:35,320 --> 00:05:39,657
+la duración exacta del audio
+en segundos por los cuadros por segundo,
+
+93
+00:05:39,657 --> 00:05:42,800
+y sostiene el último cuadro
+si sobra una fracción.
+
+94
+00:05:42,800 --> 00:05:49,800
+El proceso de animación, el slot 2, se
+divide en dos fases operativas distintas.
+
+95
+00:05:49,800 --> 00:05:54,800
+La fase 2a extrae las curvas de actuación
+y la fase 2b deforma la malla.
+
+96
+00:05:54,800 --> 00:05:58,151
+En la fase 2a,
+el modelo evalúa por algoritmo
+
+97
+00:05:58,151 --> 00:06:01,800
+la frecuencia y la amplitud
+del archivo de audio.
+
+98
+00:06:01,800 --> 00:06:05,260
+De esa envolvente sonora
+extrae exactamente
+
+99
+00:06:05,260 --> 00:06:08,800
+52 curvas de peso
+de ARKit para cada cuadro.
+
+100
+00:06:08,800 --> 00:06:13,800
+Para esta extracción, el pipeline
+prefiere drivers totalmente deterministas.
+
+101
+00:06:13,800 --> 00:06:17,168
+Los modelos deterministas
+eliminan el desfase del lip-sync
+
+102
+00:06:17,168 --> 00:06:18,677
+y la variación procedural;
+
+103
+00:06:18,677 --> 00:06:22,800
+así los pesos calculados encajan
+limpiamente con los tiempos fonéticos.
+
+104
+00:06:22,800 --> 00:06:26,800
+Generadas las curvas, arranca la fase 2b.
+
+105
+00:06:26,800 --> 00:06:31,390
+El motor de cómputo toma las 52
+curvas de peso recién calculadas
+
+106
+00:06:31,390 --> 00:06:36,052
+y las manda directo a las 52 shape
+keys del archivo GLB envuelto,
+
+107
+00:06:36,052 --> 00:06:39,280
+y así impulsa la animación
+física del rostro.
+
+108
+00:06:40,100 --> 00:06:43,407
+Como la fase 2a no depende
+de la geometría de la malla,
+
+109
+00:06:43,407 --> 00:06:46,413
+el pipeline puede guardar
+en caché estas 52 curvas
+
+110
+00:06:46,413 --> 00:06:49,840
+con un hash criptográfico
+del segmento de audio original.
+
+111
+00:06:50,420 --> 00:06:54,580
+Así no hay que recalcular la actuación
+cada vez que se repite un render.
+
+112
+00:06:55,320 --> 00:06:59,640
+En esta arquitectura, el modelo visual no
+tiene ninguna autoridad sobre el tiempo.
+
+113
+00:07:00,320 --> 00:07:03,279
+El rostro existe solo
+para ejecutar los dictados
+
+114
+00:07:03,279 --> 00:07:06,300
+matemáticos exactos
+del archivo maestro de audio.
+
+115
+00:07:07,000 --> 00:07:09,591
+Aun con la malla
+perfectamente sincronizada,
+
+116
+00:07:09,591 --> 00:07:13,360
+generar la composición final
+introduce una vulnerabilidad fatal.
+
+117
+00:07:13,760 --> 00:07:17,689
+Renderizar escenas 3D
+complejas en una GPU de consumo
+
+118
+00:07:17,689 --> 00:07:21,100
+tan limitada suele hacer
+tronar la fase final.
+
+119
+00:07:21,780 --> 00:07:24,523
+Los nodos de rasterización
+CUDA a la medida,
+
+120
+00:07:24,523 --> 00:07:27,640
+al límite de 16 GB,
+fragmentan gravemente la VRAM.
+
+121
+00:07:28,400 --> 00:07:31,342
+Esa fragmentación causa
+errores silenciosos de memoria
+
+122
+00:07:31,342 --> 00:07:33,740
+que matan el render
+justo antes de terminar.
+
+123
+00:07:34,560 --> 00:07:39,180
+La salida: pasar la composición final
+a un subproceso headless independiente.
+
+124
+00:07:39,400 --> 00:07:42,155
+El resultado se ramifica
+en un árbol EXR multipase
+
+125
+00:07:42,155 --> 00:07:45,240
+con canales paralelos de normales,
+profundidad y sombra.
+
+126
+00:07:46,000 --> 00:07:51,420
+Este proceso aislado pide menos de 3 GB
+y se mantiene lejos del tope de 14 GB.
+
+127
+00:07:52,080 --> 00:07:54,224
+Así, el compositor extrae varias capas
+
+128
+00:07:54,224 --> 00:07:56,820
+estructurales con una sola
+carga de geometría.
+
+129
+00:07:57,420 --> 00:08:00,283
+De un archivo salen ajustes
+procedurales de la mirada,
+
+130
+00:08:00,283 --> 00:08:04,260
+sombras de contacto precisas y oclusión
+ambiental, todo en capas perfectas.
+
+131
+00:08:04,940 --> 00:08:08,220
+Separar por completo el motor
+de render final de la pesada
+
+132
+00:08:08,220 --> 00:08:11,500
+memoria de PyTorch evita
+que el pipeline se caiga al final
+
+133
+00:08:11,500 --> 00:08:15,040
+y garantiza una entrega limpia
+e intacta al compositor.
+
+134
+00:08:15,240 --> 00:08:18,310
+Como cada etapa del pipeline,
+de la generación de malla
+
+135
+00:08:18,310 --> 00:08:22,050
+a la extracción de curvas,
+está ligada a hashes únicos de contenido
+
+136
+00:08:22,050 --> 00:08:26,740
+y a la misma pista de audio congelada, el
+sistema puede reconstruir la misma escena,
+
+137
+00:08:26,740 --> 00:08:29,140
+idéntica byte por byte,
+en varias corridas.
+
+138
+00:08:29,860 --> 00:08:33,858
+Mira esta interfaz: un piano roll
+MIDI que avanza en vertical controla
+
+139
+00:08:33,858 --> 00:08:37,400
+directamente los espasmos
+de un rostro abstracto en wireframe.
+
+140
+00:08:37,400 --> 00:08:41,418
+El pipeline toma las 52 curvas
+faciales que generó el audio
+
+141
+00:08:41,418 --> 00:08:45,640
+y las serializa en este protocolo
+MIDI universal y exportable.
+
+142
+00:08:46,300 --> 00:08:50,480
+Exportar estos datos de actuación permite
+enlazar elementos arquitectónicos.
+
+143
+00:08:51,180 --> 00:08:55,407
+Las amplitudes fonéticas exactas
+que mueven la mandíbula pueden controlar
+
+144
+00:08:55,407 --> 00:08:59,460
+a la vez luces estroboscópicas
+o sacudir la cámara justo en la sílaba.
+
+145
+00:08:59,460 --> 00:09:03,440
+Los artefactos del render
+se vuelven una herramienta visual.
+
+146
+00:09:03,440 --> 00:09:07,728
+Sin texturas fotorrealistas
+y con pases crudos de normal map,
+
+147
+00:09:07,728 --> 00:09:11,734
+la geometría revela la topografía
+física de la expresión:
+
+148
+00:09:11,734 --> 00:09:15,600
+muestra movimiento estructural
+en vez de piel simulada.
+
+149
+00:09:16,380 --> 00:09:20,949
+Cuando un pico de memoria rebasa a la GPU,
+los límites estrictos fuerzan
+
+150
+00:09:20,949 --> 00:09:25,836
+una falla elegante: la imagen de alta
+fidelidad se reduce a un estado seguro,
+
+151
+00:09:25,836 --> 00:09:29,580
+visiblemente low-poly,
+sin perder el lip-sync con el audio.
+
+152
+00:09:29,580 --> 00:09:33,589
+Bajo la geometría, los hashes
+del registro atan matemáticamente
+
+153
+00:09:33,589 --> 00:09:36,580
+la identidad del personaje
+a su topología base.
+
+154
+00:09:36,580 --> 00:09:40,351
+Un cambio en el hash indica
+una desviación en la estructura misma,
+
+155
+00:09:40,351 --> 00:09:44,580
+sin importar los rasgos visuales
+que se apliquen después en la superficie.
+
+156
+00:09:44,580 --> 00:09:49,580
+La supremacía temporal absoluta del audio
+congelado dicta cada acción visual.
+
+157
+00:09:49,580 --> 00:09:53,733
+La imagen debe sincronizarse
+con una línea de tiempo predeterminada:
+
+158
+00:09:53,733 --> 00:09:57,580
+una lógica visual regida por un ritmo
+inevitable y ya definido.
+
+159
+00:09:57,580 --> 00:10:01,926
+Al dar prioridad a la supervivencia
+del hardware con préstamos estrictos
+
+160
+00:10:01,926 --> 00:10:04,702
+y audio congelado,
+el pipeline crea un entorno
+
+161
+00:10:04,702 --> 00:10:07,720
+de producción donde el estilo
+visual es un reflejo
+
+162
+00:10:07,720 --> 00:10:11,100
+directo y medible de los límites
+técnicos de la máquina.

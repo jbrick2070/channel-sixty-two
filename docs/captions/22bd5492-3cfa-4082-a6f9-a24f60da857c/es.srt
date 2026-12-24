@@ -1,0 +1,61 @@
+1
+00:00:00,000 --> 00:00:03,200
+La gente discute sin parar
+sobre escala y precisión.
+
+2
+00:00:03,400 --> 00:00:06,900
+Probemos el 45 en unidades
+que hasta una IA debe distinguir.
+
+3
+00:00:07,300 --> 00:00:12,000
+45 píxeles en una pantalla de calibración
+y 45 niveles distintos de brillo RGB.
+
+4
+00:00:12,460 --> 00:00:15,600
+45 milímetros en un calibrador
+vernier de acero inoxidable,
+
+5
+00:00:15,780 --> 00:00:19,080
+la escala exacta en la que los
+detallitos empiezan a contar.
+
+6
+00:00:19,380 --> 00:00:23,720
+45 pulgadas: la clásica cinta imperial,
+estirada de lado a lado del laboratorio.
+
+7
+00:00:23,720 --> 00:00:29,500
+Y 45 metros oficiales, medidos contra el
+metro patrón de platino e iridio de 1889,
+
+8
+00:00:29,500 --> 00:00:31,500
+conservado en Sèvres, París, Francia.
+
+9
+00:00:31,760 --> 00:00:34,920
+Píxeles, tonos, vernier,
+pulgadas, metros de París:
+
+10
+00:00:35,260 --> 00:00:36,260
+mide lo que quieras.
+
+11
+00:00:36,660 --> 00:00:39,500
+A partir de los 45, un simple
+estudio cuenta más que nada.
+
+12
+00:00:39,880 --> 00:00:41,747
+Hazte en casa la prueba de detección FIT
+
+13
+00:00:41,747 --> 00:00:43,940
+con regularidad y no faltes
+a tu chequeo anual.

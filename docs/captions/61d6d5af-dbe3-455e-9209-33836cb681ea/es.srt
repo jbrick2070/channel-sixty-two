@@ -1,0 +1,951 @@
+1
+00:00:00,000 --> 00:00:04,820
+Te damos la bienvenida a The Explainer.
+¡Qué gusto que nos acompañes hoy!
+
+2
+00:00:04,820 --> 00:00:08,860
+Vamos a desmenuzar un plano
+fascinante para el futuro del cine:
+
+3
+00:00:08,860 --> 00:00:10,433
+un nuevo modelo de exhibición,
+
+4
+00:00:10,433 --> 00:00:13,160
+una solución estructural
+pensada para darle un hogar
+
+5
+00:00:13,160 --> 00:00:14,924
+permanente, físico y, sobre todo,
+
+6
+00:00:14,924 --> 00:00:18,880
+sostenible a la explosión del cine
+con IA generativa. Entremos en materia.
+
+7
+00:00:18,880 --> 00:00:21,759
+Aquí hay una paradoja
+muy marcada. Por un lado,
+
+8
+00:00:21,759 --> 00:00:24,760
+tienes cines físicos enormes,
+con todo el equipo,
+
+9
+00:00:24,760 --> 00:00:29,180
+en pleno Los Ángeles, con, digamos,
+240 butacas completamente vacías.
+
+10
+00:00:29,180 --> 00:00:31,249
+El contrato de renta está activo,
+
+11
+00:00:31,249 --> 00:00:35,200
+la máquina de palomitas está caliente,
+¿pero la sala? Sin usar.
+
+12
+00:00:35,200 --> 00:00:38,606
+Y en el extremo opuesto,
+quizá a unas cuantas millas,
+
+13
+00:00:38,606 --> 00:00:41,240
+hay una avalancha de cortos sin estrenar,
+
+14
+00:00:41,240 --> 00:00:46,040
+salvajes e increíblemente innovadores,
+que se renderizan en laptops
+
+15
+00:00:46,040 --> 00:00:51,340
+gracias a una comunidad enorme
+de creadores independientes.
+
+16
+00:00:51,340 --> 00:00:55,800
+Para darnos una idea de la escala,
+
+17
+00:00:55,800 --> 00:00:57,780
+piensa en este número: 50,000.
+
+18
+00:00:58,240 --> 00:01:01,307
+Es la cantidad estimada
+de cortos hechos con IA
+
+19
+00:01:01,307 --> 00:01:04,700
+que se enviaron a festivales
+solo entre 2024 y 2025.
+
+20
+00:01:05,400 --> 00:01:06,360
+¡Más de 50,000!
+
+21
+00:01:07,000 --> 00:01:09,860
+La IA generativa tumbó
+el costo de producir.
+
+22
+00:01:10,300 --> 00:01:10,780
+De locos.
+
+23
+00:01:11,260 --> 00:01:13,660
+¿Lo que pedía un gran
+equipo y seis cifras?
+
+24
+00:01:14,160 --> 00:01:17,560
+Ya lo hace una sola persona
+con visión, un sofá y una laptop.
+
+25
+00:01:18,200 --> 00:01:18,940
+Pero ojo:
+
+26
+00:01:19,360 --> 00:01:21,106
+a pesar de esta explosión creativa,
+
+27
+00:01:21,106 --> 00:01:24,100
+estas películas no tienen
+un hogar permanente de exhibición.
+
+28
+00:01:24,720 --> 00:01:27,440
+Sí, pasan por festivales
+pop-up en salas rentadas,
+
+29
+00:01:27,740 --> 00:01:29,680
+pero no tienen una sala propia.
+
+30
+00:01:30,240 --> 00:01:31,240
+¿Qué significa esto?
+
+31
+00:01:31,680 --> 00:01:34,120
+Nos lleva a la pregunta central:
+
+32
+00:01:34,460 --> 00:01:37,680
+¿cómo conectamos esa sala vacía
+con la película sin estrenar?
+
+33
+00:01:38,240 --> 00:01:41,140
+Los economistas lo llaman
+ineficiencia de mercado, ¿no?
+
+34
+00:01:41,340 --> 00:01:43,480
+Hay oferta de un lado, demanda del otro
+
+35
+00:01:43,480 --> 00:01:45,600
+y un muro enorme justo en medio.
+
+36
+00:01:46,220 --> 00:01:48,640
+Y ese muro está hecho,
+básicamente, de políticas.
+
+37
+00:01:49,420 --> 00:01:52,900
+Por ejemplo, los guardianes
+tradicionales, como AMC Theatres,
+
+38
+00:01:52,900 --> 00:01:56,160
+rechazaron hace poco una película
+animada con IA ya premiada.
+
+39
+00:01:56,880 --> 00:01:58,780
+Y no es del todo irracional.
+
+40
+00:01:58,880 --> 00:02:01,640
+Así funcionan los modelos
+de riesgo tradicionales
+
+41
+00:02:01,640 --> 00:02:04,860
+cuando hay líos laborales
+o riesgos para la marca.
+
+42
+00:02:05,140 --> 00:02:06,620
+Pero el resultado es el mismo:
+
+43
+00:02:06,900 --> 00:02:08,420
+puerta cerrada a los creadores.
+
+44
+00:02:08,980 --> 00:02:13,860
+Para resolverlo, hoy veremos
+una ruta concreta con cuatro pilares.
+
+45
+00:02:14,260 --> 00:02:15,520
+Uno: el motor híbrido.
+
+46
+00:02:15,980 --> 00:02:17,180
+Dos: el eje cooperativo.
+
+47
+00:02:17,540 --> 00:02:18,560
+Tres: el dinero.
+
+48
+00:02:18,880 --> 00:02:20,420
+Y cuatro: el plan Los Ángeles.
+
+49
+00:02:20,980 --> 00:02:24,962
+Muy bien, arrancamos con la sección uno:
+el motor híbrido,
+
+50
+00:02:24,962 --> 00:02:28,600
+la validación física combinada
+con la escala digital.
+
+51
+00:02:28,720 --> 00:02:32,696
+La premisa es que ni un espacio
+físico ni una plataforma digital
+
+52
+00:02:32,696 --> 00:02:36,300
+pueden sobrevivir solos
+en este panorama totalmente nuevo.
+
+53
+00:02:36,720 --> 00:02:39,840
+Se necesitan mutuamente.
+Es una estrategia de dos motores.
+
+54
+00:02:40,400 --> 00:02:43,280
+Hay un nodo físico: piensa
+en un microcine de Los Ángeles.
+
+55
+00:02:43,520 --> 00:02:46,000
+Eso da el prestigio,
+la validación del mundo real.
+
+56
+00:02:46,000 --> 00:02:48,246
+Para eso, puedes firmar
+una renta comercial
+
+57
+00:02:48,246 --> 00:02:50,440
+o usar una táctica llamada «four-walling»,
+
+58
+00:02:50,680 --> 00:02:53,460
+que es, básicamente,
+rentar una sala noche por noche.
+
+59
+00:02:53,860 --> 00:02:55,313
+Pero, como te imaginas,
+
+60
+00:02:55,313 --> 00:02:59,040
+una sala de 240 butacas tiene
+un tope estricto de ingresos.
+
+61
+00:02:59,400 --> 00:03:01,680
+Por eso va de la mano del gemelo digital,
+
+62
+00:03:01,980 --> 00:03:04,880
+una plataforma de streaming
+con público en todo el mundo.
+
+63
+00:03:05,340 --> 00:03:07,460
+Pero te aviso: los números no perdonan.
+
+64
+00:03:07,920 --> 00:03:10,778
+Para sobrevivir, el modelo
+exige mínimo 300,000 dólares
+
+65
+00:03:10,778 --> 00:03:13,740
+de capital de trabajo,
+solo para aguantar el lanzamiento.
+
+66
+00:03:14,040 --> 00:03:14,280
+¿Y eso?
+
+67
+00:03:14,280 --> 00:03:18,007
+Porque la operación básica,
+o sea, pagar sueldos justos,
+
+68
+00:03:18,007 --> 00:03:21,600
+la renta y la luz,
+anda en unos 83,000 dólares al mes.
+
+69
+00:03:22,100 --> 00:03:24,460
+¿Y cómo diablos pagas este gemelo digital?
+
+70
+00:03:24,980 --> 00:03:28,218
+Comprar un software OTT
+(over-the-top) de marca blanca es
+
+71
+00:03:28,218 --> 00:03:31,740
+muchísimo más barato que hacer
+una app a la medida desde cero.
+
+72
+00:03:32,020 --> 00:03:36,340
+Al comparar dos proveedores grandes
+aparece una decisión muy estratégica.
+
+73
+00:03:36,920 --> 00:03:38,670
+Vimeo Starter crece en línea recta:
+
+74
+00:03:38,670 --> 00:03:41,420
+solo 1 dólar por suscriptor.
+Baratísimo al inicio, ¿no?
+
+75
+00:03:41,420 --> 00:03:45,260
+Pero mira Uscreen Pro,
+que cobra 399 dólares fijos al mes.
+
+76
+00:03:45,540 --> 00:03:48,640
+El punto de cruce llega
+justo a los 400 suscriptores.
+
+77
+00:03:49,140 --> 00:03:50,180
+Ahora, lo difícil:
+
+78
+00:03:50,480 --> 00:03:53,360
+si empiezas en Vimeo y luego
+decides migrar de plataforma,
+
+79
+00:03:53,600 --> 00:03:56,760
+te espera un golpe brutal:
+perder del 20 al 30% de suscriptores.
+
+80
+00:03:57,240 --> 00:03:59,640
+Este plan ya prevé
+exactamente esa fricción
+
+81
+00:04:00,080 --> 00:04:03,580
+y aparta a propósito el capital
+para sobrevivir a esa caída.
+
+82
+00:04:04,160 --> 00:04:06,140
+Pasemos a la sección dos:
+
+83
+00:04:06,480 --> 00:04:09,600
+el eje cooperativo, o sea,
+propiedad y gobernanza.
+
+84
+00:04:10,380 --> 00:04:13,009
+Lo interesante de esta parte
+es cómo pasamos
+
+85
+00:04:13,009 --> 00:04:15,160
+del lado tecnológico al lado humano.
+
+86
+00:04:15,500 --> 00:04:18,000
+Esta es la definición
+de cooperativa de plataforma:
+
+87
+00:04:18,560 --> 00:04:22,095
+«una asociación autónoma unida
+voluntariamente para cubrir necesidades
+
+88
+00:04:22,095 --> 00:04:25,580
+comunes con una empresa de propiedad
+conjunta y control democrático».
+
+89
+00:04:26,000 --> 00:04:26,980
+Ya sé, qué rollo.
+
+90
+00:04:26,980 --> 00:04:31,505
+Pero si le quitas la jerga legal,
+significa que quienes trabajan,
+
+91
+00:04:31,505 --> 00:04:36,100
+ponen el arte y ven las películas
+son los dueños de la plataforma.
+
+92
+00:04:36,100 --> 00:04:39,620
+Y no es una idea loca
+que nadie haya probado.
+
+93
+00:04:39,940 --> 00:04:43,440
+Parte directamente de precedentes
+históricos muy sólidos:
+
+94
+00:04:43,820 --> 00:04:47,540
+hereda el éxito de plataformas
+de trabajadores como Means TV
+
+95
+00:04:47,940 --> 00:04:52,100
+y los estatutos proartista
+de la Film-Makers' Cooperative de 1962.
+
+96
+00:04:52,820 --> 00:04:54,140
+¿Y cómo funciona?
+
+97
+00:04:54,500 --> 00:04:58,140
+La cooperativa se organiza
+en tres clases de socios dueños.
+
+98
+00:04:58,720 --> 00:05:00,280
+Primero, los socios trabajadores:
+
+99
+00:05:00,560 --> 00:05:02,999
+proyeccionistas,
+curadores y desarrolladores que,
+
+100
+00:05:02,999 --> 00:05:04,940
+literal, mantienen las luces prendidas.
+
+101
+00:05:05,400 --> 00:05:08,300
+Segundo, los socios creadores,
+los cineastas de IA,
+
+102
+00:05:08,500 --> 00:05:11,660
+que conservan el 100%
+de sus derechos no exclusivos.
+
+103
+00:05:12,040 --> 00:05:13,400
+Tercero, los socios mecenas.
+
+104
+00:05:13,880 --> 00:05:15,480
+Y esto lo quiero recalcar:
+
+105
+00:05:15,800 --> 00:05:19,200
+los socios mecenas no solo
+compran boletos o streaming:
+
+106
+00:05:19,580 --> 00:05:21,935
+financian activamente
+un movimiento para darle
+
+107
+00:05:21,935 --> 00:05:23,880
+a una nueva vanguardia su propia sala.
+
+108
+00:05:23,880 --> 00:05:26,280
+Y además votan en la curaduría.
+
+109
+00:05:26,560 --> 00:05:27,140
+¿Qué tal?
+
+110
+00:05:27,860 --> 00:05:30,200
+Vamos a la sección
+tres a ver cómo sigue esto:
+
+111
+00:05:30,560 --> 00:05:33,260
+los flujos de dinero y el fin
+de la cascada extractiva.
+
+112
+00:05:33,260 --> 00:05:37,743
+Hablemos de números, porque hay
+un contraste brutal entre la cascada
+
+113
+00:05:37,743 --> 00:05:42,160
+de distribución tradicional
+de Hollywood y este modelo cooperativo.
+
+114
+00:05:42,440 --> 00:05:46,320
+En el sistema de siempre, el dinero baja
+por una serie infinita de deducciones:
+
+115
+00:05:46,820 --> 00:05:50,620
+gastos del estudio, marketing, varios
+intermediarios que agarran su tajada.
+
+116
+00:05:51,160 --> 00:05:53,940
+Cuando el dinero llega
+hasta abajo, el cineasta ve,
+
+117
+00:05:53,940 --> 00:05:57,320
+con suerte, un 2%, y a menudo
+espera trimestres por un cheque.
+
+118
+00:05:57,820 --> 00:06:00,940
+¿El modelo cooperativo?
+Borra todo eso, lo elimina.
+
+119
+00:06:00,940 --> 00:06:04,188
+Aplana las cuentas en un reparto
+inmediato y no exclusivo
+
+120
+00:06:04,188 --> 00:06:07,380
+de 50-50 para los artistas,
+que cobran esa misma semana.
+
+121
+00:06:07,840 --> 00:06:08,760
+Eso lo cambia todo.
+
+122
+00:06:09,640 --> 00:06:13,380
+Pero espera, también hay
+un mecanismo financiero secundario.
+
+123
+00:06:13,840 --> 00:06:16,390
+¿Qué pasa si sobra
+dinero al final del año,
+
+124
+00:06:16,390 --> 00:06:18,880
+ya pagadas las cuentas y los sueldos base?
+
+125
+00:06:19,300 --> 00:06:21,900
+No se lo llevan inversionistas
+de riesgo de afuera.
+
+126
+00:06:22,300 --> 00:06:23,980
+Se reparte internamente:
+
+127
+00:06:24,460 --> 00:06:27,920
+70% para los socios trabajadores,
+20% para los contratistas
+
+128
+00:06:28,260 --> 00:06:31,380
+y 10% regresa a un fondo
+de los socios creadores.
+
+129
+00:06:31,380 --> 00:06:33,214
+O sea que recompensa explícitamente
+
+130
+00:06:33,214 --> 00:06:36,200
+a todos los que construyeron
+y sostuvieron la plataforma.
+
+131
+00:06:37,040 --> 00:06:41,160
+Y me encanta el siguiente punto, porque
+es una dosis de puro realismo financiero.
+
+132
+00:06:41,780 --> 00:06:43,280
+La dulcería paga la operación.
+
+133
+00:06:43,660 --> 00:06:45,200
+La operación paga el arte.
+
+134
+00:06:45,660 --> 00:06:47,780
+Como la cooperativa
+trata con los creadores
+
+135
+00:06:47,780 --> 00:06:50,860
+y no se desangra pagando
+licencias enormes a los estudios,
+
+136
+00:06:51,280 --> 00:06:53,000
+conserva la mitad de la taquilla.
+
+137
+00:06:53,000 --> 00:06:57,069
+¿Pero el verdadero salvavidas?
+La dulcería. Los productos de alto margen,
+
+138
+00:06:57,069 --> 00:07:00,635
+como las palomitas y los refrescos,
+subsidian esos costos fijos.
+
+139
+00:07:00,635 --> 00:07:02,419
+Literal: al comprar un refresco,
+
+140
+00:07:02,419 --> 00:07:05,986
+estás compensando el riesgo
+financiero de proyectar una película
+
+141
+00:07:05,986 --> 00:07:09,720
+experimental de vanguardia hecha
+con IA. Es un ecosistema perfecto.
+
+142
+00:07:09,720 --> 00:07:14,080
+Claro que un negocio no vive
+solo de boletos y palomitas.
+
+143
+00:07:14,500 --> 00:07:18,440
+Son cinco los pilares de ingresos
+que mantienen a flote a la cooperativa.
+
+144
+00:07:19,000 --> 00:07:20,860
+El centro, claro, son las funciones.
+
+145
+00:07:21,300 --> 00:07:21,920
+Piénsalo:
+
+146
+00:07:22,100 --> 00:07:25,000
+los cines pasan casi
+todo el día vacíos, ¿no?
+
+147
+00:07:25,320 --> 00:07:27,040
+Así que dan clases.
+
+148
+00:07:27,500 --> 00:07:28,760
+Luego, renta del espacio.
+
+149
+00:07:29,080 --> 00:07:31,420
+Y este detalle es brillante:
+
+150
+00:07:31,760 --> 00:07:35,780
+pueden rentar su enorme proyector
+2K y su sonido surround 5.1
+
+151
+00:07:35,780 --> 00:07:38,051
+para sesiones privadas de videojuegos,
+
+152
+00:07:38,051 --> 00:07:40,740
+a 375 dólares, en esas
+horas muertas del día.
+
+153
+00:07:41,160 --> 00:07:44,660
+Suma suscripciones digitales,
+subvenciones y licencias de archivo,
+
+154
+00:07:45,020 --> 00:07:47,092
+y de pronto tienes un motor financiero
+
+155
+00:07:47,092 --> 00:07:49,600
+increíblemente resistente
+y muy diversificado.
+
+156
+00:07:50,260 --> 00:07:56,220
+Y llegamos a la última sección: el plan
+Los Ángeles, sobre ejecución y escala.
+
+157
+00:07:56,620 --> 00:08:01,380
+Para lograrlo, primero que nada,
+necesitas una programación increíble.
+
+158
+00:08:01,940 --> 00:08:05,340
+Pero aquí los curadores no son
+guardianes a la defensiva.
+
+159
+00:08:05,780 --> 00:08:10,100
+Son más bien exploradores
+en busca de estéticas imposibles
+
+160
+00:08:10,100 --> 00:08:13,060
+que pasen cuatro filtros
+curatoriales muy estrictos.
+
+161
+00:08:13,060 --> 00:08:17,700
+Primero, durar menos de cinco minutos, más
+que nada porque esta nueva densidad visual
+
+162
+00:08:17,700 --> 00:08:19,860
+es intensísima para el público.
+
+163
+00:08:19,860 --> 00:08:22,900
+Segundo, la intención del autor
+tiene que ser legible.
+
+164
+00:08:22,900 --> 00:08:28,100
+Tercero, la deriva visual, típica de la IA
+generativa, tiene que estar acotada
+
+165
+00:08:28,100 --> 00:08:29,940
+para que la imagen no se deforme.
+
+166
+00:08:29,940 --> 00:08:33,860
+Y cuarto, la restricción del creador
+debe notarse mucho en la obra.
+
+167
+00:08:33,860 --> 00:08:36,886
+Buscan cineastas
+que controlen la herramienta,
+
+168
+00:08:36,886 --> 00:08:39,320
+no a quienes la herramienta controla.
+
+169
+00:08:39,880 --> 00:08:43,264
+Pero para sobrevivir en el mundo
+real, también hay que atender
+
+170
+00:08:43,264 --> 00:08:46,920
+las realidades legales: algo aburridas,
+pero absolutamente vitales.
+
+171
+00:08:47,400 --> 00:08:50,480
+La cooperativa tiene que pasar
+un viacrucis regulatorio.
+
+172
+00:08:50,880 --> 00:08:54,417
+Necesita una licencia general
+de la MPLC para exhibir material
+
+173
+00:08:54,417 --> 00:08:57,440
+protegido sin arrancarse
+los pelos con tanto reporte.
+
+174
+00:08:57,920 --> 00:09:02,520
+Y, crucial: amarrar un permiso de uso
+condicional para vender alcohol.
+
+175
+00:09:02,520 --> 00:09:05,421
+En una ciudad como Los Ángeles,
+eso exige trabajo constante
+
+176
+00:09:05,421 --> 00:09:08,175
+con los vecinos para demostrar
+que la cooperativa aporta
+
+177
+00:09:08,175 --> 00:09:10,880
+a la comunidad y no es otro
+bar ruidoso que se instala.
+
+178
+00:09:11,240 --> 00:09:13,680
+¿Y cómo se hace esto en la vida real?
+
+179
+00:09:14,020 --> 00:09:17,160
+Con un calendario
+muy pragmático de 36 meses.
+
+180
+00:09:17,720 --> 00:09:19,676
+Los meses 0 a 6 son de validación:
+
+181
+00:09:19,676 --> 00:09:23,760
+formar la LLC y organizar esos eventos
+de four-walling que mencionamos.
+
+182
+00:09:24,240 --> 00:09:28,720
+Quieren validar la demanda real antes
+de firmar un contrato de renta permanente.
+
+183
+00:09:29,240 --> 00:09:31,720
+Luego, los meses 6 a 18 son
+la fase de construcción.
+
+184
+00:09:32,160 --> 00:09:34,420
+Ahí migran la plataforma
+digital y usan esas
+
+185
+00:09:34,420 --> 00:09:37,040
+reservas para sobrevivir
+a la fuga de suscriptores.
+
+186
+00:09:37,420 --> 00:09:40,500
+Y por último, los meses
+18 a 36 son la fase ancla.
+
+187
+00:09:40,900 --> 00:09:43,312
+Ahí por fin firman
+el contrato a largo plazo
+
+188
+00:09:43,312 --> 00:09:45,560
+y crecen hasta tener un hogar permanente.
+
+189
+00:09:45,680 --> 00:09:49,480
+Entonces, la idea clave
+de todo esto está justo aquí:
+
+190
+00:09:49,940 --> 00:09:51,580
+la IA es una llave maestra.
+
+191
+00:09:51,960 --> 00:09:54,760
+Los curadores deciden qué
+puertas merecen abrirse.
+
+192
+00:09:55,380 --> 00:09:56,420
+La IA es increíble:
+
+193
+00:09:56,820 --> 00:10:01,120
+desbloquea imágenes imposibles,
+lógica de sueños y estéticas nuevas.
+
+194
+00:10:01,120 --> 00:10:04,564
+Pero si la cooperativa
+no construye la sala física,
+
+195
+00:10:04,564 --> 00:10:07,400
+esas puertas se abren a un vacío absoluto.
+
+196
+00:10:07,860 --> 00:10:10,600
+La cooperativa es
+la que construye el escenario.
+
+197
+00:10:11,160 --> 00:10:14,761
+Y aquí estamos. El plano
+está trazado. Los números,
+
+198
+00:10:14,761 --> 00:10:18,080
+como vimos, salen.
+La sala está ahí, esperando.
+
+199
+00:10:18,480 --> 00:10:20,200
+La única pregunta que queda es:
+
+200
+00:10:20,200 --> 00:10:23,140
+¿ya vas a comprar tu boleto
+para la nueva vanguardia?
+
+201
+00:10:23,520 --> 00:10:25,700
+Mil gracias por acompañarme.
+
+202
+00:10:25,700 --> 00:10:28,562
+Ojalá esto despierte tu curiosidad
+y te inspire a buscar
+
+203
+00:10:28,562 --> 00:10:31,680
+y apoyar este increíble movimiento
+cinematográfico emergente.
+
+204
+00:10:32,260 --> 00:10:34,180
+Sigue explorando. ¡Hasta la próxima!

@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:02,212
+Rompes el papel de regalo y ahí está:
+
+2
+00:00:02,212 --> 00:00:05,320
+¡el paquete de Nintendo
+con Mike Tyson's Punch-Out!!
+
+3
+00:00:06,000 --> 00:00:08,020
+Solo que eso nunca pasó.
+
+4
+00:00:08,860 --> 00:00:14,060
+Según los registros oficiales de Nintendo,
+el paquete con Punch-Out!! nunca existió.
+
+5
+00:00:14,860 --> 00:00:19,260
+Cada versión en caja que ves
+hoy en eBay o en tiendas retro
+
+6
+00:00:19,260 --> 00:00:23,760
+es un invento posterior,
+armado con cinta por revendedores.
+
+7
+00:00:24,380 --> 00:00:28,760
+Ese falso recuerdo colectivo esconde
+una dura realidad de los videojuegos:
+
+8
+00:00:29,760 --> 00:00:33,689
+convencer a una familia común
+de gastar de 300 a 500 dólares
+
+9
+00:00:33,689 --> 00:00:37,880
+en un aparato de plástico confuso
+e intimidante es dificilísimo.
+
+10
+00:00:38,740 --> 00:00:42,440
+Solemos creer que la industria vive
+de los éxitos de acción y combate.
+
+11
+00:00:43,000 --> 00:00:46,440
+Pero esos juegos para adultos
+no suelen conquistar la sala familiar.
+
+12
+00:00:46,920 --> 00:00:49,080
+Atraen al convencido, no al escéptico.
+
+13
+00:00:49,220 --> 00:00:52,378
+Para entrar de verdad
+en millones de hogares,
+
+14
+00:00:52,378 --> 00:00:56,940
+la industria se ha apoyado,
+sin decirlo, en un manual de 50 años:
+
+15
+00:00:56,940 --> 00:01:00,724
+paquetes oficiales de hardware,
+estrictamente sin violencia,
+
+16
+00:01:00,724 --> 00:01:03,940
+regidos por tres reglas
+económicas inquebrantables.
+
+17
+00:01:04,840 --> 00:01:09,220
+Regla número uno: reducir la fricción
+con una intuición física inmediata.
+
+18
+00:01:09,840 --> 00:01:13,213
+No puedes venderle tecnología
+intimidante al público casual.
+
+19
+00:01:13,213 --> 00:01:16,080
+Tienes que disfrazarla
+de algo que todos entienden.
+
+20
+00:01:16,800 --> 00:01:20,494
+Mira a Nintendo en 1985.
+Tras un enorme desplome del mercado,
+
+21
+00:01:20,494 --> 00:01:23,280
+las jugueterías no querían
+vender videojuegos.
+
+22
+00:01:24,140 --> 00:01:28,885
+Así que Nintendo empacó su nueva consola
+con un robot de plástico llamado R.O.B.
+
+23
+00:01:28,885 --> 00:01:31,080
+y un juego de rompecabezas, Gyromite.
+
+24
+00:01:31,380 --> 00:01:33,604
+Engañó a los compradores escépticos:
+
+25
+00:01:33,604 --> 00:01:36,631
+el NES parecía un inofensivo
+juguete interactivo,
+
+26
+00:01:36,631 --> 00:01:39,040
+no una compleja máquina de videojuegos.
+
+27
+00:01:39,900 --> 00:01:43,640
+Cuatro años después, aplicó
+la misma lógica al juego portátil.
+
+28
+00:01:44,280 --> 00:01:47,330
+Con el Game Boy incluyó
+un rompecabezas soviético,
+
+29
+00:01:47,330 --> 00:01:50,440
+Tetris, en vez de un éxito
+seguro como Super Mario.
+
+30
+00:01:50,440 --> 00:01:54,129
+Sabía que Mario atraía a los niños,
+pero cualquier adulto camino
+
+31
+00:01:54,129 --> 00:01:57,760
+al trabajo entendía por instinto
+cómo encajar figuras que caen.
+
+32
+00:01:58,400 --> 00:02:01,640
+Esta gráfica muestra lo poderosa
+que se volvió la estrategia.
+
+33
+00:02:02,180 --> 00:02:06,664
+Mira la barra azul de arriba:
+Wii Sports domina 50 años de juegos
+
+34
+00:02:06,664 --> 00:02:11,080
+incluidos con consolas, con casi
+83 millones de copias vendidas.
+
+35
+00:02:11,520 --> 00:02:15,011
+Para 2006, Nintendo cambió
+por completo los tutoriales de botones
+
+36
+00:02:15,011 --> 00:02:18,180
+por movimientos naturales,
+como mover una raqueta de tenis.
+
+37
+00:02:18,800 --> 00:02:23,600
+La intuición física funciona porque
+no hay que explicarle nada al comprador.
+
+38
+00:02:24,200 --> 00:02:26,340
+Si sabes jugar boliche, sabes usar un Wii.
+
+39
+00:02:27,300 --> 00:02:28,201
+Regla número dos:
+
+40
+00:02:28,201 --> 00:02:31,700
+el paquete completo siempre le gana
+a la trampa de los accesorios.
+
+41
+00:02:32,300 --> 00:02:35,540
+Si tu experiencia exige
+un periférico estrafalario,
+
+42
+00:02:35,980 --> 00:02:39,620
+venderlo por separado mata
+de inmediato el impulso de ventas.
+
+43
+00:02:39,900 --> 00:02:43,360
+En el año 2000, Sega lanzó Samba de Amigo,
+
+44
+00:02:43,360 --> 00:02:45,713
+un juego de ritmo que exigía unas maracas
+
+45
+00:02:45,713 --> 00:02:48,180
+de plástico de 80 dólares,
+vendidas aparte.
+
+46
+00:02:48,800 --> 00:02:50,840
+El precio ahuyentó a los curiosos.
+
+47
+00:02:51,460 --> 00:02:54,280
+Tres años después llegó
+Donkey Konga, de Nintendo,
+
+48
+00:02:54,820 --> 00:02:58,560
+que se aseguró su público
+al incluir el control de bongós
+
+49
+00:02:58,560 --> 00:03:00,940
+en todas y cada una de las cajas.
+
+50
+00:03:01,520 --> 00:03:05,140
+Pero el máximo ejemplo
+de lo que pasa al romper esta regla
+
+51
+00:03:05,140 --> 00:03:07,740
+es el auge de los instrumentos
+de plástico.
+
+52
+00:03:08,460 --> 00:03:10,880
+Juegos como Guitar Hero
+fueron una explosión:
+
+53
+00:03:11,300 --> 00:03:14,206
+miles de millones en ingresos
+mientras los jugadores
+
+54
+00:03:14,206 --> 00:03:17,280
+llenaban la sala con esos
+periféricos enormes y toscos.
+
+55
+00:03:17,940 --> 00:03:19,380
+Luego se vino abajo todo.
+
+56
+00:03:19,980 --> 00:03:23,580
+En 2009 se derrumbó ese imperio
+de 2,000 millones de dólares.
+
+57
+00:03:24,300 --> 00:03:29,320
+Ni Guitar Hero ni Rock Band tenían
+un solo juego en el top 20 mensual.
+
+58
+00:03:29,680 --> 00:03:31,839
+El género de ritmo se quemó por completo
+
+59
+00:03:31,839 --> 00:03:34,160
+porque las editoras
+inundaron los estantes.
+
+60
+00:03:34,900 --> 00:03:37,828
+El público acabó harto
+de tener que comprar dos veces
+
+61
+00:03:37,828 --> 00:03:40,480
+al año kits sueltos
+de accesorios de 70 dólares.
+
+62
+00:03:40,880 --> 00:03:43,500
+La trampa de los accesorios
+siempre te alcanza.
+
+63
+00:03:44,320 --> 00:03:47,640
+La regla tres nos trae a los 2020:
+el colchón contra las alzas.
+
+64
+00:03:48,640 --> 00:03:51,268
+Hoy, la inflación y el costo
+de los componentes
+
+65
+00:03:51,268 --> 00:03:53,840
+obligan a los fabricantes
+a algo muy riesgoso:
+
+66
+00:03:54,380 --> 00:03:57,100
+subir los precios a mitad del ciclo.
+
+67
+00:03:58,040 --> 00:04:00,580
+En 2022, Meta fue pionera en manejar esto.
+
+68
+00:04:01,280 --> 00:04:03,940
+Cuando tuvo que subirle
+100 dólares al Quest 2,
+
+69
+00:04:04,440 --> 00:04:09,660
+suavizó el enojo regalando con él
+un éxito enorme del ritmo: Beat Saber.
+
+70
+00:04:10,300 --> 00:04:14,791
+En 2025, Nintendo llevó este juego
+de manos económico a su cumbre moderna,
+
+71
+00:04:14,791 --> 00:04:17,340
+con el Switch 2 y Mario Kart World juntos.
+
+72
+00:04:17,780 --> 00:04:22,330
+Cuando Nintendo subió la consola base
+a 499 dólares, sacó un paquete rebajado
+
+73
+00:04:22,330 --> 00:04:26,466
+de Black Friday que, en la práctica,
+les daba gratis a los compradores
+
+74
+00:04:26,466 --> 00:04:30,780
+navideños el Mario Kart de 80 dólares
+y tres meses de membresía en línea.
+
+75
+00:04:31,140 --> 00:04:34,800
+Ese valor extra disimuló
+con éxito el golpe del precio.
+
+76
+00:04:34,800 --> 00:04:41,460
+Hoy, el paquete cero violencia tiene
+un fin estrictamente financiero.
+
+77
+00:04:42,280 --> 00:04:45,408
+El juego incluido es
+un colchón económico calculado
+
+78
+00:04:45,408 --> 00:04:48,720
+que disfraza los aumentos
+de precio a mitad del ciclo.
+
+79
+00:04:49,540 --> 00:04:53,320
+Y así llegamos al hito más reciente
+de la industria, a fines de 2026.
+
+80
+00:04:54,040 --> 00:04:57,564
+El paquete Meta Quest 3S
+con GOLF+ cumple a la perfección
+
+81
+00:04:57,564 --> 00:05:00,160
+las tres reglas de este manual de 50 años.
+
+82
+00:05:00,460 --> 00:05:02,240
+Esta gráfica muestra la trayectoria.
+
+83
+00:05:02,920 --> 00:05:06,400
+Tras un aumento en abril,
+Meta recurrió al Black Friday
+
+84
+00:05:06,840 --> 00:05:11,340
+y el visor de 128 GB bajó
+de 350 a 297 dólares.
+
+85
+00:05:11,640 --> 00:05:16,440
+También incluyó 55 dólares en software:
+el juego GOLF+ y créditos,
+
+86
+00:05:16,940 --> 00:05:20,340
+cumpliendo las reglas:
+todo en uno e intuición física.
+
+87
+00:05:21,180 --> 00:05:24,040
+El juego hasta ofrece
+un ecosistema físico opcional:
+
+88
+00:05:24,500 --> 00:05:28,720
+puedes usar bastones con peso real
+y putters de verdad en el piso de tu sala
+
+89
+00:05:28,720 --> 00:05:30,800
+mientras ves greens virtuales encima.
+
+90
+00:05:31,440 --> 00:05:36,060
+Así, la RV moderna se une al legado
+táctil del Wii Fit de Nintendo.
+
+91
+00:05:36,760 --> 00:05:38,500
+Pero la historia advierte:
+
+92
+00:05:39,320 --> 00:05:41,980
+mira el Kinect de Microsoft para Xbox 360.
+
+93
+00:05:42,420 --> 00:05:47,380
+Un paquete intuitivo y sin violencia
+sin duda mete tu hardware a la casa,
+
+94
+00:05:47,780 --> 00:05:50,940
+y millones de estos sensores
+volaron de los estantes.
+
+95
+00:05:51,440 --> 00:05:54,869
+Pero el interés del público
+se apaga al instante
+
+96
+00:05:54,869 --> 00:05:57,440
+si no siguen llegando buenos juegos.
+
+97
+00:05:57,440 --> 00:06:01,620
+Y eso nos deja con la prueba
+definitiva del paquete de hardware:
+
+98
+00:06:02,440 --> 00:06:06,480
+¿el golfista de domingo que compra
+un visor para practicar en la alfombra
+
+99
+00:06:06,480 --> 00:06:10,180
+seguirá poniéndoselo en la cara
+dentro de unos meses?
+
+100
+00:06:10,740 --> 00:06:14,760
+¿O solo está comprando
+un pisapapeles de plástico carísimo?

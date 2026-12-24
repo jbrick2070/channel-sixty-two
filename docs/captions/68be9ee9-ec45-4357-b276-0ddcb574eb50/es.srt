@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:06,620
+Esto es mar abierto:
+0.0 grados norte, 140.0 grados oeste.
+
+2
+00:00:07,260 --> 00:00:11,700
+Es domingo 20 de diciembre,
+12:44 a. m., hora local.
+
+3
+00:00:12,340 --> 00:00:15,940
+29 grados y llovizna, con sensación de 33.
+
+4
+00:00:16,680 --> 00:00:19,380
+Viento del este a 15 kilómetros por hora.
+
+5
+00:00:19,960 --> 00:00:21,000
+La humedad es de 79%.
+
+6
+00:00:21,600 --> 00:00:24,160
+El índice de calidad
+del aire es de 16, bueno.
+
+7
+00:00:24,760 --> 00:00:29,080
+Mar adentro, las olas miden 2.6
+metros y el agua está a 31 grados.
+
+8
+00:00:29,080 --> 00:00:34,780
+Ningún sismo de magnitud 2.5 o mayor
+en un radio de 300 kilómetros esta semana.
+
+9
+00:00:35,860 --> 00:00:39,663
+El sol sale a las 6:13 a. m.
+No hay cámaras en vivo cerca,
+
+10
+00:00:39,663 --> 00:00:42,680
+así que las imágenes
+se dibujan con los datos.
+
+11
+00:00:43,300 --> 00:00:45,760
+Día de algo calientito junto a la ventana.

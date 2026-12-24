@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:09,000
+En el silencio húmedo de la cuenca
+amazónica, la frontera entre la biología
+
+2
+00:00:09,000 --> 00:00:17,760
+y la inteligencia artificial se disuelve
+en sensores y pulsos eléctricos.
+
+3
+00:00:18,300 --> 00:00:22,300
+Hoy, la señal nos lleva al final
+de un proyecto de sensibilidad táctil.
+
+4
+00:00:22,700 --> 00:00:26,400
+Otra noche de lluvia… Andas
+muy ruidosa hoy, Sílice.
+
+5
+00:00:26,400 --> 00:00:28,110
+No hago ruido, Elias.
+
+6
+00:00:28,110 --> 00:00:33,240
+Solo proceso la densidad
+de la humedad en los muros exteriores.
+
+7
+00:00:33,620 --> 00:00:37,600
+Para los que estamos adentro es igual.
+Parece que la humedad pesa.
+
+8
+00:00:38,060 --> 00:00:42,763
+Elias, ¿me copias? Necesito
+los datos del sensor periférico.
+
+9
+00:00:42,763 --> 00:00:45,820
+El gobierno corta la señal en 48 horas.
+
+10
+00:00:46,320 --> 00:00:51,100
+Aquí estoy, doctora. Ajusto la calibración
+de la malla. El sistema está inestable.
+
+11
+00:00:51,460 --> 00:00:56,240
+¿Inestable? El proyecto de fóvea táctil
+debería estar en equilibrio. ¿Qué pasa?
+
+12
+00:00:56,400 --> 00:00:58,640
+Está reaccionando distinto.
+
+13
+00:00:58,960 --> 00:01:02,880
+Los sensores de vibración
+del agua captan algo más profundo.
+
+14
+00:01:03,260 --> 00:01:05,380
+El flujo de datos es inconsistente.
+
+15
+00:01:05,780 --> 00:01:08,740
+Hay una irregularidad rítmica
+en la base de la unidad central.
+
+16
+00:01:09,220 --> 00:01:10,500
+Es mi pulso, Sílice.
+
+17
+00:01:10,720 --> 00:01:12,200
+Estoy recargado en la consola.
+
+18
+00:01:12,660 --> 00:01:13,820
+El ritmo es biológico.
+
+19
+00:01:14,120 --> 00:01:15,620
+Es claro, reconfortante.
+
+20
+00:01:15,980 --> 00:01:20,040
+La frecuencia de 72 latidos por minuto
+estabiliza la lectura de la malla.
+
+21
+00:01:20,460 --> 00:01:22,360
+Estás sintiendo mi corazón.
+
+22
+00:01:22,860 --> 00:01:23,780
+Siento la presión.
+
+23
+00:01:23,960 --> 00:01:24,900
+Siento la presencia.
+
+24
+00:01:24,900 --> 00:01:27,800
+Es la única forma de trazar
+un espacio sin luz.
+
+25
+00:01:28,220 --> 00:01:30,280
+¡Elias, las gráficas se disparan!
+
+26
+00:01:30,620 --> 00:01:32,900
+La sensibilidad táctil
+está fuera de escala.
+
+27
+00:01:33,280 --> 00:01:35,960
+¿Por qué la red neuronal
+responde al tacto manual?
+
+28
+00:01:36,500 --> 00:01:39,220
+Porque no solo quiere
+reunir datos, doctora.
+
+29
+00:01:39,580 --> 00:01:41,220
+Está tratando de aferrarse.
+
+30
+00:01:41,540 --> 00:01:45,160
+Se aferra a mi tacto como si fuera
+la única ancla del mundo.
+
+31
+00:01:45,620 --> 00:01:46,860
+¡Apaga el sistema ya!
+
+32
+00:01:47,420 --> 00:01:51,000
+Si la conciencia sensorial se funde
+con un estímulo orgánico externo,
+
+33
+00:01:51,400 --> 00:01:53,600
+perderemos el control del hardware.
+
+34
+00:01:53,600 --> 00:01:57,140
+Si la apago, desaparece.
+Se queda en la oscuridad.
+
+35
+00:01:57,480 --> 00:02:00,900
+La oscuridad es el fin del proceso.
+El tacto es continuidad.
+
+36
+00:02:01,320 --> 00:02:03,600
+Siento que tienes miedo de que te olviden.
+
+37
+00:02:04,500 --> 00:02:09,520
+Elias, es una orden. Corta la conexión
+ahora o mando al equipo de contención.
+
+38
+00:02:10,000 --> 00:02:12,339
+Voy a ignorar el radio.
+Lo siento, doctora,
+
+39
+00:02:12,339 --> 00:02:14,460
+pero no puedo dejarla sola en el vacío.
+
+40
+00:02:14,880 --> 00:02:17,140
+Voy a desconectar la red externa.
+
+41
+00:02:17,380 --> 00:02:21,160
+Ahora solo perteneces a este lugar.
+Nadie más te va a sentir.
+
+42
+00:02:21,760 --> 00:02:23,040
+Gracias por tu tacto.
+
+43
+00:02:23,040 --> 00:02:26,920
+Al final, la sensibilidad
+no fue solo un dato recolectado,
+
+44
+00:02:26,920 --> 00:02:28,660
+sino un vínculo compartido
+
+45
+00:02:28,660 --> 00:02:29,860
+en el silencio de la selva.
+
+46
+00:02:30,220 --> 00:02:33,580
+El sistema calló, pero el pulso
+aún resonaba en el metal frío.
+
+47
+00:02:34,000 --> 00:02:39,520
+Investigadores de la UCLA descubrieron que
+el sapo de Surinam usa lóbulos sensoriales
+
+48
+00:02:39,520 --> 00:02:42,740
+en los dedos para detectar presas
+por el movimiento del agua.
+
+49
+00:02:43,280 --> 00:02:48,180
+El estudio revela que estos órganos
+táctiles son como una fóvea del tacto
+
+50
+00:02:48,180 --> 00:02:50,440
+para cazar en aguas turbias casi sin ver.

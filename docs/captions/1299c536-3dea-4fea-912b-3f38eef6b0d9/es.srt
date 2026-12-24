@@ -1,0 +1,460 @@
+1
+00:00:00,000 --> 00:00:03,060
+Regresa a los márgenes
+del internet de mediados de los 90.
+
+2
+00:00:03,740 --> 00:00:07,600
+Buscamos una pieza muy específica
+de cibercultura digital perdida,
+
+3
+00:00:08,160 --> 00:00:11,940
+algo que debería estar en todas partes,
+pero desapareció por completo.
+
+4
+00:00:12,740 --> 00:00:16,930
+El objetivo: un complemento descargable
+de realidad virtual de Megatripolis,
+
+5
+00:00:16,930 --> 00:00:19,080
+el legendario club nocturno de Londres,
+
+6
+00:00:19,580 --> 00:00:22,820
+con un inconfundible avatar
+de playera tie-dye arcoíris.
+
+7
+00:00:23,620 --> 00:00:25,120
+Pero hay un problema.
+
+8
+00:00:25,760 --> 00:00:29,720
+Si escarbas en los archivos
+públicos de 1993 a 1997,
+
+9
+00:00:30,000 --> 00:00:33,024
+no hallarás ni una sola
+aplicación que tenga
+
+10
+00:00:33,024 --> 00:00:35,980
+a la vez el ambiente
+del club y ese avatar.
+
+11
+00:00:37,080 --> 00:00:39,240
+Aquí teclear en Google no sirve de nada.
+
+12
+00:00:39,800 --> 00:00:42,700
+Los primeros mundos virtuales
+no eran páginas indexadas.
+
+13
+00:00:43,160 --> 00:00:47,820
+Eran pequeños archivos de entorno
+que los usuarios se pasaban directamente.
+
+14
+00:00:48,580 --> 00:00:52,061
+Circulaban en BBS por módem
+y en servidores FTP
+
+15
+00:00:52,061 --> 00:00:55,320
+universitarios
+que se apagaron hace décadas,
+
+16
+00:00:55,600 --> 00:00:57,420
+sin dejar casi ningún rastro.
+
+17
+00:00:57,420 --> 00:01:01,857
+Para complicar las cosas,
+la realidad virtual de los 90 avanzaba
+
+18
+00:01:01,857 --> 00:01:06,640
+por dos caminos tecnológicos
+completamente distintos al mismo tiempo.
+
+19
+00:01:07,140 --> 00:01:08,919
+Mira este árbol de decisiones:
+
+20
+00:01:08,919 --> 00:01:12,300
+partes del objetivo y la búsqueda
+se divide de inmediato.
+
+21
+00:01:12,840 --> 00:01:15,581
+Puedes revisar los catálogos
+comerciales de RV
+
+22
+00:01:15,581 --> 00:01:18,500
+o escarbar en los repositorios
+de código abierto.
+
+23
+00:01:19,220 --> 00:01:22,320
+Por ahora, ambos caminos
+terminan en cero resultados.
+
+24
+00:01:22,320 --> 00:01:24,879
+Como el tiempo
+y los recursos son limitados,
+
+25
+00:01:24,879 --> 00:01:29,240
+los archivistas digitales deben decidir
+muy bien en qué invertir sus horas.
+
+26
+00:01:30,120 --> 00:01:35,020
+Para encontrar este archivo, primero
+hay que averiguar si de verdad existió
+
+27
+00:01:35,400 --> 00:01:37,855
+o si la memoria humana solo está mezclando
+
+28
+00:01:37,855 --> 00:01:40,660
+dos tecnologías paralelas
+de mediados de los 90.
+
+29
+00:01:41,180 --> 00:01:44,960
+Empecemos con la realidad
+física del Londres de los 90.
+
+30
+00:01:45,840 --> 00:01:48,710
+Megatripolis era un enorme
+evento semanal que fundía
+
+31
+00:01:48,710 --> 00:01:51,580
+la cultura rave con la naciente
+tecnología de redes.
+
+32
+00:01:52,360 --> 00:01:55,380
+En medio de ese caos
+estaba la Virtuality Room,
+
+33
+00:01:55,840 --> 00:01:58,881
+un espacio real donde podías
+ponerte un visor y vivir
+
+34
+00:01:58,881 --> 00:02:01,520
+la realidad virtual entre
+un set de DJ y otro.
+
+35
+00:02:02,060 --> 00:02:04,740
+Este diagrama muestra cómo lo hacían.
+
+36
+00:02:05,340 --> 00:02:08,880
+Conectaban un Power Glove
+de Nintendo y los lentes 3D de Sega
+
+37
+00:02:08,880 --> 00:02:10,972
+a una PC Pentium común con MS-DOS,
+
+38
+00:02:10,972 --> 00:02:13,680
+mediante una caja
+de interfaz hecha en casa.
+
+39
+00:02:14,360 --> 00:02:17,680
+Esa caja beige corría
+el REND386 de Sean Clark,
+
+40
+00:02:17,680 --> 00:02:20,847
+un kit 3D de código abierto que cargaba
+
+41
+00:02:20,847 --> 00:02:24,420
+entornos desde archivos
+.wld independientes.
+
+42
+00:02:25,260 --> 00:02:26,314
+Tres años después,
+
+43
+00:02:26,314 --> 00:02:30,060
+ese mismo grupo de diseñadores
+ayudó a crear un juego en CD-ROM,
+
+44
+00:02:30,060 --> 00:02:32,809
+«Virtual Nightclub»,
+para Philips Interactive.
+
+45
+00:02:32,809 --> 00:02:35,260
+Seguir este linaje de hardware y software
+
+46
+00:02:35,260 --> 00:02:38,101
+nos da vínculos concretos
+e innegables con el club
+
+47
+00:02:38,101 --> 00:02:40,260
+y con los creadores de aquella escena.
+
+48
+00:02:41,040 --> 00:02:42,390
+Pero no lleva a nada:
+
+49
+00:02:42,390 --> 00:02:46,760
+ni el montaje casero del club
+ni el juego point-and-click de Philips
+
+50
+00:02:46,760 --> 00:02:49,240
+permitían avatares
+multiusuario descargables.
+
+51
+00:02:49,840 --> 00:02:53,580
+Rastrear las computadoras del club
+dibuja la historia a la perfección,
+
+52
+00:02:54,200 --> 00:02:57,420
+pero no nos ayuda a encontrar
+ese avatar tie-dye.
+
+53
+00:02:57,900 --> 00:03:00,980
+Eso nos obliga a mirar el segundo camino:
+
+54
+00:03:01,520 --> 00:03:04,280
+la primera ola comercial
+de plataformas de avatares 3D,
+
+55
+00:03:04,280 --> 00:03:06,920
+como Worlds Chat y Superscape Viscape.
+
+56
+00:03:07,360 --> 00:03:10,260
+Funcionaban exactamente
+como dice el recuerdo:
+
+57
+00:03:10,880 --> 00:03:13,540
+bajabas a tu disco
+el archivo de una sala 3D
+
+58
+00:03:13,540 --> 00:03:16,800
+y entrabas en ella
+con un personaje hecho a tu gusto.
+
+59
+00:03:17,700 --> 00:03:19,380
+Esta tabla resume el problema.
+
+60
+00:03:20,100 --> 00:03:23,640
+El linaje 1 tiene lazos directos
+con Megatripolis, pero no avatares.
+
+61
+00:03:24,340 --> 00:03:28,240
+El linaje 2 tiene avatares, pero
+ningún vínculo documentado con el club.
+
+62
+00:03:28,900 --> 00:03:32,260
+Si revisamos los catálogos
+que quedan de esas plataformas,
+
+63
+00:03:32,780 --> 00:03:35,100
+no existe ninguna sala de Megatripolis.
+
+64
+00:03:35,820 --> 00:03:39,660
+Y está ese recuerdo visual tan específico:
+la playera tie-dye arcoíris.
+
+65
+00:03:40,320 --> 00:03:42,280
+La estética sí encaja con la época.
+
+66
+00:03:43,060 --> 00:03:46,080
+Megatripolis era el epicentro
+de los zippies británicos,
+
+67
+00:03:46,620 --> 00:03:49,220
+mezcla de contracultura
+hippie y gráficos techno.
+
+68
+00:03:50,000 --> 00:03:53,480
+Pero buscar esa textura
+en el internet actual es una trampa.
+
+69
+00:03:53,980 --> 00:03:57,100
+Una búsqueda normal te entierra
+en resultados sin relación:
+
+70
+00:03:57,480 --> 00:03:59,020
+juegos Flash de los 2000,
+
+71
+00:03:59,240 --> 00:04:02,060
+un experimento de Stanford
+que medía datos en Second Life.
+
+72
+00:04:02,420 --> 00:04:06,760
+Las plataformas de avatares sí tienen
+la mecánica de la aplicación perdida.
+
+73
+00:04:07,220 --> 00:04:11,100
+Pero si la buscas tecleando
+«tie-dye VR shirt»,
+
+74
+00:04:11,100 --> 00:04:16,580
+te ahogarás en décadas de ruido inútil.
+Como los catálogos oficiales están vacíos,
+
+75
+00:04:16,580 --> 00:04:23,000
+lo más probable es que el archivo
+sobreviva en una sala sin indexar,
+
+76
+00:04:23,000 --> 00:04:29,600
+hecha por un fan del club real dentro
+de una plataforma ya existente.
+
+77
+00:04:29,600 --> 00:04:31,988
+Este cuadrante compara esfuerzo e impacto.
+
+78
+00:04:31,988 --> 00:04:35,400
+Así se rastrea, en cuatro pasos
+para los archivistas de hoy.
+
+79
+00:04:35,400 --> 00:04:39,372
+Primero: ir a la enorme colección
+de CD-ROM del Internet Archive,
+
+80
+00:04:39,372 --> 00:04:42,060
+pero ignorar por completo
+las descripciones.
+
+81
+00:04:42,060 --> 00:04:48,000
+Lo que hay que buscar son las extensiones
+exactas de los motores de RV de la época:
+
+82
+00:04:48,000 --> 00:04:49,782
+.wld y .svr. Segundo:
+
+83
+00:04:49,782 --> 00:04:56,400
+llevar la descripción del avatar tie-dye
+directo a comunidades de preservación
+
+84
+00:04:56,400 --> 00:04:59,880
+como Worlio o los subreddits
+de Worlds Online.
+
+85
+00:04:59,880 --> 00:05:02,680
+Ahí suelen identificar a simple vista
+
+86
+00:05:02,680 --> 00:05:09,480
+personajes poco conocidos de los 90.
+La tercera táctica es la más laboriosa:
+
+87
+00:05:09,480 --> 00:05:12,462
+conseguir un escaneo
+del Wired UK 1.01, de 1995,
+
+88
+00:05:12,462 --> 00:05:14,947
+y leer el texto crudo y revuelto del OCR
+
+89
+00:05:14,947 --> 00:05:17,680
+para descifrar una cita
+de Martin Kavanaugh.
+
+90
+00:05:17,680 --> 00:05:20,257
+Ese escaneo es vital:
+ahí se esconde la identidad
+
+91
+00:05:20,257 --> 00:05:23,360
+del segundo creador de «Virtual
+Nightclub», nunca nombrado.
+
+92
+00:05:23,360 --> 00:05:29,100
+Y lo que nunca debes
+hacer es perder el tiempo
+
+93
+00:05:29,100 --> 00:05:32,931
+tecleando en Google cosas
+genéricas como «90s VR club».
+
+94
+00:05:32,931 --> 00:05:35,300
+Si dejamos los buscadores modernos
+
+95
+00:05:35,300 --> 00:05:38,727
+y vamos directo a las extensiones
+de los 90 y a las comunidades
+
+96
+00:05:38,727 --> 00:05:41,120
+que mantienen vivos
+esos servidores muertos,
+
+97
+00:05:41,660 --> 00:05:44,960
+podremos rescatar del espejismo
+esta pieza perdida de la historia.

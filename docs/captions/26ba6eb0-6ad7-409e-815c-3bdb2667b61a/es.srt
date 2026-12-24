@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:05,840
+Esto es Bangkok, Tailandia. Es domingo
+20 de diciembre, 4:56 p. m., hora local.
+
+2
+00:00:06,460 --> 00:00:10,060
+31 grados y llovizna ligera,
+con sensación de 34.
+
+3
+00:00:10,580 --> 00:00:14,800
+Viento del este a 10 kilómetros
+por hora, con rachas de 31.
+
+4
+00:00:15,320 --> 00:00:19,640
+La humedad es de 59%. El índice
+de calidad del aire es de 82, moderado.
+
+5
+00:00:20,220 --> 00:00:25,220
+Ningún sismo de magnitud 2.5 o mayor
+en un radio de 300 kilómetros esta semana.
+
+6
+00:00:25,220 --> 00:00:31,220
+GDACS reporta un sismo con alerta
+verde a 626 kilómetros.
+
+7
+00:00:31,220 --> 00:00:34,220
+17 aeronaves vuelan
+en un radio de 50 kilómetros.
+
+8
+00:00:34,220 --> 00:00:37,220
+La más alta va a 14,100 pies.
+
+9
+00:00:37,220 --> 00:00:40,220
+El sol se pone en 58 minutos.
+
+10
+00:00:40,220 --> 00:00:44,220
+No hay cámaras en vivo cerca, así
+que las imágenes se dibujan con los datos.
+
+11
+00:00:44,220 --> 00:00:46,000
+No olvides tomar agua.

@@ -1,0 +1,389 @@
+1
+00:00:00,000 --> 00:00:04,000
+Solemos ver el laboratorio
+como un lugar de orden absoluto.
+
+2
+00:00:04,640 --> 00:00:09,180
+Un ambiente estéril, con variables
+controladas y reacciones predecibles,
+
+3
+00:00:09,540 --> 00:00:13,000
+donde el desorden de la vida
+se queda detrás del vidrio.
+
+4
+00:00:13,660 --> 00:00:15,840
+Luego está el teatro
+de William Shakespeare.
+
+5
+00:00:16,660 --> 00:00:18,466
+Ahí pasa justo lo contrario:
+
+6
+00:00:18,466 --> 00:00:22,660
+personajes que actúan por impulso,
+amantes que desafían la lógica
+
+7
+00:00:23,140 --> 00:00:26,600
+y reyes que toman decisiones
+desastrosas por pura paranoia.
+
+8
+00:00:27,060 --> 00:00:28,560
+Parece caos puro.
+
+9
+00:00:29,200 --> 00:00:32,260
+Pero si vemos estas obras
+como un conjunto de datos,
+
+10
+00:00:32,620 --> 00:00:35,380
+las estructuras dramáticas
+que construyó Shakespeare
+
+11
+00:00:35,380 --> 00:00:39,600
+suelen reflejar los mismos sistemas
+con que describimos el mundo físico.
+
+12
+00:00:40,180 --> 00:00:44,480
+Para verlo, podemos analizar su obra
+en tres escalas distintas de magnitud.
+
+13
+00:00:45,100 --> 00:00:48,960
+Empezaremos en el nivel microscópico:
+los enlaces atómicos entre individuos.
+
+14
+00:00:49,520 --> 00:00:51,540
+Pasaremos a la biología de los grupos
+
+15
+00:00:51,540 --> 00:00:56,040
+y terminaremos con las matemáticas,
+a nivel macro, de los imperios que caen.
+
+16
+00:00:56,040 --> 00:00:59,540
+La emoción humana no es ruido al azar.
+
+17
+00:01:00,100 --> 00:01:03,150
+Es un sistema estructurado,
+cuya lógica tiende
+
+18
+00:01:03,150 --> 00:01:06,200
+un puente entre el escenario
+y el laboratorio.
+
+19
+00:01:06,880 --> 00:01:11,897
+A nivel micro, «Sueño de una noche
+de verano» presenta un pleito de amor:
+
+20
+00:01:11,897 --> 00:01:15,540
+funciona casi como un estudio
+de afinidades químicas.
+
+21
+00:01:16,340 --> 00:01:21,180
+Hermia y Lisandro alinearon sus orbitales
+y formaron un enlace covalente estable.
+
+22
+00:01:21,180 --> 00:01:22,940
+Comparten electrones.
+
+23
+00:01:23,660 --> 00:01:28,280
+Cuando el padre de Hermia intenta forzar
+un enlace iónico con un intruso, Demetrio,
+
+24
+00:01:28,280 --> 00:01:30,379
+la molécula existente se resiste:
+
+25
+00:01:30,379 --> 00:01:34,960
+repele al elemento incompatible
+para mantener su integridad estructural.
+
+26
+00:01:35,940 --> 00:01:38,453
+En «Otelo» hay límites
+mecánicos parecidos,
+
+27
+00:01:38,453 --> 00:01:42,660
+aunque aquí las variables describen
+una transición de fase catastrófica.
+
+28
+00:01:43,420 --> 00:01:45,700
+Si seguimos el estado mental de Otelo,
+
+29
+00:01:45,700 --> 00:01:48,400
+vemos que su confianza
+decae exponencialmente
+
+30
+00:01:48,400 --> 00:01:50,260
+bajo la fuerza que aplica Yago.
+
+31
+00:01:50,260 --> 00:01:53,095
+Cuando la confianza se acerca a cero,
+
+32
+00:01:53,095 --> 00:01:57,540
+la energía creciente de sus celos
+cruza un umbral crítico.
+
+33
+00:01:57,540 --> 00:02:04,140
+Ahí el sistema cambia de estado, y el paso
+a la furia asesina se vuelve irreversible.
+
+34
+00:02:04,140 --> 00:02:08,860
+A nivel micro, los lazos y las fracturas
+emocionales siguen pautas tan predecibles
+
+35
+00:02:08,860 --> 00:02:12,640
+como las de la atracción física
+y los umbrales de energía.
+
+36
+00:02:12,640 --> 00:02:15,361
+Al alejarnos hacia
+grupos sociales pequeños,
+
+37
+00:02:15,361 --> 00:02:18,700
+las reglas pasan de la física
+a la biología evolutiva.
+
+38
+00:02:18,700 --> 00:02:20,857
+En «Trabajos de amor perdidos»,
+
+39
+00:02:20,857 --> 00:02:25,240
+unos eruditos juran evitar
+el romance y aislarse para estudiar.
+
+40
+00:02:25,240 --> 00:02:28,160
+Pero el juramento se deshace
+casi de inmediato.
+
+41
+00:02:28,160 --> 00:02:30,980
+Ese colapso refleja un impulso biológico.
+
+42
+00:02:30,980 --> 00:02:34,880
+En la naturaleza, los sistemas
+aislados y rígidos apenas sobreviven.
+
+43
+00:02:34,880 --> 00:02:39,980
+Para sostener al grupo hace falta
+adaptarse e intercambiar información.
+
+44
+00:02:39,980 --> 00:02:44,860
+Según el microbiólogo Carl Woese, la vida
+temprana ganó complejidad pasándose genes.
+
+45
+00:02:44,860 --> 00:02:48,680
+Cuando los eruditos rompen su voto
+por unas investigadoras visitantes,
+
+46
+00:02:48,680 --> 00:02:50,835
+siguen ese mismo protocolo evolutivo:
+
+47
+00:02:50,835 --> 00:02:54,680
+intercambian información para tejer
+una red más fuerte y compleja.
+
+48
+00:02:54,680 --> 00:02:57,448
+Igual en «Mucho ruido y pocas nueces»:
+
+49
+00:02:57,448 --> 00:03:01,600
+los sesgos del grupo actúan
+como una lente gravitacional.
+
+50
+00:03:01,600 --> 00:03:06,740
+Los prejuicios de los personajes
+deforman los datos que reciben
+
+51
+00:03:06,740 --> 00:03:09,300
+y no los dejan ver la verdad objetiva.
+
+52
+00:03:09,300 --> 00:03:12,360
+Los grupos sociales son sistemas
+complejos y adaptativos.
+
+53
+00:03:12,360 --> 00:03:15,785
+Si quieren persistir,
+la naturaleza les exige ceder,
+
+54
+00:03:15,785 --> 00:03:18,420
+interactuar y reorganizarse sin descanso
+
+55
+00:03:18,420 --> 00:03:20,760
+para sobrevivir a un entorno cambiante.
+
+56
+00:03:20,760 --> 00:03:23,544
+Por último llegamos a la escala macro:
+
+57
+00:03:23,544 --> 00:03:27,060
+la supervivencia o el colapso
+de todo un Estado.
+
+58
+00:03:27,060 --> 00:03:31,700
+Para eso podemos ver la teoría de juegos
+estadística que esconde «Macbeth».
+
+59
+00:03:31,700 --> 00:03:34,320
+Esta matriz representa
+la decisión de Macbeth.
+
+60
+00:03:34,320 --> 00:03:39,060
+La profecía actualiza las probabilidades,
+y ACTUAR pasa a ser su ruta óptima.
+
+61
+00:03:39,060 --> 00:03:43,320
+Para conservar el control, Macbeth adopta
+una estrategia de gatillo implacable.
+
+62
+00:03:43,320 --> 00:03:47,240
+Su nodo central irradia
+coerción y castiga a los nobles.
+
+63
+00:03:47,240 --> 00:03:50,300
+Al esfumarse la seguridad,
+los nodos se unen:
+
+64
+00:03:50,300 --> 00:03:53,360
+rebelarse juntos es
+la única jugada racional.
+
+65
+00:03:53,360 --> 00:03:56,209
+Macbeth confía en un cálculo
+de riesgo fallido:
+
+66
+00:03:56,209 --> 00:03:59,300
+la profecía de que nadie
+nacido de mujer lo dañará.
+
+67
+00:03:59,300 --> 00:04:04,800
+Macduff, nacido por cesárea, aprovecha
+ese resquicio y derrumba el régimen.
+
+68
+00:04:04,800 --> 00:04:08,071
+A esta escala, la autoridad
+ilegítima y la coerción
+
+69
+00:04:08,071 --> 00:04:10,700
+desatan sin remedio un colapso sistémico.
+
+70
+00:04:10,700 --> 00:04:13,867
+Hasta en la lógica fría
+de las matrices políticas,
+
+71
+00:04:13,867 --> 00:04:16,780
+con reyes que caen,
+los patrones se mantienen.
+
+72
+00:04:16,780 --> 00:04:19,937
+Solemos separar las ciencias
+de las humanidades,
+
+73
+00:04:19,937 --> 00:04:23,160
+pero muchas veces describen
+los mismos fenómenos.
+
+74
+00:04:23,160 --> 00:04:26,525
+Las ecuaciones pueden captar
+el movimiento de la emoción,
+
+75
+00:04:26,525 --> 00:04:29,240
+y el drama se apoya
+en una lógica estructural.
+
+76
+00:04:29,240 --> 00:04:33,320
+La confianza decae, los grupos
+se adaptan y los regímenes se exceden.
+
+77
+00:04:33,320 --> 00:04:35,196
+Si seguimos esos movimientos,
+
+78
+00:04:35,196 --> 00:04:39,660
+la línea entre impulso biológico
+y arco dramático empieza a borrarse.
+
+79
+00:04:39,660 --> 00:04:42,370
+Shakespeare no necesitó
+cálculo ni teoría de juegos
+
+80
+00:04:42,370 --> 00:04:45,240
+para entender las fuerzas
+que rigen el corazón humano.
+
+81
+00:04:45,240 --> 00:04:47,796
+Para ver cómo funcionan
+estos sistemas universales,
+
+82
+00:04:47,796 --> 00:04:49,700
+a veces basta leer una obra de teatro.

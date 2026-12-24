@@ -1,0 +1,208 @@
+1
+00:00:04,900 --> 00:00:08,100
+[Fanfarria de bouzouki,
+Atenas 1976, y público eufórico]
+
+2
+00:00:08,600 --> 00:00:10,150
+KOSTAS — ¡Buenas noches, Grecia!
+
+3
+00:00:10,250 --> 00:00:12,600
+KOSTAS — En vivo desde Atenas…
+
+4
+00:00:12,650 --> 00:00:14,900
+KOSTAS — ¡bienvenidos a ADIVINA EL TOKEN!
+
+5
+00:00:15,050 --> 00:00:17,250
+KOSTAS — En Atenas no jugamos con dracmas:
+
+6
+00:00:17,280 --> 00:00:19,350
+KOSTAS — ¡aquí se adivina en dólares Duet!
+
+7
+00:00:19,400 --> 00:00:21,200
+KOSTAS — ¡Con ustedes, los jugadores!
+
+8
+00:00:21,400 --> 00:00:25,800
+[Metales y bouzouki: Eleni,
+Nikos y doña Sofía saludan]
+
+9
+00:00:27,600 --> 00:00:31,500
+[Se abre el telón: un televisor
+de 1976 y una moussaka griega humeante]
+
+10
+00:00:32,150 --> 00:00:33,700
+KOSTAS — ¡Primera ronda!
+
+11
+00:00:33,750 --> 00:00:36,973
+KOSTAS — Le pedimos a la IA un poema
+de tres versos a la moussaka,
+
+12
+00:00:36,973 --> 00:00:37,950
+¡SIN pensar a fondo!
+
+13
+00:00:38,508 --> 00:00:42,108
+ELENI — ¡Tres centavos, Kostas!
+¡Cero punto cero tres! ($0.03)
+
+14
+00:00:42,608 --> 00:00:45,858
+NIKOS — ¡Cuatro centavos,
+Kostas! ¡Uno más! ($0.04)
+
+15
+00:00:46,758 --> 00:00:49,108
+SOFÍA — Un centavo, mi niño. ($0.01)
+
+16
+00:00:50,458 --> 00:00:52,758
+KOSTAS — Y el precio real es…
+
+17
+00:00:54,458 --> 00:00:56,258
+KOSTAS — ¡TRES CENTAVOS! ($0.03)
+
+18
+00:00:56,508 --> 00:01:01,008
+[¡Campanas de victoria! Nikos se pasó:
+Eleni gana la primera ronda]
+
+19
+00:01:02,908 --> 00:01:06,908
+[Órgano de suspenso;
+computadora de 1976: «PENSANDO 4 MIN»]
+
+20
+00:01:07,508 --> 00:01:08,808
+KOSTAS — ¡Segunda ronda!
+
+21
+00:01:08,858 --> 00:01:12,358
+KOSTAS — El modelo pensó cuatro
+minutos enteros, quemando dólares Duet…
+
+22
+00:01:12,408 --> 00:01:14,458
+KOSTAS — para decir «Sí». ¿Cuánto costó?
+
+23
+00:01:15,781 --> 00:01:18,431
+ELENI — ¡Virgen santa!
+¿Quince centavos? ($0.15)
+
+24
+00:01:19,581 --> 00:01:21,681
+NIKOS — ¡Un dólar con diecinueve! ($1.19)
+
+25
+00:01:22,081 --> 00:01:25,831
+SOFÍA — Un dólar con veinte ($1.20):
+se le olvidó el prompt caching.
+
+26
+00:01:27,031 --> 00:01:29,531
+[¡El tablero cae en $1.20!
+¡Campanas y bouzouki!]
+
+27
+00:01:30,381 --> 00:01:32,831
+KOSTAS — ¡Doña Sofía
+le atinó al centavo! ($1.20)
+
+28
+00:01:34,431 --> 00:01:36,531
+NIKOS — ¡¿Por UN centavo?!
+
+29
+00:01:39,131 --> 00:01:40,931
+[Público: «¡PESCADO! ¡LA RULETA!»]
+
+30
+00:01:40,981 --> 00:01:43,846
+KOSTAS — ¡Gire la Ruleta
+del Pescado del Egeo! ¿Salmonete,
+
+31
+00:01:43,846 --> 00:01:45,131
+dorada o 100 dólares Duet?
+
+32
+00:01:47,431 --> 00:01:50,631
+[¡DING! ¡Una sardinita plateada
+del Egeo cae en $0.03!]
+
+33
+00:01:51,331 --> 00:01:54,631
+[Trémolo de bouzouki: pescado
+del Egeo contra caja de dólares Duet]
+
+34
+00:01:54,931 --> 00:01:58,981
+KOSTAS — ¿Se queda con la sardina fresca
+del Egeo… o con LA CAJA DE DÓLARES DUET?
+
+35
+00:01:59,031 --> 00:02:01,781
+NIKOS — ¡LA CAJA! ¡Deme
+los dólares, Kostas!
+
+36
+00:02:01,811 --> 00:02:02,931
+PÚBLICO — ¡LA CAJA!
+
+37
+00:02:03,931 --> 00:02:06,631
+[Asombro y bouzouki triste:
+«429 RATE LIMIT: ¡NADA!»]
+
+38
+00:02:06,981 --> 00:02:09,631
+KOSTAS — ¡Uuuy! ¡NADA! ¡Le
+tocó un 429 Rate Limit!
+
+39
+00:02:09,681 --> 00:02:11,881
+KOSTAS — ¡Se hubiera llevado el salmonete!
+
+40
+00:02:11,931 --> 00:02:14,831
+NIKOS — ¡¡Mis salmonetes
+no!! ¡¡Mis dólares no!!
+
+41
+00:02:15,181 --> 00:02:19,681
+KOSTAS — ¡Gran final, doña Sofía!
+¿Cuántos dólares Duet por un video con IA?
+
+42
+00:02:19,931 --> 00:02:22,281
+SOFÍA — ¡Cuatro dólares
+justos, Kostas! ($4.00)
+
+43
+00:02:22,431 --> 00:02:26,131
+[¡EXACTO! ¡Cañones de confeti,
+campanas y metales con bouzouki!]
+
+44
+00:02:28,781 --> 00:02:30,375
+KOSTAS — Y no lo olviden:
+
+45
+00:02:30,375 --> 00:02:33,881
+cuiden sus dólares Duet,
+¡guarden sus prompts en caché!
+
+46
+00:02:34,231 --> 00:02:36,931
+KOSTAS — ¡Buenas noches, Grecia!

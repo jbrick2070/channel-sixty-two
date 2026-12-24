@@ -1,0 +1,733 @@
+1
+00:00:00,000 --> 00:00:05,600
+Dentro de una laptop moderna hay cinco
+motores de procesamiento especializados.
+
+2
+00:00:06,240 --> 00:00:10,083
+Unidades de ray tracing, núcleos
+de cómputo general, núcleos tensoriales,
+
+3
+00:00:10,083 --> 00:00:13,400
+una unidad de procesamiento
+neuronal y un codificador de video.
+
+4
+00:00:14,040 --> 00:00:18,400
+Cuando un programa necesita trabajo
+pesado, uno espera algo sencillo.
+
+5
+00:00:18,920 --> 00:00:22,186
+La aplicación encuentra el hardware,
+el chip indicado se enciende,
+
+6
+00:00:22,186 --> 00:00:24,760
+hace las cuentas y devuelve
+un resultado verificado.
+
+7
+00:00:25,180 --> 00:00:29,360
+Pero mira lo que pasa al seguir
+la ruta de ejecución real.
+
+8
+00:00:30,000 --> 00:00:32,240
+Cuatro responden y verifican su trabajo.
+
+9
+00:00:32,760 --> 00:00:34,060
+El quinto queda en blanco.
+
+10
+00:00:34,700 --> 00:00:40,200
+El sistema detectó el hardware, pero
+le pasó el trabajo a otra ruta sin avisar.
+
+11
+00:00:40,620 --> 00:00:43,381
+Para saber quién renderizó
+la toma en realidad,
+
+12
+00:00:43,381 --> 00:00:46,200
+veamos «Boo Sah Sah:
+The Glass Orchid Protocol».
+
+13
+00:00:46,200 --> 00:00:49,020
+Es una película de seis
+minutos en tiempo real,
+
+14
+00:00:49,020 --> 00:00:53,100
+escrita para darles trabajo a los cinco
+procesadores al mismo tiempo
+
+15
+00:00:53,440 --> 00:00:55,660
+y revelar cuándo entra un suplente.
+
+16
+00:00:56,140 --> 00:00:58,880
+El proyecto es de una densidad extrema:
+
+17
+00:00:59,240 --> 00:01:05,140
+unas 59,000 líneas de C++ y 13,000
+de shaders en un solo ejecutable,
+
+18
+00:01:05,520 --> 00:01:08,820
+y casi todos los commits
+públicos son de una sola persona.
+
+19
+00:01:09,560 --> 00:01:11,829
+Un inventario puede
+nombrar todos los chips
+
+20
+00:01:11,829 --> 00:01:13,940
+de tu máquina sin dibujar un solo píxel,
+
+21
+00:01:14,440 --> 00:01:17,159
+pero no sirve de nada
+si el software no puede
+
+22
+00:01:17,159 --> 00:01:20,120
+demostrar qué procesador
+ejecutó el cuadro final.
+
+23
+00:01:20,260 --> 00:01:24,460
+La base de esa prueba es una línea
+de tiempo estrictamente determinista.
+
+24
+00:01:25,120 --> 00:01:28,859
+A 48,000 hertz,
+la película cuenta exactamente
+
+25
+00:01:28,859 --> 00:01:32,760
+17,280,000 muestras
+de audio de principio a fin.
+
+26
+00:01:33,300 --> 00:01:37,260
+Esa posición dicta la cámara,
+la iluminación y los campos neuronales.
+
+27
+00:01:37,960 --> 00:01:40,198
+Este diagrama muestra
+un contador de 64 bits
+
+28
+00:01:40,198 --> 00:01:42,640
+que marca el paso
+en una cuadrícula de 60 hertz.
+
+29
+00:01:43,160 --> 00:01:48,440
+Como la muestra de audio fija la línea
+de tiempo, puedes saltar a cualquier punto
+
+30
+00:01:48,700 --> 00:01:52,020
+y el sistema recrea ese mismo
+cuadro limpio, byte por byte.
+
+31
+00:01:52,020 --> 00:01:57,020
+Ese cuadro canónico se construye
+en cuatro pasadas de render estrictas.
+
+32
+00:01:57,020 --> 00:02:01,020
+Dibuja color y profundidad en punto
+flotante, da resplandor a las luces,
+
+33
+00:02:01,020 --> 00:02:03,898
+aplica tone mapping
+en un lienzo limpio de 16:9
+
+34
+00:02:03,898 --> 00:02:07,020
+y solo entonces agrega
+el tablero y los subtítulos.
+
+35
+00:02:07,020 --> 00:02:11,020
+Con marcas de tiempo de la GPU
+antes y después de cada pasada,
+
+36
+00:02:11,020 --> 00:02:15,020
+el software aísla y mide en milisegundos
+el costo exacto del render,
+
+37
+00:02:15,020 --> 00:02:18,020
+sin que la interfaz ensucie los datos.
+
+38
+00:02:18,020 --> 00:02:21,020
+Cada motor opcional llena
+un registro estricto de resultados.
+
+39
+00:02:21,020 --> 00:02:23,656
+El campo de ejecución sigue en falso hasta
+
+40
+00:02:23,656 --> 00:02:26,480
+que el chip devuelve
+físicamente un resultado
+
+41
+00:02:26,480 --> 00:02:28,123
+que la aplicación pueda verificar.
+
+42
+00:02:28,123 --> 00:02:31,120
+Lo que promete el driver no cuenta
+hasta que llegan los datos.
+
+43
+00:02:31,120 --> 00:02:34,520
+Sin un reloj determinista
+que mantenga exacta la línea
+
+44
+00:02:34,520 --> 00:02:37,480
+de tiempo y sin lecturas
+estrictas del silicio,
+
+45
+00:02:37,480 --> 00:02:40,262
+cualquier benchmark
+solo adivina qué aportó
+
+46
+00:02:40,262 --> 00:02:42,720
+en realidad el hardware a la pantalla.
+
+47
+00:02:42,720 --> 00:02:46,386
+Con hardware compatible,
+DirectX Raytracing Tier 1.1
+
+48
+00:02:46,386 --> 00:02:49,840
+permite que shaders comunes
+lancen rayos en línea
+
+49
+00:02:49,840 --> 00:02:52,813
+directo a la escena,
+buscando en estructuras dinámicas
+
+50
+00:02:52,813 --> 00:02:55,400
+para trazar reflejos
+y refracción en el vidrio.
+
+51
+00:02:55,400 --> 00:02:58,804
+Este diagrama sigue
+el proceso de validación.
+
+52
+00:02:58,804 --> 00:03:02,360
+El shader cuenta sus propias
+consultas de rayos
+
+53
+00:03:02,360 --> 00:03:08,780
+y envía el conteo de impactos a la CPU.
+Solo al recibirlo confirmado,
+
+54
+00:03:08,780 --> 00:03:15,100
+la insignia cambia a «LIVE». Para ver
+la consecuencia física de esa ejecución,
+
+55
+00:03:15,100 --> 00:03:18,940
+mira lo que le pasa al cuadro cuando
+apagamos la ruta de hardware verificada.
+
+56
+00:03:18,940 --> 00:03:23,540
+A la izquierda, el ray tracing verificado
+resuelve la geometría de la garza nocturna
+
+57
+00:03:23,540 --> 00:03:26,460
+únicamente en el reflejo.
+
+58
+00:03:26,460 --> 00:03:28,998
+A la derecha,
+el rasterizador suplente de Shader
+
+59
+00:03:28,998 --> 00:03:31,060
+Model 6 entra para conservar la paleta,
+
+60
+00:03:31,060 --> 00:03:33,500
+pero el vidrio está completamente vacío.
+
+61
+00:03:33,500 --> 00:03:39,160
+Probar de verdad el hardware requiere un
+experimento visual controlado, lado a lado
+
+62
+00:03:39,160 --> 00:03:43,680
+y a velocidad de película, que demuestre
+exactamente qué calcula el silicio.
+
+63
+00:03:43,680 --> 00:03:45,258
+Para probar los núcleos CUDA,
+
+64
+00:03:45,258 --> 00:03:48,360
+la película se salta por completo
+los toolkits de NVIDIA.
+
+65
+00:03:48,360 --> 00:03:51,032
+Busca las funciones
+del driver por su nombre
+
+66
+00:03:51,032 --> 00:03:53,400
+y obliga a la GPU a compilar y ejecutar
+
+67
+00:03:53,400 --> 00:03:56,180
+código ensamblador PTX escrito a mano.
+
+68
+00:03:56,180 --> 00:04:01,320
+Si ese proceso CUDA falla, el sistema
+recurre a un respaldo silencioso.
+
+69
+00:04:01,320 --> 00:04:06,360
+Un shader mucho más simple, de dos pasos,
+se encarga de la física de partículas,
+
+70
+00:04:06,360 --> 00:04:09,260
+con apenas una fracción
+de la densidad de vórtices.
+
+71
+00:04:09,260 --> 00:04:11,620
+Para la dirección de escena,
+la aplicación pide
+
+72
+00:04:11,620 --> 00:04:14,180
+explícitamente la unidad
+de procesamiento neuronal.
+
+73
+00:04:14,920 --> 00:04:18,799
+La NPU evalúa de forma asíncrona
+16 entradas de la música y la línea
+
+74
+00:04:18,799 --> 00:04:22,620
+de tiempo, elige ambientes y ajusta
+la luz cinco veces por segundo.
+
+75
+00:04:23,380 --> 00:04:26,180
+Este diagrama traza la cascada de fallas.
+
+76
+00:04:26,880 --> 00:04:31,360
+Si no se puede verificar la NPU,
+la red neuronal pasa a la CPU.
+
+77
+00:04:31,720 --> 00:04:34,711
+Si también falla la inferencia en la CPU,
+
+78
+00:04:34,711 --> 00:04:39,160
+un guion determinista, escrito
+de antemano, dirige las luces.
+
+79
+00:04:39,260 --> 00:04:43,160
+Esta foto muestra el inmenso
+horizonte urbano de Shenzhen.
+
+80
+00:04:43,160 --> 00:04:47,800
+Para crear un artefacto artístico
+muy puntual en este entorno enorme,
+
+81
+00:04:47,800 --> 00:04:51,803
+la aplicación le da al codificador
+de video por hardware un trabajo único:
+
+82
+00:04:51,803 --> 00:04:54,400
+descomponer a propósito
+la señal de transmisión.
+
+83
+00:04:54,400 --> 00:04:57,518
+La aplicación intercepta
+el flujo de bits en memoria,
+
+84
+00:04:57,518 --> 00:04:59,460
+a menos de 1 megabit por segundo,
+
+85
+00:04:59,460 --> 00:05:02,583
+revisa la estructura
+de la compresión H.264
+
+86
+00:05:02,583 --> 00:05:06,360
+y decodifica los artefactos
+de vuelta a la pantalla.
+
+87
+00:05:06,360 --> 00:05:11,303
+Una arquitectura robusta diseña
+sus casos de falla y rutas suplentes
+
+88
+00:05:11,303 --> 00:05:15,520
+con tanta intención y seguimiento
+como sus casos de éxito.
+
+89
+00:05:16,140 --> 00:05:20,649
+En los núcleos tensoriales, instrucciones
+muy especializadas multiplican
+
+90
+00:05:20,649 --> 00:05:24,407
+pequeñas matrices de 16 por 8
+y ejecutan una red de 64 capas
+
+91
+00:05:24,407 --> 00:05:28,540
+para resolver el detalle fino
+y ondulado de un campo de cáusticas.
+
+92
+00:05:29,400 --> 00:05:33,040
+Esta gráfica sigue la calidad de imagen
+de la caché de radiancia neuronal.
+
+93
+00:05:33,880 --> 00:05:36,240
+Mira cómo cae la línea
+en el corte de escena.
+
+94
+00:05:36,800 --> 00:05:40,360
+La caché se detiene,
+ingiere 16,000 muestras en vivo
+
+95
+00:05:40,760 --> 00:05:44,000
+y sube rápido mientras aprende
+la luz de la nueva toma.
+
+96
+00:05:45,140 --> 00:05:48,360
+El path tracing exige un reparto
+de recursos muy distinto.
+
+97
+00:05:49,140 --> 00:05:51,760
+El shader compara varias
+luces candidatas del cuarto,
+
+98
+00:05:52,300 --> 00:05:55,346
+llena un reservorio y asigna
+un solo rayo de sombra,
+
+99
+00:05:55,346 --> 00:05:57,220
+estrictamente a la luz ganadora.
+
+100
+00:05:57,680 --> 00:06:02,200
+Esta imagen capta el cielo y la atmósfera
+del crepúsculo alrededor del Taipei 101.
+
+101
+00:06:03,040 --> 00:06:05,504
+Para calcular el color
+preciso de esta niebla,
+
+102
+00:06:05,504 --> 00:06:09,092
+la aplicación modela múltiples
+trayectorias de dispersión de la luz
+
+103
+00:06:09,092 --> 00:06:12,680
+solar e integra en el shader la tasa
+exacta de absorción del ozono.
+
+104
+00:06:13,620 --> 00:06:17,840
+Simular luz física depende, en el fondo,
+de matemáticas propias del hardware.
+
+105
+00:06:18,240 --> 00:06:20,979
+Sin esos chips específicos
+que lleven la carga,
+
+106
+00:06:20,979 --> 00:06:25,000
+las rutas de respaldo dan por fuerza
+resultados mucho menos precisos.
+
+107
+00:06:25,760 --> 00:06:27,460
+Esta es la escalera de presets.
+
+108
+00:06:27,460 --> 00:06:31,609
+Para adaptarse a máquinas menos potentes,
+la complejidad del render baja
+
+109
+00:06:31,609 --> 00:06:35,700
+desde una resolución 4K experimental
+hasta un último piso llamado WARP.
+
+110
+00:06:36,320 --> 00:06:40,000
+El sistema vigila sin parar la memoria
+gráfica y los tiempos de cuadro.
+
+111
+00:06:40,560 --> 00:06:44,680
+Si una máquina se ahoga, baja peldaños
+en automático para seguir reproduciendo.
+
+112
+00:06:45,420 --> 00:06:48,689
+Si no hay ningún procesador
+gráfico utilizable, WARP,
+
+113
+00:06:48,689 --> 00:06:51,279
+el renderizador por software de Microsoft,
+
+114
+00:06:51,279 --> 00:06:54,980
+es la última red de seguridad:
+garantiza imagen en pantalla.
+
+115
+00:06:54,980 --> 00:06:59,800
+Lanzar este sistema sacó a la luz
+casos extremos muy severos.
+
+116
+00:07:00,580 --> 00:07:02,901
+Al principio,
+unos shaders de texto inflados,
+
+117
+00:07:02,901 --> 00:07:04,758
+con 1,500 copias de glifos en línea,
+
+118
+00:07:04,758 --> 00:07:07,440
+causaban demoras enormes
+al compilar en el arranque,
+
+119
+00:07:07,980 --> 00:07:11,680
+y hubo que reescribirlo todo para bajar
+la compilación a segundo y medio.
+
+120
+00:07:12,680 --> 00:07:15,958
+Otro error reveló que elegir
+entre dos constantes decimales
+
+121
+00:07:15,958 --> 00:07:18,680
+usaba por defecto matemáticas
+de doble precisión.
+
+122
+00:07:19,360 --> 00:07:22,264
+Ese solo comportamiento
+del compilador rompía la ruta
+
+123
+00:07:22,264 --> 00:07:24,840
+de respaldo en los gráficos
+integrados de Intel
+
+124
+00:07:24,840 --> 00:07:27,080
+hasta que se definieron
+los literales como float.
+
+125
+00:07:27,980 --> 00:07:30,600
+Para que el software
+sobreviva en máquinas comunes
+
+126
+00:07:30,600 --> 00:07:33,220
+hay que optimizar
+para el mínimo común denominador
+
+127
+00:07:33,640 --> 00:07:35,720
+con tanto rigor como para la más potente.
+
+128
+00:07:36,520 --> 00:07:40,160
+Aun con hardware premium,
+el primer arranque puede trabarse feo
+
+129
+00:07:40,160 --> 00:07:42,640
+mientras el driver
+compila shaders al vuelo.
+
+130
+00:07:43,520 --> 00:07:45,400
+Esta es la solución a fuerza bruta.
+
+131
+00:07:45,400 --> 00:07:47,952
+La aplicación incluye 40
+bases de datos precompiladas
+
+132
+00:07:47,952 --> 00:07:50,840
+que cubren la arquitectura
+de todos los grandes fabricantes.
+
+133
+00:07:51,660 --> 00:07:54,230
+Al arrancar, escanea
+el ID del chip y carga
+
+134
+00:07:54,230 --> 00:07:56,980
+de inmediato la única
+base que le corresponde.
+
+135
+00:07:57,720 --> 00:08:00,969
+Como las bases de AMD e Intel
+se compilaron totalmente offline,
+
+136
+00:08:00,969 --> 00:08:03,600
+vienen con la advertencia
+de que no se han probado.
+
+137
+00:08:04,260 --> 00:08:08,640
+El software garantiza la entrega, pero
+señala el límite de su propia validación.
+
+138
+00:08:09,600 --> 00:08:12,929
+Al terminar, una tarjeta
+de benchmark registra la mediana
+
+139
+00:08:12,929 --> 00:08:16,200
+del tiempo por cuadro junto
+con el peor cuadro de todos.
+
+140
+00:08:16,820 --> 00:08:19,760
+Si una ruta cambia a medio vuelo,
+el puntaje queda en blanco.
+
+141
+00:08:20,080 --> 00:08:23,123
+Cuando las tiendas bloquean
+la entrega avanzada de shaders,
+
+142
+00:08:23,123 --> 00:08:26,115
+una aplicación independiente
+tiene que construir su propia
+
+143
+00:08:26,115 --> 00:08:29,880
+infraestructura de entrega y verificación
+para garantizar el rendimiento.
+
+144
+00:08:29,880 --> 00:08:34,258
+A los 360 segundos exactos,
+todo termina con una toma fija y serena:
+
+145
+00:08:34,258 --> 00:08:38,700
+la orquídea de cristal en un florero
+junto a una ventana al amanecer.
+
+146
+00:08:39,300 --> 00:08:43,275
+El enorme trabajo técnico de este
+entorno lo hizo una sola persona,
+
+147
+00:08:43,275 --> 00:08:46,063
+que tomó las decisiones
+finales de arquitectura
+
+148
+00:08:46,063 --> 00:08:48,080
+sobre qué código salió al público.
+
+149
+00:08:48,920 --> 00:08:51,660
+Las especificaciones son
+solo promesas en una caja.
+
+150
+00:08:51,660 --> 00:08:56,000
+La verdadera responsabilidad técnica exige
+que el software demuestre la ejecución,
+
+151
+00:08:56,640 --> 00:08:58,305
+que cada motor muestre su trabajo,
+
+152
+00:08:58,305 --> 00:09:00,900
+en vez de confiar a ciegas
+en que se detectó un chip.

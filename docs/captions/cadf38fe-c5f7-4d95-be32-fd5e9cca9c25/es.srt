@@ -1,0 +1,613 @@
+1
+00:00:00,000 --> 00:00:04,080
+Los modelos actuales de video con IA
+procesan los datos cuadro por cuadro.
+
+2
+00:00:04,080 --> 00:00:05,479
+No tienen memoria propia,
+
+3
+00:00:05,479 --> 00:00:08,780
+permanencia de objetos
+ni una gestión integrada del estado.
+
+4
+00:00:09,500 --> 00:00:12,558
+Sin memoria persistente,
+cualquier personaje que recorra
+
+5
+00:00:12,558 --> 00:00:14,305
+un espacio definido irá mutando:
+
+6
+00:00:14,305 --> 00:00:17,800
+en una secuencia larga será varios
+humanos totalmente distintos.
+
+7
+00:00:18,620 --> 00:00:22,504
+Piensa en la escala de un proyecto
+estructurado como esta producción:
+
+8
+00:00:22,504 --> 00:00:24,080
+temporada 1, episodio 1, V3.
+
+9
+00:00:24,080 --> 00:00:28,533
+Esa línea de tiempo requiere
+324 tomas independientes,
+
+10
+00:00:28,533 --> 00:00:31,420
+repartidas en 31 escenas distintas.
+
+11
+00:00:32,280 --> 00:00:34,594
+Son 324 tomas independientes:
+
+12
+00:00:34,594 --> 00:00:40,660
+324 oportunidades de que el modelo
+alucine un detalle o pierda un personaje.
+
+13
+00:00:41,540 --> 00:00:45,131
+Depender solo de prompts garantiza
+que la continuidad se derrumbe;
+
+14
+00:00:45,131 --> 00:00:48,940
+hace falta un sistema externo
+de seguimiento que sostenga el proyecto.
+
+15
+00:00:48,940 --> 00:00:51,128
+Para escalar la producción generativa,
+
+16
+00:00:51,128 --> 00:00:54,640
+la continuidad visual debe
+tratarse como ingeniería de datos.
+
+17
+00:00:55,280 --> 00:00:59,320
+Imponemos esa continuidad conectando
+el proceso con dos sistemas separados.
+
+18
+00:01:00,020 --> 00:01:01,460
+Uno es el registro de elenco.
+
+19
+00:01:02,020 --> 00:01:03,700
+Este diagrama muestra el pipeline.
+
+20
+00:01:04,520 --> 00:01:07,937
+Antes de generar, el registro
+administra el estado cronológico,
+
+21
+00:01:07,937 --> 00:01:10,160
+y también el número exacto de personajes.
+
+22
+00:01:10,680 --> 00:01:13,800
+El segundo sistema está
+al final del pipeline: CastGate.
+
+23
+00:01:14,620 --> 00:01:16,919
+Es un auditor de visión por computadora:
+
+24
+00:01:16,919 --> 00:01:20,540
+verifica matemáticamente los clips
+con las reglas del registro.
+
+25
+00:01:21,260 --> 00:01:24,156
+Juntos salvan la distancia
+entre la generación de imágenes,
+
+26
+00:01:24,156 --> 00:01:27,200
+muy estocástica, y los estándares
+deterministas de producción.
+
+27
+00:01:28,020 --> 00:01:28,460
+Didáctico.
+
+28
+00:01:29,160 --> 00:01:32,680
+Todo empieza con un parser de Python
+que lee un manifiesto de prompts.
+
+29
+00:01:32,980 --> 00:01:34,877
+Extrae las reglas creativas en bruto
+
+30
+00:01:34,877 --> 00:01:37,460
+y las compila en el archivo
+central del registro.
+
+31
+00:01:38,180 --> 00:01:40,800
+Para cada toma, el registro
+guarda datos específicos.
+
+32
+00:01:40,800 --> 00:01:44,501
+Anota exactamente qué personajes
+están en la habitación
+
+33
+00:01:44,501 --> 00:01:47,260
+y a qué protagonistas encuadra la cámara.
+
+34
+00:01:48,180 --> 00:01:49,799
+También guarda metadatos:
+
+35
+00:01:49,799 --> 00:01:53,101
+espacios de referencia
+exactos para cada identidad,
+
+36
+00:01:53,101 --> 00:01:58,280
+el vestuario del momento y los cambios
+de escena: quién entra o sale del cuadro.
+
+37
+00:01:58,780 --> 00:02:02,840
+Esta estructura permite aplicar
+una restricción de elenco cerrado.
+
+38
+00:02:03,820 --> 00:02:08,320
+275 de las 324 tomas de este proyecto
+son estrictamente cerradas:
+
+39
+00:02:08,320 --> 00:02:13,520
+cualquier cara que no esté en el registro
+se clasifica como persona inventada.
+
+40
+00:02:14,220 --> 00:02:15,220
+Sin excepciones.
+
+41
+00:02:15,920 --> 00:02:20,140
+El registro limita la población humana
+a exactamente cuatro protagonistas:
+
+42
+00:02:20,800 --> 00:02:23,400
+Astra, Darv, Sharna y Telson.
+
+43
+00:02:24,240 --> 00:02:27,040
+El número exacto aplica
+también a los secundarios.
+
+44
+00:02:27,600 --> 00:02:30,720
+Si el manifiesto pide bebés
+en el archivo de la guardería,
+
+45
+00:02:30,720 --> 00:02:33,820
+el registro fija un tope de exactamente 4.
+
+46
+00:02:34,340 --> 00:02:36,723
+Esta línea de tiempo
+muestra cómo el registro
+
+47
+00:02:36,723 --> 00:02:39,000
+ubica a los protagonistas
+en una secuencia.
+
+48
+00:02:39,640 --> 00:02:44,720
+De la toma 134 a la 151,
+la cámara alterna su atención:
+
+49
+00:02:44,720 --> 00:02:46,880
+de Darv a Astra y de vuelta a Darv.
+
+50
+00:02:47,360 --> 00:02:49,404
+El registro doma el caos de los prompts:
+
+51
+00:02:49,404 --> 00:02:52,520
+los mete a la fuerza en un plano
+arquitectónico muy estricto.
+
+52
+00:02:53,600 --> 00:02:55,100
+Cambio de tono: analítico.
+
+53
+00:02:55,780 --> 00:02:58,414
+Hay fricción cuando los prompts
+de diseño creativo
+
+54
+00:02:58,414 --> 00:03:00,680
+chocan de frente
+con este plano matemático.
+
+55
+00:03:00,720 --> 00:03:04,600
+El parser genera alertas de auditoría
+para detectar esos conflictos.
+
+56
+00:03:04,600 --> 00:03:08,800
+La primera alerta grave salta si el diseño
+describe a un grupo de personajes,
+
+57
+00:03:08,800 --> 00:03:11,920
+pero el registro solo tiene
+a un protagonista visible.
+
+58
+00:03:11,920 --> 00:03:17,240
+En este proyecto,
+esa discrepancia afecta a 139 tomas.
+
+59
+00:03:17,240 --> 00:03:18,534
+Si se renderizan tal cual,
+
+60
+00:03:18,534 --> 00:03:21,320
+el modelo generativo inventará
+personajes sin referencia
+
+61
+00:03:21,320 --> 00:03:23,273
+para completar el grupo pedido,
+
+62
+00:03:23,273 --> 00:03:26,360
+y eso lleva directo
+a las alucinaciones visuales.
+
+63
+00:03:26,360 --> 00:03:29,280
+Esta tabla filtra el modo
+de falla de mayor riesgo:
+
+64
+00:03:29,280 --> 00:03:33,040
+el registro tiene a un protagonista
+en pantalla que falta en el prompt.
+
+65
+00:03:33,600 --> 00:03:35,480
+Esta alerta detectó 48 tomas fallidas.
+
+66
+00:03:36,040 --> 00:03:39,920
+Si el diseño pide a Sharna y Astra,
+pero el registro marca a Telson,
+
+67
+00:03:40,340 --> 00:03:43,040
+el pipeline renderiza siempre
+al personaje equivocado.
+
+68
+00:03:43,760 --> 00:03:48,520
+Aislar estas fallas a nivel de datos
+evita errores de render catastróficos
+
+69
+00:03:48,520 --> 00:03:51,340
+antes de que haga falta
+una revisión humana.
+
+70
+00:03:52,120 --> 00:03:54,228
+Ya limpias las reglas del registro,
+
+71
+00:03:54,228 --> 00:03:57,420
+hay que imponerlas en los píxeles
+finales del render.
+
+72
+00:03:57,420 --> 00:04:01,568
+De eso se encarga el pipeline de CastGate,
+una herramienta de verificación
+
+73
+00:04:01,568 --> 00:04:05,100
+hecha solo con modelos deterministas
+de visión por computadora.
+
+74
+00:04:05,700 --> 00:04:09,660
+El primer paso de esta verificación
+integra YuNet, de OpenCV.
+
+75
+00:04:10,220 --> 00:04:13,882
+YuNet es solo un modelo muy eficiente
+de detección de rostros:
+
+76
+00:04:13,882 --> 00:04:16,540
+recorre el cuadro en busca
+de rasgos humanos.
+
+77
+00:04:17,300 --> 00:04:22,020
+Ya ubicadas las caras, el pipeline
+pasa esos datos al segundo paso, SFace.
+
+78
+00:04:22,980 --> 00:04:26,420
+SFace extrae embeddings faciales
+densos de los rasgos detectados
+
+79
+00:04:26,700 --> 00:04:30,940
+y da los datos matemáticos exactos
+para reconocer bien cada identidad.
+
+80
+00:04:32,020 --> 00:04:36,700
+Sumar estos dos modelos probados da
+un control determinista e inflexible
+
+81
+00:04:36,700 --> 00:04:39,203
+contra las alucinaciones generativas.
+
+82
+00:04:39,203 --> 00:04:42,720
+CastGate compara la identidad
+esperada del personaje
+
+83
+00:04:42,720 --> 00:04:46,754
+y el número exacto de personas
+del registro con la imagen renderizada.
+
+84
+00:04:46,754 --> 00:04:48,080
+Usa la similitud coseno
+
+85
+00:04:48,080 --> 00:04:50,670
+para calificar matemáticamente
+las caras nuevas
+
+86
+00:04:50,670 --> 00:04:53,040
+frente a una base
+de identidades aprobadas.
+
+87
+00:04:53,040 --> 00:04:58,780
+Podemos ver esta evaluación
+en la toma 34, como caso de estudio.
+
+88
+00:04:59,360 --> 00:05:02,461
+El registro da una orden
+estricta para la toma 34:
+
+89
+00:05:02,461 --> 00:05:04,880
+Astra debe aparecer completamente sola.
+
+90
+00:05:05,640 --> 00:05:09,529
+Este es un análisis estático
+de la variante con un solo personaje.
+
+91
+00:05:09,529 --> 00:05:11,120
+CastGate detecta y confirma
+
+92
+00:05:11,120 --> 00:05:16,940
+una sola cara: coincide con la referencia
+maestra de Astra. La toma pasa.
+
+93
+00:05:16,940 --> 00:05:19,111
+Comparemos ese éxito con las variantes
+
+94
+00:05:19,111 --> 00:05:21,740
+de varias tomas generadas
+con el mismo prompt.
+
+95
+00:05:22,340 --> 00:05:27,280
+Aquí, CastGate marca una falla.
+El modelo renderizó seis identidades
+
+96
+00:05:27,280 --> 00:05:29,334
+donde el registro solo permitía una.
+
+97
+00:05:29,334 --> 00:05:32,300
+La protagonista se reconoce,
+y las otras cinco caras
+
+98
+00:05:32,300 --> 00:05:35,205
+se marcan de inmediato
+como entidades indefinidas.
+
+99
+00:05:35,205 --> 00:05:38,400
+Generar una imagen es fácil.
+CastGate es la única forma
+
+100
+00:05:38,400 --> 00:05:39,924
+de verificar, matemáticamente,
+
+101
+00:05:39,924 --> 00:05:42,920
+si el modelo obedeció
+las restricciones que se le pidieron.
+
+102
+00:05:42,920 --> 00:05:47,028
+La arquitectura combinada
+de YuNet y SFace es muy confiable,
+
+103
+00:05:47,028 --> 00:05:50,520
+pero opera dentro de límites
+funcionales estrictos.
+
+104
+00:05:51,460 --> 00:05:55,795
+Si el encuadre es abierto y las caras
+miden menos de 60 píxeles de ancho,
+
+105
+00:05:55,795 --> 00:05:59,180
+el sistema cae por debajo
+de su umbral de reconocimiento.
+
+106
+00:05:59,760 --> 00:06:04,060
+Entonces solo cuenta personas,
+sin verificar la identidad de cada una.
+
+107
+00:06:04,800 --> 00:06:07,574
+El principal caso límite
+que rompe este sistema
+
+108
+00:06:07,574 --> 00:06:09,640
+de verificación es la luz dinámica.
+
+109
+00:06:10,520 --> 00:06:14,860
+Los cambios fuertes de render,
+como los de una luz holográfica saturada,
+
+110
+00:06:15,560 --> 00:06:19,700
+alteran los rasgos lo suficiente
+para romper el umbral de similitud coseno.
+
+111
+00:06:20,460 --> 00:06:23,540
+Cuando eso pasa, CastGate
+rechaza al protagonista correcto.
+
+112
+00:06:23,600 --> 00:06:27,038
+El personaje buscado se clasifica
+como extra inventado,
+
+113
+00:06:27,038 --> 00:06:29,600
+solo porque la luz distorsionó los datos.
+
+114
+00:06:30,560 --> 00:06:33,934
+La lógica de CastGate es absoluta,
+pero muy vulnerable
+
+115
+00:06:33,934 --> 00:06:37,620
+a los artefactos de render,
+tan comunes en el video con IA.
+
+116
+00:06:38,540 --> 00:06:41,438
+Un entorno de producción
+de ciclo cerrado requiere
+
+117
+00:06:41,438 --> 00:06:44,220
+mantener el registro
+y CastGate al mismo tiempo.
+
+118
+00:06:44,740 --> 00:06:46,340
+Los dos se retroalimentan.
+
+119
+00:06:47,080 --> 00:06:50,511
+Los datos que verifica CastGate
+regresan al manifiesto original:
+
+120
+00:06:50,511 --> 00:06:53,460
+lo actualizan y aíslan
+las fallas antes de que avancen.
+
+121
+00:06:53,960 --> 00:06:57,995
+En la toma 140, este ciclo detectó
+al personaje Sinclair en pantalla,
+
+122
+00:06:57,995 --> 00:07:01,680
+fuera de la escena inicial
+en la que tenía permiso de aparecer.
+
+123
+00:07:02,640 --> 00:07:04,720
+Sus papeles codependientes quedan claros.
+
+124
+00:07:04,720 --> 00:07:09,440
+El registro sigue la intención narrativa;
+CastGate audita la ejecución visual.
+
+125
+00:07:10,300 --> 00:07:13,340
+La capa generativa siempre
+traerá variaciones caóticas.
+
+126
+00:07:14,040 --> 00:07:17,120
+Y, como vimos, la verificación
+visual tiene límites físicos.
+
+127
+00:07:17,780 --> 00:07:23,460
+Pero justo por eso, pasar de clips
+aislados a un episodio coherente
+
+128
+00:07:23,460 --> 00:07:27,380
+exige meter esa imprevisibilidad
+en un marco rígido.
+
+129
+00:07:28,000 --> 00:07:30,710
+Se vuelve un problema
+de ingeniería de datos,
+
+130
+00:07:30,710 --> 00:07:33,240
+administrado con auditorías deterministas.

@@ -1,0 +1,32 @@
+1
+00:00:01,000 --> 00:00:04,037
+Ocho meses y medio de Python
+duro, de novela negra;
+
+2
+00:00:04,037 --> 00:00:08,800
+7,400 commits… y un novato color arcoíris
+que le pasó por enfrente tan campante.
+
+3
+00:00:13,000 --> 00:00:17,300
+7,400 commits. 316 archivos de Python.
+
+4
+00:00:18,100 --> 00:00:20,966
+¡Oiga, jefe! ¡Pasé toditas
+las pruebas unitarias!
+
+5
+00:00:20,966 --> 00:00:23,540
+Dígales que estoy impecable.
+Cero hallazgos.
+
+6
+00:00:30,000 --> 00:00:41,143
+Espérame tantito: ¿armaste 707 nodos
+en una noche con cuatro líneas de Python?
+
+7
+00:00:48,260 --> 00:00:51,880
+Cero Python, cariño. Puro JSON del core.
