@@ -89,7 +89,7 @@ struct ClockView: View {
                 } else {
                     HStack(spacing: 22) {
                         Image(systemName: "phone.fill")
-                            .rotationEffect(.degrees(holding ? 0 : sin(director.rainTime * 40) * 14))
+                            .rotationEffect(.degrees(holding || director.calm ? 0 : sin(director.rainTime * 40) * 14))
                         Text(holding ? "On hold… you are caller number 62½" : "Calling…")
                     }
                     .font(.system(size: 38, weight: .medium)).foregroundStyle(Theme.orange)
@@ -106,13 +106,13 @@ struct ClockView: View {
     }
 }
 
-// MARK: Always-on channels
+// MARK: The dial
 
 struct ChannelsView: View {
     let demo: ChannelsDemo
     var body: some View {
         ZStack(alignment: .bottomLeading) {
-            VStack(spacing: 0) {
+            HStack(spacing: 0) {
                 ForEach(demo.tuned) { t in
                     ZStack {
                         AsyncImage(url: t.film.poster) { $0.resizable().scaledToFill() } placeholder: { Color.black }
@@ -121,12 +121,12 @@ struct ChannelsView: View {
                     .frame(width: IntroView.stage.width, height: IntroView.stage.height).clipped()
                 }
             }
-            .frame(height: IntroView.stage.height, alignment: .top)
-            .offset(y: -CGFloat(demo.current) * IntroView.stage.height)
+            .frame(width: IntroView.stage.width, alignment: .leading)
+            .offset(x: -CGFloat(demo.current) * IntroView.stage.width)
             if demo.tuned.indices.contains(demo.current) {
                 let t = demo.tuned[demo.current]
                 HStack(spacing: 30) {
-                    Text("\(t.channel.number)").font(.system(size: 110, weight: .black, design: .rounded)).foregroundStyle(Theme.yellow).monospacedDigit()
+                    Text(String(format: "%.1f", t.mhz)).font(.system(size: 110, weight: .black, design: .rounded)).foregroundStyle(Theme.yellow).monospacedDigit()
                     VStack(alignment: .leading, spacing: 6) {
                         Text(t.channel.title).font(.system(size: 29, weight: .semibold)).foregroundStyle(Theme.orange)
                         Text(t.film.title).font(.system(size: 42, weight: .bold)).foregroundStyle(.white).lineLimit(1)
@@ -563,14 +563,14 @@ struct ReadView: View {
     }
 
     // intro:begin read
-    /// The same page at the text size the viewer chose for their Apple TV.
+    /// The top of Home, at the text size the viewer chose for their Apple TV.
     private func page(textSize: DynamicTypeSize) -> some View {
         VStack(alignment: .leading, spacing: 28) {
             Text("The Doorbell Under Fifth Avenue").font(.title2.bold())
             Text("35 min · English · Captions").font(.callout.bold()).foregroundStyle(Theme.orange)
             Text("Three ice cubes, a two-note doorbell, and someone waiting since five o’clock.").font(.callout)
-            Text("Play").font(.headline).foregroundStyle(.black)
-                .padding(.horizontal, 56).padding(.vertical, 18).background(.white, in: .capsule)
+            Label("Turn the dial", systemImage: "antenna.radiowaves.left.and.right").font(.callout.weight(.medium))
+                .padding(.horizontal, 36).padding(.vertical, 14).background(.white.opacity(0.2), in: .capsule)
         }
         .foregroundStyle(.white)
         .dynamicTypeSize(textSize)
@@ -589,7 +589,7 @@ struct FinaleView: View {
     static let channel = sixtyTwo + half
     // intro:end
 
-    private static let rest = "ALSO ON BOARD: TV GUIDE ★ PLAYBACK SPEED ★ TOP SHELF ★ GREETINGS TO ALL NIGHT OWLS"
+    private static let rest = "ALSO ON BOARD: MENUS IN NINE LANGUAGES ★ TWO FILMS AT ONCE ★ VOICEOVER ★ GREETINGS TO ALL NIGHT OWLS"
 
     var body: some View {
         TimelineView(.animation) { _ in
@@ -600,7 +600,7 @@ struct FinaleView: View {
                     LinearGradient(stops: [.init(color: .black.opacity(0.1), location: 0.5), .init(color: .black.opacity(0.7), location: 0.85)], startPoint: .top, endPoint: .bottom)
                     Color.black.opacity(0.45 * min(1, max(0, t / 0.4)))
                     if t >= 0 {
-                        let near = pow(max(0, t / slam), 3)
+                        let near = director.calm ? 0 : pow(max(0, t / slam), 3)
                         Text("62").font(.system(size: 420, weight: .black, design: .monospaced)).foregroundStyle(Theme.green)
                             .shadow(color: .black, radius: 20).position(x: 380 + near * 400, y: 330)
                         PixelText(text: "½", pixel: 22, size: 18, time: director.time).position(x: 1540 - near * 250, y: 330)

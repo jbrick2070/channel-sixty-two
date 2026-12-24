@@ -101,12 +101,14 @@ fs.mkdirSync(out, { recursive: true });
 // 1. The public feed as it is, so an app without internet has the same dial as all the others.
 fs.writeFileSync(path.join(out, 'feed.json'), JSON.stringify(feed));
 
-// 2. Every caption line, for search. One entry per film and language.
+// 2. Every caption line, for search and the dial. One entry per film and language. Not from films that Apple TV doesn't show.
+const waiting = new Set(fs.readFileSync(path.join(out, '../Feed/Feed.swift'), 'utf8').match(/static let waiting: Set<String> = \[([^\]]*)\]/)[1].match(/[\w-]+/g));
+const shown = (item) => item.appleTV ?? !waiting.has(item.id);
 const index = { films: [], lines: [] };
 const seen = new Set();
 for (const item of items.values()) {
   const guid = guidOf(item);
-  if (!guid || seen.has(guid) || !item.subtitleTracks?.length) continue;
+  if (!guid || seen.has(guid) || !item.subtitleTracks?.length || !shown(item)) continue;
   seen.add(guid);
   const film = index.films.push({ id: item.id, title: item.title }) - 1;
   for (const t of item.subtitleTracks) {

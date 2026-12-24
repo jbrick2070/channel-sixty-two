@@ -51,6 +51,9 @@ struct IntroScript: Sendable {
         length = song.time(ofBeat: beat) + waited
     }
 
+    /// A remix can leave a demo out.
+    func has(_ demo: String) -> Bool { demos.contains { $0.id == demo } }
+
     /// When something happens, in seconds from the start. The music uses this too.
     func time(_ demo: String, _ event: String) -> Double {
         demos.first { $0.id == demo }?.events.first { $0.name == event }?.at ?? 0

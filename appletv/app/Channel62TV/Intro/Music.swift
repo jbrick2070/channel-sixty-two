@@ -105,15 +105,15 @@ struct Music {
     /// Kept quiet, and in the song's key (D), so the song stays in front.
     private mutating func sounds() {
         for i in 0..<10 { note(script.time("handshake", "syn") + Double(i) * 0.09, 0.08, [74, 78, 81, 86][i * 3 % 4], .square, 0.035, decay: 4) }
-        for e in ["en", "hi", "ru", "th", "zu", "own"] { note(script.time("captions", e), 0.3, 86, .sine, 0.08, decay: 9) }
-        for e in ["flip1", "flip2", "flip3"] { noise(script.time("channels", e), 0.22, 0.2, decay: 14) }
-        for i in 0..<13 { noise(script.time("search", "type") + Double(i) * 0.085, 0.02, 0.16, decay: 120) }
-        for e in ["chapters", "rewind", "next", "pip"] { noise(script.time("speed", e), 0.16, 0.18, decay: 22, soft: 0.2) }
-        for (i, e) in ["big", "bigger", "toobig"].enumerated() { note(script.time("read", e), 0.7, [38, 33, 26][i], .square, 0.12, decay: 5) }
-        note(script.time("clock", "exact"), 0.6, 93, .sine, 0.12, decay: 6)
-        for i in 0..<3 { note(script.time("onair", "live") + Double(i) * 0.07, 0.5, [74, 78, 81][i], .square, 0.05, decay: 5) }
-        noise(script.time("finale", "slam"), 1.4, 0.4, decay: 4, soft: 0.6)
-        note(script.time("finale", "slam"), 0.9, 38, .sine, 0.3, decay: 4, slide: -10)
+        if script.has("captions") { for e in ["en", "hi", "ru", "th", "zu", "own"] { note(script.time("captions", e), 0.3, 86, .sine, 0.08, decay: 9) } }
+        if script.has("channels") { for e in ["flip1", "flip2", "flip3"] { noise(script.time("channels", e), 0.22, 0.2, decay: 14) } }
+        if script.has("search") { for i in 0..<13 { noise(script.time("search", "type") + Double(i) * 0.085, 0.02, 0.16, decay: 120) } }
+        if script.has("speed") { for e in ["chapters", "rewind", "next", "pip"] { noise(script.time("speed", e), 0.16, 0.18, decay: 22, soft: 0.2) } }
+        if script.has("read") { for (i, e) in ["big", "bigger", "toobig"].enumerated() { note(script.time("read", e), 0.7, [38, 33, 26][i], .square, 0.12, decay: 5) } }
+        if script.has("clock") { note(script.time("clock", "exact"), 0.6, 93, .sine, 0.12, decay: 6) }
+        if script.has("onair") { for i in 0..<3 { note(script.time("onair", "live") + Double(i) * 0.07, 0.5, [74, 78, 81][i], .square, 0.05, decay: 5) } }
+        if script.has("finale") { noise(script.time("finale", "slam"), 1.4, 0.4, decay: 4, soft: 0.6) }
+        if script.has("finale") { note(script.time("finale", "slam"), 0.9, 38, .sine, 0.3, decay: 4, slide: -10) }
     }
 
     private func buffer() -> AVAudioPCMBuffer? {

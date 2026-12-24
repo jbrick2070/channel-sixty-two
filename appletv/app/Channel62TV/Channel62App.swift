@@ -30,7 +30,7 @@ struct RootView: View {
                         store.busy = false      // a waiting list goes in first, so Home selects a film that's there
                         showing = false
                         seen = true
-                        if logo != .corner { withAnimation(.snappy(duration: 0.4)) { logo = .corner } }
+                        if logo != .corner { withAnimation(UIAccessibility.isReduceMotionEnabled ? nil : .snappy(duration: 0.4)) { logo = .corner } }
                     }
                 }
             }

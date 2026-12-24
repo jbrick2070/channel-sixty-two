@@ -14,6 +14,8 @@ final class FeedStore {
     /// While somebody watches something or looks through the rows, a new catalog waits.
     @ObservationIgnored var busy = false { didSet { if !busy, let next { show(next) } } }
     @ObservationIgnored private var next: Feed?
+    /// Also a catalog that's still waiting. The intro's dial uses it, so a film that was taken off the channel isn't shown there either.
+    var latest: Feed? { next ?? feed }
     @ObservationIgnored private var asked = Date.distantPast
 
     private init() {

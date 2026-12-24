@@ -26,7 +26,9 @@ final class IntroDirector {
 
     let script: IntroScript
     let feed: Feed
-    let channels: [Channel]
+    /// The dial as it is on the web right now. Everything else in the show comes from the catalog in the app.
+    @ObservationIgnored private(set) var dialFeed: Feed
+    @ObservationIgnored private(set) var stations: [Dial.Station]
     let index: CaptionIndex?
     let calls = HomeCalls()
     let calm = UIAccessibility.isReduceMotionEnabled
@@ -78,8 +80,9 @@ final class IntroDirector {
         guard let script = IntroScript.load(), let first = script.demos.first else { return nil }
         self.script = script
         self.feed = feed
-        channels = Channel.all(in: feed)
-        index = CaptionIndex()
+        dialFeed = feed
+        stations = Dial.stations(in: feed)
+        index = script.has("search") ? CaptionIndex() : nil      // reading 28,000 lines takes a moment
         demo = first
         script.problems.forEach { print("INTRO SCRIPT:", $0) }
     }
@@ -114,8 +117,10 @@ final class IntroDirector {
         await captions.prepare(self)
         music = await sound
         guard !ended else { return }      // the viewer has left already
+        dialFeed = FeedStore.shared.latest ?? feed
+        stations = Dial.stations(in: dialFeed)
         // Everything after the captions gets ready while the show is already running.
-        let later: [any IntroDemo] = [onAir, channelsDemo, search, list, speed, ask, together, resume, finale]
+        let later = script.demos.filter { $0.id != "captions" }.compactMap { performer($0.id) }
         time = from
         songTime = script.songTime(at: from)
         preparing = later.map { demo in Task { await demo.prepare(self) } }
@@ -219,7 +224,7 @@ final class IntroDirector {
         return text
             .replacingOccurrences(of: "{clips}", with: calls.clipsLine)
             .replacingOccurrences(of: "{languages}", with: "\(feed.captionLanguageCount)")
-            .replacingOccurrences(of: "{channels}", with: "\(channels.count)")
+            .replacingOccurrences(of: "{channels}", with: "\(stations.count)")
             .replacingOccurrences(of: "{offset}", with: known ? "your apple tv is \(off.formatted()) ms off." : "line's busy. using our own watch.")
             .replacingOccurrences(of: "{early}", with: !known ? "I'LL TRY THE SPEAKING CLOCK." : off < 50 ? "NAILED IT." : clock.offset > 0 ? "I KNEW IT. I'M LATE." : "I KNEW IT. I'M EARLY.")
     }

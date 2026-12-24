@@ -52,11 +52,11 @@ final class ClockDemo: IntroDemo {
     }
 }
 
-// MARK: Always-on channels
+// MARK: The dial
 
 @MainActor @Observable
 final class ChannelsDemo: IntroDemo {
-    struct Tuned: Identifiable { let channel: Channel; let film: Film; let position: Double; let reel: Reel; var start = 0.0; var id: Int { channel.number } }
+    struct Tuned: Identifiable { let mhz: Double; let channel: Channel; let film: Film; let position: Double; let reel: Reel; var start = 0.0; var id: String { "\(mhz) \(film.id)" } }
     private(set) var tuned: [Tuned] = []
     private(set) var current = 0
     @ObservationIgnored private var streaming = false
@@ -65,20 +65,22 @@ final class ChannelsDemo: IntroDemo {
     @ObservationIgnored private var flippedAt = 0.0
     @ObservationIgnored private var startedFrom = 0.0
 
-    /// Tunes three channels to the second they'll be at when the viewer flips to them.
+    /// Tunes three stations of the dial to the second they'll be at when the viewer turns to them.
     func prepare(_ director: IntroDirector) async {
-        let colourful = ["festival-cuts", "visual-shorts", "video-art-collection"]
-        let titles = director.feed.rows.filter { colourful.contains($0.id) }.map(\.title)
-        let picks = director.channels.filter { titles.contains($0.title) }
-        let chosen = picks.count == 3 ? picks : Array(director.channels.prefix(3))
+        let colourful = ["festival-cuts", "festival-honors", "visual-shorts"]
+        let titles = director.dialFeed.rows.filter { colourful.contains($0.id) }.map(\.title)
+        let first = director.stations.filter { titles.contains($0.channel.title) }
+        let others = director.stations.filter { !titles.contains($0.channel.title) }
         var live: [Tuned] = []
-        for (i, channel) in chosen.enumerated() {
-            let moment = director.date(of: "flip\(i + 1)", in: "channels").addingTimeInterval(AtomicClock.shared.offset)
-            guard let on = channel.onNow(at: moment) else { continue }
+        for station in first + others where live.count < 3 {
+            let channel = station.channel
+            let moment = director.date(of: "flip\(live.count + 1)", in: "channels").addingTimeInterval(AtomicClock.shared.offset)
+            // Nothing in the intro flashes, so a film with that warning isn't shown here.
+            guard let on = channel.onNow(at: moment), !on.film.flashes else { continue }
             let reel = Reel(url: Offline.pretend ? URL(string: "https://offline.invalid/playlist.m3u8")! : on.film.stream)
-            reel.player.currentItem?.preferredMaximumResolution = CGSize(width: 1920, height: 1080)
-            reel.player.currentItem?.preferredForwardBufferDuration = 6
-            live.append(Tuned(channel: channel, film: on.film, position: on.position, reel: reel))
+            reel.player.currentItem?.preferredMaximumResolution = CGSize(width: 1280, height: 720)      // they must be here within seconds
+            reel.player.currentItem?.preferredForwardBufferDuration = 3
+            live.append(Tuned(mhz: station.mhz, channel: channel, film: on.film, position: on.position, reel: reel))
         }
         tuned = await clips(for: live, director)
         // A seek on a slow line can take forever, so the streams have a deadline and nobody waits for them longer.
@@ -95,14 +97,15 @@ final class ChannelsDemo: IntroDemo {
         }
     }
 
-    /// Without internet, the same demo runs with films that are in the app.
+    /// Without internet, or on a slow line, the same demo runs with films that are in the app, each on its own station.
     private func clips(for live: [Tuned], _ director: IntroDirector) async -> [Tuned] {
-        let films = director.feed.rows.flatMap(\.films)
+        let films = director.dialFeed.rows.flatMap(\.films)
         var spare: [Tuned] = []
         for (t, (clip, id, start)) in zip(live, [("clip-golden-preview", "golden-gate-glide", 78.0), ("clip-penguin", "art-deja-vu", 29.0), ("clip-snake", "art-year-of-the-snake", 96.0)]) {
             guard let film = films.first(where: { $0.id == id }), let reel = Reel(clip: clip) else { continue }
             await reel.cue(at: 0)
-            spare.append(Tuned(channel: t.channel, film: film, position: start, reel: reel, start: start))
+            let home = director.stations.first { $0.channel.films.contains { $0.id == id } }
+            spare.append(Tuned(mhz: home?.mhz ?? t.mhz, channel: home?.channel ?? t.channel, film: film, position: start, reel: reel, start: start))
         }
         return spare
     }
@@ -117,14 +120,14 @@ final class ChannelsDemo: IntroDemo {
         startedFrom = reel.seconds
         self.landed = landed
         reel.roll()
-        withAnimation(.snappy(duration: 0.22)) { current = next }
+        withAnimation(UIAccessibility.isReduceMotionEnabled ? nil : .snappy(duration: 0.22)) { current = next }
     }
 
     /// The flip has landed once the new channel's picture is moving.
     func tick(_ time: Double) {
         guard let landed, tuned.indices.contains(current), tuned[current].reel.seconds > startedFrom else { return }
         self.landed = nil
-        landed(streaming ? String(format: "swipe to picture: %.0f ms", (CACurrentMediaTime() - flippedAt) * 1000) : "no internet: films from the app")
+        landed(streaming ? String(format: "turn to picture: %.0f ms", (CACurrentMediaTime() - flippedAt) * 1000) : "films from the app")
     }
 
     func end() { tuned.forEach { $0.reel.pause() } }
@@ -461,7 +464,7 @@ final class ReadDemo: IntroDemo {
     private(set) var step = 0
     func prepare(_ director: IntroDirector) async {}
     func begin(_ event: String, landed: @escaping @MainActor (String?) -> Void) {
-        withAnimation(.snappy(duration: 0.3)) { step = ["big": 0, "bigger": 1, "toobig": 2][event] ?? step }
+        withAnimation(UIAccessibility.isReduceMotionEnabled ? nil : .snappy(duration: 0.3)) { step = ["big": 0, "bigger": 1, "toobig": 2][event] ?? step }
         landed(nil)
     }
 }

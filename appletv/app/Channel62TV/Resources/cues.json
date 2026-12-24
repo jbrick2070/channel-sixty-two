@@ -1,43 +1,22 @@
 {
  "demos": [
-  { "id": "handshake", "beats": 16, "title": "",
+  { "id": "handshake", "beats": 18, "title": "",
     "events": [ {"name":"syn","beat":0}, {"name":"hello","beat":4}, {"name":"clips","beat":8}, {"name":"checksum","beat":11} ],
     "chat": [ {"who":"62","on":"syn","text":"SYN"}, {"who":"half","on":"hello","text":"HELLO WORLD!! I'M THE ½!!"},
               {"who":"62","on":"clips","text":"{clips}"}, {"who":"half","on":"checksum","text":"CHECKSUM? I BARELY KNOW 'UM. ACK."} ],
     "code": [ {"on":"syn","snippet":"song","line":"return beats[i]"}, {"on":"clips","snippet":"checksum","line":"if real == sum"} ] },
 
-  { "id": "onair", "beats": 16, "title": "Live",
-    "events": [ {"name":"listen","beat":0}, {"name":"live","beat":8}, {"name":"itself","beat":12} ],
-    "chat": [ {"who":"62","on":"listen","text":"listening for a signal."}, {"who":"half","on":"live","text":"WE'RE LIVE?! I'M NOT WEARING PIXELS!"}, {"who":"62","on":"itself","text":"on air. by itself."} ],
-    "code": [ {"on":"listen","snippet":"onair","line":"cards.insert("} ] },
-
-  { "id": "channels", "beats": 18, "title": "Always-on channels",
-    "events": [ {"name":"flip1","beat":0}, {"name":"flip2","beat":8,"lead":0.05}, {"name":"flip3","beat":12,"lead":0.05} ],
-    "chat": [ {"who":"62","on":"flip1","text":"{channels} channels. same second for everyone."}, {"who":"half","on":"flip1","text":"NOTHING'S ON."},
+  { "id": "channels", "beats": 16, "title": "Turn the dial",
+    "events": [ {"name":"flip1","beat":0}, {"name":"flip2","beat":6,"lead":0.05}, {"name":"flip3","beat":10,"lead":0.05} ],
+    "chat": [ {"who":"62","on":"flip1","text":"{channels} stations. same second for everyone."}, {"who":"half","on":"flip1","text":"NOTHING'S ON."},
               {"who":"half","on":"flip2","text":"NOTHING'S ON."}, {"who":"half","on":"flip3","text":"OOH! DON'T TOUCH IT!"} ],
     "code": [ {"on":"flip1","snippet":"channels","line":"if position < length"} ] },
 
-  { "id": "clock", "beats": 16, "title": "Exact time",
+  { "id": "clock", "beats": 22, "title": "Exact time",
     "events": [ {"name":"dial","beat":0}, {"name":"hold","beat":3}, {"name":"wrong","beat":7}, {"name":"exact","beat":11}, {"name":"early","beat":13} ],
     "chat": [ {"who":"half","on":"dial","text":"HELLO, ATOMIC ENERGY AGENCY?"}, {"who":"half","on":"hold","text":"♪ THEY PUT ME ON HOLD ♪"},
               {"who":"62","on":"wrong","text":"wrong atoms. please stop calling them."}, {"who":"62","on":"exact","text":"{offset}"}, {"who":"half","on":"early","text":"{early}"} ],
     "code": [ {"on":"dial","snippet":"atomic","line":"line.send("}, {"on":"exact","snippet":"atomic","line":"let offset = "} ] },
-
-  { "id": "search", "beats": 16, "title": "Find any line",
-    "events": [ {"name":"type","beat":0}, {"name":"open","beat":4}, {"name":"reply","beat":11,"lead":0.12} ],
-    "chat": [ {"who":"half","on":"type","text":"LEMME TYPE."}, {"who":"62","on":"open","text":"two words. the exact second."}, {"who":"half","on":"reply","text":"YES! NICE BACKGROUND!"} ],
-    "code": [ {"on":"type","snippet":"search","line":"while let found = memmem"} ] },
-
-  { "id": "list", "beats": 16, "title": "Your own list",
-    "events": [ {"name":"mine","beat":0}, {"name":"hush","beat":4}, {"name":"switch","beat":11}, {"name":"nights","beat":13} ],
-    "chat": [ {"who":"62","on":"mine","text":"my list."}, {"who":"half","on":"hush","text":"SHHH! THIS IS A LIBRARY!"}, {"who":"62","on":"switch","text":"…your list."}, {"who":"half","on":"nights","text":"ALL AFTER MIDNIGHT. IT'S RESEARCH."} ],
-    "code": [ {"on":"mine","snippet":"list","line":"viewer = "} ] },
-
-  { "id": "speed", "beats": 14, "title": "",
-    "events": [ {"name":"chapters","beat":0}, {"name":"rewind","beat":4}, {"name":"next","beat":7}, {"name":"pip","beat":10} ],
-    "chat": [ {"who":"62","on":"chapters","text":"chapters."}, {"who":"half","on":"chapters","text":"WAIT."}, {"who":"62","on":"rewind","text":"rewind."}, {"who":"half","on":"rewind","text":"WAIT."},
-              {"who":"62","on":"next","text":"next."}, {"who":"half","on":"next","text":"WAIT."}, {"who":"62","on":"pip","text":"picture in picture."}, {"who":"half","on":"pip","text":"i'm tiny."} ],
-    "code": [ {"on":"chapters","snippet":"speed","line":"seek(to: chapter"}, {"on":"rewind","snippet":"speed","line":"maker.image(at:"}, {"on":"next","snippet":"speed","line":"playImmediately("}, {"on":"pip","snippet":"speed","line":"inCorner"} ] },
 
   { "id": "captions", "beats": 16, "title": "Captions",
     "events": [ {"name":"en","beat":0}, {"name":"hi","beat":2,"lead":0.1}, {"name":"ru","beat":4,"lead":0.1}, {"name":"th","beat":6,"lead":0.1}, {"name":"zu","beat":8,"lead":0.1}, {"name":"own","beat":12,"lead":0.1} ],
@@ -46,26 +25,10 @@
               {"who":"62","on":"own","text":"{languages} languages on this channel."}, {"who":"half","on":"own","text":"HELLO AGAIN!"} ],
     "code": [ {"on":"en","snippet":"captions","line":"item.select("} ] },
 
-  { "id": "read", "beats": 12, "title": "Easy to read",
-    "events": [ {"name":"big","beat":0}, {"name":"bigger","beat":4}, {"name":"toobig","beat":8} ],
+  { "id": "read", "beats": 18, "title": "Easy to read",
+    "events": [ {"name":"big","beat":0}, {"name":"bigger","beat":4}, {"name":"toobig","beat":10} ],
     "chat": [ {"who":"half","on":"big","text":"BIG."}, {"who":"half","on":"bigger","text":"BIGGER."}, {"who":"half","on":"toobig","text":"TOO BIG."}, {"who":"62","on":"toobig","text":"or just listen."} ],
     "code": [ {"on":"big","snippet":"read","line":"dynamicTypeSize"} ] },
-
-  { "id": "ask", "beats": 14, "title": "Just ask",
-    "events": [ {"name":"preview","beat":0}, {"name":"speak","beat":3}, {"name":"open","beat":7}, {"name":"angel","beat":10} ],
-    "chat": [ {"who":"half","on":"speak","text":"“PLAY GOLDEN GATE GLIDE ON CHANNEL 62.”"}, {"who":"62","on":"open","text":"found it."}, {"who":"half","on":"angel","text":"VOICE OF AN ANGEL. AN 8-BIT ANGEL."} ],
-    "code": [ {"on":"preview","snippet":"ask","line":"first(where:"} ] },
-
-  { "id": "together", "beats": 12, "title": "Watch together",
-    "events": [ {"name":"play","beat":0}, {"name":"pause","beat":8,"hold":1.6}, {"name":"go","beat":8} ],
-    "chat": [ {"who":"62","on":"play","text":"two homes. one film."}, {"who":"half","on":"pause","text":"SNACK BREAK!"}, {"who":"62","on":"go","text":"you paused everyone."} ],
-    "code": [ {"on":"play","snippet":"together","line":"coordinate(using:"}, {"on":"pause","snippet":"together","line":"theirs?.player.pause()"} ] },
-
-  { "id": "resume", "beats": 12, "title": "Resume in another room",
-    "events": [ {"name":"boast","beat":0}, {"name":"crash","beat":5,"hold":1.0}, {"name":"resume","beat":5}, {"name":"finish","beat":8} ],
-    "chat": [ {"who":"half","on":"boast","until":"crash","text":"I NEVER CRASH. I'M THE RELIABLE HA"}, {"who":"62","on":"resume","text":"resume. other room."},
-              {"who":"half","on":"finish","text":"…LF OF THIS CHANNEL."} ],
-    "code": [ {"on":"boast","snippet":"resume","line":"store.set("}, {"on":"resume","snippet":"resume","line":"store.double("} ] },
 
   { "id": "finale", "beats": 28, "title": "",
     "events": [ {"name":"song","beat":0}, {"name":"which","beat":8}, {"name":"slam","beat":14}, {"name":"metoo","beat":17}, {"name":"ack","beat":22}, {"name":"home","beat":24} ],

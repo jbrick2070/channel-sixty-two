@@ -13,6 +13,8 @@ struct Film: Identifiable, Hashable, Sendable {
     let seconds: Double?
     let captions: [CaptionTrack]
     var captionLanguages: [String] { captions.map(\.code) }
+    /// The feed says so at the start of the description.
+    var flashes: Bool { summary.hasPrefix("Contains flashing light") }
 }
 
 /// One caption file of a film.
@@ -52,6 +54,10 @@ struct Feed: Equatable, Sendable {
     }
     // intro:end
 
+    /// Not on Apple TV for now. The feed can change that for any film,
+    /// without a new version of the app: "appleTV": true shows it, "appleTV": false hides it.
+    static let waiting: Set<String> = ["otr-wotw-1938", "otr-earthsearch-ep1", "otr-making-of-earthsearch", "otr-buck-rogers-1939"]
+
     /// "Channel Sixty-Two (We Like You!)", the station's own music video.
     static let ourSong = "ch62-we-like-you"
 
@@ -72,7 +78,7 @@ struct Feed: Equatable, Sendable {
 private extension Film {
     init?(raw: RawItem) {
         // "pkg:/" addresses exist only inside the Roku package, and some titles are played with a Roku's remote.
-        guard raw.playAlong != true, raw.liveShow != true, let stream = raw.streamUrl.flatMap(URL.init(string:)), stream.scheme == "https",
+        guard raw.appleTV ?? !Feed.waiting.contains(raw.id), raw.playAlong != true, raw.liveShow != true, let stream = raw.streamUrl.flatMap(URL.init(string:)), stream.scheme == "https",
               let title = raw.title, !title.isEmpty else { return nil }
         self.init(
             id: raw.id, title: title, summary: raw.description ?? "", language: raw.language ?? "",
@@ -104,7 +110,7 @@ private struct RawItem: Decodable {
     let id: String
     let title, description, language, category, streamUrl, posterUrl, durationLabel: String?
     let durationSeconds: Double?
-    let playAlong, liveShow: Bool?
+    let playAlong, liveShow, appleTV: Bool?
     let subtitleTracks: [Skippable<RawTrack>]?
 }
 

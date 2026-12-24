@@ -29,7 +29,7 @@ struct LyricsView: View {
         let script = director.script, happened = director.happened, calm = director.calm
         var look = Look()
         func since(_ event: String) -> Double { happened.contains(event) ? show - script.time(director.demo.id, event) : -1 }
-        func ease(_ t: Double, _ length: Double) -> Double { let p = min(1, max(0, t / length)); return p * p * (3 - 2 * p) }
+        func ease(_ t: Double, _ length: Double) -> Double { let p = calm ? (t >= 0 ? 1 : 0) : min(1, max(0, t / length)); return p * p * (3 - 2 * p) }
         switch director.demo.id {
         case "handshake": look.noise = !calm
         case "search": if happened.contains("open") { look.hop = 8 }      // stays below the film's own captions

@@ -33,7 +33,7 @@ struct IntroView: View {
             // The giant 62½ on the card becomes the small one in the corner, and stays.
             if happened.contains("home") {
                 handOver(director)
-                withAnimation(director?.calm == true ? .easeOut(duration: 0.3) : .spring(duration: 0.75, bounce: 0.15)) { logo = .corner }
+                withAnimation(director?.calm == true ? nil : .spring(duration: 0.75, bounce: 0.15)) { logo = .corner }
             } else if happened.contains("ack") {
                 logo = .card
             } else if happened.contains("slam") {

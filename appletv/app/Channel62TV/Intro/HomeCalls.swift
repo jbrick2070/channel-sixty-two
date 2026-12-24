@@ -52,7 +52,8 @@ final class HomeCalls {
         #if targetEnvironment(simulator)
         set("Apple", "simulator copy, not from the store")
         #else
-        if case .verified? = try? await AppTransaction.shared { set("Apple", "genuine copy") } else { set("Apple", "not from the store", failed: true) }
+        guard let answer = try? await AppTransaction.shared else { return set("Apple", nil) }
+        if case .verified = answer { set("Apple", "genuine copy") } else { set("Apple", "not from the store", failed: true) }
         #endif
     }
 
