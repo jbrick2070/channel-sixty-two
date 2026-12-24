@@ -4942,6 +4942,26 @@
           "title": "Data Media Machine",
           "items": [
             {
+              "id": "santa-s-route-around-the-world",
+              "title": "Santa's Route Around the World",
+              "category": "DATA MEDIA MACHINE",
+              "language": "English",
+              "description": "Follow the gift-bringers west along midnight, from Samoa to Hawaii: 54 stops, one minute each, on real streets, weather and satellite pictures. The sleigh is drawn in. A story on real data, not a live view. Made with Data Media Machine. Data: GeoNames, Open-Meteo, OpenStreetMap, NASA GIBS, CIRA / NOAA, Natural Earth and others, named in the film.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2c543f0b-d9b0-4f1b-a5d9-cf23af05d46b/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2c543f0b-d9b0-4f1b-a5d9-cf23af05d46b/thumbnail.jpg",
+              "durationLabel": "54:34",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2c543f0b-d9b0-4f1b-a5d9-cf23af05d46b/en.srt"
+                }
+              ]
+            },
+            {
               "id": "dmm-dmm-los-angeles",
               "title": "Data Media Machine: Los Angeles, California",
               "language": "English",
