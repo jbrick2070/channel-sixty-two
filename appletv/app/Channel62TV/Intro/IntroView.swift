@@ -15,18 +15,8 @@ struct IntroView: View {
     var body: some View {
         ZStack(alignment: .topLeading) {
             Color.black
-            if let director {
-                CodeRain(director: director)
-                if !director.wide || director.demo.id == "handshake" {
-                    // Quieter code behind the chat.
-                    LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black.opacity(0.72), location: 0.35), .init(color: .black.opacity(0.82), location: 1)], startPoint: .top, endPoint: .bottom)
-                        .frame(width: 1920, height: 260).offset(y: 820)
-                }
-                if director.demo.id == "finale" { FinaleView(director: director) }
-                stage(director)
-                Voices(director: director)
-                LyricsView(director: director)
-            }
+            if let director { show(director).dynamicTypeSize(.large) }      // a timed show, like a film: its text has one size
+            if let director, director.demo.id != "finale" { SkipHint() }
             AnyPress { finish() }.frame(width: 1, height: 1)
         }
         .frame(width: 1920, height: 1080)
@@ -51,6 +41,19 @@ struct IntroView: View {
             }
         }
         .onChange(of: director?.ended) { _, ended in if ended == true, !leaving || skipped { onEnd() } }
+    }
+
+    @ViewBuilder private func show(_ director: IntroDirector) -> some View {
+        CodeRain(director: director)
+        if !director.wide || director.demo.id == "handshake" {
+            // Quieter code behind the chat.
+            LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black.opacity(0.72), location: 0.35), .init(color: .black.opacity(0.82), location: 1)], startPoint: .top, endPoint: .bottom)
+                .frame(width: 1920, height: 260).offset(y: 820)
+        }
+        if director.demo.id == "finale" { FinaleView(director: director) }
+        stage(director)
+        Voices(director: director)
+        LyricsView(director: director)
     }
 
     /// Home works as soon as it can be seen. The last notes of the song play on.
@@ -166,12 +169,20 @@ private struct Voices: View {
                 }
                 .frame(width: 1760, height: 88).offset(x: 80, y: 948)
             }
-            Text("Press any button to skip")
-                .font(.system(size: 23, weight: .medium)).foregroundStyle(.white.opacity(0.75)).shadow(color: .black, radius: 4)
-                .frame(width: 1920).offset(y: 1040)
-                .opacity(director.demo.id == "finale" ? 0 : 1)
         }
         .frame(width: 1920, height: 1080, alignment: .topLeading)
+    }
+}
+
+/// Under the chat. Large text doesn't fit there, so then it's at the top.
+private struct SkipHint: View {
+    @Environment(\.dynamicTypeSize) private var type
+    var body: some View {
+        Text("Press any button to skip").grows(23, .medium).foregroundStyle(.white)
+            .padding(.horizontal, 16).padding(.vertical, 2)
+            .background(.black.opacity(0.62), in: .capsule)
+            .padding(type.isAccessibilitySize ? 24 : 9)
+            .frame(width: 1920, height: 1080, alignment: type.isAccessibilitySize ? .top : .bottom)
     }
 }
 
@@ -192,7 +203,13 @@ private struct Speaking: ViewModifier {
 /// Every press on the remote ends the intro. A swipe doesn't.
 private struct AnyPress: UIViewRepresentable {
     let action: () -> Void
-    func makeUIView(context: Context) -> Catcher { let view = Catcher(); view.action = action; return view }
+    func makeUIView(context: Context) -> Catcher {
+        let view = Catcher()
+        view.action = action
+        view.isAccessibilityElement = true
+        view.accessibilityLabel = String(localized: "The intro is playing. Press any button to skip it.")
+        return view
+    }
     func updateUIView(_ view: Catcher, context: Context) { view.action = action }
 
     final class Catcher: UIView {
@@ -216,6 +233,9 @@ private struct AnyPress: UIViewRepresentable {
             super.willMove(toWindow: new)
             for one in [ear, back] { one.view?.removeGestureRecognizer(one); new?.addGestureRecognizer(one) }
         }
+        // VoiceOver keeps the button presses for itself and calls these.
+        override func accessibilityActivate() -> Bool { action(); return true }
+        override func accessibilityPerformEscape() -> Bool { action(); return true }
         @objc private func left() { action() }
         @objc private func pressed() { if ear.state == .began { action() } }
     }

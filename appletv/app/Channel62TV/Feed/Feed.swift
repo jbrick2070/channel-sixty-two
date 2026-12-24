@@ -11,7 +11,18 @@ struct Film: Identifiable, Hashable, Sendable {
     let poster: URL?
     let lengthLabel: String
     let seconds: Double?
-    let captionLanguages: [String]
+    let captions: [CaptionTrack]
+    var captionLanguages: [String] { captions.map(\.code) }
+}
+
+/// One caption file of a film.
+struct CaptionTrack: Hashable, Sendable {
+    let url: URL
+    let label: String
+    /// The feed calls both kinds of written Chinese the same. The file's name tells them apart.
+    var code: String { url.deletingPathExtension().lastPathComponent }
+    /// The language's official short name, as Apple's player wants it.
+    var tag: String { ["zh": "zh-Hans", "zht": "zh-Hant"][code] ?? (code == "es" && label.contains("(MX)") ? "es-MX" : code) }
 }
 
 struct FilmRow: Identifiable, Hashable, Sendable {
@@ -20,7 +31,7 @@ struct FilmRow: Identifiable, Hashable, Sendable {
     let films: [Film]
 }
 
-struct Feed: Sendable {
+struct Feed: Equatable, Sendable {
     let rows: [FilmRow]
 
     var filmCount: Int { rows.reduce(0) { $0 + $1.films.count } }
@@ -33,7 +44,7 @@ struct Feed: Sendable {
     /// Reads the feed item by item. One bad entry is skipped; the rest still loads.
     init(json data: Data) throws {
         let raw = try JSONDecoder().decode(RawFeed.self, from: data)
-        let all = (raw.sections ?? []).flatMap { $0.rows ?? [] }.compactMap { row -> FilmRow? in
+        let all = (raw.sections ?? []).compactMap(\.value).flatMap { $0.rows ?? [] }.compactMap(\.value).compactMap { row -> FilmRow? in
             let films = (row.items ?? []).compactMap(\.value).compactMap(Film.init(raw:))
             return films.isEmpty ? nil : FilmRow(id: row.id, title: row.title, films: films)
         }
@@ -67,18 +78,28 @@ private extension Film {
             id: raw.id, title: title, summary: raw.description ?? "", language: raw.language ?? "",
             category: raw.category ?? "", stream: stream,
             poster: raw.posterUrl.flatMap(URL.init(string:)).flatMap { $0.scheme == "https" ? $0 : nil },
-            lengthLabel: raw.durationLabel ?? "", seconds: raw.durationSeconds,
-            captionLanguages: (raw.subtitleTracks ?? []).compactMap(\.value).compactMap {
-                $0.url.map { (($0 as NSString).lastPathComponent as NSString).deletingPathExtension }
+            lengthLabel: raw.durationLabel ?? "",
+            // From the feed alone, so every Apple TV's dial is at the same second. The label is right to the second.
+            seconds: raw.durationSeconds ?? raw.durationLabel.flatMap(Self.seconds),
+            captions: (raw.subtitleTracks ?? []).compactMap(\.value).compactMap { track in
+                track.url.flatMap(URL.init(string:)).map { CaptionTrack(url: $0, label: track.label ?? "") }
             }
         )
     }
+
+    /// "1:02:03" or "4:05"
+    static func seconds(_ label: String) -> Double? {
+        let parts = label.split(separator: ":", omittingEmptySubsequences: false).map { Double($0) }
+        guard (2...3).contains(parts.count), !parts.contains(nil) else { return nil }
+        let length = parts.reduce(0) { $0 * 60 + $1! }
+        return length > 0 ? length : nil
+    }
 }
 
-private struct RawFeed: Decodable { let sections: [RawSection]? }
-private struct RawSection: Decodable { let rows: [RawRow]? }
+private struct RawFeed: Decodable { let sections: [Skippable<RawSection>]? }
+private struct RawSection: Decodable { let rows: [Skippable<RawRow>]? }
 private struct RawRow: Decodable { let id: String; let title: String; let items: [Skippable<RawItem>]? }
-private struct RawTrack: Decodable { let url: String? }
+private struct RawTrack: Decodable { let url, label: String? }
 private struct RawItem: Decodable {
     let id: String
     let title, description, language, category, streamUrl, posterUrl, durationLabel: String?

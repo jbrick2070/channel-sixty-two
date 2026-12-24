@@ -1,4 +1,4 @@
-# Channel 62 1/2 for Apple TV: the intro
+# Channel 62 for Apple TV: the intro
 
 **Built on 2026-12-22 and running in the Apple TV simulator.** It hasn't run on a real Apple TV yet. The app is in `appletv/app`.
 

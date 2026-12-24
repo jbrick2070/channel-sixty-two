@@ -229,12 +229,20 @@ final class Dial {
 
     func onNow(_ i: Int) -> Channel.OnNow? { stations.indices.contains(i) ? stations[i].channel.onNow(at: AtomicClock.shared.now) : nil }
 
-    /// The dial in words, for VoiceOver.
-    var spoken: String {
-        let number = String(format: "%.2f", nearestStop(wish)), signal = silent ? ". No signal" : ""
-        switch chosen {
-        case .station(let i): return "\(number) megahertz. \(stations[i].channel.title). \(onNow(i)?.film.title ?? "")\(signal)"
-        case .half(let i): return "\(number) megahertz. Two films at once: \(onNow(i)?.film.title ?? "") and \(onNow(i + 1)?.film.title ?? "")\(signal)"
-        }
+    /// "On air now, 3:12 of 8:40"
+    func onAir(_ i: Int) -> String {
+        func clock(_ seconds: Double) -> String { Duration.seconds(seconds.rounded()).formatted(.time(pattern: seconds >= 3600 ? .hourMinuteSecond : .minuteSecond)) }
+        return onNow(i).map { String(localized: "On air now, \(clock($0.position)) of \(clock($0.film.seconds ?? 0))") } ?? ""
     }
+
+    /// For VoiceOver, on every turn: only the station and the film.
+    var spoken: String {
+        let what = switch chosen {
+        case .station(let i): [Words.of(stations[i].channel.title), onNow(i)?.film.title ?? ""]
+        case .half(let i): [String(localized: "Two films at once: \(onNow(i)?.film.title ?? "") and \(onNow(i + 1)?.film.title ?? "")")]
+        }
+        return (what + (silent ? [String(localized: "No signal")] : [])).joined(separator: ". ")
+    }
+    /// Its name for VoiceOver, said when the dial opens.
+    var spokenName: String { String(localized: "Dial") + " " + Words.megahertz(nearestStop(wish)) }
 }

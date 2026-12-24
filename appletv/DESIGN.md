@@ -1,6 +1,6 @@
-# Channel 62 1/2 for Apple TV: design
+# Channel 62 for Apple TV: design
 
-Written 2026-12-22 against Apple's current [tvOS design guidelines](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos). Nothing here is built yet.
+Written 2026-12-22 against Apple's current [tvOS design guidelines](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos). What's built by now is in [SPRINTS.md](SPRINTS.md) and [FEATURE_MATRIX.md](FEATURE_MATRIX.md).
 
 ## Vision
 
@@ -241,7 +241,7 @@ The word CHANNEL and the seven small symbols are left out. Apple advises against
 
 ## Accessibility
 
-- VoiceOver reads a card as one sentence: "The Doorbell Under Fifth Avenue. 35 minutes. English. Captions in English. Button."
+- VoiceOver stays short: "The Doorbell Under Fifth Avenue, 35 minutes. Button." A short description follows only after a pause; a long one is under More Content.
 - The live badge is read as "On air now", and never shown by colour alone.
 - All text follows the Larger Text setting. Cards grow taller instead of cutting titles off.
 - Titles in other scripts (Greek, Cyrillic) carry their language so VoiceOver pronounces them correctly.

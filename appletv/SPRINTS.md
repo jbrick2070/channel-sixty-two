@@ -1,6 +1,6 @@
-# Channel 62 1/2 for Apple TV: sprint backlog
+# Channel 62 for Apple TV: sprint backlog
 
-Written 2026-12-22. **Nobody has built or run any of this yet**, except the caption test in `spikes/caption-wrapper/`.
+Written 2026-12-22. **Most of this isn't built yet.** Built so far, and run only in the simulator: the intro, the dial, the feed from the web (part of ATV-102), captions in Apple's player (ATV-103, ATV-306), the menus in nine languages (ATV-304), accessibility for Home and the dial (part of ATV-404) and the icon (ATV-405).
 
 ## How to read this
 
@@ -139,6 +139,8 @@ Done when: tests cover today's real feed (224 entries), a feed with one bad entr
 Depends on: ATV-001
 
 ### ATV-103 Player with captions · 5 points · **TV**
+**Built 2026-12-23, without ATV-101:** the app makes the playlists itself (ARCHITECTURE.md section 5, option d). Still open: the checks on a real Apple TV, the note when captions are missing, and scrubbing pictures.
+
 *As a viewer, I want to pick my caption language in Apple's own menu.*
 
 Build: `Channel62Kit/Playback` around `AVPlayerViewController`; the generated playlist first, Bunny's plain stream after 8 s (starting value). Captions sit on the dial's deep purple box (`Theme.captionBox`, through `textStyleRules`), unless the viewer has a caption style of their own.
@@ -243,6 +245,7 @@ Done when: a 30-minute private test ran on the staging feed, the delay from came
 Depends on: ATV-301
 
 ### ATV-304 The app in seven languages · 5 points · Sim
+**Built 2026-12-23** in English, Spanish, French, German, Italian, Brazilian Portuguese, Polish, Japanese and Simplified Chinese. One Spanish and one French for everyone.
 *As a viewer in Montréal or São Paulo, I want buttons in my language.*
 Build: one String Catalog. Bring over the matching translations from `src/locale/`. Write proper plural forms.
 Done when: German, English, Spanish (Spain, Mexico), French (Canada), Italian and Portuguese (Brazil) have no missing text; the German screens don't cut words off; a native speaker or second model has checked each language.
@@ -280,11 +283,14 @@ Done when: two Apple TV users have separate Continue Watching rows; Top Shelf fo
 Depends on: ATV-402
 
 ### ATV-404 Accessibility · 5 points · **TV**
+**Built 2026-12-23 for the screens there are.** Still open: a real Apple TV, a person who uses VoiceOver, and films with a spoken description, which Apple's Audio Descriptions box needs.
 *As a blind or low-vision viewer, I want to use the whole app.*
 Done when: every screen can be used with VoiceOver and the screen covered; Larger Text cuts nothing off; Reduce Motion, Increase Contrast and Bold Text are respected; Xcode's accessibility check reports no errors.
 Depends on: ATV-201, ATV-205
 
 ### ATV-405 Icon and still image · 3 points · **TV**
+**Built 2026-12-23:** four layers and both Top Shelf pictures, made by `scripts/icon/make.py`. Still open: the check on a real Apple TV and Jeffrey's approval.
+
 *As a viewer, I want to spot the channel from across the room.*
 Build: the three-layer icon and the 2320x720 pt image from DESIGN.md, made from `assets/source/`.
 Done when: the icon tilts with depth on a real TV, and Jeffrey approves both.

@@ -39,7 +39,7 @@
  "feed": [
   "    init(json data: Data) throws {",
   "        let raw = try JSONDecoder().decode(RawFeed.self, from: data)",
-  "        let all = (raw.sections ?? []).flatMap { $0.rows ?? [] }.compactMap { row -> FilmRow? in",
+  "        let all = (raw.sections ?? []).compactMap(\\.value).flatMap { $0.rows ?? [] }.compactMap(\\.value).compactMap { row -> FilmRow? in",
   "            let films = (row.items ?? []).compactMap(\\.value).compactMap(Film.init(raw:))",
   "            return films.isEmpty ? nil : FilmRow(id: row.id, title: row.title, films: films)",
   "        }",

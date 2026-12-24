@@ -37,8 +37,7 @@ final class HomeCalls {
     }
 
     private func catalog() async {
-        let url = URL(string: "https://jbrick2070.github.io/channel-sixty-two/feed-v2.json")!
-        guard let (data, _, ms) = await Trip.get(url), let feed = try? Feed(json: data) else { return set("GitHub", nil) }
+        guard let (data, _, ms) = await Trip.get(FeedStore.address), let feed = await Task.detached(operation: { try? Feed(json: data) }).value else { return set("GitHub", nil) }
         set("GitHub", "\(ms) ms   \(feed.filmCount) films listed")
     }
 

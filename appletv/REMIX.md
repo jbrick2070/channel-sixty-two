@@ -57,6 +57,7 @@ Paths start at `appletv/app/Channel62TV/`.
 | 62's letters | `Voices` in `Intro/IntroView.swift` |
 | The hopping marigold (a heart? a star?) | `marigold` in `Intro/LyricsView.swift` |
 | Everything the two characters say | `"text"` in `Resources/cues.json` |
+| Every button and description, in nine languages | `languages/`, then run `node appletv/scripts/make-languages.mjs --check`. It names what still needs a translation |
 | How each demo is drawn | `Intro/DemoViews.swift` |
 | How two films mix, the snow and the picture's edges | `Dial/Bleed.metal` |
 | The dial's numbers, scale and hints | `Dial/DialView.swift` |
@@ -67,6 +68,7 @@ Paths start at `appletv/app/Channel62TV/`.
 |---|---|
 | Name under the app's icon | `INFOPLIST_KEY_CFBundleDisplayName` in the Xcode project. Change `PRODUCT_BUNDLE_IDENTIFIER` too |
 | The dial's stations | Nothing to do: every row in `feed.json` with at least 30 minutes of film becomes one. The film named in `Feed.ourSong` gets 62.5, then rows fill up from the middle: 62.6, 62.4, 62.7 and so on. Only ten rows fit, so an eleventh has no station; its films are still on Home |
+| App icon | `scripts/icon/`: `shapes.py` draws the outlines, `scene.py` lights them in Blender, `make.py` cuts the layers. Or put your own pictures into `Assets.xcassets` with Xcode |
 | Corner logo | `Resources/logo.png`, see-through, about 2.2 times as wide as it is high |
 | Card in the finale | `Resources/testcard.jpg`, and `testcard-empty.jpg` without the logo, both 1920x1080. The logo's place on it is `onCard` in `Station/StationLogo.swift` |
 | Film clips | Replace a `Resources/clip-*.mp4` with one of the same name and length, then run `node appletv/scripts/make-intro-media.mjs --sums`. `clip-manhattan` is harder: its captions in five languages are part of the demo |
@@ -76,7 +78,7 @@ Paths start at `appletv/app/Channel62TV/`.
 | What | Where |
 |---|---|
 | Song | `scripts/theme-beats.json` (when each beat falls), `scripts/theme-lyrics.txt` (when each word is sung) and the numbers at the top of `scripts/make-theme.mjs`. An AI can measure the beats with the Python library librosa. The demos are counted in beats, so they follow a new tempo |
-| Films | `Resources/feed.json`, and the catalog address in `Intro/HomeCalls.swift`. Some demos name a film, so search the code for its ID |
+| Films | Your catalog on the web, and its address in `Feed/FeedStore.swift`. The app loads it every ten minutes, so without this your films are replaced by ours. Put a copy into `Resources/feed.json` for the first start. Some demos name a film, so search the code for its ID |
 
 ## Other uses
 

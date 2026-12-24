@@ -1,6 +1,6 @@
-# Channel 62 1/2 for Apple TV: architecture
+# Channel 62 for Apple TV: architecture
 
-Written 2026-12-22. Only the feed tools (section 2) and the test code in `spikes/caption-wrapper/` are built. Facts marked UNVERIFIED still need a check.
+Written 2026-12-22. Built since then: the feed tools (section 2), loading the feed from the web (`Feed/FeedStore.swift`) and captions (section 5, `Captions/`). Facts marked UNVERIFIED still need a check.
 
 ## 1. The rule that decides everything
 
@@ -122,14 +122,30 @@ Starting values for `audioLanguage`, from today's `language` text:
 
 ## 5. Captions: the decision
 
-**Recommendation: option (a), generated playlists hosted on GitHub Pages, with our own timed caption files.** The spike measured all three routes; details are in [the spike report](spikes/caption-wrapper/README.md).
+**Changed on 2026-12-23: option (d), built.** The app writes the playlist itself, when a film opens, and serves it to Apple's player from a tiny web server inside the app (127.0.0.1, only reachable on that Apple TV). Nothing extra has to be generated or published: a new film in the feed has its captions at once. The spike had measured options (a) to (c); details are in [the spike report](spikes/caption-wrapper/README.md).
 
 | Option | Result | Decision |
 |---|---|---|
-| (a) Generated playlist pointing at Bunny's video and **our** `.vtt` with a timing header | Exact timing, system subtitle menu, correct language tags | **Use this** |
+| (a) Generated playlist pointing at Bunny's video and **our** `.vtt` with a timing header | Exact timing, system subtitle menu, correct language tags | Works, but every film needs extra files on the web. Still the way to get scrubbing pictures |
 | (a) Same, pointing at Bunny's own `.vtt` | Captions 1.44 s early | Rejected |
-| (b) Playlists built inside the app | The player refuses caption files from an in-app address, so they must be hosted anyway | Rejected: more code for no gain |
+| (b) Playlists built inside the app, handed over with `AVAssetResourceLoaderDelegate` | The player refuses caption files from an in-app address, so they must be hosted anyway | Rejected: more code for no gain |
 | (c) Drawing captions ourselves | Not tested. We'd have to rebuild the subtitle menu, the viewer's caption style, Picture in Picture and AirPlay support | Rejected |
+| **(d) Playlists built inside the app, served from 127.0.0.1** | Same result as (a). Checked 2026-12-23: all 106 films with captions open in Apple's player on the Mac with the right languages, all 233 caption files are read completely, and in the simulator a line that starts at 9.733 s is on screen at 9.75 s | **Built** |
+
+How (d) works, in `app/Channel62TV/Captions/`:
+
+- The app reads Bunny's own playlist, copies its quality levels with full addresses, and adds the spoken language and one entry per caption file. With the spoken language named, the player turns captions on by itself for a viewer who speaks another one. Someone with captions always on, whose language a film doesn't have, would get none from the player; the app then picks another of their languages, else English, else the first (`FilmPlayer.help`). It looks at what the player really chose, also when the setting changes during a film. Once the setting is no longer "always on", the player decides again.
+- Caption files are converted from the feed's `.srt` when the player asks for them. All films use one start time, 1.4375 s, because the first picture of all 144 lies between 1.433 and 1.442 s.
+- A missing caption file becomes an empty one, so the film still plays. If the player can't open our playlist within 30 s (starting value), or says it can't, the film starts from Bunny without captions.
+- The words sit on the dial's deep purple box, through a `STYLE` block in the caption file. `textStyleRules` had no effect on tvOS 27.3.
+- When the app comes back from sleep, it asks its own server for a sign of life and restarts it at the same address if there is none. UNVERIFIED on a real Apple TV.
+- Whoever picked another caption style in the Apple TV's Settings gets exactly that one, without our `STYLE` block, because the player would let ours win. The app sees it by the name of the active style (`MACaptionAppearanceCopyActiveProfileID`). A change during a film loads the film again at about the same second. A paused film waits with that until it plays on: loaded while paused, Apple's time bar jumped to the beginning (tvOS 27.3 simulator).
+- The dial draws its captions itself. It starts with the lines built into the app and takes the web's as soon as they arrive, so new and corrected translations show up there too.
+- The dial's captions follow the viewer's own caption style too: font, colours and size (`CaptionLook.swift`). Without one, they're white on deep purple. They stand on the upper edge of the dial's words, however large those are.
+- `Info.plist` allows local connections (`NSAllowsLocalNetworking`). All other traffic stays https.
+- For watching together (ATV-502), the address differs on every Apple TV. `AVPlayerPlaybackCoordinator` needs the film's ID as its identifier.
+
+The rest of this section describes option (a). It isn't built.
 
 `scripts/build-hls.mjs` writes one folder per Bunny video:
 
@@ -199,10 +215,12 @@ No outside libraries.
 
 1. Show the saved feed at once, or the copy built into the app on first launch.
 2. Ask GitHub for a newer one, using the saved `ETag` so an unchanged feed costs almost nothing.
-3. Swap in the new feed without moving the viewer's focus and never during playback.
+3. Swap in the new feed without moving the viewer's focus and never during playback, the intro, or while somebody looks through the rows further down.
 4. Check again when the app returns to the screen, and every 10 minutes while the home screen is showing.
 
-tvOS may delete saved files when space is short, so the built-in copy is always there as the last resort.
+tvOS may delete saved files when space is short, so the built-in copy is always there as the last resort. Every app version saves its own copy, so an update never starts with a list older than the one it brought along. The intro always uses the built-in copy, which fits its posters and clips.
+
+**Film lengths come from the feed alone:** `durationSeconds` if it's there, else `durationLabel`. The dial's schedule is worked out from them, so a length known only to one app version would put its dial at another second than everyone else's.
 
 **Ten times the catalog.** A 2,240-entry feed (1.7 MB) decoded in about 10 ms on the Mac mini. An Apple TV HD is far slower, so ATV-801 measures it on the device. GitHub compresses today's 245 KB feed to 34 KB in transit. Rows and cards load only as they come on screen, and posters (1920x1080, about 135 KB) are shrunk to card size before they are kept in memory.
 
@@ -288,11 +306,22 @@ xcodebuild -exportArchive -archivePath build/Channel62.xcarchive -exportOptionsP
 
 - The first line installs the simulator, several GB.
 - Upload needs an App Store Connect API key. The key never enters the repository.
-- UNVERIFIED: that signing works over SSH while the Mac's screen is locked. ATV-104 tests it. If it doesn't, Jeffrey unlocks the keychain on the Mac; no script ever holds that password.
+- Signing over SSH failed when it was tried (December 2026). The archive builds over SSH; signing and uploading start with a double-click in the Mac's own session. No script ever holds the Mac's password.
 
 **Test feed.** `docs/feed-staging.json` is a second public feed that Roku never reads. A `Staging` build points at it, so test videos never appear on the live Roku channel. The App Store build contains only the real address.
 
-## 13. When a release is needed
+## 13. Languages and accessibility
+
+Built 2026-12-23. The words live in `languages/`: `app.json` lists the app's own texts with a note on where each is used, and `<code>.json` has one language, the app's texts and those of the feed (rows, labels, languages, descriptions). `node appletv/scripts/make-languages.mjs --check` turns them into the two string catalogs that Xcode reads, and names every text that has no translation yet. Film titles stay as they are.
+
+Each language was translated by one AI model and checked by another. No native speaker has read them yet.
+
+- **VoiceOver says little.** A film is its title and length; a short description follows only after a pause, and a long one is under More Content. The dial says the station and the film. The tests in `VoiceOverTests.swift` run the real VoiceOver and read what it says (Xcode 27).
+- **Large text.** tvOS 27 has a text size for the whole system. Home gives the words the full width and leaves out the picture behind them.
+- **Reduce Motion, Dim Flashing Lights and Increase Contrast** are followed on the dial. With VoiceOver, or with video previews switched off, the intro doesn't start by itself.
+- `IntroTests.swift` runs Apple's own accessibility check on Home and on the dial, in normal and in the largest text.
+
+## 14. When a release is needed
 
 | Change | App release? |
 |---|---|
@@ -303,5 +332,5 @@ xcodebuild -exportArchive -archivePath build/Channel62.xcarchive -exportOptionsP
 | New jokes or demos in the intro | Yes |
 | Moving the playlists to another host | No |
 | Moving the feed itself to another address | **Yes.** To avoid it, keep `feed-v2.json` at its present address or redirect from there |
-| Translating the app's own buttons into an eighth language | Yes |
+| Another language for the app's own texts, or a translation of a new row or description | Yes. Until then, a new text from the feed shows in English |
 | New screen, new feature, bug fix | Yes |

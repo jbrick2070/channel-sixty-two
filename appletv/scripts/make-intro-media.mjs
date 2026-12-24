@@ -1,7 +1,7 @@
 // Cuts the intro's film clips (with their real caption tracks) and writes the data files the app carries.
 //   node appletv/scripts/make-intro-media.mjs [--data-only | --only <clip name>]
 //   node appletv/scripts/make-intro-media.mjs --sums     only new checksums, after you swapped a clip by hand
-// Needs ffmpeg. Lengths come from Bunny through the read-only bunny-stream helper.
+// Needs ffmpeg.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -13,8 +13,6 @@ import { readFeed, allItems } from '../../scripts/lib/feed.mjs';
 const run = promisify(execFile);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const out = path.join(root, 'appletv/app/Channel62TV/Resources');
-const bunny = process.env.BUNNY_HELPER || path.join(process.env.USERPROFILE || process.env.HOME, '.gemini/config/plugins/bunny-stream/skills/bunny-stream/bunny.js');
-const LIBRARY = '825880';
 const CLIP = 8;
 
 // name, film, where each part starts (seconds) and how long it is
@@ -98,36 +96,10 @@ async function cut(clip, tmp) {
   await run('ffmpeg', args, { timeout: 180000, maxBuffer: 1e8 });
 }
 
-async function lengths() {
-  const all = new Map();
-  for (let page = 1; page < 10; page++) {
-    const { stdout } = await run('node', [bunny, 'raw', 'GET', `/library/${LIBRARY}/videos?page=${page}&itemsPerPage=100`, '--service', 'stream', '--library', LIBRARY], { maxBuffer: 1e8 });
-    const data = JSON.parse(stdout.slice(stdout.indexOf('{')));
-    const list = data.items || data.data?.items || [];
-    for (const v of list) all.set(v.guid, v.length);
-    if (list.length < 100) break;
-  }
-  return all;
-}
-
 fs.mkdirSync(out, { recursive: true });
 
-// 1. Feed with exact lengths. The public feed isn't changed.
-const seconds = await lengths();
-const copy = structuredClone(feed);
-let missing = 0;
-// Films that lie in docs/ aren't on Bunny, so ffprobe measures them.
-async function measured(item) {
-  const file = item.streamUrl.includes('/channel-sixty-two/') && localCaption(item.streamUrl);
-  if (!file || !fs.existsSync(file)) return null;
-  const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]);
-  return Math.round(Number(stdout) * 1000) / 1000;
-}
-for (const { item } of allItems(copy)) {
-  const s = seconds.get(guidOf(item)) ?? await measured(item);
-  if (s) item.durationSeconds = s; else if (guidOf(item)) missing++;
-}
-fs.writeFileSync(path.join(out, 'feed.json'), JSON.stringify(copy));
+// 1. The public feed as it is, so an app without internet has the same dial as all the others.
+fs.writeFileSync(path.join(out, 'feed.json'), JSON.stringify(feed));
 
 // 2. Every caption line, for search. One entry per film and language.
 const index = { films: [], lines: [] };
@@ -168,4 +140,4 @@ if (!process.argv.includes('--data-only')) {
 writeSums();
 
 const mb = CLIPS.reduce((a, c) => a + fs.statSync(path.join(out, `${c.name}.mp4`)).size, 0) / 1e6;
-console.log(`${CLIPS.length} clips, ${mb.toFixed(1)} MB; ${index.lines.length} caption lines in ${index.films.length} films; ${missing} films without a length`);
+console.log(`${CLIPS.length} clips, ${mb.toFixed(1)} MB; ${index.lines.length} caption lines in ${index.films.length} films`);

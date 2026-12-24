@@ -71,9 +71,12 @@ final class IntroTests: XCTestCase {
     }
 
     private var dial: XCUIElement { app.descendants(matching: .any)["dial"].firstMatch }
-    private func dialSays(_ start: String, _ message: String) {
-        let says = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value BEGINSWITH %@", start), object: dial)
-        XCTAssertEqual(XCTWaiter.wait(for: [says], timeout: 5), .completed, "\(message): \(dial.value ?? "nothing")")
+    /// Its name has the number, its value the station and the film.
+    private func dialSays(_ number: String, _ message: String, starting start: String = "") {
+        // BEGINSWITH is false for an empty text.
+        let wanted = start.isEmpty ? NSPredicate(format: "label ENDSWITH %@", " " + number) : NSPredicate(format: "label ENDSWITH %@ AND value BEGINSWITH %@", " " + number, start)
+        let says = XCTNSPredicateExpectation(predicate: wanted, object: dial)
+        XCTAssertEqual(XCTWaiter.wait(for: [says], timeout: 5), .completed, "\(message): \(dial.label), \(dial.value ?? "nothing")")
     }
 
     /// The dial opens on our song. The arrows walk from stop to stop, a click opens the film, Back goes back.
@@ -86,15 +89,15 @@ final class IntroTests: XCTestCase {
         XCTAssertTrue(button.hasFocus, "can't reach the button")
         XCUIRemote.shared.press(.select)
         XCTAssertTrue(dial.waitForExistence(timeout: 5), "the dial didn't open")
-        dialSays("62.50 megahertz. We Like You!", "it doesn't start on our song")
+        dialSays("62.50", "it doesn't start on our song", starting: "We Like You!")
         XCUIRemote.shared.press(.right)
-        dialSays("62.55 megahertz. Two films at once", "no half after one press")
+        dialSays("62.55", "no half after one press", starting: "Two films at once")
         XCUIRemote.shared.press(.right)
-        dialSays("62.60 megahertz.", "no station after two presses")
+        dialSays("62.60", "no station after two presses")
         keep("home-dial")
         XCUIRemote.shared.press(.left)
         XCUIRemote.shared.press(.left)
-        dialSays("62.50 megahertz. We Like You!", "two presses back")
+        dialSays("62.50", "two presses back", starting: "We Like You!")
         XCUIRemote.shared.press(.select)
         let player = app.descendants(matching: .any)["player"].firstMatch
         XCTAssertTrue(player.waitForExistence(timeout: 10), "the film didn't open")
@@ -102,7 +105,7 @@ final class IntroTests: XCTestCase {
         keep("joined-film")
         XCUIRemote.shared.press(.menu)
         XCTAssertTrue(player.waitForNonExistence(timeout: 10), "Back didn't close the film")
-        dialSays("62.50 megahertz. We Like You!", "the dial is gone after the film")
+        dialSays("62.50", "the dial is gone after the film", starting: "We Like You!")
         XCUIRemote.shared.press(.menu)
         XCTAssertTrue(button.waitForExistence(timeout: 5) && button.isHittable, "Back didn't return to Home")
         XCTAssertEqual(app.state, .runningForeground)
@@ -114,13 +117,13 @@ final class IntroTests: XCTestCase {
         app.launch()
         XCTAssertTrue(dial.waitForExistence(timeout: 10), "the dial didn't open")
         XCUIRemote.shared.press(.right, forDuration: 3)
-        dialSays("63.00 megahertz.", "holding Right doesn't reach the end")
+        dialSays("63.00", "holding Right doesn't reach the end")
         for _ in 0..<22 { XCUIRemote.shared.press(.left) }
-        dialSays("62.00 megahertz.", "the left end")
+        dialSays("62.00", "the left end")
         XCUIRemote.shared.press(.select)
         Thread.sleep(forTimeInterval: 2)
         XCUIRemote.shared.press(.menu)
-        dialSays("62.00 megahertz.", "back from a film that can't load")
+        dialSays("62.00", "back from a film that can't load")
         XCUIRemote.shared.press(.menu)
         XCTAssertTrue(replay.waitForExistence(timeout: 5), "Back didn't return to Home")
     }
@@ -142,5 +145,60 @@ final class IntroTests: XCTestCase {
         XCUIRemote.shared.press(.menu)
         XCTAssertTrue(player.waitForNonExistence(timeout: 10), "Back didn't return to Home")
         XCTAssertEqual(app.state, .runningForeground)
+    }
+
+    // MARK: Accessibility and languages
+
+    private static let largest = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+
+    /// Apple's own check of everything on the screen: names, contrast, cut-off text, text that doesn't grow.
+    private func audit(_ place: String, _ arguments: [String], open: (() -> Void)? = nil) throws {
+        app.launchArguments = ["-introSkip", "YES"] + arguments
+        app.launch()
+        open?()
+        Thread.sleep(forTimeInterval: 4)
+        keep(place)
+        var found: [String] = []
+        try app.performAccessibilityAudit { issue in
+            // On tvOS this check also sees what's hidden from VoiceOver, such as the decoration behind the titles.
+            if issue.auditType == .sufficientElementDescription, issue.element?.identifier == "big picture" { return true }
+            found.append("\(issue.auditType.rawValue) \(issue.compactDescription) | \(issue.element?.label ?? "?") | \(issue.element.map { "\($0.frame)" } ?? "")")
+            return true      // collected, so that all of them are in the report
+        }
+        XCTAssertEqual(found, [], place)
+    }
+    func testAuditHome() throws { try audit("home", []) }
+    func testAuditHomeLargeText() throws { try audit("home-large", Self.largest) }
+    func testAuditDial() throws { try audit("dial", ["-dialNow", "YES"]) }
+    func testAuditDialLargeText() throws { try audit("dial-large", ["-dialNow", "YES"] + Self.largest) }
+
+    /// The intro has a name for VoiceOver, and Home behind it doesn't get in the way.
+    func testIntroIsNamed() {
+        startIntro()
+        XCTAssertTrue(app.descendants(matching: .any)["The intro is playing. Press any button to skip it."].exists)
+        XCTAssertFalse(replay.exists, "Home can be reached behind the intro")
+        keep("intro")
+    }
+
+    /// Home and the dial in every language, as pictures to look at too.
+    func testLanguagesHome() { eachLanguage("home", []) { code, button, _ in
+        XCTAssertEqual(app.buttons.element(boundBy: 0).label, button, code)
+        let row = ["es": "Estrenos y ahora al aire", "fr": "Avant-premières et à l’antenne", "de": "Premieren & Jetzt auf Sendung", "it": "Anteprime e in onda ora",
+                   "pt-BR": "Estreias e no ar agora", "pl": "Premiery i teraz na antenie", "ja": "プレミア＆放送中", "zh-Hans": "首映与正在播出"][code]!
+        XCTAssertTrue(app.staticTexts[row].exists, "\(code): the first row isn't called \(row)")      // from the feed's own list of words
+    } }
+    func testLanguagesDial() { eachLanguage("dial", ["-dialNow", "YES", "-dialCaptions", "YES"]) { code, _, name in XCTAssertTrue(dial.label.hasPrefix(name + " 62"), "\(code): \(dial.label)") } }
+
+    private func eachLanguage(_ page: String, _ arguments: [String], check: (String, String, String) -> Void) {
+        for (code, button, name) in [("es", "Ver la intro", "Dial"), ("fr", "Regarder l’intro", "Cadran"), ("de", "Intro ansehen", "Senderskala"), ("it", "Guarda l’intro", "Manopola di sintonia"),
+                                     ("pt-BR", "Assistir à abertura", "Dial"), ("pl", "Obejrzyj czołówkę", "Gałka strojenia"), ("ja", "イントロを見る", "ダイヤル"), ("zh-Hans", "观看片头", "调频旋钮")] {
+            app.launchArguments = ["-introSkip", "YES", "-AppleLanguages", "(\(code))", "-AppleLocale", code.replacingOccurrences(of: "-", with: "_")] + arguments
+            app.launch()
+            XCTAssertTrue((page == "dial" ? dial : app.buttons.element(boundBy: 0)).waitForExistence(timeout: 10), code)
+            check(code, button, name)
+            if page == "dial" { XCUIRemote.shared.press(.up) }      // the scale stays for five seconds
+            Thread.sleep(forTimeInterval: 1.5)
+            keep("\(page)-\(code)")
+        }
     }
 }

@@ -1,4 +1,4 @@
-# Channel 62 1/2 for Apple TV: feature decisions
+# Channel 62 for Apple TV: feature decisions
 
 Written 2026-12-22. Every checklist item from the brief, plus live broadcasting.
 
@@ -67,7 +67,7 @@ Written 2026-12-22. Every checklist item from the brief, plus live broadcasting.
 | Forced captions | Not needed | `FORCED=YES`, ready in the `kind` field | S | – | – | No track in the feed is marked as forced |
 | Captions for deaf viewers (SDH) | Ship in v1, for eight films | `kind: "sdh"` in the feed | M | Someone has to write the sounds in. Calling today's tracks SDH would be untrue | A marked track shows as SDH | Yes: [HLS](https://developer.apple.com/documentation/http-live-streaming) |
 | Viewer's own caption style | Ship in v1 | Automatic with the system player | S | None | Changing the style in Apple TV settings changes our captions | Yes: [MediaAccessibility](https://developer.apple.com/documentation/mediaaccessibility) |
-| App in seven languages | Ship in v1 | [String Catalogs](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog) with plurals | M | Long German words | Nothing missing or cut off | Yes |
+| App in nine languages | Built 2026-12-23 | [String Catalogs](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog) | M | Long German words | Nothing missing or cut off | Yes, in the simulator |
 | Right-to-left layout | Not needed | Leading and trailing layout | S | – | Pseudo-language test shows no broken screen | Yes |
 | Store page in seven languages | Ship in v1 | None | M | Mistakes in translation | Each checked by a second reader | Yes |
 | Choosing an audio track | Not possible | None | – | Each video has one audio track | – | Yes: no Bunny playlist offers a second one. Other-language versions are separate films |
@@ -90,7 +90,7 @@ Written 2026-12-22. Every checklist item from the brief, plus live broadcasting.
 | Scrubbing previews | Ship in v1 | Generated I-frame playlists | M | Rewind not yet proven | Pictures move both ways at speed | Fast-forward: yes on macOS. Rewind and tvOS: UNVERIFIED. Bunny has no I-frame playlist, and Roku's `.bif` files don't work here |
 | Chapters | Ship in v1 | [`AVNavigationMarkersGroup`](https://developer.apple.com/documentation/avkit/avnavigationmarkersgroup), `chapters` in the feed | M | No chapter times exist yet, so they have to be made | Every film over 20 minutes has them | Yes, compiled |
 | Apple TV app: Up Next and Universal Search | Not possible | [Video Partner Program](https://developer.apple.com/programs/video-partner/) | – | – | – | Yes: the program is for premium subscription video services. This channel is free |
-| Accessibility | Ship in v1 | VoiceOver, Larger Text, Reduce Motion, contrast | M | Mixed-language titles read badly | Whole app usable with the screen covered | Yes |
+| Accessibility | Ship in v1 | VoiceOver, Larger Text, Reduce Motion, contrast | M | Mixed-language titles read badly | Whole app usable with the screen covered | Yes, with VoiceOver in the simulator. UNVERIFIED on a real Apple TV |
 | iPhone, iPad and Mac versions | After v1 | One purchase for all devices | L | Each needs its own design | – | Not an Apple TV feature |
 | Analytics | None | None | – | – | No tracking code in the app | Apple's own App Analytics covers installs and crashes |
 

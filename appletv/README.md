@@ -1,4 +1,4 @@
-# Channel 62 1/2 for Apple TV
+# Channel 62 for Apple TV
 
 **A code visualizer that performs.** The app's own code falls down the screen. The line that's doing the work lights up while you see what it does, in time with the channel's theme song, "We Like You!". The show lasts 85 seconds and opens the channel's Apple TV app.
 
@@ -19,7 +19,7 @@ The second idea in the app: the whole catalog as an old TV dial, from 62.0 to 63
 
 Open it from Home with "Turn the dial".
 
-So far there are the show, the dial, a first Home screen and Apple's player. It runs in the Apple TV simulator and hasn't been tested on a real Apple TV yet.
+So far there are the show, the dial, a first Home screen and Apple's player with captions in up to six languages per film. The menus speak nine languages: English, Spanish, French, German, Italian, Brazilian Portuguese, Polish, Japanese and Simplified Chinese. VoiceOver and large text work on Home and on the dial. The intro is a show and stays in English. New films arrive from the web without an app update. It runs in the Apple TV simulator and hasn't been tested on a real Apple TV yet.
 
 ## Run it
 
