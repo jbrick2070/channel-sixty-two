@@ -2,7 +2,7 @@
 
 Found on 2026-12-22 by reading the code, the feed and Roku's documentation.
 
-## Fixed in version 1.5.0 (goes out with 1.6.0)
+## Fixed in version 1.5.0 (goes out with 1.6.1)
 
 | # | What the viewer noticed | Fix |
 |---|---|---|
@@ -16,6 +16,22 @@ Found on 2026-12-22 by reading the code, the feed and Roku's documentation.
 | 9 | Without internet, Roku might not pick the right captions for 4 languages | The package has the current feed inside |
 
 1 to 5 were tested on the Roku Express with a feed that failed once and then arrived 6 seconds late.
+
+## Fixed in version 1.6.1
+
+| What the viewer noticed | Fix |
+|---|---|
+| A link to the live broadcast could play the standby card, because the current list hadn't arrived yet | The link waits for the current list |
+| A link that was still waiting could replace a newer one, or a video the viewer had chosen | The newest choice wins |
+| The last film in a row could repeat forever (*Station IDs*, *Radio — Español*) | It goes back to the menu |
+| The next video started by itself although auto-play was off in the Roku's settings | It goes back to the menu. Watch Everything still goes on, because the viewer asked for it |
+| A link to another video lost the place in the current one | The place is saved first |
+| A list with empty rows could replace the good one | Empty rows and videos without an address are left out. If nothing is left, the old list stays |
+| "CHANNEL OPENING" was always English | Translated |
+| When a video couldn't load, the next one started right away. Without internet, that never stopped | After "error", a Roku also says "finished". The channel now ignores that, and the message stays on the screen |
+| Without internet, Watch Everything tried all 144 videos | It stops after four |
+
+Tested on the Roku Express with a slow list, a broken list, videos that don't exist and links sent to it. Not tested there: auto-play off, a choice made with the remote while a link waits, and the translation.
 
 ## Still open
 

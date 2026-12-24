@@ -303,7 +303,8 @@ end sub
 sub onFilmState()
     forgetClock()
     if m.film.state = "finished"
-        showScore()
+        ' a Roku says this after "error" too
+        if not m.over then showScore()
     else if m.film.state = "error"
         showEnd(tr("Stream Unavailable"), tr("This stream could not be loaded right now."))
     end if

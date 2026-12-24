@@ -33,7 +33,16 @@ export function deriveLegacyFeed(feed) {
   legacy.channel.remoteFeedUrl = `${PAGES_BASE}/feed.json`;
   // Those versions can't answer the remote during a video, so leave out the titles that need it.
   for (const { row, item } of allItems(legacy)) {
-    if (item.playAlong) row.items.splice(row.items.indexOf(item), 1);
+    if (item.playAlong || item.liveShow) row.items.splice(row.items.indexOf(item), 1);
+  }
+  // In a row with one video, they play that video again and again. So a row that is down to one goes to the end of the first row.
+  for (const section of legacy.sections) {
+    const [first, ...others] = section.rows;
+    for (const row of others) {
+      const full = findRow(feed, row.id).row.items.length;
+      if (row.items.length < full && row.items.length < 2) first.items.push(...row.items.splice(0));
+    }
+    section.rows = section.rows.filter((r) => r.items.length > 0 || findRow(feed, r.id).row.items.length === 0);
   }
   const extraTabs = legacy.sections.filter((s) => !LEGACY_TABS.includes(s.id));
   if (extraTabs.length > 0) {

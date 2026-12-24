@@ -34,5 +34,7 @@ sub CheckPicture(g as Object)
         if done then g.on = false
     end if
     g.screen.DrawObject(0, 0, g.s)
+    g.screen.DrawRect(0, 0, 1280, 44, &h161616FF)
+    g.screen.DrawText("Flash check: drawn slowly and without music, on purpose", 64, 6, &hEBE61EFF, CreateObject("roFontRegistry").GetDefaultFont(26, true, false))
     g.screen.SwapBuffers()
 end sub

@@ -6,7 +6,8 @@
         <field id="memoryWarningPercent" type="integer" alwaysNotify="true" onChange="onMemoryWarning" />
         <field id="availableMemoryKb" type="integer" value="-1" />
         <!-- main.bs draws the live show on top of this scene: the scene asks, main.bs says when it is over -->
-        <field id="liveShowWanted" type="boolean" alwaysNotify="true" />
+        <field id="openingOver" type="boolean" onChange="onOpeningOver" />
+        <field id="liveShowWanted" type="string" alwaysNotify="true" />
         <field id="liveShowOver" type="string" alwaysNotify="true" onChange="onLiveShowOver" />
     </interface>
 
@@ -38,17 +39,16 @@
             color="#3B2C60" />
 
         <Group id="headerGroup" translation="[96, 24]">
-            <!-- Non-interactive brand emblem (static dark/cyan, never yellow) -->
-            <Rectangle width="204" height="75" color="#18A8E4" />
-            <Rectangle translation="[3, 3]" width="198" height="69" color="#1D1634" />
-            <Label
-                width="204"
-                height="75"
-                text="CH 62 1/2"
-                color="#EBEBEB"
-                font="font:MediumBoldSystemFont"
-                horizAlign="center"
-                vertAlign="center" />
+            <!-- The channel's logo. It can't be selected -->
+            <Poster
+                id="logoPoster"
+                translation="[0, -6]"
+                width="198"
+                height="90"
+                uri="pkg:/images/play/logo.png"
+                loadDisplayMode="scaleToFit"
+                loadWidth="198"
+                loadHeight="90" />
 
             <!-- Top Main Menu Tabs + Small Funny Yellow Marathon Tab -->
             <MarkupGrid
@@ -195,6 +195,24 @@
             vertFocusAnimationStyle="floatingFocus"
             rowFocusAnimationStyle="floatingFocus" />
 
+        <!-- The marigold that escaped from the opening. It rolls along the top edge of the big box,
+             where there is no text in any language, and never covers anything -->
+        <Poster
+            id="marigold"
+            translation="[1020, 120]"
+            width="42"
+            height="42"
+            scaleRotateCenter="[21, 21]"
+            uri="pkg:/images/play/marigold.png"
+            loadSync="true"
+            loadDisplayMode="scaleToFit"
+            loadWidth="54"
+            loadHeight="54" />
+        <Animation id="marigoldRoll" duration="1.8" easeFunction="inOutQuad">
+            <Vector2DFieldInterpolator id="marigoldPath" fieldToInterp="marigold.translation" key="[0, 1]" />
+            <FloatFieldInterpolator id="marigoldTurn" fieldToInterp="marigold.rotation" key="[0, 1]" />
+        </Animation>
+
         <!-- Fullscreen Video Player -->
         <Video
             id="videoPlayer"
@@ -237,5 +255,18 @@
                     font="font:SmallestBoldSystemFont" />
             </Group>
         </Group>
+
+        <!-- Nothing to see here before the opening -->
+        <Rectangle id="openingCover" width="1920" height="1080" color="#161616" visible="false">
+            <Poster
+                translation="[1020, 120]"
+                width="42"
+                height="42"
+                uri="pkg:/images/play/marigold.png"
+                loadSync="true"
+                loadDisplayMode="scaleToFit"
+                loadWidth="54"
+                loadHeight="54" />
+        </Rectangle>
     </children>
 </component>

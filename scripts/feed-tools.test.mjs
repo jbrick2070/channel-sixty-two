@@ -77,6 +77,14 @@ test('feed tools', { concurrency: true }, async (t) => {
       assert.equal((await s.run('sync-feed.mjs', '--bundle', '--roku-release')).code, 0);
       assert.equal(fs.readFileSync(path.join(s.dir, 'bundle.json'), 'utf8'), s.text('feed-v2.json'));
     }),
+    t.test('older Rokus never get a row with one title left over, which they would repeat', () => {
+      const legacy = deriveLegacyFeed(readFeed());
+      assert.equal(allItems(legacy).find((e) => e.item.id === 'ch62-station-id').row.id, 'live');
+      for (const row of readFeed().sections.flatMap((s) => s.rows).filter((r) => r.items.length > 1)) {
+        const old = legacy.sections.flatMap((s) => s.rows).find((r) => r.id === row.id);
+        assert.ok(!old || old.items.length > 1, row.id);
+      }
+    }),
     t.test('a new tab becomes extra rows in App Demos for older Rokus', () => {
       const feed = readFeed();
       feed.sections.push({ id: 'new-tab', title: 'New', rows: [{ id: 'new-row', title: 'New', items: [] }] });
@@ -128,12 +136,13 @@ test('feed tools', { concurrency: true }, async (t) => {
     }),
     t.test('captions reach every row that shows the same video', async (t) => {
       const s = sandbox(t);
+      const before = s.item('featured-big-banana-ru')[0].item.subtitleTracks;
       const r = await s.run('add-video.mjs', '--id', 'featured-big-banana-ru', '--captions', `fr=${s.srt('f.srt')}`);
       assert.match(r.out, /all 3 entries/);
       for (const id of ['featured-big-banana-ru', 'art-big-banana-ru', 'deep-big-banana-ru']) {
         const tracks = s.item(id)[0].item.subtitleTracks;
-        assert.equal(tracks.length, 6);
-        assert.equal(tracks[5].language, 'fre');
+        assert.deepEqual(tracks.slice(0, -1), before);
+        assert.equal(tracks.at(-1).language, 'fre');
       }
     }),
     t.test('mistakes stop before anything is uploaded or saved', async (t) => {

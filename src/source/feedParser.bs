@@ -51,7 +51,7 @@ namespace ch62
                         rowNode.title = rowEntry.title <> invalid ? tr(rowEntry.title.ToStr()) : tr("Playlist")
 
                         for each itemEntry in rowEntry.items
-                            if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid
+                            if type(itemEntry) = "roAssociativeArray" and itemEntry.streamUrl <> invalid and itemEntry.streamUrl.ToStr().Trim() <> ""
                                 itemNode = rowNode.createChild("ContentNode")
                                 itemNode.id = itemEntry.id <> invalid ? itemEntry.id.ToStr() : ""
                                 itemNode.title = itemEntry.title <> invalid ? itemEntry.title.ToStr() : "Untitled"
@@ -104,6 +104,10 @@ namespace ch62
                                 })
                             end if
                         end for
+
+                        if rowNode.getChildCount() = 0
+                            secNode.removeChild(rowNode)
+                        end if
                     end if
                 end for
 

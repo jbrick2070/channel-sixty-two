@@ -7,6 +7,9 @@ sub showChannelScreen(args as Dynamic)
     port = CreateObject("roMessagePort")
     screen.setMessagePort(port)
 
+    ' the scene has to know about the opening before it is made
+    opening = OpeningWanted(args)
+    screen.getGlobalNode().addFields({ openingOn: opening })
     scene = screen.CreateScene("MainScene")
     screen.Show()
     scene.observeField("liveShowWanted", port) ' only works after Show()
@@ -49,7 +52,12 @@ sub showChannelScreen(args as Dynamic)
         devInfo.EnableLowGeneralMemoryEvent(true)
     end if
 
-    held = [] ' messages that came during the live show
+    held = [] ' messages that came during the opening or the live show
+    if opening
+        show = LiveOpening({ channelPort: port })
+        held.Append(show.held)
+        scene.openingOver = true
+    end if
     while true
         msg = held.Count() > 0 ? held.Shift() : wait(0, port)
         msgType = type(msg)
@@ -57,9 +65,9 @@ sub showChannelScreen(args as Dynamic)
         if msgType = "roSGScreenEvent"
             if msg.isScreenClosed() then exit while
         else if msgType = "roSGNodeEvent"
-            if msg.getField() = "liveShowWanted" and msg.getData() = true
+            if msg.getField() = "liveShowWanted" and msg.getData() <> ""
                 ' the scene waits underneath and must not be touched before the show is over
-                show = LiveShow({ channelPort: port })
+                show = LiveShow({ channelPort: port, mode: msg.getData() })
                 held.Append(show.held)
                 scene.liveShowOver = show.started ? "done" : "failed"
             end if

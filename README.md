@@ -14,7 +14,7 @@ Public **Roku Streaming Store** channel built with **BrighterScript** and **Roku
 - `src/source/feedParser.bs` — Shared JSON-to-SceneGraph feed parser
 - `src/components/MainScene.xml|bs` — Broadcast + Rails home UI, `AppLaunchComplete` beacon, fullscreen `Video` player with auto-play next
 - `src/components/PlayAlong.xml|bs` — The code visualizer *We Like You! in Code*: a film drawn in advance, with live answers to the remote (its drawing scripts are in `roku-visualizer/`)
-- `src/source/LiveShow.brs` — *We Like You! Live*: a show the Roku draws itself with `roScreen` on top of the open scene, 60 pictures a second (how it works: `roku-visualizer/live/README.md`)
+- `src/source/LiveShow.brs`, `src/source/LiveOpening.brs` — *We Like You! Live* and the channel's opening: drawn by the Roku itself with `roScreen` on top of the open scene, 60 pictures a second (how it works: `roku-visualizer/live/README.md`)
 - `src/components/FeedTask.xml|bs` — Background HTTPS feed refresh from `remoteFeedUrl`
 - `src/components/RailItem.xml|bs` — 16:9 poster tile component
 - `src/data/feed.json` — Bundled instant-boot catalog (with local `pkg:/media/channel62_id.mp4` station ID clip)

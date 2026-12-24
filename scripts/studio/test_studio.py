@@ -113,7 +113,7 @@ def test_media_ops_helpers() -> None:
     assert slot["savedLiveUrl"] == "https://example.com/live.m3u8"
 
     ids = [it["id"] for it in live_row["items"]]
-    assert ids.index("ch62-live-slot") == ids.index("ch62-station-id") - 1, "standby goes back to the end"
+    assert ids[-1] == "ch62-live-slot", "standby goes back to the end"
     assert ids[0] != "ch62-live-slot"
 
     count, mb = ops.get_docs_media_stats()

@@ -516,10 +516,6 @@
         <translation>½ sbaglia!</translation>
     </message>
     <message>
-        <source>Up and down move your paddle. OK on the beat!</source>
-        <translation>Su e giù muovono la tua racchetta. OK a tempo!</translation>
-    </message>
-    <message>
         <source>Paused</source>
         <translation>In pausa</translation>
     </message>
@@ -538,6 +534,94 @@
     <message>
         <source>Fastest answer from our servers: {0} ms</source>
         <translation>Risposta più veloce dei server: {0} ms</translation>
+    </message>
+    <message>
+        <source>Watch</source>
+        <translation>Guarda</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>Gioca</translation>
+    </message>
+    <message>
+        <source>Your Roku draws it live.</source>
+        <translation>Il tuo Roku lo disegna dal vivo.</translation>
+    </message>
+    <message>
+        <source>You see its code run.</source>
+        <translation>Vedi il codice in azione.</translation>
+    </message>
+    <message>
+        <source>Pong, on the beat.</source>
+        <translation>Pong, a tempo.</translation>
+    </message>
+    <message>
+        <source>Your paddle, your score.</source>
+        <translation>La tua racchetta, i tuoi punti.</translation>
+    </message>
+    <message>
+        <source>Left or right, then OK</source>
+        <translation>Sinistra o destra, poi OK</translation>
+    </message>
+    <message>
+        <source>SMASH!</source>
+        <translation>SCHIACCIATA!</translation>
+    </message>
+    <message>
+        <source>Up and down: your paddle. OK when the ball hits it: smash!</source>
+        <translation>Su e giù: la tua racchetta. OK quando la palla la tocca: schiacciata!</translation>
+    </message>
+    <message>
+        <source>A draw!</source>
+        <translation>Pareggio!</translation>
+    </message>
+    <message>
+        <source>You win!</source>
+        <translation>Vinci tu!</translation>
+    </message>
+    <message>
+        <source>½ wins!</source>
+        <translation>Vince ½!</translation>
+    </message>
+    <message>
+        <source>{0} is drawing this, live</source>
+        <translation>{0} lo disegna dal vivo</translation>
+    </message>
+    <message>
+        <source>Press any button to skip</source>
+        <translation>Premi un tasto per saltare</translation>
+    </message>
+    <message>
+        <source>Station IDs</source>
+        <translation>Identificativi del canale</translation>
+    </message>
+    <message>
+        <source>{0} marigolds at once, and it wanted more</source>
+        <translation>{0} calendule insieme, e ne voleva ancora</translation>
+    </message>
+    <message>
+        <source>Your game, as a painting</source>
+        <translation>La tua partita, in un quadro</translation>
+    </message>
+    <message>
+        <source>CHANNEL OPENING</source>
+        <translation>SIGLA DEL CANALE</translation>
+    </message>
+    <message>
+        <source>Behind the Originals</source>
+        <translation>Dietro gli originali</translation>
+    </message>
+    <message>
+        <source>BEHIND THE ORIGINALS</source>
+        <translation>DIETRO GLI ORIGINALI</translation>
+    </message>
+    <message>
+        <source>Documentaries &amp; Essays</source>
+        <translation>Documentari e saggi</translation>
+    </message>
+    <message>
+        <source>DOCUMENTARY</source>
+        <translation>DOCUMENTARIO</translation>
     </message>
 </context>
 </TS>

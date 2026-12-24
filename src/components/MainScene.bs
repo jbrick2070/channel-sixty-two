@@ -43,6 +43,11 @@ sub init()
     m.activeRowIndex = 0
     m.activeColIndex = 0
     m.launchBeaconSent = false
+    ' the opening (LiveOpening.brs, run by main.bs) is drawn on top of this scene
+    m.openingOn = (m.global.openingOn = true)
+    m.top.findNode("openingCover").visible = m.openingOn
+    m.marigoldAway = false
+    m.marigoldMoves = 0
     m.preLaunchDialogActive = false
     m.remoteFeedDone = false
     m.pendingDeepLink = invalid
@@ -430,6 +435,7 @@ sub onHubTabSelected()
     hubRoot = m.hubGrid.content
     tabNode = hubRoot <> invalid ? hubRoot.getChild(idx) : invalid
     if tabNode <> invalid and tabNode.isMarathon = true
+        m.pendingDeepLink = invalid
         startMarathonPlayback()
         return
     end if
@@ -458,8 +464,15 @@ sub clearMarathonState()
     m.marathonErrorSkips = 0
 end sub
 
+sub onOpeningOver()
+    m.openingOn = false
+    reloadPictures()
+    m.top.findNode("openingCover").visible = false
+    sendLaunchBeaconOnce()
+end sub
+
 sub sendLaunchBeaconOnce()
-    if m.launchBeaconSent then return
+    if m.launchBeaconSent or m.openingOn then return
     m.launchBeaconSent = true
     m.top.signalBeacon("AppLaunchComplete")
     print "Channel 62 1/2: AppLaunchComplete fired"
@@ -471,7 +484,25 @@ sub onRowItemFocused()
     item = getItemAt(focused[0], focused[1])
     if item <> invalid
         updateSpotlight(item, focused[0], focused[1])
+        ' every few steps, the marigold rolls to the other end of the box
+        m.marigoldMoves = m.marigoldMoves + 1
+        if m.marigoldMoves mod 5 = 0 then rollMarigold()
     end if
+end sub
+
+sub rollMarigold()
+    if m.openingOn or isPlaying() then return
+    ' it stops before the longest text on the right ("144 SENDUNGEN   -   UNTEN: STÖBERN")
+    path = [[1020, 120], [1200, 120]]
+    turn = [0.0, -8.571] ' as far as it rolls: 180 / 21
+    if m.marigoldAway
+        path.Reverse()
+        turn.Reverse()
+    end if
+    m.marigoldAway = not m.marigoldAway
+    m.top.findNode("marigoldPath").keyValue = path
+    m.top.findNode("marigoldTurn").keyValue = turn
+    m.top.findNode("marigoldRoll").control = "start"
 end sub
 
 sub onRowItemSelected()
@@ -479,6 +510,7 @@ sub onRowItemSelected()
     if selected = invalid or selected.Count() < 2 then return
     clearMarathonState()
     m.launchedFromMarathon = false
+    m.pendingDeepLink = invalid ' the viewer has chosen something else
     playItemAt(m.activeSectionIndex, selected[0], selected[1])
 end sub
 
@@ -523,7 +555,7 @@ sub updateSpotlight(item as Object, rowIndex as Integer, colIndex as Integer)
     m.featuredPoster.uri = posterUri
 end sub
 
-sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
+sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer, liveMode = "choose" as String)
     if m.feedRoot = invalid then return
     secNode = m.feedRoot.getChild(secIndex)
     if secNode = invalid then return
@@ -538,7 +570,7 @@ sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
     m.activeRowIndex = rowIndex
     m.activeColIndex = colIndex
     if item.liveShow = true
-        openLiveShow(item)
+        openLiveShow(item, liveMode)
     else if item.playAlong = true
         openPlayAlong(item)
     else
@@ -547,8 +579,9 @@ sub playItemAt(secIndex as Integer, rowIndex as Integer, colIndex as Integer)
 end sub
 
 ' The Roku draws this show itself, on a screen of its own on top of this one (LiveShow.brs, run by main.bs).
+' It asks the viewer first: watch or play? (A link from outside starts it at once.)
 ' Until it is over, nothing here moves. If it can't start, the film of the visualizer plays.
-sub openLiveShow(item as Object)
+sub openLiveShow(item as Object, mode as String)
     removePlayAlong()
     if m.videoPlayer.visible
         saveCurrentBookmark(false)
@@ -556,7 +589,7 @@ sub openLiveShow(item as Object)
     end if
     m.errorOverlay.visible = false
     m.liveShowItem = item
-    m.top.liveShowWanted = true
+    m.top.liveShowWanted = mode
 end sub
 
 sub onLiveShowOver()
@@ -566,7 +599,7 @@ sub onLiveShowOver()
         openPlayAlong(item)
         return
     end if
-    restorePictures()
+    reloadPictures()
     m.rowList.setFocus(true)
     applyWaitingFeed()
 end sub
@@ -665,7 +698,7 @@ sub applyDefaultCaptionStyle()
         style["Background/Color"] = "Black"
     end if
     if isDefaultCaptionOption(di.GetCaptionsOption("Background/Opacity"))
-        style["Background/Opacity"] = "50%"
+        style["Background/Opacity"] = "100%" ' solid: many films have subtitles in the picture, right where the captions go
     end if
     if isDefaultCaptionOption(di.GetCaptionsOption("Window/Opacity"))
         style["Window/Opacity"] = "Off"
@@ -718,8 +751,22 @@ sub restorePictures()
     end if
 end sub
 
+' Pictures that load while main.bs draws on a screen of its own never appear here.
+sub reloadPictures()
+    logo = m.top.findNode("logoPoster")
+    uri = logo.uri
+    logo.uri = ""
+    logo.uri = uri
+    m.bgPoster.uri = ""
+    m.featuredPoster.uri = ""
+    restorePictures()
+end sub
+
 sub onVideoStateChanged()
     state = m.videoPlayer.state
+    ' After "error", a Roku also says "finished". That isn't the end of a video, so nothing may start because of it.
+    if state = "finished" and m.videoFailed = true then return
+    m.videoFailed = (state = "error")
     if state = "playing"
         m.marathonErrorSkips = 0
         sendLaunchBeaconOnce()
@@ -727,13 +774,15 @@ sub onVideoStateChanged()
         saveCurrentBookmark(false)
     else if state = "finished"
         saveCurrentBookmark(true)
+        m.currentPlayingId = "" ' it's over: no resume point any more
         if m.marathonActive
             playNextMarathonItem()
         else
             playNextInRow()
         end if
     else if state = "error"
-        if m.marathonActive and m.marathonErrorSkips < m.marathonQueue.Count() - 1
+        ' three in a row: then it isn't the videos
+        if m.marathonActive and m.marathonErrorSkips < 3 and m.marathonErrorSkips < m.marathonQueue.Count() - 1
             m.marathonErrorSkips = m.marathonErrorSkips + 1
             m.marathonCursor = m.marathonCursor + 1
             if m.marathonCursor < m.marathonQueue.Count()
@@ -745,8 +794,10 @@ sub onVideoStateChanged()
         if errorMsg = invalid or errorMsg = ""
             errorMsg = tr("Unable to play the selected stream.")
         end if
+        fromMarathon = m.launchedFromMarathon and m.marathonTabIndex >= 0
         stopPlayback()
         showPlaybackError(errorMsg)
+        m.errorFromMarathon = fromMarathon
     end if
 end sub
 
@@ -792,26 +843,37 @@ sub saveCurrentBookmark(completed as Boolean)
 end sub
 
 ' The live show is left out here and in Watch Everything: its film is a title of its own.
+' Nothing else to play in this row, or auto-play is off on this Roku: back to the menu.
 sub playNextInRow()
     if m.feedRoot = invalid then return
     secNode = m.feedRoot.getChild(m.activeSectionIndex)
     rowNode = secNode <> invalid ? secNode.getChild(m.activeRowIndex) : invalid
-    if rowNode = invalid or rowNode.getChildCount() = 0
+    if rowNode = invalid or not isAutoplayOn()
         stopPlayback()
         return
     end if
 
     count = rowNode.getChildCount()
-    nextCol = m.activeColIndex
-    for i = 1 to count
-        nextCol = (nextCol + 1) mod count
-        if not isStationCard(rowNode.getChild(nextCol)) and rowNode.getChild(nextCol).liveShow <> true then exit for
+    nextCol = -1
+    for i = 1 to count - 1
+        col = (m.activeColIndex + i) mod count
+        if nextCol < 0 and not isStationCard(rowNode.getChild(col)) and rowNode.getChild(col).liveShow <> true then nextCol = col
     end for
+    if nextCol < 0
+        stopPlayback()
+        return
+    end if
 
     m.rowList.jumpToRowItem = [m.activeRowIndex, nextCol]
     m.activeColIndex = nextCol
     startPlayback(rowNode.getChild(nextCol))
 end sub
+
+' Roku's rule: with auto-play off, only what the viewer chose may play.
+function isAutoplayOn() as Boolean
+    info = CreateObject("roDeviceInfo")
+    return FindMemberFunction(info, "IsAutoplayEnabled") = invalid or info.IsAutoplayEnabled()
+end function
 
 ' The standby card and the station ID with its test tone: fine to choose, but not to land on by surprise.
 function isStationCard(item as Object) as Boolean
@@ -823,6 +885,7 @@ sub showPlaybackError(message as String)
         m.preLaunchDialogActive = true
         m.top.signalBeacon("AppDialogInitiate")
     end if
+    m.errorFromMarathon = false
     m.errorMessageLabel.text = message
     m.errorOverlay.visible = true
     m.errorOverlay.setFocus(true)
@@ -835,12 +898,17 @@ sub dismissPlaybackError()
         m.top.signalBeacon("AppDialogComplete")
         sendLaunchBeaconOnce()
     end if
-    m.rowList.setFocus(true)
+    if m.errorFromMarathon = true
+        m.hubGrid.setFocus(true) ' the box still shows Watch Everything
+    else
+        m.rowList.setFocus(true)
+    end if
 end sub
 
 sub onDeepLinkChanged()
     node = m.top.deepLinkNode
     if node = invalid then return
+    m.pendingDeepLink = invalid ' only the newest link counts
 
     if m.feedRoot = invalid
         m.pendingDeepLink = node
@@ -854,12 +922,25 @@ sub processDeepLink(node as Object)
     targetId = node.contentId <> invalid ? node.contentId : ""
     if targetId = "" then return
 
+    if m.videoPlayer.visible then saveCurrentBookmark(false)
     clearMarathonState()
     m.launchedFromMarathon = false
+    if m.waitingFeed <> invalid and m.liveShowItem = invalid
+        ' the video ends here anyway, so the new feed can come in first
+        removePlayAlong()
+        clearPlayer()
+        applyWaitingFeed()
+    end if
 
     if targetId = "ch62-watch-everything" and m.marathonCatalog.Count() > 0
         startMarathonPlayback()
         sendLaunchBeaconOnce()
+        return
+    end if
+
+    if targetId = "ch62-live-slot" and not m.remoteFeedDone
+        ' only the remote feed knows whether there is a broadcast now
+        m.pendingDeepLink = node
         return
     end if
 
@@ -868,7 +949,7 @@ sub processDeepLink(node as Object)
         selectSection(match.secIndex, false)
         m.hubGrid.jumpToItem = match.secIndex
         m.rowList.jumpToRowItem = [match.rowIndex, match.colIndex]
-        playItemAt(match.secIndex, match.rowIndex, match.colIndex)
+        playItemAt(match.secIndex, match.rowIndex, match.colIndex, "watch")
         print "Channel 62 1/2: deep link playing contentId: "; targetId
     else if not m.remoteFeedDone
         m.pendingDeepLink = node
@@ -878,6 +959,8 @@ sub processDeepLink(node as Object)
         print "Channel 62 1/2: deep link contentId not found (fallback to Home): "; targetId
         if m.playAlong <> invalid then closePlayAlong()
         if m.videoPlayer.visible then stopPlayback()
+        if m.errorOverlay.visible then dismissPlaybackError()
+        restorePictures()
         m.hubGrid.jumpToItem = 0
         selectSection(0, true)
     end if
@@ -997,6 +1080,7 @@ function onKeyEvent(key as String, press as Boolean) as Boolean
         if focused <> invalid and focused.Count() >= 2
             clearMarathonState()
             m.launchedFromMarathon = false
+            m.pendingDeepLink = invalid
             playItemAt(m.activeSectionIndex, focused[0], focused[1])
             return true
         end if
