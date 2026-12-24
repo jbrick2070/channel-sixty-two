@@ -151,6 +151,13 @@ def test_captions() -> None:
     ops.upsert_feed_item(feed, "featured", "live", {"id": film["id"], "title": "Again", "streamUrl": film["streamUrl"]})
     again = next(it for it in ops.get_row(feed, "featured", "live")["items"] if it["id"] == film["id"])
     assert again["title"] == "Again" and again["subtitleTracks"] == tracks, "adding again keeps captions"
+    assert "appleTV" not in again, "nothing is added that wasn't there"
+
+    for switch in (False, True):
+        again["appleTV"] = switch
+        ops.upsert_feed_item(feed, "featured", "live", {"id": film["id"], "title": "Third", "streamUrl": film["streamUrl"]})
+        again = next(it for it in ops.get_row(feed, "featured", "live")["items"] if it["id"] == film["id"])
+        assert again["title"] == "Third" and again["appleTV"] is switch, "adding again keeps a film hidden or shown on Apple TV"
 
 
 def test_app_edits(app: Channel62StudioApp, root: tk.Tk) -> None:

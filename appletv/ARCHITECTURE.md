@@ -86,7 +86,7 @@ Every new field is optional. Roku ignores them, because `src/source/feedParser.b
 | `channel.strings` | Translations of section, row and category names, looked up by the English text. **Without this, a new row would stay in English until an app release**, because Roku keeps its translations inside the app. The first version is filled from `src/locale/` | Built-in translation, then the English text |
 | `titles`, `descriptions` | Translations of one film's title and description | The plain `title` and `description` |
 | `symbol` | Tab icon (SF Symbols name) | A generic play icon |
-| `appleTv.hidden` (on an item) | Hides one film on Apple TV only, for example until its rights are documented | Shown |
+| `appleTV` (on an item) | `false` hides one film on Apple TV only, `true` shows one that the app itself holds back (`Feed.waiting`). Written exactly like this, with a big TV | Shown, unless it's in `Feed.waiting` |
 | `audioLanguage` | Spoken language, so captions can switch on by themselves | Taken from the table below |
 | `channel.captionSearch` | Every caption line with its time, for search inside films | Search covers titles only |
 | `channel.channels` | Names, numbers and rows of the always-on channels | Every row with at least 30 minutes of film becomes one |
@@ -273,7 +273,7 @@ Walk through the films until `position` falls inside one. That's the film, and h
 
 - **The clock.** Apple TVs set their own, usually well. The app also asks `time.nist.gov` once per start and corrects by the difference. The PC used for this plan was 3.8 seconds off on December 22, so the check earns its place. No answer within a second: use the Apple TV's clock.
 - **When the feed changes,** the sum changes too. Whoever is watching finishes the film they're on, then joins the new schedule.
-- **Hidden films** (`appleTv.hidden`), live slots and films without `durationSeconds` are left out.
+- **Hidden films** (`"appleTV": false`), live slots and films without `durationSeconds` are left out.
 - **Today:** 11 channels, from 34 minutes to almost 12 hours long.
 
 ## 10. Links into the app

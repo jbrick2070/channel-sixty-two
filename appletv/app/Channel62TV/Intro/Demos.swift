@@ -71,12 +71,14 @@ final class ChannelsDemo: IntroDemo {
         let titles = director.dialFeed.rows.filter { colourful.contains($0.id) }.map(\.title)
         let first = director.stations.filter { titles.contains($0.channel.title) }
         let others = director.stations.filter { !titles.contains($0.channel.title) }
+        let turns = (1...3).map { director.date(of: "flip\($0)", in: "channels").addingTimeInterval(AtomicClock.shared.offset) }
+        // Nothing in the intro flashes, so a station isn't used if a film with that warning is on during the demo.
+        let calm = (first + others).filter { station in turns.allSatisfy { station.channel.onNow(at: $0)?.film.flashes == false } }
+        // First the three stations, then their order: the hand moves one way across the dial.
         var live: [Tuned] = []
-        for station in first + others where live.count < 3 {
+        for (station, moment) in zip(calm.prefix(3).sorted { $0.mhz < $1.mhz }, turns) {
             let channel = station.channel
-            let moment = director.date(of: "flip\(live.count + 1)", in: "channels").addingTimeInterval(AtomicClock.shared.offset)
-            // Nothing in the intro flashes, so a film with that warning isn't shown here.
-            guard let on = channel.onNow(at: moment), !on.film.flashes else { continue }
+            guard let on = channel.onNow(at: moment) else { continue }
             let reel = Reel(url: Offline.pretend ? URL(string: "https://offline.invalid/playlist.m3u8")! : on.film.stream)
             reel.player.currentItem?.preferredMaximumResolution = CGSize(width: 1280, height: 720)      // they must be here within seconds
             reel.player.currentItem?.preferredForwardBufferDuration = 3
@@ -107,7 +109,7 @@ final class ChannelsDemo: IntroDemo {
             let home = director.stations.first { $0.channel.films.contains { $0.id == id } }
             spare.append(Tuned(mhz: home?.mhz ?? t.mhz, channel: home?.channel ?? t.channel, film: film, position: start, reel: reel, start: start))
         }
-        return spare
+        return spare.sorted { $0.mhz < $1.mhz }
     }
 
     func begin(_ event: String, landed: @escaping @MainActor (String?) -> Void) {

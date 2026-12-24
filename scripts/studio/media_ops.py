@@ -473,9 +473,11 @@ def upsert_feed_item(feed: dict, section_id: str, row_id: str, item: dict, prepe
     items = row.setdefault("items", [])
     for idx, existing in enumerate(items):
         if existing.get("id") == item.get("id"):
-            # Adding a video again must not wipe its captions.
+            # Adding a video again must not wipe its captions, or show a film that's hidden on Apple TV ("appleTV": false).
             if existing.get("subtitleTracks") and not item.get("subtitleTracks"):
                 item = {**item, "subtitleTracks": existing["subtitleTracks"]}
+            if "appleTV" in existing and "appleTV" not in item:
+                item = {**item, "appleTV": existing["appleTV"]}
             items[idx] = item
             return feed
     if prepend:
