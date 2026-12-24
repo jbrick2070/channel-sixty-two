@@ -15,27 +15,6 @@
           "title": "Premieres & On Now",
           "items": [
             {
-              "id": "featured-doorbell-under-fifth-avenue",
-              "title": "The Doorbell Under Fifth Avenue | A Review of The Big Banana Theory",
-              "language": "English",
-              "description": "Three ice cubes, a two-note doorbell, and someone waiting since five o'clock — a 35-minute visual essay reviewing The Big Banana Theory (Теория большого банана), drawn as one subway line with fourteen stops.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/thumbnail.jpg",
-              "durationLabel": "35:39",
-              "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3cfac043-7631-4714-9ce2-44740dc5d492/en.srt"
-                }
-              ]
-            },
-            {
               "id": "ch62-we-like-you",
               "title": "Channel Sixty-Two (We Like You!) — UHF Correction Unit",
               "category": "FEATURED MUSIC VIDEO",
@@ -47,35 +26,6 @@
               "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/channel62-we-like-you.jpg",
               "durationLabel": "3:43",
               "isLive": false
-            },
-            {
-              "id": "ch62-live-show",
-              "title": "We Like You! Live — Your Roku Draws It",
-              "category": "FEATURED MUSIC VIDEO",
-              "language": "English",
-              "description": "No film here: your Roku draws all of this itself while the song plays. Pong on the beat, real server calls, the running code. How much can your Roku draw? Up and down: your paddle. OK: hit the beat!",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/playlist.m3u8",
-              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/live/poster.jpg",
-              "durationLabel": "1:22",
-              "isLive": false,
-              "playAlong": true,
-              "liveShow": true
-            },
-            {
-              "id": "ch62-code-visualizer",
-              "title": "We Like You! in Code — Play Along",
-              "category": "FEATURED MUSIC VIDEO",
-              "language": "English",
-              "description": "Play along with your remote as the channel's own code becomes its music video. OK throws marigolds, the arrows sweep light. Hit the beat!",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/thumbnail.jpg",
-              "durationLabel": "1:26",
-              "isLive": false,
-              "playAlong": true
             },
             {
               "id": "featured-big-banana-ru",
@@ -118,472 +68,27 @@
               ]
             },
             {
-              "id": "featured-very-helpful-trailer",
-              "title": "\"Very Helpful\" — Official 60s Trailer",
+              "id": "featured-very-helpful",
+              "title": "Very Helpful",
               "category": "FEATURED PREMIERE",
               "language": "English",
-              "description": "Official 60-second trailer for Very Helpful (I'm Not a Person): an airline chatbot promises a grieving passenger a post-funeral fare discount and scores five stars, leaving morning-shift engineers Mara Vega and Leon Price to find every customer who believed it.",
+              "description": "An airline chatbot promises a grieving passenger a post-funeral fare discount and scores five stars, leaving morning-shift engineers Mara Vega and Leon Price to find every customer who believed it.",
               "mediaType": "short-form",
               "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/da7a4af3-1b02-45e3-b7c7-62c1f356293f/thumbnail.jpg",
-              "durationLabel": "1:00",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6fa7a08b-70ca-43c0-a514-4ceb8cbdcc1f/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/very-helpful.jpg",
+              "durationLabel": "9:00",
               "isLive": false,
               "subtitleTracks": [
                 {
                   "language": "eng",
                   "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/en.srt"
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6fa7a08b-70ca-43c0-a514-4ceb8cbdcc1f/en.srt"
                 },
                 {
                   "language": "spa",
                   "label": "Spanish",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/da7a4af3-1b02-45e3-b7c7-62c1f356293f/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-the-meat-shield",
-              "title": "The Meat Shield (\"Very Helpful\" Companion Essay)",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Companion essay to Very Helpful examining the airline bereavement chatbot failure involving Walter Bell, five-star automated self-scoring, and how human support teams absorb rogue AI promises.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
-              "durationLabel": "5:32",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-stageforge-xr-crowd-teaser",
-              "title": "StageForge XR Crowd Teaser (16x9 1080p)",
-              "category": "APP DEMOS",
-              "language": "English",
-              "description": "1080p widescreen StageForge XR crowd and VR stage-design pre-visualization teaser.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/thumbnail.jpg",
-              "durationLabel": "0:30",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/67dbbfe7-f70c-45b6-b823-bbdbb6c07440/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-los-angeles",
-              "title": "Data Media Machine: Los Angeles, California",
-              "language": "English",
-              "description": "Automated 51-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Caltrans highway cameras (US-101 Vignes St, I-110 1st St), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/8f9c6437-e2de-4177-99ee-e0a895b9f31c/thumbnail.jpg",
-              "durationLabel": "0:51",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/8f9c6437-e2de-4177-99ee-e0a895b9f31c/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-london",
-              "title": "Data Media Machine: London, England",
-              "language": "English",
-              "description": "Automated 41-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Transport for London cameras (Trafalgar Square, Northumberland Ave), NASA GIBS satellite imagery, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/282b3c85-fd96-4c3d-8bad-e0e4672332e8/thumbnail.jpg",
-              "durationLabel": "0:41",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/282b3c85-fd96-4c3d-8bad-e0e4672332e8/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-bangkok",
-              "title": "Data Media Machine: Bangkok, Thailand",
-              "language": "English",
-              "description": "Automated 47-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/thumbnail.jpg",
-              "durationLabel": "0:47",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/26ba6eb0-6ad7-409e-815c-3bdb2667b61a/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-helsinki",
-              "title": "Data Media Machine: Helsinki, Finland",
-              "language": "English",
-              "description": "Automated 43-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining Fintraffic Digitraffic cameras (Ruoholahti, Kivihaka Ilmala) with a data-driven synthetic scene, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/thumbnail.jpg",
-              "durationLabel": "0:43",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/05aed14b-4c3f-49e9-a127-5febb1a7a1bc/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-nairobi",
-              "title": "Data Media Machine: Nairobi, Kenya",
-              "language": "English",
-              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, nearby aircraft count, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/thumbnail.jpg",
-              "durationLabel": "0:46",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4f57e7f9-2e38-4cbd-bc1a-c5f0f469081f/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-dmm-open-pacific",
-              "title": "Data Media Machine: Open Pacific (0°N, 140°W)",
-              "language": "English",
-              "description": "Automated 46-second live telemetry broadcast generated by Data Media Machine v4.0 in ComfyUI for the equatorial Pacific (0°N, 140°W) — combining NASA GIBS satellite imagery with data-driven synthetic scenes, weather, AQI, narration, and music.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/68be9ee9-ec45-4357-b276-0ddcb574eb50/thumbnail.jpg",
-              "durationLabel": "0:46",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/68be9ee9-ec45-4357-b276-0ddcb574eb50/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-red-speck-visual",
-              "title": "The Red Speck on the Pier (Visual Edition)",
-              "language": "English",
-              "description": "A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/thumbnail.jpg",
-              "durationLabel": "42:08",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bab4b593-3b0e-4918-a965-f40773363840/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-hidden-edge-silkscreen",
-              "title": "The Hidden Edge of La Entrevista de Salida (Silkscreen Edition)",
-              "language": "English / ES-MX",
-              "description": "A flash of red and two suspiciously timed thuds send filmmaker Jeffrey A. Brick back into his Mexican Spanish comedy La Entrevista de Salida to uncover what a viral square clip left out — 1080p Silkscreen master with burned-in English subtitles.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/thumbnail.jpg",
-              "durationLabel": "30:57",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/en.srt"
-                },
-                {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-hidden-edge-visual",
-              "title": "The Hidden Edge of La Entrevista de Salida (Visual Edition)",
-              "language": "English / ES-MX",
-              "description": "Bold kinetic-typography 1080p Visual Edition of the documentary essay revisiting La Entrevista de Salida — dissecting the square crop, the red sock clue, and the Mexican Spanish verb caer.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/thumbnail.jpg",
-              "durationLabel": "30:57",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/en.srt"
-                },
-                {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-borde-oculto-visual",
-              "title": "El Borde Oculto — Visual Edition (Subtitulado en Español)",
-              "language": "English / ES-MX Subs",
-              "description": "Edición visual en 1080p con subtítulos en español de México de The Hidden Edge: una manchita roja al borde de un video cuadrado nos lleva a revisar qué quedó fuera de cuadro en La Entrevista de Salida.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/thumbnail.jpg",
-              "durationLabel": "30:57",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
-                },
-                {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-borde-oculto-silkscreen",
-              "title": "El Borde Oculto — Silkscreen Edition (Subtitulado en Español)",
-              "language": "English / ES-MX Subs",
-              "description": "Edición Silkscreen en 1080p con subtítulos en español de México de The Hidden Edge: ensayo documental sobre el recorte cuadrado, el calcetín rojo y el triple juego del verbo caer en La Entrevista de Salida.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/thumbnail.jpg",
-              "durationLabel": "30:57",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
-                },
-                {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-band-aid-24-hour-miracle",
-              "title": "The 24-Hour Miracle: Band Aid & \"Do They Know It's Christmas?\"",
-              "language": "English",
-              "description": "Visual documentary essay chronicling the chaotic 24-hour recording marathon behind Band Aid's 1984 charity single \"Do They Know It's Christmas?\" — Bob Geldof, Bono, studio tensions, and the race against the clock.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/thumbnail.jpg",
-              "durationLabel": "9:10",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7ed5c269-e884-485d-b3d0-2fa5492a64aa/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-band-aid-locked-room",
-              "title": "The Locked-Room Mystery of Band Aid",
-              "language": "English",
-              "description": "Studio tape detective story unpacking the crossed-out address book, analog reels, patch bays, and locked-room mysteries of the legendary 1984 Band Aid recording session.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/thumbnail.jpg",
-              "durationLabel": "5:04",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb207050-e4b9-41a0-b268-a0bb62315cfe/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-scaling-of-spectacle",
-              "title": "The Scaling of Spectacle",
-              "language": "English",
-              "description": "Risograph-and-halftone visual essay exploring viral internet spectacle, algorithmic laughter, and how La Entrevista de Salida scales a quiet moment on a pier into a media frenzy.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/thumbnail.jpg",
-              "durationLabel": "5:06",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/acc287ef-9d31-4910-a77c-6cb8b941a667/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-missing-right-side-10min",
-              "title": "The Missing Right Side — 10-Minute Documentary Cut",
-              "language": "English / ES-MX",
-              "description": "Condensed 10-minute screening cut of The Hidden Edge following the red sock clue, the pier audio gap, Shoe's square crop, and the wide-shot reveal from La Entrevista de Salida.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/thumbnail.jpg",
-              "durationLabel": "10:00",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-missing-right-side-illustrated",
-              "title": "The Missing Right Side — Illustrated Edition",
-              "language": "English",
-              "description": "Hand-illustrated comic-and-halftone visual breakdown of La Entrevista de Salida — examining Fin's viral dive, the missing person beyond the right border, and what the square crop concealed.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/thumbnail.jpg",
-              "durationLabel": "4:45",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/64968ae4-7658-4287-92ae-561159996b3e/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-kids-spot-the-clue",
-              "title": "The Missing Right Side: Kids Spot the Clue!",
-              "language": "English / ES-MX",
-              "description": "Family-friendly 1080p interactive mystery short inviting young viewers to inspect Fin's square pier video, spot the tiny red clue at the edge of the frame, and see how a wider view changes the whole story.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/thumbnail.jpg",
-              "durationLabel": "2:09",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/en.srt"
-                },
-                {
-                  "language": "fre",
-                  "label": "French",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/fr.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-red-sock-mystery",
-              "title": "The Red Sock Mystery (La Entrevista de Salida)",
-              "language": "English / ES-MX",
-              "description": "90-second detective featurette zooming in on the red mark along the right border of Fin's clip, the squeak on the pier boards, and the Spanish payoff: \"No se cayó. Lo cachó.\"",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/thumbnail.jpg",
-              "durationLabel": "1:30",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/361b8dc7-175e-4fdd-8327-6729a2aada58/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-caer-three-meanings",
-              "title": "Caer: One Verb, Three Meanings (Mexican Spanish Mini-Lesson)",
-              "language": "English / ES-MX",
-              "description": "Fast-paced Mexican Spanish mini-lesson tracing how one verb — caer — shifts from falling (\"No me caí\") to making a good impression (\"Cae usted muy bien\") to dropping by (\"¡Cáiganle!\").",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/thumbnail.jpg",
-              "durationLabel": "1:12",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5144d2bf-310c-44b4-b219-8039f60a8428/en.srt"
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6fa7a08b-70ca-43c0-a514-4ceb8cbdcc1f/es.srt"
                 }
               ]
             },
@@ -613,51 +118,6 @@
               ]
             },
             {
-              "id": "featured-la-entrevista-de-salida-trailer",
-              "title": "La Entrevista de Salida — Official 60s Trailer",
-              "language": "Spanish (MX) / EN",
-              "description": "Official 60-second trailer for La Entrevista de Salida (The Big Banana Theory) — 30 memes, one Manhattan pier, and a folding chair (Mexican Spanish with English subtitles).",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/thumbnail.jpg",
-              "durationLabel": "1:00",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/en.srt"
-                },
-                {
-                  "language": "spa",
-                  "label": "Spanish (MX)",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/855a33d4-42bb-41ec-babe-0d4c3d16b5b0/es.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-the-missing-right-side",
-              "title": "The Missing Right Side — \"La Entrevista de Salida\" (Analysis)",
-              "language": "English",
-              "description": "Visual breakdown of La Entrevista de Salida (The Big Banana Theory) — unpacking the corporate training library, Fin's viral clip, and what the 1:1 restricted crop hid on the missing right side of the frame.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
-              "durationLabel": "4:27",
-              "isLive": false,
-              "category": "FEATURED PREMIERE",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6c29ec13-d078-438b-8fd9-15c19433b1ef/en.srt"
-                }
-              ]
-            },
-            {
               "id": "featured-guess-the-token",
               "title": "ΜΑΝΤΕΨΕ ΤΟ TOKEN: Why Is a 1976 Greek Game Show Priced in Anthropic Dollars?!",
               "language": "Greek / EN",
@@ -683,46 +143,6 @@
               ]
             },
             {
-              "id": "featured-who-flagged-otr",
-              "title": "Who Flagged Old-Time Radio?",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "British noir parody trailer: 8.5 months of hard-boiled Python, 7,400 commits, and 316 files of ComfyUI-OldTimeRadio versus a 707-node pure-JSON rookie strolling past the Comfy Registry.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/thumbnail.jpg",
-              "durationLabel": "1:04",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/663811f8-fa9f-419b-89e8-5cc2ac1ad33f/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-the-trail-remastered-analysis",
-              "title": "\"The Trail Remastered\" (Analysis)",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Visual and lyrical analysis of The Trail (Remastered) — unpacking its neon nocturnal cityscapes, lingering memories, unmailed letters, and silent modern-metropolis atmosphere.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
-              "durationLabel": "4:33",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6057d914-d7e9-4ed4-86ae-8a583ed73e89/en.srt"
-                }
-              ]
-            },
-            {
               "id": "featured-christmas-yokai",
               "title": "Christmas Yokai",
               "category": "FEATURED PREMIERE",
@@ -739,26 +159,6 @@
                   "language": "eng",
                   "label": "English",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1b9ab2ee-5287-4165-a111-81f82d0314e8/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-christmas-yokai-trailer",
-              "title": "Christmas Yokai — Official 60s Trailer",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Official 60-second theatrical trailer for Christmas Yokai — 100% locally generated 1968 tokusatsu × 1946 holiday mashup.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/849af05a-27fa-4baf-be56-14214582ba45/thumbnail.jpg",
-              "durationLabel": "1:00",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/849af05a-27fa-4baf-be56-14214582ba45/en.srt"
                 }
               ]
             },
@@ -803,31 +203,11 @@
               ]
             },
             {
-              "id": "featured-the-45-test-truthclock",
-              "title": "THE 45 TEST — Truth Clock Benchmark",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "45-second temporal accuracy benchmark edition of THE 45 TEST with a real-time ground-truth FFmpeg seconds HUD comparing rendered LED marks against elapsed time.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22bd5492-3cfa-4082-a6f9-a24f60da857c/thumbnail.jpg",
-              "durationLabel": "0:45",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22bd5492-3cfa-4082-a6f9-a24f60da857c/en.srt"
-                }
-              ]
-            },
-            {
               "id": "featured-the-trail-remastered",
               "title": "The Trail (Remastered)",
               "category": "FEATURED MUSIC VIDEO",
               "language": "English",
-              "description": "Remastered 1440p widescreen synth-noir music and lyric video driven by custom GLSL glacier, neon-water, and starfield shaders.",
+              "description": "Contains flashing light. Remastered 1440p widescreen synth-noir music and lyric video driven by custom GLSL glacier, neon-water, and starfield shaders.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/playlist.m3u8",
@@ -843,266 +223,11 @@
               ]
             },
             {
-              "id": "featured-the-false-badge",
-              "title": "The False Badge: Lazy Nodes in ComfyUI",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Isometric factory detective story explaining ComfyUI PR #18160 — how a lazy If/else switch kept a RUNNING badge at 0% while the sampler did the work, and the pending_progress fix.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/thumbnail.jpg",
-              "durationLabel": "4:25",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b7674c4a-a925-450f-8661-00c31ded840e/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-boo-sah-sah-glass-orchid",
-              "title": "BOO SAH SAH: The Glass Orchid Protocol (GPU Demo)",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Architecture walkthrough of BOO SAH SAH: The Glass Orchid Protocol — a real-time 7-act spy-noir GPU film built in C++20 and Direct3D 12 with DXR 1.1, CUDA, OpenVINO, and WARP fallback.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/thumbnail.jpg",
-              "durationLabel": "9:05",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/58d2a82b-da25-4751-a113-317c48c06ebe/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-five-notes-one-rig",
-              "title": "5 Notes, One Rig — StageForge 3D",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Refactoring StageForge 3D — an open-source React and Three.js/WebGL stage lighting pre-visualization sandbox — from sensory overload into disciplined visual hierarchy using five architectural notes.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/thumbnail.jpg",
-              "durationLabel": "10:08",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/edfa8cf0-5b88-4acc-8296-52be05c4721f/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-megatripolis-mirage",
-              "title": "The Megatripolis Mirage: Tracing the Lost 90s VR App",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Digital archaeology tracing a rumored mid-1990s VR application bridging London's Megatripolis club scene with early virtual-world add-ons.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/thumbnail.jpg",
-              "durationLabel": "5:49",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1299c536-3dea-4fea-912b-3f38eef6b0d9/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-soft-city-hardens",
-              "title": "How Algorithms Hardened the Soft City",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Isometric animated essay comparing Jonathan Raban's 1974 Soft City with David Harvey's urban critique and how recommendation algorithms reshaped city life.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/thumbnail.jpg",
-              "durationLabel": "6:54",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22ebc502-7e86-4463-aede-171ab75f1002/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-archival-reconstruction-pipeline",
-              "title": "The Archival Reconstruction Pipeline (Internet Archive '27)",
-              "category": "RADIO DOCUMENTARY",
-              "language": "English",
-              "description": "Multimedia film proposal for the Internet Archive 2027 Public Domain Contest reconstructing eight classic British radio plays with archival pipelines.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/thumbnail.jpg",
-              "durationLabel": "6:25",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-officers-in-the-santa-suit",
-              "title": "Officers in the Santa Suit",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Historical visual essay tracing how soldiers, police officers, and media creators adopted the Santa Claus uniform across the 20th century.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/thumbnail.jpg",
-              "durationLabel": "6:45",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3f22eb2f-0667-4c88-90ed-62a9b970994c/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-fifty-years-game-hardware-tie-ins",
-              "title": "Fifty Years of Game Hardware Tie-Ins",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Half-century chronicle of non-violent console pack-ins, peripherals, and VR hardware tie-ins that sold living-room game machines to mainstream audiences.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/thumbnail.jpg",
-              "durationLabel": "6:18",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4a92923d-af28-46ba-80fd-988ce4d54411/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-alchemy-of-emotion-edna",
-              "title": "The Alchemy of Emotion: Deconstructing The Absence of Edna",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Visual study deconstructing The Absence of Edna — an experimental psychological film exploring emotional weight and familiar discomfort through abstraction.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/thumbnail.jpg",
-              "durationLabel": "5:56",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6819623f-0be2-4936-ab1a-394843d9e53c/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-the-smallest-stage",
-              "title": "The Smallest Stage",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Science-and-culture essay auditing 43 works over 50 years against anthropologist Emily Martin's classic 1991 critique of biology textbook storytelling.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/thumbnail.jpg",
-              "durationLabel": "6:43",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/56f673e3-5284-4f19-aefc-8258ba271fba/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-visual-sidechain-obs33",
-              "title": "Visual Sidechain — OBS 33 Demo",
-              "category": "APP DEMOS",
-              "language": "English",
-              "description": "1080p demonstration of audio-reactive visual sidechaining running live inside OBS Studio 33.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c1dbfeff-f098-4338-8da5-f194ca7b3f6e/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/c1dbfeff-f098-4338-8da5-f194ca7b3f6e/thumbnail.jpg",
-              "durationLabel": "0:23",
-              "isLive": false
-            },
-            {
-              "id": "featured-wotw-1938",
-              "title": "The War of the Worlds (1938) — Broadcast Reimagined",
-              "category": "FEATURED RADIO CINEMA",
-              "language": "English",
-              "description": "Full 1938 Mercury Theatre radio broadcast reimagined as a feature-length visual broadcast.",
-              "mediaType": "movie",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/940e028c-ba8d-42ce-b9ca-24acbd6186ff/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/940e028c-ba8d-42ce-b9ca-24acbd6186ff/thumbnail.jpg",
-              "durationLabel": "59:40",
-              "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/wotw-1938-reimagined.bif",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/940e028c-ba8d-42ce-b9ca-24acbd6186ff/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "featured-earthsearch-ep1",
-              "title": "Earthsearch 1: Planetfall Part 1 (Jeffrey's Video Mix B)",
-              "category": "FEATURED RADIO CINEMA",
-              "language": "English",
-              "description": "James Follett's classic 1981 BBC sci-fi serial 'Planetfall Part 1' — new Video Mix B edition.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20df4405-aa4f-4632-8972-9c91b7b6f533/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/20df4405-aa4f-4632-8972-9c91b7b6f533/thumbnail.jpg",
-              "durationLabel": "27:11",
-              "isLive": false,
-              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/earthsearch-ep1-mix-b.bif",
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/20df4405-aa4f-4632-8972-9c91b7b6f533/en.srt"
-                }
-              ]
-            },
-            {
               "id": "featured-thai-space-oddity",
               "title": "Thai Space Oddity: A Beat Nomad's Odyssey",
               "category": "2x AWARD WINNER",
               "language": "Visual",
-              "description": "2x Film Festival Award Winner — 28-minute psychedelic beat-nomad odyssey from Bangkok to deep space.",
+              "description": "Contains flashing light. 2x Film Festival Award Winner — 28-minute psychedelic beat-nomad odyssey from Bangkok to deep space.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/923c2c8d-2245-4784-88c6-3801cc4d63ce/playlist.m3u8",
@@ -1120,66 +245,6 @@
                   "language": "tha",
                   "label": "Thai",
                   "url": "https://jbrick2070.github.io/channel-sixty-two/captions/923c2c8d-2245-4784-88c6-3801cc4d63ce/th.srt"
-                }
-              ]
-            },
-            {
-              "id": "jeeves-ep01-gussie",
-              "title": "Simply Jeeves — Ep 1: Extricating Young Gussie",
-              "category": "FEATURED PREMIERE",
-              "language": "English",
-              "description": "Adaptation of P. G. Wodehouse's 1915 short story 'The Birth of Jeeves' — 1080p feature presentation.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/191948b8-298a-459b-a8ef-f76cd043e25c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/191948b8-298a-459b-a8ef-f76cd043e25c/thumbnail.jpg",
-              "durationLabel": "8:24",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/191948b8-298a-459b-a8ef-f76cd043e25c/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "shakespeare-weight-of-gold",
-              "title": "The Weight of Gold (Shakespearean Documentary)",
-              "category": "SHAKESPEARE",
-              "language": "English",
-              "description": "Archival-style dramatic feature from the Channel 62 1/2 Shakespeare collection.",
-              "mediaType": "episode",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/87ed6441-7c56-4cde-95aa-4e3bd786e22c/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/87ed6441-7c56-4cde-95aa-4e3bd786e22c/thumbnail.jpg",
-              "durationLabel": "3:36",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/87ed6441-7c56-4cde-95aa-4e3bd786e22c/en.srt"
-                }
-              ]
-            },
-            {
-              "id": "pink-panthers-stewart",
-              "title": "The Pink Panthers — A Patrick Stewart Tribute",
-              "category": "VIDEO ART",
-              "language": "English",
-              "description": "Widescreen 1080p visual music & film tribute to Patrick Stewart.",
-              "mediaType": "short-form",
-              "streamFormat": "hls",
-              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/213f6397-5f05-4d6a-8156-5d229c6f1d99/playlist.m3u8",
-              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/213f6397-5f05-4d6a-8156-5d229c6f1d99/thumbnail.jpg",
-              "durationLabel": "5:43",
-              "isLive": false,
-              "subtitleTracks": [
-                {
-                  "language": "eng",
-                  "label": "English",
-                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/213f6397-5f05-4d6a-8156-5d229c6f1d99/en.srt"
                 }
               ]
             },
@@ -1229,6 +294,605 @@
               "posterUrl": "pkg:/images/poster_live.jpg",
               "durationLabel": "STANDBY",
               "isLive": false
+            }
+          ]
+        },
+        {
+          "id": "behind-the-originals",
+          "title": "Behind the Originals",
+          "items": [
+            {
+              "id": "featured-doorbell-under-fifth-avenue",
+              "title": "The Doorbell Under Fifth Avenue | A Review of The Big Banana Theory",
+              "language": "English",
+              "description": "Three ice cubes, a two-note doorbell, and someone waiting since five o'clock — a 35-minute visual essay reviewing The Big Banana Theory (Теория большого банана), drawn as one subway line with fourteen stops.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3cfac043-7631-4714-9ce2-44740dc5d492/thumbnail.jpg",
+              "durationLabel": "35:39",
+              "isLive": false,
+              "bifUrl": "https://jbrick2070.github.io/channel-sixty-two/bif/doorbell-under-fifth-avenue.bif",
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3cfac043-7631-4714-9ce2-44740dc5d492/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-the-meat-shield",
+              "title": "The Meat Shield (\"Very Helpful\" Companion Essay)",
+              "category": "BEHIND THE ORIGINALS",
+              "language": "English",
+              "description": "Companion essay to Very Helpful examining the airline bereavement chatbot failure involving Walter Bell, five-star automated self-scoring, and how human support teams absorb rogue AI promises.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/thumbnail.jpg",
+              "durationLabel": "5:32",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b5f33875-5c4c-4aeb-99f9-8e74e6d0f789/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-red-speck-visual",
+              "title": "The Red Speck on the Pier (Visual Edition)",
+              "language": "English",
+              "description": "Contains flashing light. A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/thumbnail.jpg",
+              "durationLabel": "42:08",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/bab4b593-3b0e-4918-a965-f40773363840/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-hidden-edge-silkscreen",
+              "title": "The Hidden Edge of La Entrevista de Salida (Silkscreen Edition)",
+              "language": "English / ES-MX",
+              "description": "A flash of red and two suspiciously timed thuds send filmmaker Jeffrey A. Brick back into his Mexican Spanish comedy La Entrevista de Salida to uncover what a viral square clip left out — 1080p Silkscreen master with burned-in English subtitles.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/thumbnail.jpg",
+              "durationLabel": "30:57",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d5c8e233-7cbc-4ed2-8f2a-82a597d8e07c/es.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-hidden-edge-visual",
+              "title": "The Hidden Edge of La Entrevista de Salida (Visual Edition)",
+              "language": "English / ES-MX",
+              "description": "Bold kinetic-typography 1080p Visual Edition of the documentary essay revisiting La Entrevista de Salida — dissecting the square crop, the red sock clue, and the Mexican Spanish verb caer.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/e017730f-b129-4003-87d8-c83192a8984d/thumbnail.jpg",
+              "durationLabel": "30:57",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e017730f-b129-4003-87d8-c83192a8984d/es.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-borde-oculto-visual",
+              "title": "El Borde Oculto — Visual Edition (Subtitulado en Español)",
+              "language": "English / ES-MX Subs",
+              "description": "Edición visual en 1080p con subtítulos en español de México de The Hidden Edge: una manchita roja al borde de un video cuadrado nos lleva a revisar qué quedó fuera de cuadro en La Entrevista de Salida.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/74799369-8968-4308-b03d-35feee89e841/thumbnail.jpg",
+              "durationLabel": "30:57",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/74799369-8968-4308-b03d-35feee89e841/es.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-borde-oculto-silkscreen",
+              "title": "El Borde Oculto — Silkscreen Edition (Subtitulado en Español)",
+              "language": "English / ES-MX Subs",
+              "description": "Edición Silkscreen en 1080p con subtítulos en español de México de The Hidden Edge: ensayo documental sobre el recorte cuadrado, el calcetín rojo y el triple juego del verbo caer en La Entrevista de Salida.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/thumbnail.jpg",
+              "durationLabel": "30:57",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish (MX)",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b533d7d8-8c90-44c7-bf1f-6a51ffab7af8/es.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-scaling-of-spectacle",
+              "title": "The Scaling of Spectacle",
+              "language": "English",
+              "description": "Risograph-and-halftone visual essay exploring viral internet spectacle, algorithmic laughter, and how La Entrevista de Salida scales a quiet moment on a pier into a media frenzy.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/acc287ef-9d31-4910-a77c-6cb8b941a667/thumbnail.jpg",
+              "durationLabel": "5:06",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/acc287ef-9d31-4910-a77c-6cb8b941a667/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-missing-right-side-10min",
+              "title": "The Missing Right Side — 10-Minute Documentary Cut",
+              "language": "English / ES-MX",
+              "description": "Condensed 10-minute screening cut of The Hidden Edge following the red sock clue, the pier audio gap, Shoe's square crop, and the wide-shot reveal from La Entrevista de Salida.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/thumbnail.jpg",
+              "durationLabel": "10:00",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/94c9afea-5fb9-433d-bca9-d05d7f9a3fe5/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-missing-right-side-illustrated",
+              "title": "The Missing Right Side — Illustrated Edition",
+              "language": "English",
+              "description": "Hand-illustrated comic-and-halftone visual breakdown of La Entrevista de Salida — examining Fin's viral dive, the missing person beyond the right border, and what the square crop concealed.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/64968ae4-7658-4287-92ae-561159996b3e/thumbnail.jpg",
+              "durationLabel": "4:45",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/64968ae4-7658-4287-92ae-561159996b3e/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-kids-spot-the-clue",
+              "title": "The Missing Right Side: Kids Spot the Clue!",
+              "language": "English / ES-MX",
+              "description": "Family-friendly 1080p interactive mystery short inviting young viewers to inspect Fin's square pier video, spot the tiny red clue at the edge of the frame, and see how a wider view changes the whole story.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/25a6009d-5d67-4779-ac2d-0030be1ebff8/thumbnail.jpg",
+              "durationLabel": "2:09",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/en.srt"
+                },
+                {
+                  "language": "fre",
+                  "label": "French",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/25a6009d-5d67-4779-ac2d-0030be1ebff8/fr.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-red-sock-mystery",
+              "title": "The Red Sock Mystery (La Entrevista de Salida)",
+              "language": "English / ES-MX",
+              "description": "90-second detective featurette zooming in on the red mark along the right border of Fin's clip, the squeak on the pier boards, and the Spanish payoff: \"No se cayó. Lo cachó.\"",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/361b8dc7-175e-4fdd-8327-6729a2aada58/thumbnail.jpg",
+              "durationLabel": "1:30",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/361b8dc7-175e-4fdd-8327-6729a2aada58/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-caer-three-meanings",
+              "title": "Caer: One Verb, Three Meanings (Mexican Spanish Mini-Lesson)",
+              "language": "English / ES-MX",
+              "description": "Fast-paced Mexican Spanish mini-lesson tracing how one verb — caer — shifts from falling (\"No me caí\") to making a good impression (\"Cae usted muy bien\") to dropping by (\"¡Cáiganle!\").",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/5144d2bf-310c-44b4-b219-8039f60a8428/thumbnail.jpg",
+              "durationLabel": "1:12",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5144d2bf-310c-44b4-b219-8039f60a8428/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-the-missing-right-side",
+              "title": "The Missing Right Side — \"La Entrevista de Salida\" (Analysis)",
+              "language": "English",
+              "description": "Visual breakdown of La Entrevista de Salida (The Big Banana Theory) — unpacking the corporate training library, Fin's viral clip, and what the 1:1 restricted crop hid on the missing right side of the frame.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6c29ec13-d078-438b-8fd9-15c19433b1ef/thumbnail.jpg",
+              "durationLabel": "4:27",
+              "isLive": false,
+              "category": "BEHIND THE ORIGINALS",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6c29ec13-d078-438b-8fd9-15c19433b1ef/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-the-trail-remastered-analysis",
+              "title": "\"The Trail Remastered\" (Analysis)",
+              "category": "BEHIND THE ORIGINALS",
+              "language": "English",
+              "description": "Visual and lyrical analysis of The Trail (Remastered) — unpacking its neon nocturnal cityscapes, lingering memories, unmailed letters, and silent modern-metropolis atmosphere.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6057d914-d7e9-4ed4-86ae-8a583ed73e89/thumbnail.jpg",
+              "durationLabel": "4:33",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6057d914-d7e9-4ed4-86ae-8a583ed73e89/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-boo-sah-sah-glass-orchid",
+              "title": "BOO SAH SAH: The Glass Orchid Protocol (GPU Demo)",
+              "category": "BEHIND THE ORIGINALS",
+              "language": "English",
+              "description": "Architecture walkthrough of BOO SAH SAH: The Glass Orchid Protocol — a real-time 7-act spy-noir GPU film built in C++20 and Direct3D 12 with DXR 1.1, CUDA, OpenVINO, and WARP fallback.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/58d2a82b-da25-4751-a113-317c48c06ebe/thumbnail.jpg",
+              "durationLabel": "9:05",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/58d2a82b-da25-4751-a113-317c48c06ebe/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-five-notes-one-rig",
+              "title": "5 Notes, One Rig — StageForge 3D",
+              "category": "BEHIND THE ORIGINALS",
+              "language": "English",
+              "description": "Refactoring StageForge 3D — an open-source React and Three.js/WebGL stage lighting pre-visualization sandbox — from sensory overload into disciplined visual hierarchy using five architectural notes.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/edfa8cf0-5b88-4acc-8296-52be05c4721f/thumbnail.jpg",
+              "durationLabel": "10:08",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/edfa8cf0-5b88-4acc-8296-52be05c4721f/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-archival-reconstruction-pipeline",
+              "title": "The Archival Reconstruction Pipeline (Internet Archive '27)",
+              "category": "BEHIND THE ORIGINALS",
+              "language": "English",
+              "description": "Multimedia film proposal for the Internet Archive 2027 Public Domain Contest reconstructing eight classic British radio plays with archival pipelines.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/thumbnail.jpg",
+              "durationLabel": "6:25",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2ec86b1b-7731-4c37-b64c-d9e5af32b6f7/en.srt"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "documentaries",
+          "title": "Documentaries & Essays",
+          "items": [
+            {
+              "id": "featured-band-aid-24-hour-miracle",
+              "title": "The 24-Hour Miracle: Band Aid & \"Do They Know It's Christmas?\"",
+              "language": "English",
+              "description": "Visual documentary essay chronicling the chaotic 24-hour recording marathon behind Band Aid's 1984 charity single \"Do They Know It's Christmas?\" — Bob Geldof, Bono, studio tensions, and the race against the clock.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7ed5c269-e884-485d-b3d0-2fa5492a64aa/thumbnail.jpg",
+              "durationLabel": "9:10",
+              "isLive": false,
+              "category": "DOCUMENTARY",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7ed5c269-e884-485d-b3d0-2fa5492a64aa/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-band-aid-locked-room",
+              "title": "The Locked-Room Mystery of Band Aid",
+              "language": "English",
+              "description": "Studio tape detective story unpacking the crossed-out address book, analog reels, patch bays, and locked-room mysteries of the legendary 1984 Band Aid recording session.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/eb207050-e4b9-41a0-b268-a0bb62315cfe/thumbnail.jpg",
+              "durationLabel": "5:04",
+              "isLive": false,
+              "category": "DOCUMENTARY",
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/eb207050-e4b9-41a0-b268-a0bb62315cfe/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-the-false-badge",
+              "title": "The False Badge: Lazy Nodes in ComfyUI",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Isometric factory detective story explaining ComfyUI PR #18160 — how a lazy If/else switch kept a RUNNING badge at 0% while the sampler did the work, and the pending_progress fix.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/b7674c4a-a925-450f-8661-00c31ded840e/thumbnail.jpg",
+              "durationLabel": "4:25",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/b7674c4a-a925-450f-8661-00c31ded840e/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-megatripolis-mirage",
+              "title": "The Megatripolis Mirage: Tracing the Lost 90s VR App",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Digital archaeology tracing a rumored mid-1990s VR application bridging London's Megatripolis club scene with early virtual-world add-ons.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/1299c536-3dea-4fea-912b-3f38eef6b0d9/thumbnail.jpg",
+              "durationLabel": "5:49",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/1299c536-3dea-4fea-912b-3f38eef6b0d9/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-soft-city-hardens",
+              "title": "How Algorithms Hardened the Soft City",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Isometric animated essay comparing Jonathan Raban's 1974 Soft City with David Harvey's urban critique and how recommendation algorithms reshaped city life.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/22ebc502-7e86-4463-aede-171ab75f1002/thumbnail.jpg",
+              "durationLabel": "6:54",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/22ebc502-7e86-4463-aede-171ab75f1002/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-officers-in-the-santa-suit",
+              "title": "Officers in the Santa Suit",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Historical visual essay tracing how soldiers, police officers, and media creators adopted the Santa Claus uniform across the 20th century.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/3f22eb2f-0667-4c88-90ed-62a9b970994c/thumbnail.jpg",
+              "durationLabel": "6:45",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/3f22eb2f-0667-4c88-90ed-62a9b970994c/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-fifty-years-game-hardware-tie-ins",
+              "title": "Fifty Years of Game Hardware Tie-Ins",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Half-century chronicle of non-violent console pack-ins, peripherals, and VR hardware tie-ins that sold living-room game machines to mainstream audiences.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4a92923d-af28-46ba-80fd-988ce4d54411/thumbnail.jpg",
+              "durationLabel": "6:18",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4a92923d-af28-46ba-80fd-988ce4d54411/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-alchemy-of-emotion-edna",
+              "title": "The Alchemy of Emotion: Deconstructing The Absence of Edna",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Visual study deconstructing The Absence of Edna — an experimental psychological film exploring emotional weight and familiar discomfort through abstraction.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/6819623f-0be2-4936-ab1a-394843d9e53c/thumbnail.jpg",
+              "durationLabel": "5:56",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/6819623f-0be2-4936-ab1a-394843d9e53c/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-the-smallest-stage",
+              "title": "The Smallest Stage",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "Science-and-culture essay auditing 43 works over 50 years against anthropologist Emily Martin's classic 1991 critique of biology textbook storytelling.",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/56f673e3-5284-4f19-aefc-8258ba271fba/thumbnail.jpg",
+              "durationLabel": "6:43",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/56f673e3-5284-4f19-aefc-8258ba271fba/en.srt"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "station-ids",
+          "title": "Station IDs",
+          "items": [
+            {
+              "id": "ch62-live-show",
+              "title": "We Like You! Live — Watch It or Play It",
+              "category": "CHANNEL OPENING",
+              "language": "English",
+              "description": "The channel's opening, all the way through. No film: your Roku draws every picture itself while the song plays. Watch its code run, or play Pong on the beat. How much can your Roku draw?",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/live/poster.jpg",
+              "durationLabel": "1:22",
+              "isLive": false,
+              "playAlong": true,
+              "liveShow": true
             },
             {
               "id": "ch62-station-id",
@@ -1242,6 +906,20 @@
               "posterUrl": "pkg:/images/poster_id.jpg",
               "durationLabel": "0:08",
               "isLive": false
+            },
+            {
+              "id": "ch62-code-visualizer",
+              "title": "We Like You! in Code — The Film",
+              "category": "CHANNEL OPENING",
+              "language": "English",
+              "description": "Play along with your remote as the channel's own code becomes its music video. OK throws marigolds, the arrows sweep light. Hit the beat!",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/bbaf4089-b109-4194-b667-c70340e54185/thumbnail.jpg",
+              "durationLabel": "1:26",
+              "isLive": false,
+              "playAlong": true
             }
           ]
         }
@@ -1260,7 +938,7 @@
               "title": "The Weight of Gold",
               "category": "SHAKESPEARE",
               "language": "English",
-              "description": "Archival-style Shakespearean documentary and dramatic visual piece.",
+              "description": "Contains flashing light. Archival-style Shakespearean documentary and dramatic visual piece.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/87ed6441-7c56-4cde-95aa-4e3bd786e22c/playlist.m3u8",
@@ -1406,7 +1084,7 @@
               "title": "The Tempest in French (Radio Drama)",
               "category": "SHAKESPEARE",
               "language": "Français",
-              "description": "French-language audio-visual adaptation of Shakespeare's The Tempest.",
+              "description": "Contains flashing light. French-language audio-visual adaptation of Shakespeare's The Tempest.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e3168893-df02-4613-b4e2-d443cd30de0f/playlist.m3u8",
@@ -1848,7 +1526,7 @@
               "title": "[FR] Waiver Form (Radiodrame en Français)",
               "category": "WORLD RADIO",
               "language": "Français",
-              "description": "French-language 1080p audio-visual radio play.",
+              "description": "Contains flashing light. French-language 1080p audio-visual radio play.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fd550179-cc74-4706-b4fc-b0242b42aaa3/playlist.m3u8",
@@ -1910,7 +1588,7 @@
               "title": "[ZH] Rainbow Gift (Chinese Radio Drama)",
               "category": "WORLD RADIO",
               "language": "Mandarin",
-              "description": "Mandarin-language mystery radio drama in 1080p.",
+              "description": "Contains flashing light. Mandarin-language mystery radio drama in 1080p.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/20b722e8-8b2c-4363-a5b5-59978498f076/playlist.m3u8",
@@ -1941,7 +1619,7 @@
               "title": "[IT] Rainbow Smoke (Radiodramma Italiano)",
               "category": "WORLD RADIO",
               "language": "Italiano",
-              "description": "Italian-language mystery radio drama in 1080p.",
+              "description": "Contains flashing light. Italian-language mystery radio drama in 1080p.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2df42d91-28ac-4439-894c-1434f3ef0c20/playlist.m3u8",
@@ -1972,7 +1650,7 @@
               "title": "[PT] Shadow Touch (Rádio Drama Português)",
               "category": "WORLD RADIO",
               "language": "Português",
-              "description": "Portuguese-language broadcast dispatch drama in 1080p.",
+              "description": "Contains flashing light. Portuguese-language broadcast dispatch drama in 1080p.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/581bade1-0550-46e6-a73f-83f238a75fba/playlist.m3u8",
@@ -2080,7 +1758,7 @@
               "title": "Hard Day's Anime",
               "category": "AWARD WINNER",
               "language": "Visual",
-              "description": "Festival Award Winner & 7 Official Selections — kinetic anime-styled short film.",
+              "description": "Contains flashing light. Festival Award Winner & 7 Official Selections — kinetic anime-styled short film.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2e9bf7a5-699e-4db4-ab6a-ab384331f4a5/playlist.m3u8",
@@ -2110,7 +1788,7 @@
               "title": "A Homage to GPU Demos: Past & Future",
               "category": "AWARD WINNER",
               "language": "English",
-              "description": "Festival Award Winner, 3 Official Selections & Semi-Finalist — demoscene & real-time shader tribute.",
+              "description": "Contains flashing light. Festival Award Winner, 3 Official Selections & Semi-Finalist — demoscene & real-time shader tribute.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/efa1a8e1-2a82-4364-9d5c-16aad3ff041f/playlist.m3u8",
@@ -2123,7 +1801,7 @@
               "title": "Projected: LA28 Teaser",
               "category": "AWARD WINNER",
               "language": "English",
-              "description": "Festival Award Winner & 2 Official Selections — Los Angeles 2028 architectural light vision.",
+              "description": "Contains flashing light. Festival Award Winner & 2 Official Selections — Los Angeles 2028 architectural light vision.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/f32adbb7-c72e-467c-8240-01cf6a9b49cf/playlist.m3u8",
@@ -2162,7 +1840,7 @@
               "title": "Hyperlane Delays: Galactic Report",
               "category": "AWARD WINNER",
               "language": "English",
-              "description": "Festival Award Winner, Official Selection & Nominee — deep-space traffic dispatch.",
+              "description": "Contains flashing light. Festival Award Winner, Official Selection & Nominee — deep-space traffic dispatch.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d310a738-b2de-4784-9651-eaa74481c294/playlist.m3u8",
@@ -2233,7 +1911,7 @@
               "title": "Thai Space Oddity: A Beat Nomad's Odyssey",
               "category": "2x AWARD WINNER",
               "language": "Visual",
-              "description": "2x Festival Award Winner — cosmic Southeast Asian visual odyssey.",
+              "description": "Contains flashing light. 2x Festival Award Winner — cosmic Southeast Asian visual odyssey.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/923c2c8d-2245-4784-88c6-3801cc4d63ce/playlist.m3u8",
@@ -2265,7 +1943,7 @@
               "title": "The Heidelberg Story",
               "category": "FESTIVAL FINALIST",
               "language": "English",
-              "description": "Festival Finalist, Semi-Finalist, Honorable Mention & 2x Official Selection — Detroit's Heidelberg Project documentary.",
+              "description": "Contains flashing light. Festival Finalist, Semi-Finalist, Honorable Mention & 2x Official Selection — Detroit's Heidelberg Project documentary.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bb526575-fe0b-4404-8359-f674b16b46e6/playlist.m3u8",
@@ -2286,7 +1964,7 @@
               "title": "Yamagata mon amour",
               "category": "OFFICIAL SELECTION",
               "language": "English",
-              "description": "Official Festival Selection — feature-length Tokyo and Yamagata experimental travelogue documentary.",
+              "description": "Contains flashing light. Official Festival Selection — feature-length Tokyo and Yamagata experimental travelogue documentary.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6f9db319-bdc9-4a74-aaae-89ad9e34196d/playlist.m3u8",
@@ -2345,7 +2023,7 @@
               "title": "The Nest!",
               "category": "FESTIVAL NOMINEE",
               "language": "English",
-              "description": "Festival Award Nominee & 2x Official Selection — surreal creature-feature short.",
+              "description": "Contains flashing light. Festival Award Nominee & 2x Official Selection — surreal creature-feature short.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/13990558-c59a-4cb8-ba6e-181323444dd8/playlist.m3u8",
@@ -2538,7 +2216,7 @@
               "title": "The Trail (Remastered)",
               "category": "VIDEO ART",
               "language": "English",
-              "description": "Remastered 1440p widescreen synth-noir music and lyric video driven by custom GLSL glacier, neon-water, and starfield shaders.",
+              "description": "Contains flashing light. Remastered 1440p widescreen synth-noir music and lyric video driven by custom GLSL glacier, neon-water, and starfield shaders.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/664ab206-23c5-4f8a-9cb5-1e10bd634f2e/playlist.m3u8",
@@ -2611,7 +2289,7 @@
               "title": "Comfy Day Dub LogBlaster",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "Audio-reactive generative music video cut in 1080p.",
+              "description": "Contains flashing light. Audio-reactive generative music video cut in 1080p.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/64ded667-4f1a-434d-9aef-0078857e64fb/playlist.m3u8",
@@ -2728,7 +2406,7 @@
               "id": "art-red-speck-visual",
               "title": "The Red Speck on the Pier (Visual Edition)",
               "language": "English",
-              "description": "A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
+              "description": "Contains flashing light. A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/playlist.m3u8",
@@ -3049,7 +2727,7 @@
               "title": "DEAD AIR (Animated Short)",
               "category": "VIDEO ART",
               "language": "English",
-              "description": "1080p animated broadcast short film.",
+              "description": "Contains flashing light. 1080p animated broadcast short film.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7dc1ee08-0198-4ef1-b6eb-d5cf40bec9e3/playlist.m3u8",
@@ -3082,7 +2760,7 @@
               "title": "Night Bike in Los Angeles (Seventy-Six Cities Remix)",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "Late-night LA cycling video art & ambient remix.",
+              "description": "Contains flashing light. Late-night LA cycling video art & ambient remix.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/fe109c8c-482d-43f3-b55d-bc3b5469278c/playlist.m3u8",
@@ -3302,7 +2980,7 @@
               "id": "deep-red-speck-visual",
               "title": "The Red Speck on the Pier (Visual Edition)",
               "language": "English",
-              "description": "A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
+              "description": "Contains flashing light. A red speck at the edge of a cropped video leads a visual investigation into a misunderstood rescue and the power of the frame. Film excerpts, dark 3D CRT exhibition halls, graphic sequences, and reflections on language return to La Entrevista de Salida from every angle.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bab4b593-3b0e-4918-a965-f40773363840/playlist.m3u8",
@@ -3856,7 +3534,7 @@
               "title": "Copperland (Full Experimental Feature)",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "Unabridged 40-minute industrial-ambient Copperland visual feature.",
+              "description": "Contains flashing light. Unabridged 40-minute industrial-ambient Copperland visual feature.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7582f942-b8c8-4921-aaea-48ae44ee26dc/playlist.m3u8",
@@ -3895,7 +3573,7 @@
               "title": "An Scáthán Digiteach (Full VJ Set)",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "62-minute continuous live visual & electronic set for An Scáthán Digiteach.",
+              "description": "Contains flashing light. 62-minute continuous live visual & electronic set for An Scáthán Digiteach.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/865a5f69-f72c-487f-9bda-7eb8b4474bf6/playlist.m3u8",
@@ -3909,7 +3587,7 @@
               "title": "fluxxulf (Deep Mix)",
               "category": "DEEP CUTS",
               "language": "Visual",
-              "description": "Tight FilmFreeway Deep Mix palindrome cut of fluxxulf.",
+              "description": "Contains flashing light. Tight FilmFreeway Deep Mix palindrome cut of fluxxulf.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6942893f-37d2-494f-8026-ab05f42c2730/playlist.m3u8",
@@ -3922,7 +3600,7 @@
               "title": "fluxxulf (Zulu VJ Mix)",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "Extended 28-minute Zulu VJ Mix exploration of fluxxulf.",
+              "description": "Contains flashing light. Extended 28-minute Zulu VJ Mix exploration of fluxxulf.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4d35e7dd-0f20-4c20-8e91-48d04dfe8207/playlist.m3u8",
@@ -3969,7 +3647,7 @@
               "title": "The Beach",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "28-minute sun-drenched Pacific shoreline experimental study.",
+              "description": "Contains flashing light. 28-minute sun-drenched Pacific shoreline experimental study.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/c7893793-1290-4853-be56-929091de0b4f/playlist.m3u8",
@@ -3983,7 +3661,7 @@
               "title": "Twart",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "75-minute long-form experimental FilmFreeway feature transmission.",
+              "description": "Contains flashing light. 75-minute long-form experimental FilmFreeway feature transmission.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/bc11f1d3-3ce8-4c3d-a154-0d8f5214a7cb/playlist.m3u8",
@@ -4004,7 +3682,7 @@
               "title": "Detroit Hot Yoga Techno Magic Love",
               "category": "EXPERIMENTAL FEATURE",
               "language": "Visual",
-              "description": "96-minute Detroit techno & kinetic movement marathon visual feature.",
+              "description": "Contains flashing light. 96-minute Detroit techno & kinetic movement marathon visual feature.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/9ecd3c38-ec46-4a96-b3a6-05dfcaecb172/playlist.m3u8",
@@ -4071,7 +3749,7 @@
               "title": "Line of Action",
               "category": "DEEP CUTS",
               "language": "Visual",
-              "description": "Gesture, silhouette, and classical animation line-of-action study.",
+              "description": "Contains flashing light. Gesture, silhouette, and classical animation line-of-action study.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/0845cd5b-cf99-4b96-85ad-23e3914e3ece/playlist.m3u8",
@@ -4103,7 +3781,7 @@
               "title": "Video Art 7",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "3x Official Festival Selection — signature piece from the Channel 62 1/2 Video Art series.",
+              "description": "Contains flashing light. 3x Official Festival Selection — signature piece from the Channel 62 1/2 Video Art series.",
               "mediaType": "short-form",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/6a4978d2-bce1-41ce-85a7-97f7fed4c0ff/playlist.m3u8",
@@ -4116,7 +3794,7 @@
               "title": "Video Art 28",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "28-minute generative synthesis and rhythmic color-field study.",
+              "description": "Contains flashing light. 28-minute generative synthesis and rhythmic color-field study.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4b3a8bf5-e7f5-49d5-a86d-daa0934a5d09/playlist.m3u8",
@@ -4130,7 +3808,7 @@
               "title": "Video Art 27",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "26-minute abstract motion and shader transmission.",
+              "description": "Contains flashing light. 26-minute abstract motion and shader transmission.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/9221ed2f-c7a0-4424-918a-4c3bd7c175fe/playlist.m3u8",
@@ -4144,7 +3822,7 @@
               "title": "Video Art 13",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "19-minute mid-form experimental Video Art study.",
+              "description": "Contains flashing light. 19-minute mid-form experimental Video Art study.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/1bedcd2f-196c-425b-b03e-e28abfb54e3b/playlist.m3u8",
@@ -4158,7 +3836,7 @@
               "title": "Video Art 25",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "19-minute hypnotic audio-visual synthesis session.",
+              "description": "Contains flashing light. 19-minute hypnotic audio-visual synthesis session.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7e164a76-f933-442e-b55d-5fd6782c5e44/playlist.m3u8",
@@ -4172,7 +3850,7 @@
               "title": "Voyager Video Art A3",
               "category": "VIDEO ART",
               "language": "Visual",
-              "description": "Deep-space Voyager telemetry woven into ambient video art.",
+              "description": "Contains flashing light. Deep-space Voyager telemetry woven into ambient video art.",
               "mediaType": "episode",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e12e53d1-c172-4408-ad45-206b64cb3a8b/playlist.m3u8",
@@ -4186,7 +3864,7 @@
               "title": "Paik Pulse: 14 Tracks on Video Art & Vision",
               "category": "VIDEO ART",
               "language": "English",
-              "description": "69-minute 14-track anthology celebrating Nam June Paik, CRT synthesis, and electronic art.",
+              "description": "Contains flashing light. 69-minute 14-track anthology celebrating Nam June Paik, CRT synthesis, and electronic art.",
               "mediaType": "movie",
               "streamFormat": "hls",
               "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/13ad91e9-8394-4b26-85a6-24cbd8ef1837/playlist.m3u8",
