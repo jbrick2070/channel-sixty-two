@@ -8,7 +8,18 @@
 - **On the beat.** 52 events follow the song's own measured beats. In the simulator they land about 10 ms from the beat, 92 ms at worst.
 - **Works without internet.** Everything the show needs is inside the app.
 
-So far there is this show, a first Home screen and Apple's player. It runs in the Apple TV simulator and hasn't been tested on a real Apple TV yet.
+## Turn the dial
+
+The second idea in the app: the whole catalog as an old TV dial, from 62.0 to 63.0 MHz.
+
+- **Slide a thumb, find a station.** There's one every 0.1, with snow and a whistle in between. Our song is at 62½.
+- **It's already on.** What's playing follows from the clock alone, so everyone sees the same second of the same film. No server decides it.
+- **The halves.** Stop between two stations, at 62.55 say, and both films share one picture. Click to swap which one is in front.
+- **Click to keep it.** On a station, a click opens that film at this second, in Apple's own player.
+
+Open it from Home with "Turn the dial".
+
+So far there are the show, the dial, a first Home screen and Apple's player. It runs in the Apple TV simulator and hasn't been tested on a real Apple TV yet.
 
 ## Run it
 

@@ -3,6 +3,7 @@
 /source/
 # Recordings of the intro: large, and easy to make again
 /channel62-intro*.mp4
+/channel62-dial*.mp4
 # Xcode
 xcuserdata/
 build/

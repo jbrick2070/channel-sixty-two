@@ -48,9 +48,9 @@ Written 2026-12-22. Every checklist item from the brief, plus live broadcasting.
 
 | Feature | Decision | API and entitlement | Effort | Risk | Acceptance test | Verified |
 |---|---|---|---|---|---|---|
-| Always-on channels | Ship in v1 | Worked out from the clock and the feed. No server | M | A feed change while someone is watching | Two Apple TVs show the same second | Arithmetic only. Not built |
+| Always-on channels | Ship in v1 | Worked out from the clock and the feed. No server | M | A feed change while someone is watching | Two Apple TVs show the same second | **Built in the simulator** as the dial (`app/Channel62TV/Dial`). UNVERIFIED on a real Apple TV |
 | Exact time for the channels | Ship in v1 | One request to [NIST's time servers](https://tf.nist.gov/tf-cgi/servers.cgi) per start | S | Some networks block it. NIST allows one request every 4 s at most | Works with and without an answer | Yes: it answered the PC in 67 ms, and the code compiled |
-| Swipe to change channel | Ship in v1 | `skipToNextChannel` | S | Apple made it for live streams | Ten flips, no blank screen | Compiled. **UNVERIFIED with recorded films.** A Channels button is the backup |
+| Swipe to change channel | Ship in v1 | `skipToNextChannel` | S | Apple made it for live streams | Ten flips, no blank screen | Compiled. **UNVERIFIED with recorded films.** The dial does this job now with its own slide |
 | Guide: now and next | Ship in v1 | SwiftUI | M | Scrolling speed on old Apple TVs | Four hours, 11 channels, smooth | Not built |
 | Station ident between films | Ship in v1 | `AVPlayerInterstitialEvent` | S | Annoying if it plays too often | Only between films on a channel | Yes, compiled |
 | My List | Ship in v1 | iCloud key-value storage | S | None | Same list on a second Apple TV | Yes |

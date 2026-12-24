@@ -174,7 +174,6 @@ The same playlists could later give Roku proper HLS captions. That needs a new R
 7. A `feed.json` that doesn't match what `sync-feed` would write.
 8. A `pkg:/` address on anything except the two known standby entries.
 9. A section, row or category name with no translation. This one is a warning and doesn't stop the publish.
-10. The full "Very Helpful" film: any entry matching that title that runs longer than 90 seconds.
 
 `--offline` skips the network checks for a quick local run. In GitHub, `pages.yml` gets a `validate` job that `deploy` depends on, so a bad push can't go live even if someone skips the local check.
 

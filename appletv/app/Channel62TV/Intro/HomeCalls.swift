@@ -2,7 +2,7 @@ import CryptoKit
 import Foundation
 import StoreKit
 
-/// The four calls the app makes at every start anyway, timed. Nothing is sent beyond the calls themselves.
+/// Four calls, timed: the catalog, a film's playlist, the store's receipt and an atomic clock. Nothing is sent beyond the calls themselves.
 @MainActor @Observable
 final class HomeCalls {
     struct Call: Identifiable {
@@ -13,21 +13,22 @@ final class HomeCalls {
     }
 
     private(set) var calls = [
-        Call(id: "GitHub", what: "today's catalog"), Call(id: "Bunny", what: "the first film"),
+        Call(id: "GitHub", what: "today's catalog"), Call(id: "Bunny", what: "a film's playlist"),
         Call(id: "Apple", what: "is this copy genuine?"), Call(id: "NIST", what: "atomic clock"),
     ]
     private(set) var clipsLine = "checking the clips."
     private(set) var checksum = ""
     private(set) var checkTime = ""
+    @ObservationIgnored private var running: [Task<Void, Never>] = []
 
-    func start(firstFilm: URL?) {
+    func start(films: [Film]) {
         AtomicClock.shared.ask()
-        Task { await catalog() }
-        Task { await film(firstFilm) }
-        Task { await genuine() }
-        Task { await atomic() }
-        Task { await clips() }
+        // The first film can lie on another server, and as one big file.
+        let playlist = films.map(\.stream).first { $0.host()?.hasSuffix("b-cdn.net") == true && $0.pathExtension == "m3u8" }
+        running = [Task { await catalog() }, Task { await film(playlist) }, Task { await genuine() }, Task { await atomic() }, Task { await clips() }]
     }
+
+    func stop() { running.forEach { $0.cancel() } }
 
     private func set(_ id: String, _ answer: String?, failed: Bool = false) {
         guard let i = calls.firstIndex(where: { $0.id == id }) else { return }
@@ -57,7 +58,7 @@ final class HomeCalls {
     }
 
     private func atomic() async {
-        while AtomicClock.shared.state == .asking { try? await Task.sleep(for: .milliseconds(20)) }
+        while AtomicClock.shared.state == .asking, !Task.isCancelled { try? await Task.sleep(for: .milliseconds(20)) }
         let clock = AtomicClock.shared
         set("NIST", clock.state == .answered ? "\(Int(clock.roundTrip * 1000)) ms   you're \(Int(abs(clock.offset) * 1000)) ms off" : nil)
     }

@@ -62,7 +62,8 @@ struct Music {
     /// The music steps back while someone talks to the remote, as it does on an Apple TV.
     private mutating func duck() {
         let from = script.time("ask", "speak"), to = script.time("ask", "open")
-        for i in Int((from - 0.1) * rate)..<min(left.count, Int((to + 0.2) * rate)) {
+        guard from > 0.1, to > from else { return }      // a remix can leave this demo out
+        for i in min(left.count, Int((from - 0.1) * rate))..<min(left.count, Int((to + 0.2) * rate)) {
             let t = Double(i) / rate, down = min(1, max(0, (t - from + 0.1) / 0.1)) * min(1, max(0, (to + 0.2 - t) / 0.2))
             let gain = Float(1 - 0.68 * down)
             left[i] *= gain

@@ -13,7 +13,7 @@ struct CodeRain: View {
             let time = director.calm ? 3 : director.rainTime, opened = director.demoTime
             Canvas { context, size in
                 draw(page, at: time, brightness: bright, in: &context, size)
-                if opening { melt(at: opened, in: &context, size) }
+                if opening, !director.calm { melt(at: opened, in: &context, size) }
             }
         }
         .background(Color(red: 0.03, green: 0.04, blue: 0.05))
@@ -62,10 +62,13 @@ struct CodeRain: View {
     }
 }
 
-/// One screen full of code, drawn once and reused for every frame.
+/// One screen full of code, drawn once and reused for every frame. Each one takes 8 MB, so only the last two stay.
 @MainActor
 enum CodePage {
     private static var made: [String: Image] = [:]
+    private static var order: [String] = []
+
+    static func forget() { made = [:]; order = [] }
 
     static func image(for snippet: String) -> Image {
         if let image = made[snippet] { return image }
@@ -86,6 +89,8 @@ enum CodePage {
         }
         let image = Image(uiImage: picture)
         made[snippet] = image
+        order.append(snippet)
+        if order.count > 2 { made[order.removeFirst()] = nil }
         return image
     }
 }

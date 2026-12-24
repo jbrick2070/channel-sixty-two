@@ -27,7 +27,7 @@ Written 2026-12-22. **Nobody has built or run any of this yet**, except the capt
 
 **Rules for every story**
 
-- Don't touch `src/`, the Roku package or the Roku portal until v1.6.0 is out. Any change in the portal cancels the scheduled release.
+- Don't touch `src/`, the Roku package or the Roku portal until v1.6.1 is out. Any change in the portal cancels the scheduled release.
 - Feed changes only add fields.
 - `npm run validate-feed` passes before every push (from ATV-003 on).
 - Never put keys, passwords or signing files in the repository. It is public.
@@ -68,9 +68,9 @@ Depends on: ATV-001
 ### ATV-003 `npm run validate-feed` and the publishing gate · 5 points · PC
 *As Jeffrey, I want a broken entry stopped before viewers see it.*
 
-Build: the ten checks in ARCHITECTURE.md section 6, with `--offline` and a plain-language message naming the entry. Run it inside Studio's `publish_docs_to_github` before `git push`. Add a `validate` job to `.github/workflows/pages.yml` that `deploy` needs.
+Build: the nine checks in ARCHITECTURE.md section 6, with `--offline` and a plain-language message naming the entry. Run it inside Studio's `publish_docs_to_github` before `git push`. Add a `validate` job to `.github/workflows/pages.yml` that `deploy` needs.
 
-Done when: seven deliberately broken feeds each fail with the right message (missing title, repeated ID, dead video, dead poster, dead caption, unknown language, full-length "Very Helpful"); today's feed passes once ATV-006 is done; a bad push to a test branch doesn't deploy.
+Done when: six deliberately broken feeds each fail with the right message (missing title, repeated ID, dead video, dead poster, dead caption, unknown language); today's feed passes once ATV-006 is done; a bad push to a test branch doesn't deploy.
 
 Depends on: ATV-001, ATV-006
 
@@ -141,7 +141,7 @@ Depends on: ATV-001
 ### ATV-103 Player with captions · 5 points · **TV**
 *As a viewer, I want to pick my caption language in Apple's own menu.*
 
-Build: `Channel62Kit/Playback` around `AVPlayerViewController`; the generated playlist first, Bunny's plain stream after 8 s (starting value).
+Build: `Channel62Kit/Playback` around `AVPlayerViewController`; the generated playlist first, Bunny's plain stream after 8 s (starting value). Captions sit on the dial's deep purple box (`Theme.captionBox`, through `textStyleRules`), unless the viewer has a caption style of their own.
 
 Done when, on a real Apple TV:
 - The Russian short offers five caption languages, and its first line appears at 3.0 s, give or take 0.1 s.
@@ -352,11 +352,14 @@ Build: `Channel62Kit/Channels`, following ARCHITECTURE.md section 9. Every row w
 Done when: two Apple TVs show the same moment of the same film, within a second; a feed update never interrupts what's playing; without an answer from NIST it still works; tests cover midnight, summer time, and an empty row.
 Depends on: ATV-101, ATV-204
 
+**Built 2026-12-23 in the simulator, as "the dial":** ten of the 11 rows sit at 62.0 to 63.0 MHz around our song at 62.50, all on the atomic clock's second. The eleventh, Radio Play & AI Workflows, doesn't fit on the scale. Still to do on a real Apple TV: how many films it can decode at once, memory on the 2 GB model, and two sets side by side.
+
 ### ATV-602 Swipe to change channel · 3 points · **TV**
 *As a viewer, I want to flip channels like on an old TV.*
 **Try this first:** Apple made this gesture for live streams, and it's UNVERIFIED that it works with recorded films. Spend the first hour on that alone. If it doesn't, a Channels button in the player does the same job.
 Build: `skipToNextChannel` and `skipToPreviousChannel`, with a card showing the channel's number and name while the picture loads. A one-time hint explains the swipe.
 Done when: ten flips in a row never show a blank screen; the picture appears within 2 s (starting value); captions keep the viewer's language from channel to channel.
+**Partly built 2026-12-23:** the dial tunes with a slide or with presses, and shows snow while a picture loads. In the simulator a film appears after 0.2 to 3 s, so the 2 s goal isn't always met yet for films nobody watched lately. The slide's feel needs a real Siri Remote.
 Depends on: ATV-601
 
 ### ATV-603 The guide · 5 points · Sim
@@ -500,4 +503,4 @@ Neither of these is an Apple TV feature.
 | ID | What | Points | Needs |
 |---|---|---|---|
 | ATV-1001 | iPhone and iPad version | 8 | Its own design |
-| ATV-1002 | Roku uses the same caption playlists | 3 | A new Roku release, after 1.6.0 |
+| ATV-1002 | Roku uses the same caption playlists | 3 | A new Roku release, after 1.6.1 |

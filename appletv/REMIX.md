@@ -58,12 +58,15 @@ Paths start at `appletv/app/Channel62TV/`.
 | The hopping marigold (a heart? a star?) | `marigold` in `Intro/LyricsView.swift` |
 | Everything the two characters say | `"text"` in `Resources/cues.json` |
 | How each demo is drawn | `Intro/DemoViews.swift` |
+| How two films mix, the snow and the picture's edges | `Dial/Bleed.metal` |
+| The dial's numbers, scale and hints | `Dial/DialView.swift` |
 
 **Medium: your own pictures**
 
 | What | Where |
 |---|---|
 | Name under the app's icon | `INFOPLIST_KEY_CFBundleDisplayName` in the Xcode project. Change `PRODUCT_BUNDLE_IDENTIFIER` too |
+| The dial's stations | Nothing to do: every row in `feed.json` with at least 30 minutes of film becomes one. The film named in `Feed.ourSong` gets 62.5, then rows fill up from the middle: 62.6, 62.4, 62.7 and so on. Only ten rows fit, so an eleventh has no station; its films are still on Home |
 | Corner logo | `Resources/logo.png`, see-through, about 2.2 times as wide as it is high |
 | Card in the finale | `Resources/testcard.jpg`, and `testcard-empty.jpg` without the logo, both 1920x1080. The logo's place on it is `onCard` in `Station/StationLogo.swift` |
 | Film clips | Replace a `Resources/clip-*.mp4` with one of the same name and length, then run `node appletv/scripts/make-intro-media.mjs --sums`. `clip-manhattan` is harder: its captions in five languages are part of the demo |
@@ -82,6 +85,7 @@ It was made for Apple TV, but the parts work on their own.
 | Part | Files | Where it could go |
 |---|---|---|
 | A show timed to a song, with jokes and events counted in beats | `Intro/IntroScript.swift`, `Song.swift`, `Music.swift` | Any Apple device. These three already compile on a Mac by themselves |
+| A dial that tunes between films | the `Dial` folder and `Station/Channels.swift` | iPhone, iPad and Mac with other controls. It needs streams or files that `AVPlayer` can open, and their lengths |
 | Bouncing lyrics and pixel letters | `Intro/LyricsView.swift`, `PixelText.swift` | iPhone and iPad with a new layout. They're drawn for a 1920x1080 screen. A Mac version also needs other font code |
 | The timing itself | `Resources/cues.json`, `theme.json` | Plain JSON, so a web page or game can read it |
 

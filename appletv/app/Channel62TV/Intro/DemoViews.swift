@@ -272,7 +272,8 @@ private struct Shatter: View {
             let t = director.time - since
             ZStack {
                 Canvas { context, size in
-                    context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(min(1, t * 2.4))))
+                    context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(min(director.calm ? 0.8 : 1, t * 2.4))))
+                    guard !director.calm else { return }      // Reduce Motion: only darker, nothing falls
                     let side = size.width / 24
                     for i in 0..<24 * 14 where CodeRain.random(i) < 0.5 {
                         let fall = max(0, t - CodeRain.random(i * 3) * 0.3)
@@ -509,6 +510,7 @@ private struct Turning<Front: View, Back: View>: View, @MainActor Animatable {
 
 struct ListView: View {
     let demo: ListDemo
+    @Environment(\.accessibilityReduceMotion) private var calm
     var body: some View {
         let mine = demo.viewer == .sixtyTwo
         VStack(alignment: .leading, spacing: 44) {
@@ -519,8 +521,13 @@ struct ListView: View {
             }
             LazyVGrid(columns: Array(repeating: GridItem(.fixed(332), spacing: 34), count: 4), spacing: 34) {
                 ForEach(0..<8, id: \.self) { i in
-                    Turning(angle: mine ? 0 : 180, front: face(.sixtyTwo, i), back: face(.half, i))
-                        .animation(.easeInOut(duration: 0.4).delay(Double(i) * 0.05), value: demo.viewer)
+                    if calm {
+                        ZStack { face(.sixtyTwo, i).opacity(mine ? 1 : 0); face(.half, i).opacity(mine ? 0 : 1) }
+                            .animation(.easeInOut(duration: 0.4), value: demo.viewer)
+                    } else {
+                        Turning(angle: mine ? 0 : 180, front: face(.sixtyTwo, i), back: face(.half, i))
+                            .animation(.easeInOut(duration: 0.4).delay(Double(i) * 0.05), value: demo.viewer)
+                    }
                 }
             }
         }
@@ -605,10 +612,17 @@ struct FinaleView: View {
                     }
                 } else {
                     (director.happened.contains("home") ? Posters.emptyCard : Posters.testCard).resizable().frame(width: 1920, height: 1080)
-                        .scaleEffect(1 + 0.12 * exp(-after * 7))
+                        .scaleEffect(director.calm ? 1 : 1 + 0.12 * exp(-after * 7))
                         .accessibilityLabel("Channel \(Self.channel.formatted())")
-                    Color.white.opacity(max(0, 1 - after * 3.5))
-                    WaveText(text: Self.rest, time: after).frame(width: 1920, height: 150).background(.black.opacity(0.82)).offset(y: 930)
+                    Color.white.opacity(director.calm ? 0 : max(0, 1 - after * 3.5))
+                    Group {
+                        if director.calm {
+                            Text(Self.rest).font(.system(size: 34, weight: .black, design: .monospaced)).foregroundStyle(Theme.yellow).lineLimit(1).minimumScaleFactor(0.5).padding(.horizontal, 90)
+                        } else {
+                            WaveText(text: Self.rest, time: after)
+                        }
+                    }
+                    .frame(width: 1920, height: 150).background(.black.opacity(0.82)).offset(y: 930)
                     HStack {
                         Text((director.sixtyTwo?.text ?? "") + (director.sixtyTwo?.text == "ACK" ? "▮" : "")).font(.system(size: 84, weight: .bold, design: .monospaced)).foregroundStyle(Theme.green).shadow(color: .black, radius: 6).shadow(color: .black, radius: 6)
                         Spacer()

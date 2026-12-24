@@ -60,8 +60,8 @@ struct Feed: Sendable {
 
 private extension Film {
     init?(raw: RawItem) {
-        // "pkg:/" addresses exist only inside the Roku package.
-        guard let stream = raw.streamUrl.flatMap(URL.init(string:)), stream.scheme == "https",
+        // "pkg:/" addresses exist only inside the Roku package, and some titles are played with a Roku's remote.
+        guard raw.playAlong != true, raw.liveShow != true, let stream = raw.streamUrl.flatMap(URL.init(string:)), stream.scheme == "https",
               let title = raw.title, !title.isEmpty else { return nil }
         self.init(
             id: raw.id, title: title, summary: raw.description ?? "", language: raw.language ?? "",
@@ -83,6 +83,7 @@ private struct RawItem: Decodable {
     let id: String
     let title, description, language, category, streamUrl, posterUrl, durationLabel: String?
     let durationSeconds: Double?
+    let playAlong, liveShow: Bool?
     let subtitleTracks: [Skippable<RawTrack>]?
 }
 

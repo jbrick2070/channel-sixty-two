@@ -59,7 +59,8 @@ final class ChannelsDemo: IntroDemo {
     struct Tuned: Identifiable { let channel: Channel; let film: Film; let position: Double; let reel: Reel; var start = 0.0; var id: Int { channel.number } }
     private(set) var tuned: [Tuned] = []
     private(set) var current = 0
-    @ObservationIgnored private var streaming = true
+    @ObservationIgnored private var streaming = false
+    @ObservationIgnored private var begun = false
     @ObservationIgnored private var landed: (@MainActor (String?) -> Void)?
     @ObservationIgnored private var flippedAt = 0.0
     @ObservationIgnored private var startedFrom = 0.0
@@ -70,35 +71,44 @@ final class ChannelsDemo: IntroDemo {
         let titles = director.feed.rows.filter { colourful.contains($0.id) }.map(\.title)
         let picks = director.channels.filter { titles.contains($0.title) }
         let chosen = picks.count == 3 ? picks : Array(director.channels.prefix(3))
+        var live: [Tuned] = []
         for (i, channel) in chosen.enumerated() {
             let moment = director.date(of: "flip\(i + 1)", in: "channels").addingTimeInterval(AtomicClock.shared.offset)
             guard let on = channel.onNow(at: moment) else { continue }
             let reel = Reel(url: Offline.pretend ? URL(string: "https://offline.invalid/playlist.m3u8")! : on.film.stream)
             reel.player.currentItem?.preferredMaximumResolution = CGSize(width: 1920, height: 1080)
             reel.player.currentItem?.preferredForwardBufferDuration = 6
-            tuned.append(Tuned(channel: channel, film: on.film, position: on.position, reel: reel))
+            live.append(Tuned(channel: channel, film: on.film, position: on.position, reel: reel))
         }
-        await withTaskGroup(of: Void.self) { group in
-            for t in tuned { group.addTask { await t.reel.cue(at: t.position, timeout: 9) } }
+        tuned = await clips(for: live, director)
+        // A seek on a slow line can take forever, so the streams have a deadline and nobody waits for them longer.
+        let cues = live.map { t in Task { await t.reel.cue(at: t.position, timeout: 9) } }
+        let limit = CACurrentMediaTime() + 9
+        while !live.allSatisfy(\.reel.ready), CACurrentMediaTime() < limit, !begun, !Task.isCancelled { try? await Task.sleep(for: .milliseconds(50)) }
+        if !live.isEmpty, live.allSatisfy(\.reel.ready), !begun, !Task.isCancelled {
+            tuned.forEach { $0.reel.close() }
+            tuned = live
+            streaming = true
+        } else {
+            cues.forEach { $0.cancel() }
+            live.forEach { $0.reel.close() }
         }
-        if !tuned.allSatisfy(\.reel.ready) { await useClips(director) }
     }
 
     /// Without internet, the same demo runs with films that are in the app.
-    private func useClips(_ director: IntroDirector) async {
+    private func clips(for live: [Tuned], _ director: IntroDirector) async -> [Tuned] {
         let films = director.feed.rows.flatMap(\.films)
         var spare: [Tuned] = []
-        for (t, (clip, id, start)) in zip(tuned, [("clip-golden-preview", "golden-gate-glide", 78.0), ("clip-penguin", "art-deja-vu", 29.0), ("clip-snake", "art-year-of-the-snake", 96.0)]) {
+        for (t, (clip, id, start)) in zip(live, [("clip-golden-preview", "golden-gate-glide", 78.0), ("clip-penguin", "art-deja-vu", 29.0), ("clip-snake", "art-year-of-the-snake", 96.0)]) {
             guard let film = films.first(where: { $0.id == id }), let reel = Reel(clip: clip) else { continue }
             await reel.cue(at: 0)
             spare.append(Tuned(channel: t.channel, film: film, position: start, reel: reel, start: start))
         }
-        guard landed == nil, current == 0 else { return }
-        tuned = spare
-        streaming = false
+        return spare
     }
 
     func begin(_ event: String, landed: @escaping @MainActor (String?) -> Void) {
+        begun = true
         let next = (Int(event.suffix(1)) ?? 1) - 1
         guard tuned.indices.contains(next) else { return landed(nil) }
         tuned[current].reel.pause()

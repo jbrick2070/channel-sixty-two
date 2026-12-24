@@ -32,7 +32,7 @@ const CLIPS = [
 const ISO = { en: 'eng', hi: 'hin', ru: 'rus', th: 'tha', zu: 'zul' };
 // Films shown in the "your own list" and "on air" demos.
 const POSTERS = {
-  sixtyTwo: ['shakespeare-en-words-physics', 'shakespeare-en-atoms-empires', 'demo-claude-vj-mcp', 'featured-the-45-test-truthclock', 'demo-otr-engine', 'featured-false-badge', 'featured-the-false-badge', 'demo-hybrid-cinema-arch', 'featured-archival-reconstruction-pipeline'],
+  sixtyTwo: ['shakespeare-en-words-physics', 'shakespeare-en-atoms-empires', 'demo-claude-vj-mcp', 'art-the-45-test-truthclock', 'demo-otr-engine', 'featured-false-badge', 'featured-the-false-badge', 'demo-hybrid-cinema-arch', 'featured-archival-reconstruction-pipeline'],
   half: ['art-night-bike-la', 'golden-gate-glide', 'art-bananaland', 'deep-after-hours', 'art-taipei-film', 'art-hyperlane-delays', 'deep-fluxxulf-deep', 'art-year-of-the-snake'],
   row: ['featured-doorbell-under-fifth-avenue', 'featured-christmas-yokai', 'featured-soft-city-hardens', 'featured-kids-spot-the-clue', 'featured-megatripolis-mirage'],
 };
@@ -116,8 +116,15 @@ fs.mkdirSync(out, { recursive: true });
 const seconds = await lengths();
 const copy = structuredClone(feed);
 let missing = 0;
+// Films that lie in docs/ aren't on Bunny, so ffprobe measures them.
+async function measured(item) {
+  const file = item.streamUrl.includes('/channel-sixty-two/') && localCaption(item.streamUrl);
+  if (!file || !fs.existsSync(file)) return null;
+  const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]);
+  return Math.round(Number(stdout) * 1000) / 1000;
+}
 for (const { item } of allItems(copy)) {
-  const s = seconds.get(guidOf(item));
+  const s = seconds.get(guidOf(item)) ?? await measured(item);
   if (s) item.durationSeconds = s; else if (guidOf(item)) missing++;
 }
 fs.writeFileSync(path.join(out, 'feed.json'), JSON.stringify(copy));

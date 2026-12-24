@@ -76,6 +76,13 @@ final class CaptionIndex: @unchecked Sendable {
     }
     // intro:end
 
+    /// All lines of one film in the first of these languages it has, or in its own.
+    func lines(of films: Set<String>, languages: [String]) -> [(start: Double, text: String)] {
+        let mine = file.lines.filter { films.contains(file.films[$0.film].id) }, has = Set(mine.map(\.language))
+        guard let language = languages.first(where: has.contains) ?? mine.first?.language else { return [] }
+        return mine.filter { $0.language == language }.map { ($0.start, $0.text) }.sorted { $0.0 < $1.0 }
+    }
+
     private func line(at offset: Int) -> Int {
         var low = 0, high = starts.count - 1
         while low < high {

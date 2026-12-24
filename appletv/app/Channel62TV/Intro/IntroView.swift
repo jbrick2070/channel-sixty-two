@@ -7,6 +7,7 @@ struct IntroView: View {
     let onEnd: () -> Void
     @State private var director: IntroDirector?
     @State private var leaving = false
+    @State private var skipped = false
 
     /// Two thirds of the screen belong to the demo.
     static let stage = CGRect(x: 176, y: 20, width: 1568, height: 882)
@@ -33,7 +34,7 @@ struct IntroView: View {
         .opacity(leaving || director?.happened.contains("home") == true ? 0 : 1)
         .animation(.easeOut(duration: leaving ? 0.08 : 0.7), value: leaving || director?.happened.contains("home") == true)
         .task {
-            guard director == nil, let made = IntroDirector(feed: feed) else { return onEnd() }
+            guard director == nil, !leaving, let made = IntroDirector(feed: feed) else { return onEnd() }
             director = made
             await made.start()
         }
@@ -41,6 +42,7 @@ struct IntroView: View {
             guard director?.demo.id == "finale", let happened, !leaving else { return }
             // The giant 62½ on the card becomes the small one in the corner, and stays.
             if happened.contains("home") {
+                handOver(director)
                 withAnimation(director?.calm == true ? .easeOut(duration: 0.3) : .spring(duration: 0.75, bounce: 0.15)) { logo = .corner }
             } else if happened.contains("ack") {
                 logo = .card
@@ -48,12 +50,24 @@ struct IntroView: View {
                 logo = .cardHidden
             }
         }
-        .onChange(of: director?.ended) { _, ended in if ended == true { onEnd() } }
+        .onChange(of: director?.ended) { _, ended in if ended == true, !leaving || skipped { onEnd() } }
+    }
+
+    /// Home works as soon as it can be seen. The last notes of the song play on.
+    private func handOver(_ director: IntroDirector?) {
+        Task {
+            try? await Task.sleep(for: .milliseconds(700))
+            guard !leaving else { return }
+            leaving = true
+            onEnd()
+            while let director, !director.ended { try? await Task.sleep(for: .milliseconds(100)) }
+        }
     }
 
     private func finish() {
         guard !leaving else { return }
         leaving = true
+        skipped = true
         director?.stop()
     }
 
@@ -188,15 +202,21 @@ private struct AnyPress: UIViewRepresentable {
         private lazy var ear: UILongPressGestureRecognizer = {
             let ear = UILongPressGestureRecognizer(target: self, action: #selector(pressed))
             ear.minimumPressDuration = 0
-            ear.allowedPressTypes = [UIPress.PressType.select, .menu, .playPause, .upArrow, .downArrow, .leftArrow, .rightArrow].map { NSNumber(value: $0.rawValue) }
+            ear.allowedPressTypes = [UIPress.PressType.select, .playPause, .upArrow, .downArrow, .leftArrow, .rightArrow].map { NSNumber(value: $0.rawValue) }
             ear.allowedTouchTypes = []
             return ear
         }()
+        /// Back counts when it's let go. If this went away while it's still down, tvOS would leave the app.
+        private lazy var back: UITapGestureRecognizer = {
+            let back = UITapGestureRecognizer(target: self, action: #selector(left))
+            back.allowedPressTypes = [NSNumber(value: UIPress.PressType.menu.rawValue)]
+            return back
+        }()
         override func willMove(toWindow new: UIWindow?) {
             super.willMove(toWindow: new)
-            ear.view?.removeGestureRecognizer(ear)
-            new?.addGestureRecognizer(ear)
+            for one in [ear, back] { one.view?.removeGestureRecognizer(one); new?.addGestureRecognizer(one) }
         }
+        @objc private func left() { action() }
         @objc private func pressed() { if ear.state == .began { action() } }
     }
 }
@@ -211,4 +231,6 @@ enum Theme {
     static let onAir = Color(red: 0.855, green: 0.188, blue: 0.188)
     static let green = Color(red: 0.35, green: 1, blue: 0.5)
     static let code = Color(red: 0.72, green: 1, blue: 0.8)
+    /// Behind captions. Mostly solid, because many films have subtitles in the picture, right where the captions go.
+    static let captionBox = Color(red: 0.14, green: 0.03, blue: 0.27).opacity(0.8)
 }

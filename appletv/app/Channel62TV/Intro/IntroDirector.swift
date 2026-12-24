@@ -20,7 +20,8 @@ extension IntroDemo {
 @MainActor @Observable
 final class IntroDirector {
     struct Said: Equatable { let id: Int; let text: String }
-    struct Log: Codable { let demo, event: String; let planned, begun, landed: Double }
+    /// `seen` is false when the picture didn't report back in time, and the line was said without it.
+    struct Log: Codable { let demo, event: String; let planned, begun, landed: Double; let seen: Bool }
     private struct Report: Codable { let events: [Log]; let slowestFrame: [String: Double]; let calls: [String]; let problems: [String]; let music: Bool }
 
     let script: IntroScript
@@ -67,6 +68,7 @@ final class IntroDirector {
     @ObservationIgnored private var frames: [Double] = []
     @ObservationIgnored private var slowest: [String: Double] = [:]
     @ObservationIgnored private var music: AVAudioPCMBufferBox?
+    @ObservationIgnored private var preparing: [Task<Void, Never>] = []
 
     /// The rain covers the whole screen at the start and at the end.
     var wide: Bool { demo.id == "handshake" || demo.id == "finale" }
@@ -100,19 +102,25 @@ final class IntroDirector {
         }
     }
 
+    /// The show that's on. Its last notes play on over Home, until something else wants to be heard.
+    static weak var onAir: IntroDirector?
+
     func start() async {
+        Self.onAir = self
         let options = UserDefaults.standard, from = options.double(forKey: "introStart")
-        calls.start(firstFilm: feed.rows.first?.films.first?.stream)
+        calls.start(films: feed.rows.flatMap(\.films))
         let script = script
         async let sound = Task.detached(priority: .userInitiated) { AVAudioPCMBufferBox(Music.make(for: script)) }.value
         await captions.prepare(self)
         music = await sound
+        guard !ended else { return }      // the viewer has left already
         // Everything after the captions gets ready while the show is already running.
         let later: [any IntroDemo] = [onAir, channelsDemo, search, list, speed, ask, together, resume, finale]
         time = from
         songTime = script.songTime(at: from)
-        for demo in later { Task { await demo.prepare(self) } }
+        preparing = later.map { demo in Task { await demo.prepare(self) } }
         if from > 0 { try? await Task.sleep(for: .seconds(4)) }
+        guard !ended else { return }
         demo = script.demos.last { $0.at <= from } ?? demo
         clock.start(music: music?.buffer, at: from, muted: options.bool(forKey: "introMute"))
         let link = CADisplayLink(target: Beat { [weak self] in self?.frame() }, selector: #selector(Beat.fire))
@@ -121,11 +129,15 @@ final class IntroDirector {
     }
 
     func stop() {
+        guard !ended else { return }
+        ended = true
         link?.invalidate()
         link = nil
         clock.stop()
+        preparing.forEach { $0.cancel() }
+        calls.stop()
         script.demos.forEach { performer($0.id)?.end() }
-        ended = true
+        CodePage.forget()
         if UserDefaults.standard.bool(forKey: "introLog"), let data = try? JSONEncoder().encode(Report(events: log, slowestFrame: slowest, calls: calls.calls.map { "\($0.id): \($0.answer ?? "-")" } + [calls.clipsLine], problems: script.problems, music: clock.usesMusic)) {
             try? data.write(to: URL.cachesDirectory.appending(path: "intro-log.json"))
         }
@@ -156,21 +168,22 @@ final class IntroDirector {
         begun.insert(event.name)
         let scene = demo, planned = event.at, start = time
         var done = false
-        let land: @MainActor (String?) -> Void = { [weak self] measured in
+        // Weak, because the demos keep this for a while: the show must be gone from memory once it's over.
+        let land: @MainActor (String?, Bool) -> Void = { [weak self] measured, seen in
             guard let self, !done else { return }
             done = true
             guard demo.id == scene.id else { return }
             say(event.name, in: scene)
             if let measured { reading = measured }
             worstDelay = max(worstDelay, clock.now - planned)
-            log.append(Log(demo: scene.id, event: event.name, planned: planned, begun: start, landed: clock.now))
+            log.append(Log(demo: scene.id, event: event.name, planned: planned, begun: start, landed: clock.now, seen: seen))
         }
         happened.insert(event.name)
         if let performer = performer(scene.id) {
-            performer.begin(event.name, landed: land)
-            Task { try? await Task.sleep(for: .milliseconds(350)); land(nil) }
+            performer.begin(event.name) { land($0, true) }
+            Task { try? await Task.sleep(for: .milliseconds(350)); land(nil, false) }
         } else {
-            land(nil)
+            land(nil, true)
         }
     }
     // intro:end

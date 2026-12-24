@@ -33,7 +33,7 @@ struct Channel: Identifiable, Sendable {
             if position < length { return OnNow(film: film, position: position) }
             position -= length
         }
-        return nil
+        return OnNow(film: films[0], position: 0)      // rounding, right at the end
     }
     // intro:end
 }

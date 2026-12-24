@@ -28,10 +28,11 @@ final class Reel {
     func cue(at seconds: Double, timeout: Double = 10) async {
         let limit = CACurrentMediaTime() + timeout
         while player.currentItem?.status != .readyToPlay || player.status != .readyToPlay {
-            if CACurrentMediaTime() > limit || player.currentItem?.status == .failed { return }
+            if Task.isCancelled || CACurrentMediaTime() > limit || player.currentItem?.status == .failed { return }
             try? await Task.sleep(for: .milliseconds(20))
         }
         await seek(seconds)
+        guard !Task.isCancelled else { return }
         ready = await player.preroll(atRate: 1)
     }
 
@@ -41,6 +42,8 @@ final class Reel {
 
     func roll() { player.setRate(1, time: .invalid, atHostTime: CMClockGetTime(CMClockGetHostTimeClock())) }
     func pause() { player.pause() }
+    /// Stops loading. The film is gone afterwards.
+    func close() { player.pause(); player.replaceCurrentItem(with: nil) }
     var seconds: Double { player.currentTime().seconds }
 
     // MARK: Captions
