@@ -4994,6 +4994,26 @@
               "isLive": false
             },
             {
+              "id": "the-case-of-the-second-santa",
+              "title": "The Case of the Second Santa",
+              "category": "DATA MEDIA MACHINE",
+              "language": "English",
+              "description": "Why were there two Santas in the sleigh? A late-night radio mystery opens the case file of Santa's Command Center: the real messages, the real mistakes, and the three things that had to be taken away. With AI voices by NotebookLM. AI-generated flights, real places.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/a24f3ff7-9db4-450f-84c6-079068b566ec/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/the-case-of-the-second-santa.jpg",
+              "durationLabel": "10:49",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/a24f3ff7-9db4-450f-84c6-079068b566ec/en.srt"
+                }
+              ]
+            },
+            {
               "id": "chasing-midnight",
               "title": "Chasing Midnight Across 84 Cities",
               "category": "DATA MEDIA MACHINE",

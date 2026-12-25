@@ -1,0 +1,761 @@
+1
+00:00:03,020 --> 00:00:05,530
+Picture midnight over Vienna.
+
+2
+00:00:05,620 --> 00:00:10,270
+A single sleigh glides through
+the dark sky above the rooftops.
+
+3
+00:00:10,480 --> 00:00:12,930
+Lean in closer to the seat.
+
+4
+00:00:13,020 --> 00:00:16,590
+Something inside that
+sleigh is completely wrong.
+
+5
+00:00:16,720 --> 00:00:18,490
+Hold on, freeze that frame.
+
+6
+00:00:18,620 --> 00:00:21,320
+One Santa. Two Santas.
+
+7
+00:00:21,340 --> 00:00:26,490
+Packed right next to each other. Another
+early clip doubles the entire sleigh.
+
+8
+00:00:26,520 --> 00:00:28,770
+They’re from Santa’s Command Center,
+
+9
+00:00:28,920 --> 00:00:32,210
+a 10-minute music film
+with no talking at all.
+
+10
+00:00:32,760 --> 00:00:34,980
+Forget the double vision for a second.
+
+11
+00:00:35,000 --> 00:00:39,770
+How do you fly Santa through
+84 real cities in one night?
+
+12
+00:00:39,880 --> 00:00:45,270
+A single director pulled it off,
+Jeffrey A. Brick. Real places,
+
+13
+00:00:45,340 --> 00:00:49,880
+real maps and real satellite pictures
+with imagined flights made with AI.
+
+14
+00:00:49,900 --> 00:00:53,360
+He finished on Christmas Eve,
+December 24th,
+
+15
+00:00:53,380 --> 00:00:59,610
+2026, right before dinner, just 22
+hours after typing the original idea.
+
+16
+00:00:59,740 --> 00:01:01,860
+Over 500 flights, rendered
+
+17
+00:01:01,880 --> 00:01:06,970
+in a few hours on a single rented graphics
+card for roughly the price of lunch.
+
+18
+00:01:07,180 --> 00:01:12,190
+Our first caller is waiting on the line,
+a tired parent from Chicago.
+
+19
+00:01:15,820 --> 00:01:19,370
+Sorry to whisper,
+the kids are finally asleep.
+
+20
+00:01:19,540 --> 00:01:22,170
+How does he do it all in one night?
+
+21
+00:01:25,340 --> 00:01:28,680
+Fair question. Maybe you
+just fake the clocks,
+
+22
+00:01:28,700 --> 00:01:32,450
+jump straight from Paris to
+Tokyo and hope nobody notices.
+
+23
+00:01:33,140 --> 00:01:35,180
+Or wave it away with sleigh magic.
+
+24
+00:01:35,200 --> 00:01:36,770
+That’s the easy guess.
+
+25
+00:01:37,000 --> 00:01:39,250
+Jeffrey checked a real globe instead.
+
+26
+00:01:40,280 --> 00:01:45,430
+Santa starts in Apia, Samoa,
+and ends in Honolulu, Hawaii.
+
+27
+00:01:45,660 --> 00:01:49,520
+Those cities sit practically
+next door across the Pacific.
+
+28
+00:01:49,540 --> 00:01:52,500
+Wait, almost next door?
+
+29
+00:01:52,520 --> 00:01:55,230
+So why isn’t the whole
+film over in a heartbeat?
+
+30
+00:01:55,260 --> 00:01:59,330
+Because of time zones.
+When midnight hits Samoa,
+
+31
+00:01:59,420 --> 00:02:03,490
+Hawaii still has almost an entire
+day to wait for its own midnight.
+
+32
+00:02:03,560 --> 00:02:09,250
+So he turns the other way and chases
+local midnight westward around Earth.
+
+33
+00:02:09,300 --> 00:02:15,970
+More than 180,000 kilometers around the
+planet just to finish almost next door.
+
+34
+00:02:16,300 --> 00:02:20,440
+And before painting each stop,
+the program checked the real weather.
+
+35
+00:02:20,460 --> 00:02:25,910
+Freezing winter in Ulaanbaatar,
+sweltering summer in Rio de Janeiro.
+
+36
+00:02:28,740 --> 00:02:31,590
+Right, the global route works.
+
+37
+00:02:31,720 --> 00:02:33,540
+Zoom into a single city,
+
+38
+00:02:33,560 --> 00:02:38,310
+though, and at first the sleigh
+flew over a random patch of town.
+
+39
+00:02:38,580 --> 00:02:41,300
+Geographically right, and dead boring.
+
+40
+00:02:41,320 --> 00:02:43,880
+So what did the director actually do?
+
+41
+00:02:43,900 --> 00:02:45,560
+Hand draw every route?
+
+42
+00:02:45,580 --> 00:02:48,290
+Nope, he typed a sharper question.
+
+43
+00:02:48,760 --> 00:02:53,470
+We have an archival reader on an old
+telephone line we call the Register,
+
+44
+00:02:53,560 --> 00:02:57,550
+reading Jeffrey’s exact written
+words with no commentary.
+
+45
+00:02:57,640 --> 00:02:59,230
+Let’s open that line.
+
+46
+00:02:59,600 --> 00:03:01,740
+“You may need to ask the AI:
+
+47
+00:03:01,760 --> 00:03:03,480
+if you were Santa,
+
+48
+00:03:03,500 --> 00:03:08,800
+traveling through a stretch of this city,
+what would your zigzag flight path be?”
+
+49
+00:03:08,820 --> 00:03:12,980
+Ah, a zigzag route!
+
+50
+00:03:13,000 --> 00:03:16,460
+No more dull rooftops. Google Gemini,
+
+51
+00:03:16,480 --> 00:03:22,050
+an AI assistant, named a handful of
+breathtaking real places in each city.
+
+52
+00:03:22,230 --> 00:03:24,660
+Then a program looked
+them up on a real map.
+
+53
+00:03:24,680 --> 00:03:30,780
+Open map data drew the real buildings
+as plain gray boxes, sleigh in place.
+
+54
+00:03:30,800 --> 00:03:34,580
+Picture Paris past the Eiffel
+Tower, all bare blocks.
+
+55
+00:03:34,600 --> 00:03:39,520
+An image model painted photorealistic
+night over those boxes and a video
+
+56
+00:03:39,540 --> 00:03:44,110
+tool turned each painted picture
+into a few seconds of smooth flight.
+
+57
+00:03:44,240 --> 00:03:47,090
+Still, you can’t trust
+every pretty picture.
+
+58
+00:03:47,260 --> 00:03:51,790
+When Jeffrey tested a pair of image
+models on the exact same London view,
+
+59
+00:03:51,840 --> 00:03:56,750
+both looked lovely. Let me guess,
+one of them got London wrong.
+
+60
+00:03:57,560 --> 00:04:00,750
+It turned the Shard into
+an ordinary tower block.
+
+61
+00:04:00,840 --> 00:04:03,170
+Pretty is not the same as right.
+
+62
+00:04:03,620 --> 00:04:06,290
+So the other painter got the job.
+
+63
+00:04:06,480 --> 00:04:09,180
+Smart split. Let the painter paint.
+
+64
+00:04:09,200 --> 00:04:10,540
+Keep the facts strict.
+
+65
+00:04:10,560 --> 00:04:12,600
+What about the North Pole itself?
+
+66
+00:04:12,620 --> 00:04:16,290
+The film has a steampunk
+command center up there, right?
+
+67
+00:04:16,440 --> 00:04:20,620
+Jeffrey had it painted with every round
+window completely black on purpose.
+
+68
+00:04:20,640 --> 00:04:23,860
+Then a program drew the real globe,
+
+69
+00:04:23,880 --> 00:04:28,680
+flight route and real satellite pictures
+straight into those empty portholes,
+
+70
+00:04:28,700 --> 00:04:33,520
+with Anthropic’s Claude producing
+the program code and the film edit.
+
+71
+00:04:33,540 --> 00:04:36,000
+Someone’s calling in from Lagos,
+
+72
+00:04:36,020 --> 00:04:39,470
+a bedroom music producer
+who wants the audio secret.
+
+73
+00:04:42,760 --> 00:04:47,920
+Yeah, hi, quick question. You’ve got all
+these different local styles back to back.
+
+74
+00:04:47,940 --> 00:04:51,890
+How does a sitar follow an
+accordion without a clash?
+
+75
+00:04:55,740 --> 00:05:00,570
+Right up your street, this one, since
+you spend your nights behind the decks.
+
+76
+00:05:00,940 --> 00:05:04,720
+Did Jeffrey just fade the
+volume down between stops?
+
+77
+00:05:04,740 --> 00:05:07,040
+No chance, that would kill the ride.
+
+78
+00:05:07,060 --> 00:05:08,600
+Listen to the timing instead.
+
+79
+00:05:08,620 --> 00:05:11,040
+One, two, three, four.
+
+80
+00:05:11,060 --> 00:05:13,800
+Every flight clip lasts
+just under four seconds.
+
+81
+00:05:13,820 --> 00:05:18,310
+And two bars of music
+at 124 beats a minute?
+
+82
+00:05:18,340 --> 00:05:20,480
+The exact same length.
+
+83
+00:05:20,500 --> 00:05:23,560
+Every single city changes
+smack on the beat.
+
+84
+00:05:23,580 --> 00:05:25,920
+No drift at all. Still,
+
+85
+00:05:25,940 --> 00:05:31,170
+how do you jump from a Tokyo shamisen
+to an oud in Dubai without clashing?
+
+86
+00:05:31,620 --> 00:05:33,610
+Pure musical trickery.
+
+87
+00:05:33,920 --> 00:05:37,780
+The film is split into seven musical
+parts, which Jeffrey calls books.
+
+88
+00:05:37,800 --> 00:05:41,620
+Each part steps up to a
+closely related home note,
+
+89
+00:05:41,640 --> 00:05:44,750
+so the mood shifts smoothly
+from chapter to chapter.
+
+90
+00:05:45,180 --> 00:05:50,010
+Inside each book, every city keeps
+that home note on native instruments,
+
+91
+00:05:50,080 --> 00:05:53,150
+every single city track
+made with ACE Music.
+
+92
+00:05:53,540 --> 00:05:58,690
+And the bass underneath? Only the home
+note and its steady partner note.
+
+93
+00:05:59,460 --> 00:06:03,540
+Never the middle note that decides
+whether a chord sounds happy or sad.
+
+94
+00:06:03,560 --> 00:06:05,620
+That leaves a neutral floor
+
+95
+00:06:05,640 --> 00:06:09,710
+so any local instrument can
+sit on top without clashing.
+
+96
+00:06:10,260 --> 00:06:13,310
+So the maps are real and
+the beats lock tight,
+
+97
+00:06:13,820 --> 00:06:17,230
+which makes those glitches we
+saw earlier even stranger.
+
+98
+00:06:20,460 --> 00:06:23,150
+Back to midnight over Vienna.
+
+99
+00:06:23,620 --> 00:06:26,060
+A single sleigh, two Santas.
+
+100
+00:06:26,080 --> 00:06:28,820
+Another early clip, a second whole sleigh.
+
+101
+00:06:28,840 --> 00:06:30,160
+Easy theory.
+
+102
+00:06:30,180 --> 00:06:32,450
+The video model got confused.
+
+103
+00:06:32,480 --> 00:06:37,460
+It didn’t know where Santa belonged, so
+Jeffrey had to feed it more visual help.
+
+104
+00:06:37,480 --> 00:06:38,970
+You’d think so.
+
+105
+00:06:39,740 --> 00:06:42,400
+Turns out it had too much.
+
+106
+00:06:42,420 --> 00:06:44,050
+Too much help?
+
+107
+00:06:44,240 --> 00:06:48,170
+Jeffrey handed the video model
+a pair of things at once.
+
+108
+00:06:48,520 --> 00:06:52,150
+A painted picture and
+a separate guide film.
+
+109
+00:06:52,380 --> 00:06:55,580
+The painting already
+had a Santa inside it.
+
+110
+00:06:55,600 --> 00:06:57,600
+The guide film had a Santa too.
+
+111
+00:06:57,620 --> 00:07:01,430
+So the model obeyed both and drew both.
+
+112
+00:07:01,820 --> 00:07:04,550
+So he just threw out the guide film.
+
+113
+00:07:04,980 --> 00:07:06,850
+Gave it the painting alone.
+
+114
+00:07:07,040 --> 00:07:11,870
+Instantly, a single Santa.
+Then came Hong Kong.
+
+115
+00:07:12,040 --> 00:07:15,530
+There’s a mountain lookout building
+shaped like a shallow bowl.
+
+116
+00:07:15,860 --> 00:07:21,030
+At first, the video model turned it into
+a television tower from another city.
+
+117
+00:07:21,880 --> 00:07:24,040
+Okay, so describe it better.
+
+118
+00:07:24,060 --> 00:07:25,820
+Paint a vivid picture in words.
+
+119
+00:07:25,840 --> 00:07:29,380
+Let’s hear the exact line
+from our archival reader.
+
+120
+00:07:29,400 --> 00:07:36,000
+Register? “Shaped like a shallow bowl, a
+crescent moon with both tips pointing up.”
+
+121
+00:07:38,360 --> 00:07:40,180
+That’s crystal clear.
+
+122
+00:07:40,200 --> 00:07:42,490
+Any human gets that right away.
+
+123
+00:07:42,560 --> 00:07:44,750
+The person hears a comparison.
+
+124
+00:07:44,920 --> 00:07:47,260
+The machine built the moon.
+
+125
+00:07:47,280 --> 00:07:50,340
+Wait, a literal moon?
+
+126
+00:07:50,360 --> 00:07:54,330
+A glowing crescent moon standing
+right on top of the roof.
+
+127
+00:07:55,100 --> 00:07:57,710
+So Jeffrey didn’t rewrite the metaphor.
+
+128
+00:07:57,760 --> 00:08:01,480
+The version in the film doesn’t
+mention the building at all.
+
+129
+00:08:01,500 --> 00:08:04,670
+He cut the building
+right out of the prompt.
+
+130
+00:08:04,890 --> 00:08:09,970
+And even after the film went live on
+YouTube, he still wasn’t done cutting.
+
+131
+00:08:11,860 --> 00:08:15,330
+12:50 in the morning on Christmas Day.
+
+132
+00:08:15,500 --> 00:08:17,920
+The finished film is already out.
+
+133
+00:08:17,940 --> 00:08:23,550
+And Jeffrey types a quiet late-night
+message to the AI editing the film.
+
+134
+00:08:23,800 --> 00:08:27,510
+Let’s open the line to the
+Register for his exact words.
+
+135
+00:08:28,600 --> 00:08:30,320
+“Sorry to annoy you.
+
+136
+00:08:30,340 --> 00:08:33,270
+The shakers of the sleigh
+going through there.
+
+137
+00:08:33,700 --> 00:08:39,140
+Remove a lot of those artificial sound
+effects and it keeps coming back
+
+138
+00:08:39,160 --> 00:08:42,620
+and interrupts the music.
+It’s way too loud.”
+
+139
+00:08:42,640 --> 00:08:46,110
+Hang on, how many sound
+effects were stuffed in there?
+
+140
+00:08:46,780 --> 00:08:49,290
+78 places across the film.
+
+141
+00:08:49,400 --> 00:08:53,350
+Nearly half of them were the
+exact same telegraph tick.
+
+142
+00:08:53,480 --> 00:08:56,220
+Dozen after dozen of telegraph ticks?
+
+143
+00:08:56,240 --> 00:08:58,050
+Over a club groove?
+
+144
+00:08:58,220 --> 00:09:00,670
+No wonder he was still up past midnight.
+
+145
+00:09:01,340 --> 00:09:04,220
+Worse than that. At the map scenes,
+
+146
+00:09:04,240 --> 00:09:08,790
+the music actually stopped dead,
+so a sound effect could play alone.
+
+147
+00:09:09,200 --> 00:09:11,040
+Every hiss of steam,
+
+148
+00:09:11,060 --> 00:09:16,570
+every metallic bell, every sleigh
+shaker and clockwork rattle had to go.
+
+149
+00:09:16,680 --> 00:09:20,790
+Once Jeffrey stripped them out,
+the film was music only.
+
+150
+00:09:23,180 --> 00:09:26,030
+Look at what Jeffrey actually did.
+
+151
+00:09:26,360 --> 00:09:29,610
+No crew, no camera, no edit suite.
+
+152
+00:09:29,700 --> 00:09:33,800
+Short, plain messages, checking each
+frame, calling out what’s wrong.
+
+153
+00:09:33,820 --> 00:09:37,180
+Almost every fix we just
+looked at took something away:
+
+154
+00:09:37,200 --> 00:09:42,670
+the guide film, the moon metaphor,
+all those noisy sound effects.
+
+155
+00:09:43,120 --> 00:09:47,870
+We’ve got a final call on the board,
+a grandmother ringing in from Reykjavik.
+
+156
+00:09:51,040 --> 00:09:54,460
+Oh, I love spotting hometown landmarks.
+
+157
+00:09:54,480 --> 00:09:56,710
+Could I make one for my town?
+
+158
+00:09:58,920 --> 00:10:01,650
+And that was the final step,
+
+159
+00:10:01,940 --> 00:10:06,210
+after taking everything else away,
+Jeffrey gave the whole thing away.
+
+160
+00:10:06,940 --> 00:10:11,060
+Jeffrey released the code for free
+so anyone can build a Santa tracker
+
+161
+00:10:11,080 --> 00:10:14,950
+for their own town instead
+of a paper advent calendar.
+
+162
+00:10:15,800 --> 00:10:20,910
+So how do you fly Santa through
+84 real cities in one night?
+
+163
+00:10:21,080 --> 00:10:24,600
+You ask a better question,
+you check it on a real map
+
+164
+00:10:24,620 --> 00:10:28,850
+and you take away everything that
+gets in the way of the ride.
+
+165
+00:10:30,870 --> 00:10:35,040
+The credits close over that
+dark North Pole observatory.
+
+166
+00:10:35,060 --> 00:10:36,550
+Merry Christmas!
+
+167
+00:10:36,660 --> 00:10:39,850
+Next year, build your own Santa tracker.
