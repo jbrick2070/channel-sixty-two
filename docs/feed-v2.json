@@ -28,6 +28,32 @@
               "isLive": false
             },
             {
+              "id": "featured-santas-command-center",
+              "title": "Santa's Command Center",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "From a steampunk compound at the North Pole, Santa follows midnight west through 84 real cities in one night, and every city plays its own scale over house and techno. No dialogue. AI-generated flights, real places.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e389fb27-537f-4942-a5d5-0d0a0304a3c0/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/santas-command-center.jpg",
+              "durationLabel": "10:10",
+              "isLive": false
+            },
+            {
+              "id": "featured-santa-around-the-world",
+              "title": "Santa Around the World",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "One Christmas Eve in 84 patterns. Santa visits 84 real cities from Samoa to Hawaii. Each begins with a craft pattern of its own, which opens onto his flight past the rooftops while the city plays its own song. No dialogue. AI-generated flights, real places.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2bf89ada-4950-499e-baee-34511e0daac9/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/santa-around-the-world.jpg",
+              "durationLabel": "10:12",
+              "isLive": false
+            },
+            {
               "id": "featured-big-banana-ru",
               "title": "Теория большого банана | Общий сбор… в сети (Short Film)",
               "category": "FEATURED PREMIERE",
