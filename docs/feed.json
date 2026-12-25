@@ -4565,6 +4565,26 @@
               "isLive": false
             },
             {
+              "id": "chasing-midnight",
+              "title": "Chasing Midnight Across 84 Cities",
+              "category": "DATA MEDIA MACHINE",
+              "language": "English",
+              "description": "How one playful Christmas message flew Santa past the rooftops of 84 real cities. Two journeys side by side: a red thread follows him west with midnight, a green line follows the making, from the first idea to the $13.50 bill. With AI voices by NotebookLM. AI-generated flights, real places.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/df6031cf-627e-4a65-b3b0-743039c00f97/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/chasing-midnight.jpg",
+              "durationLabel": "33:57",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/df6031cf-627e-4a65-b3b0-743039c00f97/en.srt"
+                }
+              ]
+            },
+            {
               "id": "santa-s-route-around-the-world",
               "title": "Santa's Route Around the World",
               "category": "DATA MEDIA MACHINE",
