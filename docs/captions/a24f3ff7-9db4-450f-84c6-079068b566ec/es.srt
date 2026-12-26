@@ -1,0 +1,807 @@
+1
+00:00:03,020 --> 00:00:05,530
+Imagina la medianoche sobre Viena.
+
+2
+00:00:05,620 --> 00:00:10,270
+Un solo trineo se desliza
+por el cielo oscuro sobre los techos.
+
+3
+00:00:10,480 --> 00:00:12,930
+Acércate un poco más al asiento.
+
+4
+00:00:13,020 --> 00:00:16,590
+Algo dentro de ese trineo
+está completamente mal.
+
+5
+00:00:16,720 --> 00:00:18,490
+Espera, congela ese cuadro.
+
+6
+00:00:18,620 --> 00:00:21,320
+Un Santa. Dos Santas.
+
+7
+00:00:21,340 --> 00:00:26,490
+Apretujados uno junto al otro.
+Otro clip inicial duplica todo el trineo.
+
+8
+00:00:26,520 --> 00:00:28,770
+Son de «Santa's Command Center»,
+
+9
+00:00:28,920 --> 00:00:32,210
+una película musical de 10
+minutos sin una sola palabra.
+
+10
+00:00:32,760 --> 00:00:34,980
+Olvida la visión doble un segundo.
+
+11
+00:00:35,000 --> 00:00:39,770
+¿Cómo haces volar a Santa por 84
+ciudades reales en una sola noche?
+
+12
+00:00:39,880 --> 00:00:45,270
+Un solo director lo logró:
+Jeffrey A. Brick. Lugares reales,
+
+13
+00:00:45,340 --> 00:00:49,880
+mapas reales y fotos satelitales reales,
+con vuelos imaginarios de IA.
+
+14
+00:00:49,900 --> 00:00:53,360
+Terminó en Nochebuena,
+el 24 de diciembre de 2026,
+
+15
+00:00:53,380 --> 00:00:59,610
+justo antes de cenar, solo 22 horas
+después de escribir la idea original.
+
+16
+00:00:59,740 --> 00:01:03,355
+Más de 500 vuelos renderizados
+en unas horas con una sola
+
+17
+00:01:03,355 --> 00:01:06,970
+tarjeta gráfica rentada,
+por casi el costo de una comida.
+
+18
+00:01:07,180 --> 00:01:12,190
+Nuestra primera llamada está en la línea:
+una mamá agotada de Chicago.
+
+19
+00:01:15,820 --> 00:01:19,370
+Perdón por susurrar,
+por fin se durmieron los niños.
+
+20
+00:01:19,540 --> 00:01:22,170
+¿Cómo le hace para lograr
+todo en una noche?
+
+21
+00:01:25,340 --> 00:01:28,680
+Buena pregunta. Tal vez solo
+haces trampa con los relojes,
+
+22
+00:01:28,700 --> 00:01:32,450
+saltas directo de París a Tokio
+y esperas que nadie se dé cuenta.
+
+23
+00:01:33,140 --> 00:01:35,180
+O lo resuelves con magia de trineo.
+
+24
+00:01:35,200 --> 00:01:36,770
+Esa es la respuesta fácil.
+
+25
+00:01:37,000 --> 00:01:39,250
+Jeffrey revisó un globo terráqueo real.
+
+26
+00:01:40,280 --> 00:01:45,430
+Santa arranca en Apia, Samoa,
+y termina en Honolulu, Hawái.
+
+27
+00:01:45,660 --> 00:01:49,520
+Esas ciudades están prácticamente
+al lado en el Pacífico.
+
+28
+00:01:49,540 --> 00:01:52,500
+Espera, ¿casi al lado?
+
+29
+00:01:52,520 --> 00:01:55,230
+¿Y por qué no acaba
+toda la película en un instante?
+
+30
+00:01:55,260 --> 00:01:59,330
+Por los husos horarios.
+Cuando llega la medianoche a Samoa,
+
+31
+00:01:59,420 --> 00:02:03,490
+a Hawái todavía le falta casi
+un día entero para la suya.
+
+32
+00:02:03,560 --> 00:02:06,629
+Así que da media vuelta
+y persigue la medianoche
+
+33
+00:02:06,629 --> 00:02:09,250
+local hacia el oeste, rodeando la Tierra.
+
+34
+00:02:09,300 --> 00:02:15,970
+Más de 180,000 kilómetros alrededor del
+planeta solo para terminar casi al lado.
+
+35
+00:02:16,300 --> 00:02:20,440
+Y antes de pintar cada parada,
+el programa consultó el clima real.
+
+36
+00:02:20,460 --> 00:02:25,910
+Invierno helado en Ulán Bator,
+verano sofocante en Río de Janeiro.
+
+37
+00:02:28,740 --> 00:02:31,590
+Bien, la ruta global funciona.
+
+38
+00:02:31,720 --> 00:02:34,589
+Pero de cerca, al principio el trineo
+
+39
+00:02:34,589 --> 00:02:38,310
+sobrevolaba cualquier
+zona de la ciudad al azar.
+
+40
+00:02:38,580 --> 00:02:41,300
+Geográficamente correcto,
+pero aburridísimo.
+
+41
+00:02:41,320 --> 00:02:43,880
+¿Entonces qué hizo
+el director en realidad?
+
+42
+00:02:43,900 --> 00:02:45,560
+¿Dibujar cada ruta a mano?
+
+43
+00:02:45,580 --> 00:02:48,290
+Para nada, escribió
+una pregunta más aguda.
+
+44
+00:02:48,760 --> 00:02:53,470
+En una vieja línea telefónica está
+nuestro lector de archivo, el Registro,
+
+45
+00:02:53,560 --> 00:02:57,550
+leyendo tal cual lo que escribió
+Jeffrey, sin comentarios.
+
+46
+00:02:57,640 --> 00:02:59,230
+Abramos esa línea.
+
+47
+00:02:59,600 --> 00:03:03,480
+«Tal vez tengas que preguntarle
+a la IA: si fueras Santa,
+
+48
+00:03:03,500 --> 00:03:08,800
+recorriendo un tramo de esta ciudad,
+¿cuál sería tu ruta de vuelo en zigzag?»
+
+49
+00:03:08,820 --> 00:03:12,980
+¡Ah, una ruta en zigzag!
+
+50
+00:03:13,000 --> 00:03:16,460
+Se acabaron los techos
+aburridos. Google Gemini,
+
+51
+00:03:16,480 --> 00:03:19,625
+un asistente de IA,
+propuso un puñado de lugares
+
+52
+00:03:19,625 --> 00:03:22,050
+reales espectaculares en cada ciudad.
+
+53
+00:03:22,230 --> 00:03:24,660
+Luego un programa
+los ubicó en un mapa real.
+
+54
+00:03:24,680 --> 00:03:27,867
+Los datos abiertos de mapas
+dibujaron los edificios reales
+
+55
+00:03:27,867 --> 00:03:30,780
+como simples cajas grises,
+con el trineo en su lugar.
+
+56
+00:03:30,800 --> 00:03:34,580
+Imagina París al pasar la torre
+Eiffel: puros bloques pelones.
+
+57
+00:03:34,600 --> 00:03:39,520
+Un modelo de imagen pintó una noche
+fotorrealista sobre esas cajas,
+
+58
+00:03:39,540 --> 00:03:44,110
+y una herramienta de video convirtió cada
+imagen en unos segundos de vuelo fluido.
+
+59
+00:03:44,240 --> 00:03:47,090
+Aun así, no puedes confiar
+en cualquier imagen bonita.
+
+60
+00:03:47,260 --> 00:03:51,790
+Cuando Jeffrey probó dos modelos de imagen
+en exactamente la misma vista de Londres,
+
+61
+00:03:51,840 --> 00:03:56,750
+los dos quedaron preciosos. Déjame
+adivinar: uno se equivocó con Londres.
+
+62
+00:03:57,560 --> 00:04:00,750
+Convirtió el Shard
+en una torre común y corriente.
+
+63
+00:04:00,840 --> 00:04:03,170
+Bonito no es lo mismo que correcto.
+
+64
+00:04:03,620 --> 00:04:06,290
+Así que el otro pintor
+se quedó con el trabajo.
+
+65
+00:04:06,480 --> 00:04:09,180
+Buen reparto. Deja que el pintor pinte.
+
+66
+00:04:09,200 --> 00:04:10,540
+Y con los datos, rigor.
+
+67
+00:04:10,560 --> 00:04:12,600
+¿Y qué hay del propio Polo Norte?
+
+68
+00:04:12,620 --> 00:04:16,290
+La película tiene allá arriba
+una sala de mando steampunk, ¿verdad?
+
+69
+00:04:16,440 --> 00:04:20,620
+Jeffrey mandó pintarla con cada ventana
+redonda totalmente negra a propósito.
+
+70
+00:04:20,640 --> 00:04:23,860
+Luego un programa trazó el globo real,
+
+71
+00:04:23,880 --> 00:04:26,493
+la ruta de vuelo y fotos
+satelitales reales
+
+72
+00:04:26,493 --> 00:04:28,680
+directo en esos ojos de buey vacíos,
+
+73
+00:04:28,700 --> 00:04:33,520
+con Claude de Anthropic generando
+el código del programa y la edición.
+
+74
+00:04:33,540 --> 00:04:36,000
+Nos entra una llamada desde Lagos:
+
+75
+00:04:36,020 --> 00:04:39,470
+alguien que produce música en su cuarto
+y busca el secreto del audio.
+
+76
+00:04:42,760 --> 00:04:44,338
+Sí, hola, pregunta rápida.
+
+77
+00:04:44,338 --> 00:04:47,920
+Tienen todos estos estilos
+locales distintos uno tras otro.
+
+78
+00:04:47,940 --> 00:04:51,890
+¿Cómo le sigue un sitar
+a un acordeón sin que choquen?
+
+79
+00:04:55,740 --> 00:05:00,570
+Esto es justo lo tuyo, ya que te
+pasas las noches en las tornamesas.
+
+80
+00:05:00,940 --> 00:05:04,720
+¿Jeffrey solo bajaba
+el volumen entre paradas?
+
+81
+00:05:04,740 --> 00:05:07,040
+Ni de chiste, eso mataría el viaje.
+
+82
+00:05:07,060 --> 00:05:08,600
+Mejor pon atención al ritmo.
+
+83
+00:05:08,620 --> 00:05:11,040
+Uno, dos, tres, cuatro.
+
+84
+00:05:11,060 --> 00:05:13,800
+Cada clip de vuelo dura poco
+menos de cuatro segundos.
+
+85
+00:05:13,820 --> 00:05:18,310
+¿Y dos compases de música
+a 124 beats por minuto?
+
+86
+00:05:18,340 --> 00:05:20,480
+Exactamente la misma duración.
+
+87
+00:05:20,500 --> 00:05:23,560
+Cada ciudad cambia justo en el beat.
+
+88
+00:05:23,580 --> 00:05:25,920
+Sin ningún desfase.
+
+89
+00:05:25,940 --> 00:05:28,677
+Aun así, ¿cómo saltas
+de un shamisen de Tokio
+
+90
+00:05:28,677 --> 00:05:31,170
+a un laúd árabe en Dubái sin que choquen?
+
+91
+00:05:31,620 --> 00:05:33,610
+Puro truco musical.
+
+92
+00:05:33,920 --> 00:05:37,780
+La película se divide en siete partes
+musicales, que Jeffrey llama «libros».
+
+93
+00:05:37,800 --> 00:05:41,620
+Cada parte sube a una nota base muy afín,
+
+94
+00:05:41,640 --> 00:05:44,750
+así el ambiente cambia
+suavemente de un capítulo a otro.
+
+95
+00:05:45,180 --> 00:05:50,010
+Dentro de cada libro, cada ciudad mantiene
+esa nota base con instrumentos locales,
+
+96
+00:05:50,080 --> 00:05:53,150
+cada pista de ciudad hecha en ACE Music.
+
+97
+00:05:53,540 --> 00:05:58,690
+¿Y el bajo de fondo? Solo la nota
+base y su nota compañera estable.
+
+98
+00:05:59,460 --> 00:06:03,540
+Nunca la nota intermedia que decide
+si un acorde suena alegre o triste.
+
+99
+00:06:03,560 --> 00:06:06,671
+Eso deja una base neutra
+para que cualquier
+
+100
+00:06:06,671 --> 00:06:09,710
+instrumento local suene encima sin chocar.
+
+101
+00:06:10,260 --> 00:06:13,310
+Así que los mapas son reales
+y el ritmo encaja perfecto,
+
+102
+00:06:13,820 --> 00:06:17,230
+lo que hace aún más extrañas
+esas fallas que vimos antes.
+
+103
+00:06:20,460 --> 00:06:23,150
+Volvamos a la medianoche sobre Viena.
+
+104
+00:06:23,620 --> 00:06:26,060
+Un solo trineo, dos Santas.
+
+105
+00:06:26,080 --> 00:06:28,820
+Otro clip inicial,
+un segundo trineo entero.
+
+106
+00:06:28,840 --> 00:06:30,160
+Teoría fácil.
+
+107
+00:06:30,180 --> 00:06:32,450
+El modelo de video se confundió.
+
+108
+00:06:32,480 --> 00:06:37,460
+No sabía dónde iba Santa, así que Jeffrey
+tuvo que darle más ayuda visual.
+
+109
+00:06:37,480 --> 00:06:38,970
+Eso pensarías.
+
+110
+00:06:39,740 --> 00:06:42,400
+Resulta que tenía demasiada.
+
+111
+00:06:42,420 --> 00:06:44,050
+¿Demasiada ayuda?
+
+112
+00:06:44,240 --> 00:06:48,170
+Jeffrey le dio al modelo
+de video dos cosas a la vez.
+
+113
+00:06:48,520 --> 00:06:52,150
+Una imagen pintada y un video guía aparte.
+
+114
+00:06:52,380 --> 00:06:55,580
+La pintura ya tenía un Santa adentro.
+
+115
+00:06:55,600 --> 00:06:57,600
+El video guía también tenía un Santa.
+
+116
+00:06:57,620 --> 00:07:01,430
+Así que el modelo obedeció
+a ambos y dibujó a los dos.
+
+117
+00:07:01,820 --> 00:07:04,550
+Entonces simplemente
+descartó el video guía.
+
+118
+00:07:04,980 --> 00:07:06,850
+Le dio solo la pintura.
+
+119
+00:07:07,040 --> 00:07:11,870
+Al instante, un solo Santa.
+Luego llegó Hong Kong.
+
+120
+00:07:12,040 --> 00:07:15,530
+Hay un edificio mirador en la montaña
+con forma de tazón poco profundo.
+
+121
+00:07:15,860 --> 00:07:18,534
+Al principio, el modelo
+de video lo convirtió
+
+122
+00:07:18,534 --> 00:07:21,030
+en una torre de televisión de otra ciudad.
+
+123
+00:07:21,880 --> 00:07:24,040
+Bueno, entonces descríbelo mejor.
+
+124
+00:07:24,060 --> 00:07:25,820
+Pinta un cuadro vívido con palabras.
+
+125
+00:07:25,840 --> 00:07:29,380
+Escuchemos la frase exacta
+de nuestro lector de archivo.
+
+126
+00:07:29,400 --> 00:07:32,462
+¿Registro? «Con forma
+de tazón poco profundo,
+
+127
+00:07:32,462 --> 00:07:36,000
+una luna creciente
+con las dos puntas hacia arriba».
+
+128
+00:07:38,360 --> 00:07:40,180
+Eso está clarísimo.
+
+129
+00:07:40,200 --> 00:07:42,490
+Cualquier humano lo entiende al instante.
+
+130
+00:07:42,560 --> 00:07:44,750
+La persona escucha una comparación.
+
+131
+00:07:44,920 --> 00:07:47,260
+La máquina construyó la luna.
+
+132
+00:07:47,280 --> 00:07:50,340
+Espera, ¿una luna literal?
+
+133
+00:07:50,360 --> 00:07:54,330
+Una luna creciente brillante
+parada justo encima del techo.
+
+134
+00:07:55,100 --> 00:07:57,710
+Así que Jeffrey no reescribió la metáfora.
+
+135
+00:07:57,760 --> 00:08:01,480
+La versión de la película
+ni siquiera menciona el edificio.
+
+136
+00:08:01,500 --> 00:08:04,670
+Quitó el edificio por completo del prompt.
+
+137
+00:08:04,890 --> 00:08:09,970
+Y aun cuando la película ya estaba en
+YouTube, todavía no terminaba de recortar.
+
+138
+00:08:11,860 --> 00:08:15,330
+12:50 de la madrugada del día de Navidad.
+
+139
+00:08:15,500 --> 00:08:17,920
+La película terminada ya salió.
+
+140
+00:08:17,940 --> 00:08:20,678
+Y Jeffrey le escribe un mensaje tranquilo
+
+141
+00:08:20,678 --> 00:08:23,550
+de madrugada a la IA
+que edita la película.
+
+142
+00:08:23,800 --> 00:08:27,510
+Abramos la línea con el Registro
+para escuchar sus palabras exactas.
+
+143
+00:08:28,600 --> 00:08:30,320
+«Perdón por molestarte.
+
+144
+00:08:30,340 --> 00:08:33,270
+Los cascabeles del trineo pasando por ahí.
+
+145
+00:08:33,700 --> 00:08:39,140
+Quita muchos de esos efectos de sonido
+artificiales, y sigue regresando
+
+146
+00:08:39,160 --> 00:08:42,620
+e interrumpe la música.
+Está demasiado fuerte».
+
+147
+00:08:42,640 --> 00:08:46,110
+Un momento, ¿cuántos efectos
+de sonido habían metido ahí?
+
+148
+00:08:46,780 --> 00:08:49,290
+En 78 partes de la película.
+
+149
+00:08:49,400 --> 00:08:53,350
+Casi la mitad eran exactamente
+el mismo clic de telégrafo.
+
+150
+00:08:53,480 --> 00:08:56,220
+¿Docenas y docenas de clics de telégrafo?
+
+151
+00:08:56,240 --> 00:08:58,050
+¿Encima de un ritmo de antro?
+
+152
+00:08:58,220 --> 00:09:00,670
+Con razón seguía despierto
+pasada la medianoche.
+
+153
+00:09:01,340 --> 00:09:04,220
+Peor aún. En las escenas del mapa,
+
+154
+00:09:04,240 --> 00:09:08,790
+la música se cortaba en seco
+para que un efecto de sonido sonara solo.
+
+155
+00:09:09,200 --> 00:09:11,040
+Cada siseo de vapor,
+
+156
+00:09:11,060 --> 00:09:13,906
+cada campana metálica,
+cada cascabel del trineo
+
+157
+00:09:13,906 --> 00:09:16,570
+y cada traqueteo
+de relojería tuvo que irse.
+
+158
+00:09:16,680 --> 00:09:20,790
+En cuanto Jeffrey los quitó,
+la película quedó con pura música.
+
+159
+00:09:23,180 --> 00:09:26,030
+Fíjate en lo que hizo Jeffrey en realidad.
+
+160
+00:09:26,360 --> 00:09:29,610
+Sin equipo de filmación,
+sin cámara, sin sala de edición.
+
+161
+00:09:29,700 --> 00:09:33,800
+Mensajes cortos y sencillos, revisando
+cada cuadro, señalando lo que está mal.
+
+162
+00:09:33,820 --> 00:09:37,180
+Casi cada arreglo que acabamos
+de ver consistió en quitar algo:
+
+163
+00:09:37,200 --> 00:09:42,670
+el video guía, la metáfora de la luna,
+todos esos efectos de sonido ruidosos.
+
+164
+00:09:43,120 --> 00:09:47,870
+Tenemos una última llamada en cabina:
+una abuela que nos marca desde Reikiavik.
+
+165
+00:09:51,040 --> 00:09:54,460
+Ay, me encanta reconocer los lugares
+emblemáticos de mi ciudad.
+
+166
+00:09:54,480 --> 00:09:56,710
+¿Podría hacer uno para mi ciudad?
+
+167
+00:09:58,920 --> 00:10:01,650
+Y ese fue el último paso:
+
+168
+00:10:01,940 --> 00:10:06,210
+después de quitar todo lo demás,
+Jeffrey lo regaló todo.
+
+169
+00:10:06,940 --> 00:10:11,060
+Jeffrey liberó el código gratis para que
+cualquiera arme un rastreador de Santa
+
+170
+00:10:11,080 --> 00:10:14,950
+para su propia ciudad en vez
+de un calendario de adviento de papel.
+
+171
+00:10:15,800 --> 00:10:20,910
+Entonces, ¿cómo haces volar a Santa
+por 84 ciudades reales en una sola noche?
+
+172
+00:10:21,080 --> 00:10:24,600
+Haces una mejor pregunta,
+lo revisas en un mapa real
+
+173
+00:10:24,620 --> 00:10:28,850
+y quitas todo lo que estorbe en el viaje.
+
+174
+00:10:30,870 --> 00:10:35,040
+Los créditos corren sobre ese oscuro
+observatorio del Polo Norte.
+
+175
+00:10:35,060 --> 00:10:36,550
+¡Feliz Navidad!
+
+176
+00:10:36,660 --> 00:10:39,850
+El próximo año,
+arma tu propio rastreador de Santa.

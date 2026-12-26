@@ -1,0 +1,2603 @@
+1
+00:00:03,040 --> 00:00:06,038
+Imagina una sala de mando
+de madera en el Polo Norte,
+
+2
+00:00:06,038 --> 00:00:08,980
+con engranes de latón
+que zumban y cálidas lámparas.
+
+3
+00:00:09,020 --> 00:00:12,586
+Santa está frente a un gran
+escritorio mientras los duendes
+
+4
+00:00:12,586 --> 00:00:15,790
+garabatean mapas enormes
+y teclean viejos telégrafos.
+
+5
+00:00:17,000 --> 00:00:20,214
+Sobre sus cabezas,
+ojos de buey de latón brillan
+
+6
+00:00:20,214 --> 00:00:22,960
+con fotos satelitales reales del espacio.
+
+7
+00:00:23,000 --> 00:00:25,880
+Una fina cinta de papel escupe
+un mensaje traqueteando.
+
+8
+00:00:25,920 --> 00:00:30,340
+«Sensores remotos activos, satélites
+encendidos, 84 ciudades en lista».
+
+9
+00:00:30,380 --> 00:00:36,300
+A ver, espera: ¿cómo rayos
+un experimento casual de código
+
+10
+00:00:36,340 --> 00:00:39,600
+de Nochebuena se volvió
+toda una aventura global de Santa?
+
+11
+00:00:39,640 --> 00:00:42,860
+¿Y qué nos enseñó
+en realidad sobre el mundo?
+
+12
+00:00:42,900 --> 00:00:48,440
+Antes de correr el telón,
+mira lo que pasa enseguida en esa sala.
+
+13
+00:00:48,480 --> 00:00:51,367
+Una mano con guante
+blanco agarra una pesada
+
+14
+00:00:51,367 --> 00:00:53,860
+palanca de latón y la jala con fuerza.
+
+15
+00:00:53,900 --> 00:00:57,200
+Las agujas de los medidores
+brincan por sus diales.
+
+16
+00:00:57,240 --> 00:01:00,290
+Frente al escritorio,
+una enorme compuerta de iris metálica
+
+17
+00:01:00,290 --> 00:01:03,030
+se abre con un clic,
+como el obturador de una cámara.
+
+18
+00:01:03,760 --> 00:01:07,110
+El trineo sale disparado
+por esa compuerta radiante.
+
+19
+00:01:07,380 --> 00:01:11,150
+De fondo crece una dramática
+obertura steampunk en re menor:
+
+20
+00:01:11,280 --> 00:01:13,910
+puro tictac de relojería,
+celesta brillante,
+
+21
+00:01:13,910 --> 00:01:16,600
+metales graves y un rugiente
+órgano de vapor.
+
+22
+00:01:16,640 --> 00:01:21,820
+En una sola noche, esa travesía
+abarca 84 ciudades reales
+
+23
+00:01:21,860 --> 00:01:25,590
+y recorre 183,566 kilómetros.
+
+24
+00:01:25,720 --> 00:01:29,086
+¿Qué clase de viaje de Nochebuena
+persigue la medianoche
+
+25
+00:01:29,086 --> 00:01:31,610
+por cada continente habitado de la Tierra?
+
+26
+00:01:31,700 --> 00:01:34,250
+Vamos a destapar todo este misterio.
+
+27
+00:01:39,740 --> 00:01:43,610
+Para entender cómo se sostiene
+este loco viaje en trineo,
+
+28
+00:01:43,700 --> 00:01:47,260
+primero invité al estudio
+a una geógrafa cultural.
+
+29
+00:01:47,300 --> 00:01:50,265
+Ella estudia cómo los mapas
+reales y la artesanía
+
+30
+00:01:50,265 --> 00:01:53,230
+local dan arraigo
+a comunidades de todo el mundo.
+
+31
+00:01:53,780 --> 00:01:57,698
+Al ver por primera vez la escala
+de esa ruta de 84 ciudades,
+
+32
+00:01:57,698 --> 00:01:59,330
+¿qué te saltó a la vista?
+
+33
+00:02:00,100 --> 00:02:03,690
+La verdad, lo ambicioso
+que es usar el mundo real.
+
+34
+00:02:03,960 --> 00:02:06,610
+Casi toda caricatura
+navideña avienta techos
+
+35
+00:02:06,610 --> 00:02:09,260
+nevados genéricos y a eso
+le llama el mundo.
+
+36
+00:02:09,300 --> 00:02:15,500
+Aquí, 84 lugares reales
+en todos los continentes habitados,
+
+37
+00:02:15,540 --> 00:02:18,230
+ligados a coordenadas
+reales y medianoches reales.
+
+38
+00:02:18,560 --> 00:02:21,684
+Esa distancia son
+más de cuatro vueltas completas
+
+39
+00:02:21,684 --> 00:02:24,170
+al ecuador terrestre en una sola noche.
+
+40
+00:02:24,220 --> 00:02:26,290
+Cuatro vueltas al ecuador.
+
+41
+00:02:26,720 --> 00:02:29,822
+También nos acompaña en el estudio
+un tecnólogo de medios
+
+42
+00:02:29,822 --> 00:02:33,250
+con IA que desarrolla herramientas
+creativas de código abierto.
+
+43
+00:02:33,460 --> 00:02:37,750
+¿Qué te sorprendió al asomarte
+bajo el cofre de este recorrido?
+
+44
+00:02:38,240 --> 00:02:40,730
+Pues este es el giro
+que me sacó una sonrisa.
+
+45
+00:02:40,820 --> 00:02:43,752
+Todo el recorrido se arma
+con un solo archivo
+
+46
+00:02:43,752 --> 00:02:47,010
+compartido de 504 clips
+de vuelo generados con IA.
+
+47
+00:02:47,620 --> 00:02:49,726
+Y ese mismísimo conjunto de clips da vida
+
+48
+00:02:49,726 --> 00:02:52,500
+a dos películas de 10 minutos
+completamente distintas.
+
+49
+00:02:52,540 --> 00:02:57,160
+La primera, «Santa's Command Center», es
+una sala de instrumentos retro steampunk
+
+50
+00:02:57,200 --> 00:03:01,210
+con acabados de latón, esmalte
+azul medianoche y papel marfil.
+
+51
+00:03:01,440 --> 00:03:04,431
+Luego la segunda película,
+«Santa Around the World»,
+
+52
+00:03:04,431 --> 00:03:07,250
+deja atrás cada dial
+de latón y todo aquel ritmo.
+
+53
+00:03:07,400 --> 00:03:10,048
+En cambio, envuelve esos
+mismos vuelos en patrones
+
+54
+00:03:10,048 --> 00:03:13,120
+artesanales locales y canciones
+folclóricas tradicionales.
+
+55
+00:03:13,160 --> 00:03:17,120
+Un solo montón de clips,
+dos mundos completamente distintos.
+
+56
+00:03:17,160 --> 00:03:23,200
+¿Cómo diablos meten ambas películas
+84 paradas distintas en 10 minutos
+
+57
+00:03:23,240 --> 00:03:24,850
+sin volverse un caos visual?
+
+58
+00:03:29,360 --> 00:03:32,105
+Si ves «Santa's Command
+Center» con atención,
+
+59
+00:03:32,105 --> 00:03:34,910
+enseguida notas un ritmo
+visual muy ingenioso.
+
+60
+00:03:35,720 --> 00:03:38,994
+Casi todo el tiempo,
+en 68 vuelos a pantalla completa,
+
+61
+00:03:38,994 --> 00:03:41,480
+la imagen se mantiene limpia y despejada.
+
+62
+00:03:41,520 --> 00:03:46,250
+Solo ves el nombre de la ciudad, un sitio
+emblemático y un pequeño dial de latón.
+
+63
+00:03:46,600 --> 00:03:48,700
+Y de pronto, de vez en cuando,
+
+64
+00:03:48,700 --> 00:03:53,180
+la pantalla se parte en estos
+intrincados rompecabezas visuales.
+
+65
+00:03:53,220 --> 00:03:55,590
+¿Qué pasa con esas páginas especiales?
+
+66
+00:03:55,940 --> 00:03:58,520
+Ah, esas son puro agasajo visual.
+
+67
+00:03:58,560 --> 00:04:01,650
+Están inspiradas
+en el cineasta Peter Greenaway,
+
+68
+00:04:01,780 --> 00:04:06,590
+famoso por encuadrar imágenes dentro
+de imágenes, como un libro iluminado.
+
+69
+00:04:07,220 --> 00:04:09,948
+Código JavaScript a la medida
+arma cuatro diseños
+
+70
+00:04:09,948 --> 00:04:12,230
+de página distintos para romper el ritmo.
+
+71
+00:04:12,280 --> 00:04:14,338
+En siete paradas, incluida Tokio,
+
+72
+00:04:14,338 --> 00:04:17,580
+la película usa lo que llama
+«letras como ventanas».
+
+73
+00:04:17,620 --> 00:04:21,660
+Letras recortadas gigantes con el nombre
+de la ciudad llenan la pantalla,
+
+74
+00:04:21,700 --> 00:04:25,460
+y el trineo de Santa vuela
+por dentro de esas letras.
+
+75
+00:04:25,500 --> 00:04:28,656
+Imagina el horizonte
+iluminado de Tokio fluyendo
+
+76
+00:04:28,656 --> 00:04:31,220
+justo a través de las letras T-O-K-Y-O.
+
+77
+00:04:31,260 --> 00:04:32,660
+Ay, me encanta.
+
+78
+00:04:32,700 --> 00:04:34,560
+¿Cuáles son los otros tres diseños?
+
+79
+00:04:34,600 --> 00:04:38,180
+Cuatro ciudades, como Singapur,
+tienen trípticos.
+
+80
+00:04:38,220 --> 00:04:42,620
+Son tres vuelos distintos lado a lado,
+justo sobre una angosta franja satelital
+
+81
+00:04:42,660 --> 00:04:45,850
+que marca la trayectoria
+de Santa sobre la ciudad.
+
+82
+00:04:45,900 --> 00:04:50,390
+¿Y qué pasa en las páginas de atlas,
+como la de Queenstown?
+
+83
+00:04:50,580 --> 00:04:53,330
+Once ciudades tienen
+esas páginas de atlas.
+
+84
+00:04:53,380 --> 00:04:58,620
+Combinan tres lentes espaciales
+cada vez más cercanos desde la órbita,
+
+85
+00:04:58,660 --> 00:05:02,190
+junto a una pulcra lista impresa
+de seis sitios emblemáticos.
+
+86
+00:05:02,260 --> 00:05:06,213
+Y mi favorito personal es
+el «gabinete de seis ventanas»,
+
+87
+00:05:06,213 --> 00:05:08,640
+que aparece en paradas como Sídney.
+
+88
+00:05:08,680 --> 00:05:11,523
+Todos los vuelos de Sídney
+corren exactamente
+
+89
+00:05:11,523 --> 00:05:14,240
+a la vez en pequeños
+marcos bien ordenados,
+
+90
+00:05:14,280 --> 00:05:17,510
+justo al lado de su mapa
+satelital en zigzag.
+
+91
+00:05:17,560 --> 00:05:22,600
+Se siente menos como ver un video
+y más como hojear un atlas mecánico vivo,
+
+92
+00:05:22,640 --> 00:05:28,750
+donde cada vuelta de página te
+premia por mirar más de cerca.
+
+93
+00:05:29,800 --> 00:05:32,216
+Y aquí es donde la película logra un truco
+
+94
+00:05:32,216 --> 00:05:34,690
+matemático que te deja
+con la boca abierta.
+
+95
+00:05:35,350 --> 00:05:38,760
+La película se divide en siete
+capítulos llamados «libros».
+
+96
+00:05:38,800 --> 00:05:43,670
+Y entre un libro y otro, nos asomamos de
+vuelta a esa sala de mando del Polo Norte.
+
+97
+00:05:43,980 --> 00:05:49,360
+Cada vez que volvemos, se enciende
+un ojo de buey de latón más en la pared.
+
+98
+00:05:49,400 --> 00:05:51,910
+Y entonces llegas al gran final.
+
+99
+00:05:52,200 --> 00:05:55,170
+¿Qué pasa cuando la cámara
+empieza a avanzar?
+
+100
+00:05:55,720 --> 00:05:58,915
+La cámara apunta directo
+a la gran ventana redonda
+
+101
+00:05:58,915 --> 00:06:02,430
+en el centro de la sala
+y se lanza de clavado por ella.
+
+102
+00:06:02,560 --> 00:06:06,770
+Y del otro lado, caes dentro
+de otro centro de mando.
+
+103
+00:06:07,260 --> 00:06:10,797
+Luego se lanza por la ventana
+central de esa sala
+
+104
+00:06:10,797 --> 00:06:13,900
+hacia otro centro de mando,
+y otro, y otro.
+
+105
+00:06:13,940 --> 00:06:16,270
+Baja 14 salas, una dentro de otra.
+
+106
+00:06:16,360 --> 00:06:17,510
+Espera un minuto.
+
+107
+00:06:17,880 --> 00:06:19,550
+Haz las cuentas conmigo.
+
+108
+00:06:19,820 --> 00:06:23,224
+Cada una de esas 14
+salas anidadas tiene seis
+
+109
+00:06:23,224 --> 00:06:26,780
+pequeños ojos de buey
+brillando en sus paredes.
+
+110
+00:06:26,820 --> 00:06:28,940
+Multiplica 14 por 6.
+
+111
+00:06:28,980 --> 00:06:30,330
+Te da 84.
+
+112
+00:06:30,520 --> 00:06:34,012
+Hasta la última ciudad
+de todo el viaje global
+
+113
+00:06:34,012 --> 00:06:37,580
+está metida justo dentro
+de ese túnel continuo.
+
+114
+00:06:37,620 --> 00:06:42,300
+Y alinear salas dentro de salas
+sin que se tambaleen no se hace al tanteo.
+
+115
+00:06:42,340 --> 00:06:46,169
+El script de dibujo
+a la medida calcula un factor
+
+116
+00:06:46,169 --> 00:06:49,530
+exacto de reducción
+de punto fijo de 0.385.
+
+117
+00:06:49,800 --> 00:06:52,519
+Si ese factor fallara
+siquiera por un pelo,
+
+118
+00:06:52,519 --> 00:06:55,680
+las salas internas se irían
+de lado al hacer zoom.
+
+119
+00:06:55,720 --> 00:06:59,464
+Ese único número garantiza
+que cada sala más chica encaje
+
+120
+00:06:59,464 --> 00:07:03,010
+justo al centro del marco
+del ojo de buey de enfrente.
+
+121
+00:07:03,100 --> 00:07:08,950
+¿Y qué te espera en realidad cuando llegas
+hasta el mero fondo de la sala 14?
+
+122
+00:07:09,080 --> 00:07:12,233
+Un brillante mecanismo de latón
+en forma de copo de nieve,
+
+123
+00:07:12,233 --> 00:07:15,060
+con un diminuto reno dorado
+galopando en su corazón.
+
+124
+00:07:15,100 --> 00:07:17,610
+Y luego cada brazo de ese copo de latón
+
+125
+00:07:17,610 --> 00:07:20,700
+se despliega en copos
+de relojería más pequeños.
+
+126
+00:07:20,740 --> 00:07:23,390
+Se convierte en todo
+un fractal matemático.
+
+127
+00:07:23,830 --> 00:07:26,265
+Mientras, el final
+en si bemol mayor de metales,
+
+128
+00:07:26,265 --> 00:07:27,990
+órgano de vapor, campanas y palmas
+
+129
+00:07:28,060 --> 00:07:30,970
+se repite dentro de sí mismo y refleja
+
+130
+00:07:30,970 --> 00:07:34,340
+compás por compás
+ese copo que se despliega.
+
+131
+00:07:34,380 --> 00:07:37,770
+Piensa en lo que acaba
+de lograr ese simple cálculo.
+
+132
+00:07:37,840 --> 00:07:41,912
+Con un solo factor de reducción
+y un patrón repetido,
+
+133
+00:07:41,912 --> 00:07:44,140
+todo un planeta de 84 paradas
+
+134
+00:07:44,180 --> 00:07:46,410
+cabe perfecto en un solo cuadro.
+
+135
+00:07:46,540 --> 00:07:51,410
+Y si crees que esas matemáticas ocultas
+son solo de la sala de máquinas steampunk,
+
+136
+00:07:51,740 --> 00:07:56,690
+espera a ver el final de la segunda
+película, «Santa Around the World».
+
+137
+00:07:57,340 --> 00:08:00,492
+Sí, usa exactamente
+el mismo truco de simetría
+
+138
+00:08:00,492 --> 00:08:02,890
+con un disfraz totalmente distinto.
+
+139
+00:08:03,120 --> 00:08:05,668
+Los siete libros de la primera película
+
+140
+00:08:05,668 --> 00:08:09,130
+se transforman en siete
+colchas de retazos luminosas.
+
+141
+00:08:09,220 --> 00:08:11,757
+En el final, la cámara se hunde al centro
+
+142
+00:08:11,757 --> 00:08:14,480
+de una colcha hecha
+de vuelos sobre ciudades
+
+143
+00:08:14,520 --> 00:08:17,546
+y descubre otra colcha
+cosida en su interior,
+
+144
+00:08:17,546 --> 00:08:19,900
+hasta siete colchas de profundidad.
+
+145
+00:08:19,940 --> 00:08:22,960
+Cada colcha tiene 12 retazos.
+
+146
+00:08:23,000 --> 00:08:25,590
+Siete por 12 son 84.
+
+147
+00:08:25,960 --> 00:08:29,510
+Todas y cada una de las ciudades
+vuelven a pantalla por última vez.
+
+148
+00:08:29,700 --> 00:08:33,190
+Las mismas matemáticas ocultas,
+un alma completamente distinta.
+
+149
+00:08:33,800 --> 00:08:36,330
+Acércate conmigo a ver esos retazos.
+
+150
+00:08:36,480 --> 00:08:42,030
+¿Qué hace en realidad que cada una
+de esas 84 ciudades se sienta viva?
+
+151
+00:08:46,200 --> 00:08:49,733
+En «Santa Around the World»,
+cada ciudad tiene su propia entrada
+
+152
+00:08:49,733 --> 00:08:52,990
+a escena antes siquiera
+de que aparezca el trineo de Santa.
+
+153
+00:08:53,260 --> 00:08:56,326
+Un patrón artesanal regional
+llena toda la pantalla,
+
+154
+00:08:56,326 --> 00:08:59,450
+con una etiqueta de tela
+cosida que nombra la parada.
+
+155
+00:09:00,100 --> 00:09:02,994
+Código de computadora
+hecho a la medida dibuja
+
+156
+00:09:02,994 --> 00:09:05,510
+desde cero cada uno de esos 84 patrones.
+
+157
+00:09:05,760 --> 00:09:09,160
+Como geógrafa cultural,
+¿qué sentiste al verlos?
+
+158
+00:09:09,200 --> 00:09:12,370
+Ay, me cautivaron por completo.
+
+159
+00:09:12,440 --> 00:09:15,109
+¿Sabes? Cuando la gente piensa en código,
+
+160
+00:09:15,109 --> 00:09:18,690
+imagina líneas rectas y frías,
+y cuadrículas estériles.
+
+161
+00:09:18,820 --> 00:09:22,210
+Espera a ver lo que pasa
+en Antigua, Guatemala.
+
+162
+00:09:22,460 --> 00:09:26,730
+Un diseño de huipil en rosa
+vivo y dorado llena la pantalla,
+
+163
+00:09:26,840 --> 00:09:31,070
+y evoca las blusas tradicionales tejidas
+a mano por artesanas del altiplano.
+
+164
+00:09:31,320 --> 00:09:35,140
+Y entonces ese tejido se aparta,
+igual que una tela real,
+
+165
+00:09:35,180 --> 00:09:38,790
+y se abre directo hacia
+el arco de Santa Catalina.
+
+166
+00:09:39,180 --> 00:09:41,750
+Es un saludo visual tan respetuoso.
+
+167
+00:09:42,380 --> 00:09:47,470
+¿Y qué tan de golpe cambia esa textura
+visual en cuanto cruzas un océano?
+
+168
+00:09:48,000 --> 00:09:49,530
+Ah, al instante.
+
+169
+00:09:50,020 --> 00:09:54,600
+Londres abre con un estampado de hojas
+Arts and Crafts, y Nueva Orleans estalla
+
+170
+00:09:54,640 --> 00:09:58,150
+en rombos y cuentas de Mardi Gras
+con la etiqueta «Nouvelle Orléans».
+
+171
+00:09:58,520 --> 00:10:03,920
+Luego, en un segundo vuelo, como el del
+monumento a Víctor Manuel II en Roma,
+
+172
+00:10:03,960 --> 00:10:06,905
+la geometría en mármol
+cosmatesco forma un marco
+
+173
+00:10:06,905 --> 00:10:09,850
+ancho con incrustaciones
+alrededor de la imagen.
+
+174
+00:10:10,420 --> 00:10:11,975
+Y en el Libro de las Campanas,
+
+175
+00:10:11,975 --> 00:10:15,240
+una parada muy al norte combina
+la clásica rosa de ocho pétalos
+
+176
+00:10:15,280 --> 00:10:20,310
+de los mitones de lana, con el brillo
+de las auroras boreales en lo alto.
+
+177
+00:10:20,580 --> 00:10:25,590
+Lo que me impresionó es cuánta geometría
+ya vive en la artesanía humana.
+
+178
+00:10:25,640 --> 00:10:30,010
+Incrustaciones de mármol, textiles
+de telar, rosas tejidas en lana.
+
+179
+00:10:30,420 --> 00:10:32,100
+El código no inventó esos patrones.
+
+180
+00:10:32,140 --> 00:10:36,590
+Solo honró un lenguaje que los artesanos
+hablan desde hace siglos.
+
+181
+00:10:37,640 --> 00:10:40,850
+Hasta la ropa y los regalos
+de Santa se transforman en la ruta.
+
+182
+00:10:41,020 --> 00:10:46,490
+En cierto momento, el creador, Jeffrey A.
+Brick, tecleó una sola línea casual:
+
+183
+00:10:46,980 --> 00:10:50,030
+«Tal vez Santa pueda llevar
+algunos trajes típicos».
+
+184
+00:10:50,460 --> 00:10:53,890
+¿Cuál de esos atuendos regionales
+te llamó la atención primero?
+
+185
+00:10:54,280 --> 00:10:56,510
+Ay, mi favorito es el de Shanghái.
+
+186
+00:10:56,720 --> 00:10:59,725
+Mientras Santa se desliza
+frente al Bund iluminado,
+
+187
+00:10:59,725 --> 00:11:02,140
+lleva una chamarra acolchada de seda roja
+
+188
+00:11:02,180 --> 00:11:06,770
+con ribetes de piel blanca, botones de
+nudo dorados y un gorro redondo de seda.
+
+189
+00:11:06,940 --> 00:11:11,390
+En Tokio, usa un abrigo tipo kimono
+rojo estampado con grullas blancas.
+
+190
+00:11:11,560 --> 00:11:13,830
+En Edimburgo, un kilt de tartán.
+
+191
+00:11:14,040 --> 00:11:18,350
+En lo alto de los Andes, en La Paz,
+un cálido poncho de alpaca.
+
+192
+00:11:18,520 --> 00:11:22,870
+Y si te asomas a la parte trasera
+del trineo, la carga también cambia.
+
+193
+00:11:24,040 --> 00:11:28,910
+Sobre Londres lleva soldaditos de juguete,
+osos de peluche y cajas envueltas.
+
+194
+00:11:29,260 --> 00:11:31,753
+Sobre Guatemala, muñequitas quitapenas
+
+195
+00:11:31,753 --> 00:11:34,770
+y morrales tejidos viajan
+junto a los regalos.
+
+196
+00:11:34,860 --> 00:11:37,350
+Muñequitas quitapenas ahí,
+dentro del trineo.
+
+197
+00:11:37,640 --> 00:11:41,690
+Sí, esos pequeños detalles cambian
+todo el espíritu de la historia.
+
+198
+00:11:41,860 --> 00:11:46,790
+En vez de plantar al mismo forastero
+genérico sobre 84 horizontes urbanos,
+
+199
+00:11:47,160 --> 00:11:51,150
+Santa se vuelve un espejo que refleja
+lo que cada comunidad atesora.
+
+200
+00:11:51,500 --> 00:11:56,830
+Y ese mismo respeto se escucha en la banda
+sonora de «Santa Around the World».
+
+201
+00:11:57,800 --> 00:12:01,423
+Ahora nos acompaña
+en el estudio una etnomusicóloga
+
+202
+00:12:01,423 --> 00:12:03,910
+y teórica de la música electrónica.
+
+203
+00:12:04,400 --> 00:12:06,301
+Al escuchar la segunda película,
+
+204
+00:12:06,301 --> 00:12:10,340
+no hay un beat de club constante
+que mantenga unidas a las ciudades.
+
+205
+00:12:10,380 --> 00:12:15,430
+¿Cómo se deslizan todas esas canciones
+regionales de un país al siguiente?
+
+206
+00:12:15,860 --> 00:12:18,650
+Oh, es toda una bocanada de aire fresco.
+
+207
+00:12:18,980 --> 00:12:22,500
+Cada ciudad de «Santa Around
+the World» toca un pasaje
+
+208
+00:12:22,500 --> 00:12:25,890
+de su propia canción
+tradicional a su tempo natural.
+
+209
+00:12:26,580 --> 00:12:29,430
+Una canción se funde
+directo con la siguiente,
+
+210
+00:12:29,430 --> 00:12:32,280
+mezclando instrumentos
+acústicos tradicionales
+
+211
+00:12:32,320 --> 00:12:36,870
+con fusiones como el indie pop,
+el reggae y la electrónica.
+
+212
+00:12:36,960 --> 00:12:40,521
+Así, Roma se desliza
+a unos relajados 78 beats
+
+213
+00:12:40,521 --> 00:12:43,850
+por minuto con guitarra,
+violín y acordeón.
+
+214
+00:12:44,040 --> 00:12:46,953
+Luego, de golpe, Londres se acelera a 135
+
+215
+00:12:46,953 --> 00:12:50,080
+con toda una banda
+de metales y violín folk.
+
+216
+00:12:50,120 --> 00:12:55,620
+En el resto del recorrido, oyes un son
+timba cubano a 100 BPM que se funde
+
+217
+00:12:55,660 --> 00:12:58,840
+con electrónica gnawa marroquí a 111 BPM.
+
+218
+00:12:58,880 --> 00:13:02,780
+Y cierra con una animada
+fiesta de pueblo a 112 BPM,
+
+219
+00:13:02,780 --> 00:13:05,330
+guiada por violín folk y acordeón.
+
+220
+00:13:05,680 --> 00:13:08,414
+Dejar que cada cultura respire
+a su propio latido hace
+
+221
+00:13:08,414 --> 00:13:11,350
+que la segunda película se sienta
+maravillosamente humana.
+
+222
+00:13:11,800 --> 00:13:15,380
+Ahora volvamos a la primera película,
+«Santa's Command Center».
+
+223
+00:13:15,420 --> 00:13:17,868
+Si las canciones tradicionales varían
+
+224
+00:13:17,868 --> 00:13:20,780
+muchísimo de velocidad
+de una ciudad a otra,
+
+225
+00:13:20,820 --> 00:13:23,430
+¿cómo logró exactamente lo contrario?
+
+226
+00:13:24,360 --> 00:13:27,882
+¿Cómo pueden sonar 84
+tradiciones musicales distintas
+
+227
+00:13:27,882 --> 00:13:31,470
+como un único mix continuo
+de club sin un solo choque?
+
+228
+00:13:37,580 --> 00:13:42,720
+Pon «Santa's Command Center» con audífonos
+y lo sientes en los hombros de inmediato.
+
+229
+00:13:42,760 --> 00:13:46,480
+Cada vez que la escena
+pasa de una ciudad a otra,
+
+230
+00:13:46,520 --> 00:13:48,910
+el corte cae exacto en el beat.
+
+231
+00:13:49,060 --> 00:13:52,750
+Suena como un gran DJ
+dominando una pista llena.
+
+232
+00:13:53,280 --> 00:13:56,384
+¿Cómo diablos logras que 84
+videos de vuelo hechos
+
+233
+00:13:56,384 --> 00:13:59,860
+con IA encajen con tanta
+precisión en un ritmo bailable?
+
+234
+00:14:01,200 --> 00:14:06,210
+Bueno, esta es mi coincidencia
+favorita de todo el proyecto.
+
+235
+00:14:06,280 --> 00:14:09,720
+Empieza por una pura rareza
+en el número de cuadros de video.
+
+236
+00:14:09,760 --> 00:14:16,530
+Cada clip de vuelo con IA salió del modelo
+de video con 97 cuadros de duración.
+
+237
+00:14:16,920 --> 00:14:20,914
+Reproduce 97 cuadros
+a 25 cuadros por segundo
+
+238
+00:14:20,914 --> 00:14:24,730
+y cada clip dura
+exactamente 3.88 segundos.
+
+239
+00:14:25,120 --> 00:14:30,390
+Ahora mide dos compases de música
+house clásica a 124 beats por minuto.
+
+240
+00:14:30,620 --> 00:14:33,560
+Dos compases duran 3.87 segundos.
+
+241
+00:14:33,600 --> 00:14:37,600
+3.88 contra 3.87.
+
+242
+00:14:37,640 --> 00:14:40,770
+Es una diferencia de 9
+milésimas de segundo.
+
+243
+00:14:41,340 --> 00:14:43,510
+¡9 milésimas de segundo!
+
+244
+00:14:43,580 --> 00:14:45,770
+Tu oído ni siquiera nota la diferencia.
+
+245
+00:14:46,000 --> 00:14:49,778
+Significa que un clip de video
+con IA sin cortes equivale
+
+246
+00:14:49,778 --> 00:14:53,490
+de forma natural y sin esfuerzo
+a dos compases de house.
+
+247
+00:14:53,640 --> 00:14:56,962
+Aun así, las canciones
+hechas con IA no siempre
+
+248
+00:14:56,962 --> 00:14:59,790
+siguen un metrónomo exacto por sí solas.
+
+249
+00:14:59,920 --> 00:15:03,180
+Traigamos de vuelta a nuestro
+tecnólogo de medios con IA.
+
+250
+00:15:03,220 --> 00:15:09,490
+¿Cómo logró el software que 84
+pistas encajaran justo en ese groove?
+
+251
+00:15:09,760 --> 00:15:13,742
+Sí, ahí entra un script propio
+de Python llamado mix.py,
+
+252
+00:15:13,742 --> 00:15:16,160
+como un ingeniero de sonido robot.
+
+253
+00:15:16,200 --> 00:15:19,241
+Primero pasa la canción
+de cada ciudad por Demucs,
+
+254
+00:15:19,241 --> 00:15:21,370
+una herramienta para separar audio.
+
+255
+00:15:21,840 --> 00:15:25,620
+Demucs desarma cada pista
+en capas musicales separadas,
+
+256
+00:15:25,660 --> 00:15:31,110
+o stems, y aísla la batería, el bajo
+y los demás instrumentos melódicos.
+
+257
+00:15:31,800 --> 00:15:36,840
+Luego, el script busca justo el bombo
+y las palmas en los tiempos 2 y 4
+
+258
+00:15:36,880 --> 00:15:41,830
+para ubicar las líneas de compás
+exactas en cada canción generada.
+
+259
+00:15:42,060 --> 00:15:44,358
+Cuando encuentra esos compases,
+
+260
+00:15:44,358 --> 00:15:49,250
+ajusta cada stem con time-stretch
+a 124 beats por minuto clavados.
+
+261
+00:15:49,560 --> 00:15:52,645
+Así, la batería y el bajo
+de un libro sostienen
+
+262
+00:15:52,645 --> 00:15:55,140
+ciudad tras ciudad sin tropezar nunca.
+
+263
+00:15:55,180 --> 00:15:57,990
+Bien, el ritmo ya quedó amarrado.
+
+264
+00:15:58,060 --> 00:16:01,630
+Cada corte cae justo en un bombo
+nítido en los cuatro tiempos.
+
+265
+00:16:01,960 --> 00:16:03,850
+¿Y qué pasa con las notas?
+
+266
+00:16:03,940 --> 00:16:08,010
+Si metes un shamisen japonés justo
+después de una guitarra surf,
+
+267
+00:16:08,060 --> 00:16:11,045
+o un sitar indio justo
+después de un acordeón,
+
+268
+00:16:11,045 --> 00:16:13,770
+¿no deberían chocar horrible las armonías?
+
+269
+00:16:15,200 --> 00:16:16,600
+¡Normalmente, sí!
+
+270
+00:16:16,640 --> 00:16:18,590
+Sonaría como un choque de trenes.
+
+271
+00:16:19,040 --> 00:16:24,470
+Y aquí es donde de verdad se nota que
+Jeffrey A. Brick ama la teoría musical,
+
+272
+00:16:24,600 --> 00:16:28,870
+los instrumentos tradicionales, el deep
+house, el progressive house y el techno.
+
+273
+00:16:29,120 --> 00:16:31,582
+Construyó los siete libros de la primera
+
+274
+00:16:31,582 --> 00:16:34,290
+película sobre siete
+notas base ascendentes.
+
+275
+00:16:34,620 --> 00:16:38,390
+Cada libro está una quinta
+más arriba que el anterior,
+
+276
+00:16:38,580 --> 00:16:40,960
+subiendo por el círculo de quintas.
+
+277
+00:16:41,000 --> 00:16:44,482
+Así que, mientras Santa vuela
+al oeste por el planeta,
+
+278
+00:16:44,482 --> 00:16:46,610
+la banda sonora sube paso a paso.
+
+279
+00:16:46,720 --> 00:16:50,706
+La, luego mi, luego si, luego fa
+sostenido, luego do sostenido,
+
+280
+00:16:50,706 --> 00:16:53,490
+luego sol sostenido
+y al final re sostenido.
+
+281
+00:16:53,640 --> 00:16:56,878
+En cada libro,
+todas las ciudades mantienen esa nota
+
+282
+00:16:56,878 --> 00:16:59,930
+base mientras tocan
+su propia escala tradicional.
+
+283
+00:17:00,180 --> 00:17:02,472
+Por ejemplo, puedes escuchar una escala
+
+284
+00:17:02,472 --> 00:17:05,410
+ecuatoriana de cinco notas
+basada en do sostenido.
+
+285
+00:17:06,020 --> 00:17:10,360
+Aun así, algunas escalas tradicionales
+suenan mayores, otras menores,
+
+286
+00:17:10,400 --> 00:17:12,430
+y otras viven justo en medio.
+
+287
+00:17:12,620 --> 00:17:14,920
+¿Cómo se portan bien con la línea de bajo?
+
+288
+00:17:14,960 --> 00:17:18,170
+Aquí está el golpe de genialidad.
+
+289
+00:17:18,400 --> 00:17:21,160
+El bajo toca solo quintas abiertas.
+
+290
+00:17:21,200 --> 00:17:24,670
+Nunca un acorde mayor,
+nunca un acorde menor.
+
+291
+00:17:24,840 --> 00:17:28,850
+En la música, la nota de en medio
+de un acorde, la tercera,
+
+292
+00:17:28,900 --> 00:17:32,590
+es la que te encierra en un mayor
+alegre o un menor melancólico.
+
+293
+00:17:33,000 --> 00:17:36,181
+Quita esa tercera del bajo y, de pronto,
+
+294
+00:17:36,181 --> 00:17:39,680
+abres un espacio armónico
+amplio y acogedor.
+
+295
+00:17:39,720 --> 00:17:42,288
+Sobre esa base de quintas abiertas,
+
+296
+00:17:42,288 --> 00:17:46,250
+un sitar puede seguir
+a un acordeón con cero fricción.
+
+297
+00:17:46,480 --> 00:17:49,560
+Un shamisen puede entrar justo
+detrás de una guitarra surf,
+
+298
+00:17:49,600 --> 00:17:52,410
+y los dos se sienten como en casa.
+
+299
+00:17:52,600 --> 00:17:56,484
+Lo que me encanta de eso es
+que no te quedas pensando en quintas
+
+300
+00:17:56,484 --> 00:17:59,700
+abiertas ni en el círculo
+de quintas mientras lo ves.
+
+301
+00:17:59,740 --> 00:18:04,890
+Solo notas que, a lo largo de 84
+culturas, nunca suena nada mal.
+
+302
+00:18:05,600 --> 00:18:09,920
+¿Y de dónde salieron
+esas 84 pistas de club?
+
+303
+00:18:09,960 --> 00:18:13,550
+¿Alguien contrató músicos
+de sesión en cada continente?
+
+304
+00:18:13,880 --> 00:18:14,740
+Para nada.
+
+305
+00:18:14,780 --> 00:18:17,854
+Las 84 pistas de house
+y techno se generaron
+
+306
+00:18:17,854 --> 00:18:20,230
+con prompts a medida en ACE Music,
+
+307
+00:18:20,380 --> 00:18:22,170
+un modelo abierto de música.
+
+308
+00:18:22,880 --> 00:18:28,300
+Además de los archivos de audio, ACE
+Music también sacó partituras con acordes
+
+309
+00:18:28,340 --> 00:18:32,950
+para cada pista de house,
+más la apertura y el cierre tradicionales.
+
+310
+00:18:33,480 --> 00:18:36,678
+Es una delicia la variedad
+de instrumentos locales
+
+311
+00:18:36,678 --> 00:18:39,940
+que se turnan el protagonismo
+en esos siete libros.
+
+312
+00:18:39,980 --> 00:18:42,491
+Al principio,
+Seúl mezcla progressive house
+
+313
+00:18:42,491 --> 00:18:45,060
+en la nota la con la cítara
+coreana gayageum
+
+314
+00:18:45,100 --> 00:18:47,790
+y el tambor janggu de doble parche.
+
+315
+00:18:48,060 --> 00:18:52,820
+A mitad del viaje, la cítara
+finlandesa kantele de Rovaniemi
+
+316
+00:18:52,860 --> 00:18:56,340
+y la gaita estonia de Tallin llevan
+el groove juntas en fa sostenido.
+
+317
+00:18:56,380 --> 00:19:02,200
+Y para el último libro, Papeete
+trae afro house en re sostenido
+
+318
+00:19:02,240 --> 00:19:06,090
+con tambores de tronco to'ere de Tahití,
+ukelele y la flauta nasal «vivo».
+
+319
+00:19:06,460 --> 00:19:10,363
+¿Y todos esos efectos de sonido
+steampunk de vapor siseando,
+
+320
+00:19:10,363 --> 00:19:12,380
+campanas y tictac de relojería?
+
+321
+00:19:12,420 --> 00:19:13,830
+¿De dónde salieron?
+
+322
+00:19:13,900 --> 00:19:16,790
+Nadie tuvo que buscarlos
+en bibliotecas de sonido.
+
+323
+00:19:17,300 --> 00:19:20,038
+El modelo de video con IA
+generó esos efectos
+
+324
+00:19:20,038 --> 00:19:22,290
+junto con las imágenes en movimiento.
+
+325
+00:19:23,120 --> 00:19:27,202
+Una cítara coreana, una gaita
+estonia y tambores de tronco
+
+326
+00:19:27,202 --> 00:19:30,650
+tahitianos se acoplan
+a un mismo groove vibrante.
+
+327
+00:19:30,740 --> 00:19:32,990
+Ahora veamos qué hay debajo del trineo.
+
+328
+00:19:33,460 --> 00:19:36,565
+¿Cómo se convirtió un vuelo
+navideño imaginario
+
+329
+00:19:36,565 --> 00:19:39,340
+en un recorrido preciso de geografía real?
+
+330
+00:19:45,140 --> 00:19:47,847
+Si intentaras trazar
+la ruta exacta de Santa
+
+331
+00:19:47,847 --> 00:19:50,370
+en Nochebuena en un globo terráqueo real,
+
+332
+00:19:50,840 --> 00:19:52,370
+¿por dónde empezarías?
+
+333
+00:19:52,560 --> 00:19:57,980
+Este viaje comienza en el instante exacto
+en que Nochebuena pasa a ser Navidad,
+
+334
+00:19:58,020 --> 00:20:01,770
+en Apia, Samoa,
+justo en medio del océano Pacífico.
+
+335
+00:20:02,300 --> 00:20:04,716
+Y desde Samoa, la línea
+roja en el globo azul
+
+336
+00:20:04,716 --> 00:20:07,240
+oscuro de la sala de mando
+va directo al oeste.
+
+337
+00:20:07,280 --> 00:20:10,543
+¿Por qué perseguir
+la medianoche hacia el oeste
+
+338
+00:20:10,543 --> 00:20:13,320
+crea un acertijo geográfico tan curioso?
+
+339
+00:20:13,360 --> 00:20:16,140
+Por la línea internacional
+de cambio de fecha.
+
+340
+00:20:16,180 --> 00:20:19,354
+La Tierra gira hacia el este,
+así que la medianoche
+
+341
+00:20:19,354 --> 00:20:22,280
+barre el planeta hacia
+el oeste hora tras hora.
+
+342
+00:20:22,320 --> 00:20:25,183
+Al volar al oeste contra
+la rotación terrestre,
+
+343
+00:20:25,183 --> 00:20:27,620
+Santa sigue atrapando nuevas medianoches
+
+344
+00:20:27,660 --> 00:20:31,710
+por toda Asia, Europa, África y América.
+
+345
+00:20:31,780 --> 00:20:34,310
+Así, una sola noche
+parece durar para siempre.
+
+346
+00:20:34,580 --> 00:20:38,510
+Y luego, en el último libro,
+el Libro de las Últimas Medianoches,
+
+347
+00:20:38,560 --> 00:20:42,970
+termina en Papeete,
+en la Polinesia Francesa, y en Honolulu.
+
+348
+00:20:43,260 --> 00:20:46,459
+Para perseguir la medianoche,
+Santa le da la vuelta
+
+349
+00:20:46,459 --> 00:20:50,160
+al mundo entero solo para visitar
+a sus vecinos de al lado.
+
+350
+00:20:50,420 --> 00:20:54,950
+Y la página de cada ciudad registra
+el viaje como un manifiesto de vuelo real.
+
+351
+00:20:55,160 --> 00:21:00,410
+Coordenadas exactas, hora mundial a
+medianoche y distancia acumulada de vuelo.
+
+352
+00:21:00,740 --> 00:21:06,210
+Al llegar a Shanghái,
+el odómetro ya marca 18,148 kilómetros.
+
+353
+00:21:06,520 --> 00:21:09,352
+Tener coordenadas exactas
+de cada ciudad es genial,
+
+354
+00:21:09,352 --> 00:21:12,240
+pero las primeras pruebas
+se toparon con un problema
+
+355
+00:21:12,280 --> 00:21:14,340
+sorprendentemente aburrido.
+
+356
+00:21:14,380 --> 00:21:18,300
+Cuando el programa hacía volar a Santa
+sobre puntos al azar de cada ciudad,
+
+357
+00:21:18,340 --> 00:21:21,440
+lo único que salía eran
+techos aburridos y genéricos.
+
+358
+00:21:21,480 --> 00:21:26,340
+Así que Jeffrey A. Brick escribió dos
+mensajes rápidos que lo cambiaron todo.
+
+359
+00:21:26,380 --> 00:21:29,679
+Primero escribió: «Tal vez
+puedas elegir las partes
+
+360
+00:21:29,679 --> 00:21:33,560
+más espectaculares de la ciudad,
+no solo un centro al azar».
+
+361
+00:21:33,600 --> 00:21:36,124
+Y justo después le preguntó a la IA:
+
+362
+00:21:36,124 --> 00:21:39,840
+«Si fueras Santa recorriendo
+un tramo de esta ciudad,
+
+363
+00:21:39,880 --> 00:21:43,990
+¿cuál sería tu ruta de vuelo en zigzag?».
+
+364
+00:21:44,780 --> 00:21:48,230
+Ah, esa sola pregunta
+desbloqueó el mapa entero.
+
+365
+00:21:48,540 --> 00:21:50,606
+En vez de estacionamientos comunes,
+
+366
+00:21:50,606 --> 00:21:54,620
+esos dos mensajes pusieron a Santa
+justo al lado de la torre Eiffel.
+
+367
+00:21:54,740 --> 00:21:59,150
+De pronto, pasa rozando el Hawa Mahal
+de Jaipur, con su fachada de panal,
+
+368
+00:21:59,260 --> 00:22:02,160
+desciende sobre el puente
+Golden Gate de San Francisco
+
+369
+00:22:02,200 --> 00:22:05,170
+y planea junto a Santa Sofía en Estambul.
+
+370
+00:22:05,400 --> 00:22:07,870
+En la ciudad de Quebec,
+el trineo vira junto
+
+371
+00:22:07,870 --> 00:22:10,620
+a las torres gemelas
+de la basílica de Notre-Dame
+
+372
+00:22:10,660 --> 00:22:13,700
+y los techos históricos
+iluminados bajo la nieve.
+
+373
+00:22:13,740 --> 00:22:15,330
+Pero un momento.
+
+374
+00:22:15,760 --> 00:22:18,439
+A los modelos de IA
+les encanta inventar esquinas
+
+375
+00:22:18,439 --> 00:22:20,790
+o poner monumentos
+en el barrio equivocado.
+
+376
+00:22:21,160 --> 00:22:25,350
+¿Cómo sabemos que esas rutas en zigzag
+sí coinciden con las ciudades reales?
+
+377
+00:22:26,240 --> 00:22:30,110
+Porque el programa se negó
+a confiar a ciegas en la IA.
+
+378
+00:22:30,560 --> 00:22:34,590
+Después de que la IA propuso un animado
+zigzag de puntos emblemáticos,
+
+379
+00:22:34,660 --> 00:22:38,430
+el código verificó cada una de
+las sugerencias en mapas reales.
+
+380
+00:22:38,760 --> 00:22:40,740
+Primero la imaginación, luego el mapa.
+
+381
+00:22:40,780 --> 00:22:44,260
+Ojalá más proyectos
+de geografía funcionaran así.
+
+382
+00:22:44,300 --> 00:22:49,880
+Que la imaginación trace
+una ruta llena de asombro
+
+383
+00:22:49,920 --> 00:22:52,730
+y la cartografía real no deje
+mentir a ninguna parada.
+
+384
+00:22:53,210 --> 00:22:56,790
+Y ese anclaje en la realidad
+va más allá de las coordenadas.
+
+385
+00:22:57,140 --> 00:22:59,437
+Cada ciudad del recorrido usa fotos
+
+386
+00:22:59,437 --> 00:23:02,260
+satelitales reales
+en tres niveles de zoom,
+
+387
+00:23:02,300 --> 00:23:07,490
+que bajan con suavidad desde
+el espacio hasta el nivel de la calle.
+
+388
+00:23:08,050 --> 00:23:11,360
+Se ve increíble en la página
+de atlas de Queenstown,
+
+389
+00:23:11,400 --> 00:23:14,504
+donde tres lentes concéntricos
+de latón te bajan desde
+
+390
+00:23:14,504 --> 00:23:18,010
+la órbita hasta la orilla del lago
+y las calles al anochecer.
+
+391
+00:23:18,160 --> 00:23:22,730
+Y hasta el cielo sobre cada ciudad
+está anclado en la realidad.
+
+392
+00:23:22,960 --> 00:23:25,980
+La iluminación
+de cada ciudad se pintó según
+
+393
+00:23:25,980 --> 00:23:29,550
+el clima local real
+cuando se crearon esas imágenes.
+
+394
+00:23:29,660 --> 00:23:32,654
+Así que el cielo nocturno
+de Londres refleja
+
+395
+00:23:32,654 --> 00:23:35,580
+un clima nublado real
+de 13 grados Celsius,
+
+396
+00:23:35,620 --> 00:23:38,390
+no una tormenta de nieve
+genérica de postal.
+
+397
+00:23:41,720 --> 00:23:46,600
+Con esos zooms satelitales reales
+y ese clima local de verdad,
+
+398
+00:23:46,640 --> 00:23:51,820
+casi te crees que los modelos de IA
+son cajas mágicas que nunca fallan.
+
+399
+00:23:51,860 --> 00:23:52,960
+¡Ja, ja!
+
+400
+00:23:53,200 --> 00:23:55,670
+Hasta que se descarrilan
+de manera hilarante.
+
+401
+00:23:59,980 --> 00:24:03,000
+Vamos a romper esa ilusión
+tan pulida de una vez.
+
+402
+00:24:03,040 --> 00:24:06,133
+Detrás de las relucientes
+películas finales hay
+
+403
+00:24:06,133 --> 00:24:09,490
+una estela de errores de IA
+gloriosamente absurdos.
+
+404
+00:24:09,820 --> 00:24:15,480
+Volviendo aquí con nuestro
+tecnólogo de medios con IA,
+
+405
+00:24:15,520 --> 00:24:18,350
+¿qué pasó al darle demasiadas
+órdenes al modelo de video?
+
+406
+00:24:19,520 --> 00:24:21,510
+¡Clonó a Santa!
+
+407
+00:24:21,880 --> 00:24:27,260
+Al principio, el workflow
+le daba al modelo de video
+
+408
+00:24:27,300 --> 00:24:29,540
+un video guía del vuelo
+y una imagen inicial.
+
+409
+00:24:29,580 --> 00:24:34,760
+En vez de combinarlos bien, a veces
+el modelo alucinaba a un segundo Santa
+
+410
+00:24:34,800 --> 00:24:36,990
+volando junto al primero.
+
+411
+00:24:37,220 --> 00:24:38,300
+¿Y la solución?
+
+412
+00:24:38,340 --> 00:24:41,810
+Quitar el video guía
+y pasarle solo la imagen.
+
+413
+00:24:43,220 --> 00:24:46,510
+El Santa duplicado
+desapareció al instante.
+
+414
+00:24:46,640 --> 00:24:49,590
+Es una gran lección al trabajar
+con estas herramientas.
+
+415
+00:24:49,900 --> 00:24:55,430
+A veces, darle menos material al modelo
+te da un resultado mucho más limpio.
+
+416
+00:24:55,660 --> 00:24:58,420
+Y los edificios tampoco
+se portaban bien, ¿no?
+
+417
+00:24:58,460 --> 00:25:00,550
+No, para nada.
+
+418
+00:25:00,880 --> 00:25:05,020
+Un modelo de imagen no paraba
+de deformar monumentos famosos,
+
+419
+00:25:05,060 --> 00:25:09,970
+así que Brick tuvo que cambiarlo por otro
+que dejara en paz a los edificios reales.
+
+420
+00:25:10,820 --> 00:25:15,670
+Mi error favorito pasó justo sobre
+el pico Victoria, en Hong Kong.
+
+421
+00:25:15,940 --> 00:25:18,912
+El modelo de video se inventó,
+como si nada,
+
+422
+00:25:18,912 --> 00:25:23,370
+una torre de televisión gigante
+de una ciudad totalmente distinta.
+
+423
+00:25:23,480 --> 00:25:27,150
+Brick lo vio y rehízo
+toda la toma desde cero.
+
+424
+00:25:27,740 --> 00:25:30,530
+Y luego estaba el primer narrador.
+
+425
+00:25:30,800 --> 00:25:34,762
+Al principio, los videos
+de cada ciudad incluían una voz
+
+426
+00:25:34,762 --> 00:25:38,370
+de IA explicando cada parada
+mientras volaba Santa.
+
+427
+00:25:38,960 --> 00:25:43,910
+Después de oír un rato, Jeffrey A.
+Brick tecleó cuatro palabras sin rodeos:
+
+428
+00:25:44,340 --> 00:25:46,270
+«Tanto hablar es molesto».
+
+429
+00:25:46,800 --> 00:25:50,098
+Fuera el narrador de IA,
+y de pronto cada ciudad
+
+430
+00:25:50,098 --> 00:25:53,670
+pudo hablar por sí misma
+con su propia música local.
+
+431
+00:25:54,700 --> 00:25:59,050
+A veces dirigir significa soltar
+algo que de verdad te encanta.
+
+432
+00:25:59,280 --> 00:26:04,960
+Antes de que hubiera clips de IA, el
+primer Santa se dibujó con mucho encanto
+
+433
+00:26:05,000 --> 00:26:07,150
+y por completo en código Python.
+
+434
+00:26:07,260 --> 00:26:11,760
+Luego salieron los primeros clips de vuelo
+con IA, muy fluidos, y Brick tecleó:
+
+435
+00:26:11,800 --> 00:26:16,650
+«El video de IA quedó tan bueno...
+quizá tirar Python y dejar el satélite».
+
+436
+00:26:18,180 --> 00:26:21,190
+Todo desarrollador sabe
+lo duro que es ese momento.
+
+437
+00:26:21,520 --> 00:26:25,010
+Pasaste rato armando a mano
+ese simpático Santa en Python.
+
+438
+00:26:25,060 --> 00:26:26,430
+Le agarras cariño.
+
+439
+00:26:26,880 --> 00:26:29,650
+Aun así, sacrificó
+a su consentido en el acto.
+
+440
+00:26:29,780 --> 00:26:33,135
+El Santa programado a mano
+se jubiló, mientras los mapas
+
+441
+00:26:33,135 --> 00:26:36,550
+satelitales reales siguieron
+como eje de ambas películas.
+
+442
+00:26:38,600 --> 00:26:43,020
+Cuando lees sus historiales
+de chat del 23 y 24 de diciembre,
+
+443
+00:26:43,060 --> 00:26:46,040
+te das cuenta
+de que no había camarógrafos,
+
+444
+00:26:46,040 --> 00:26:48,950
+ni estudio, ni una lujosa sala de edición.
+
+445
+00:26:49,240 --> 00:26:53,830
+Solo un tipo escribiéndole notas rápidas
+y apresuradas a un asistente de IA.
+
+446
+00:26:54,220 --> 00:26:57,690
+Desde el inicio rechazó de tajo
+las diapositivas estáticas.
+
+447
+00:26:57,820 --> 00:27:00,330
+«No, necesita movimiento», tecleó.
+
+448
+00:27:00,440 --> 00:27:02,150
+«Si no, solo es una imagen fija».
+
+449
+00:27:02,300 --> 00:27:03,890
+«El render vale la pena».
+
+450
+00:27:04,440 --> 00:27:09,290
+También insistió: «Quiero que la IA
+escriba los prompts al vuelo, no fijos»,
+
+451
+00:27:09,480 --> 00:27:15,110
+dejando que un pequeño modelo de lenguaje
+local imaginara escenas nuevas.
+
+452
+00:27:15,260 --> 00:27:18,870
+Y luego dirigió cada cambio
+creativo con reacciones directas,
+
+453
+00:27:18,960 --> 00:27:24,030
+en mayúsculas y con errores de dedo,
+como «qué tontería» o «me encanta».
+
+454
+00:27:24,080 --> 00:27:28,270
+Justo eso desmonta el mayor
+mito sobre la IA creativa.
+
+455
+00:27:28,580 --> 00:27:31,848
+La gente cree que tienes
+que encerrarte a oscuras
+
+456
+00:27:31,848 --> 00:27:34,850
+a pulir un prompt gigante,
+mágico y perfecto.
+
+457
+00:27:34,920 --> 00:27:36,190
+De verdad que no.
+
+458
+00:27:36,440 --> 00:27:40,180
+Dirigir estos modelos se parece mucho
+a dirigir cualquier proyecto creativo.
+
+459
+00:27:40,220 --> 00:27:44,980
+Requiere ojo humano, criterio
+honesto, saber qué descartar
+
+460
+00:27:45,020 --> 00:27:47,510
+y simplemente mantener
+viva la conversación.
+
+461
+00:27:48,560 --> 00:27:54,220
+Si una sola persona puede dirigir
+una gira por 84 ciudades solo chateando
+
+462
+00:27:54,260 --> 00:27:58,660
+durante dos días, ¿cuánto costó
+en realidad todo ese poder de cómputo?
+
+463
+00:27:58,700 --> 00:28:01,730
+¿Y cómo haces que una fantasía
+con IA sea honesta?
+
+464
+00:28:07,760 --> 00:28:13,900
+Al oír hablar de 504 clips de vuelo
+animados y dos películas de 10 minutos,
+
+465
+00:28:13,940 --> 00:28:19,750
+casi todos imaginamos una granja de render
+enorme y una factura de cinco cifras.
+
+466
+00:28:20,180 --> 00:28:23,610
+¿Cuánto costó realmente
+toda esta producción global?
+
+467
+00:28:23,840 --> 00:28:26,190
+Más o menos lo de una cena para llevar.
+
+468
+00:28:26,560 --> 00:28:27,660
+En serio.
+
+469
+00:28:27,780 --> 00:28:32,670
+La tarjeta gráfica de su casa podía
+correr el modelo de video, pero muy lento.
+
+470
+00:28:33,260 --> 00:28:38,700
+Así que, en vez de esperar días,
+rentó una gran tarjeta gráfica en la nube
+
+471
+00:28:38,740 --> 00:28:42,090
+por una sola noche a 2.69 dólares la hora.
+
+472
+00:28:42,520 --> 00:28:49,300
+En esa tarjeta rentada, generar un clip de
+vuelo tomaba unos 30 segundos de cómputo.
+
+473
+00:28:49,340 --> 00:28:51,190
+¿30 segundos por clip?
+
+474
+00:28:51,280 --> 00:28:56,830
+O sea que generar los seis vuelos de toda
+una ciudad cuesta, ¿qué?, ¿unas monedas?
+
+475
+00:28:57,060 --> 00:28:59,330
+Unos 14 centavos por ciudad.
+
+476
+00:28:59,620 --> 00:29:05,510
+Cinco horas en esa única tarjeta rentada
+sumaron cerca de 13.50 dólares en total.
+
+477
+00:29:06,320 --> 00:29:09,250
+Espera, ¿13.50 dólares
+alcanzaron para todo?
+
+478
+00:29:09,540 --> 00:29:10,600
+Para todo.
+
+479
+00:29:10,640 --> 00:29:14,180
+Los 504 vuelos,
+las dos películas de 10 minutos
+
+480
+00:29:14,180 --> 00:29:17,720
+y 45 minutos de videos
+individuales por ciudad.
+
+481
+00:29:17,760 --> 00:29:23,170
+Más 168 pistas de música generadas
+automáticamente para ambas películas,
+
+482
+00:29:23,220 --> 00:29:26,150
+incluidas las 84 pistas
+de house hechas a la medida.
+
+483
+00:29:26,380 --> 00:29:30,330
+14 centavos para que Santa pase
+frente al puente Golden Gate,
+
+484
+00:29:30,740 --> 00:29:33,510
+Santa Sofía o el pico Victoria.
+
+485
+00:29:33,620 --> 00:29:36,081
+Ya no necesitas
+un presupuesto de Hollywood
+
+486
+00:29:36,081 --> 00:29:38,770
+para crear una historia
+del tamaño del planeta.
+
+487
+00:29:43,300 --> 00:29:47,900
+Y cuando el video de IA convive lado
+a lado con fotos satelitales reales,
+
+488
+00:29:47,940 --> 00:29:51,400
+le debes al público una línea clara e
+
+489
+00:29:51,400 --> 00:29:55,420
+inconfundible entre
+lo real y lo imaginado.
+
+490
+00:29:58,380 --> 00:30:02,390
+Y este proyecto traza esa línea
+en pantalla con todas sus letras.
+
+491
+00:30:02,480 --> 00:30:06,350
+Las ciudades, ubicaciones,
+monumentos, nombres, distancias,
+
+492
+00:30:06,520 --> 00:30:09,510
+mapas y fotografías satelitales
+son completamente reales.
+
+493
+00:30:09,840 --> 00:30:11,820
+Los vuelos del trineo no son reales.
+
+494
+00:30:11,860 --> 00:30:16,050
+En la misma pantalla, incluso sobre
+los totales de los créditos finales,
+
+495
+00:30:16,260 --> 00:30:20,670
+se indica claramente que son vuelos
+generados con IA sobre lugares reales.
+
+496
+00:30:21,640 --> 00:30:24,670
+No te imaginas cuánto
+agradezco esa honestidad.
+
+497
+00:30:25,380 --> 00:30:27,390
+El mismo Brick lo dice muy bien.
+
+498
+00:30:27,860 --> 00:30:31,570
+«Esos edificios con IA son pinturas
+en movimiento, no fotografías».
+
+499
+00:30:32,240 --> 00:30:37,460
+Nadie debería tomar un clip de trineo
+con IA como prueba fotográfica
+
+500
+00:30:37,500 --> 00:30:39,460
+de cómo se veía una calle en Nochebuena.
+
+501
+00:30:39,500 --> 00:30:45,120
+Separar claramente los mapas satelitales
+reales de las pinturas en movimiento
+
+502
+00:30:45,160 --> 00:30:48,830
+te permite disfrutar el asombro
+sin desdibujar nunca la verdad.
+
+503
+00:30:49,240 --> 00:30:51,895
+Mapas honestos, pinturas en movimiento
+
+504
+00:30:51,895 --> 00:30:54,970
+transparentes y una cuenta
+de 13.50 dólares.
+
+505
+00:30:55,080 --> 00:30:58,370
+Ahora solo queda una última
+pieza del misterio.
+
+506
+00:30:58,520 --> 00:31:03,210
+¿Quién se sentó en Nochebuena
+y puso a girar todo esto?
+
+507
+00:31:08,480 --> 00:31:13,030
+Todo empezó con algo tan simple
+como hacer limpieza en vacaciones.
+
+508
+00:31:13,720 --> 00:31:16,159
+En Nochebuena, Jeffrey A.
+Brick, de 53 años,
+
+509
+00:31:16,159 --> 00:31:19,540
+decidió desempolvar una pequeña
+herramienta de código abierto
+
+510
+00:31:19,580 --> 00:31:23,912
+para reportes en video
+que descansaba en su computadora,
+
+511
+00:31:23,912 --> 00:31:26,000
+llamada Data Media Machine.
+
+512
+00:31:26,220 --> 00:31:29,880
+Solo quería poner en orden
+un pequeño bloque de código.
+
+513
+00:31:29,920 --> 00:31:32,060
+¿Y por qué agregarle un Santa?
+
+514
+00:31:32,100 --> 00:31:34,870
+Escucha sus propias palabras, muy francas.
+
+515
+00:31:35,940 --> 00:31:39,320
+«Soy agnóstico, así que en realidad
+no creo en esta fiesta,
+
+516
+00:31:39,360 --> 00:31:43,680
+pero es divertida, y este personaje
+de Santa es todo un caso».
+
+517
+00:31:43,720 --> 00:31:46,700
+Así que tecleó una chispa juguetona.
+
+518
+00:31:46,740 --> 00:31:49,540
+«Ahí va una idea: un modo Santa».
+
+519
+00:31:49,580 --> 00:31:54,810
+Imaginó a un Santa local en un trineo
+local volando por ciudades reales.
+
+520
+00:31:55,560 --> 00:31:57,955
+De la noche a la mañana,
+el programa transmitía
+
+521
+00:31:57,955 --> 00:32:00,400
+en vivo en su canal
+de YouTube «Channel 62 1/2»,
+
+522
+00:32:00,440 --> 00:32:03,950
+siguiendo la ruta real
+de Santa alrededor del mundo.
+
+523
+00:32:04,060 --> 00:32:07,150
+Un «¿y si...?» juguetón
+llevó directo al siguiente.
+
+524
+00:32:07,760 --> 00:32:13,500
+En apenas dos días, una limpieza casual
+de Nochebuena creció como bola de nieve:
+
+525
+00:32:13,540 --> 00:32:18,820
+un stream global en vivo, 84 videos
+de ciudades y dos largometrajes.
+
+526
+00:32:18,860 --> 00:32:22,910
+Con nuestros tres especialistas
+aquí alrededor de la mesa,
+
+527
+00:32:23,020 --> 00:32:27,290
+¿qué es lo que más los dejó pensando
+de este rastreador de Santa desbocado?
+
+528
+00:32:28,280 --> 00:32:31,550
+Qué tan entretejido está nuestro planeta.
+
+529
+00:32:31,680 --> 00:32:34,909
+Cada huso horario, perfil
+urbano y tradición artesanal
+
+530
+00:32:34,909 --> 00:32:37,780
+cabe en un mismo ciclo
+compartido de medianoche.
+
+531
+00:32:37,820 --> 00:32:43,060
+Y con qué facilidad pueden
+conversar distintos mundos musicales
+
+532
+00:32:43,100 --> 00:32:46,070
+si les das un pulso firme
+y un espacio armónico abierto.
+
+533
+00:32:46,420 --> 00:32:48,790
+Y lo abiertas que están ahora las puertas.
+
+534
+00:32:48,860 --> 00:32:53,210
+Una persona curiosa, con cero equipo
+de rodaje, puede describir una idea,
+
+535
+00:32:53,460 --> 00:32:56,430
+criticar las fallas y mejorarla
+en menos de una hora.
+
+536
+00:32:57,640 --> 00:33:00,870
+Esa es la respuesta real
+a nuestro misterio de Nochebuena.
+
+537
+00:33:01,260 --> 00:33:04,516
+Combinar geografía real
+con dirección juguetona de IA
+
+538
+00:33:04,516 --> 00:33:07,650
+revela patrones comunes
+que unen a todo el planeta.
+
+539
+00:33:08,080 --> 00:33:10,095
+Husos horarios, sitios icónicos,
+
+540
+00:33:10,095 --> 00:33:13,370
+escalas musicales y artesanías
+locales: todo encaja.
+
+541
+00:33:14,080 --> 00:33:17,950
+Como el código es abierto
+y las herramientas son baratas o gratis,
+
+542
+00:33:18,320 --> 00:33:22,070
+Jeffrey A. Brick espera que alguien
+por ahí arme un mejor rastreador,
+
+543
+00:33:22,160 --> 00:33:26,530
+o uno más raro,
+o una versión para su ciudad natal,
+
+544
+00:33:26,620 --> 00:33:29,930
+o algo que no tenga nada
+que ver con la Navidad.
+
+545
+00:33:30,820 --> 00:33:33,016
+En los últimos instantes de la película,
+
+546
+00:33:33,016 --> 00:33:35,870
+de vuelta en esa sala
+de mando totalmente iluminada,
+
+547
+00:33:36,060 --> 00:33:39,265
+Santa se voltea, sonríe
+y se despide con la mano mientras
+
+548
+00:33:39,265 --> 00:33:42,920
+florecen los fuegos artificiales
+detrás de una última invitación.
+
+549
+00:33:42,960 --> 00:33:47,450
+«¡Feliz Navidad, y el próximo año
+arma tu propio rastreador de Santa!»
