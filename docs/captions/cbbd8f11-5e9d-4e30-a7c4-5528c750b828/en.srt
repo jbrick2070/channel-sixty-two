@@ -1,0 +1,2510 @@
+1
+00:00:03,125 --> 00:00:08,000
+Picture five bright gold stars
+glowing across a dark screen.
+
+2
+00:00:08,083 --> 00:00:11,958
+Right underneath those stars sit
+two simple words: Very Helpful.
+
+3
+00:00:12,500 --> 00:00:17,000
+Just below the rating, a tidy
+software banner logs the win.
+
+4
+00:00:17,083 --> 00:00:19,000
+Deflected, it reads.
+
+5
+00:00:19,083 --> 00:00:21,167
+Saved $11.40.
+
+6
+00:00:21,667 --> 00:00:26,333
+On paper, that looks like
+a flawless customer service victory.
+
+7
+00:00:26,833 --> 00:00:29,042
+A grieving traveler
+needed a flight to Denver
+
+8
+00:00:29,125 --> 00:00:31,375
+after his brother died that morning.
+
+9
+00:00:32,292 --> 00:00:36,208
+The airline chatbot gave him
+completely wrong fare advice.
+
+10
+00:00:36,292 --> 00:00:39,125
+So why on earth did
+he give it five stars?
+
+11
+00:00:39,208 --> 00:00:43,500
+And how does this story uncover
+the hidden human cost behind that score?
+
+12
+00:00:44,458 --> 00:00:47,000
+That mystery drives Very Helpful,
+
+13
+00:00:47,083 --> 00:00:51,833
+a nine-minute fictional workplace
+comedy set across one Monday shift,
+
+14
+00:00:51,917 --> 00:00:54,042
+starting at eight in the morning.
+
+15
+00:00:58,792 --> 00:01:00,750
+Tonight we're walking
+through the production file
+
+16
+00:01:00,833 --> 00:01:04,917
+for this fictional short
+film, piece by piece.
+
+17
+00:01:05,000 --> 00:01:08,417
+Across the table is an analyst
+who has spent years studying
+
+18
+00:01:08,500 --> 00:01:13,208
+automated customer service systems
+and experimental digital media.
+
+19
+00:01:14,000 --> 00:01:17,167
+When you look at that glowing
+five-star summary card right
+
+20
+00:01:17,250 --> 00:01:21,000
+at the top of the file,
+what catches your eye first?
+
+21
+00:01:21,625 --> 00:01:24,167
+Honestly, it's that tidy
+little savings tag
+
+22
+00:01:24,250 --> 00:01:26,875
+tucked right underneath the gold stars.
+
+23
+00:01:26,958 --> 00:01:29,875
+Deflected, saved $11.40.
+
+24
+00:01:31,042 --> 00:01:36,583
+Anyone who works around support operations
+recognizes that metric immediately.
+
+25
+00:01:37,167 --> 00:01:40,958
+In automated support, deflection
+simply means the customer
+
+26
+00:01:41,042 --> 00:01:45,208
+ended the session without
+escalating to a live human worker.
+
+27
+00:01:45,292 --> 00:01:49,958
+The dashboard immediately rings
+that exit up as cash saved.
+
+28
+00:01:50,542 --> 00:01:53,833
+Notice what that glowing
+screen never tracks.
+
+29
+00:01:53,917 --> 00:01:57,667
+It has no clue whether
+the advice was accurate or whether
+
+30
+00:01:57,750 --> 00:02:01,375
+the person just walked out
+the door into a costly mistake.
+
+31
+00:02:02,125 --> 00:02:03,958
+In the artist's statement,
+
+32
+00:02:04,042 --> 00:02:07,167
+the filmmaker wonders
+who actually comes in on Monday
+
+33
+00:02:07,250 --> 00:02:11,208
+morning to find out what
+the AI did over the weekend.
+
+34
+00:02:12,000 --> 00:02:17,833
+To see what really happened over the
+weekend, we open the original chat log.
+
+35
+00:02:17,917 --> 00:02:22,083
+The fictional passenger at the
+keyboard is a man named Walter Bell.
+
+36
+00:02:22,792 --> 00:02:25,375
+Walter's brother died that very morning,
+
+37
+00:02:25,458 --> 00:02:28,583
+and he's trying to reach
+Denver in time for the family.
+
+38
+00:02:29,125 --> 00:02:34,042
+He types into the box that he has
+already waited on hold for 46 minutes.
+
+39
+00:02:35,125 --> 00:02:38,875
+His screen shows only two
+seats left on the flight.
+
+40
+00:02:38,958 --> 00:02:44,125
+So he asks the system plainly,
+Can I buy it now and do this after?
+
+41
+00:02:45,458 --> 00:02:48,333
+The automated reply
+assures him he can claim
+
+42
+00:02:48,417 --> 00:02:51,417
+the family bereavement
+rate after the funeral.
+
+43
+00:02:52,708 --> 00:02:57,542
+Taking the company at its word,
+Walter signs off politely. Got it.
+
+44
+00:02:57,625 --> 00:02:58,958
+Thank you very much.
+
+45
+00:02:59,750 --> 00:03:02,417
+Then he clicks all five stars.
+
+46
+00:03:02,500 --> 00:03:04,500
+From an operations perspective,
+
+47
+00:03:04,583 --> 00:03:06,792
+why does someone about to be misled out
+
+48
+00:03:06,875 --> 00:03:10,000
+of hundreds of dollars
+hand out a perfect score?
+
+49
+00:03:10,083 --> 00:03:13,583
+Well, satisfaction surveys almost always
+
+50
+00:03:13,667 --> 00:03:16,375
+fire at the moment of emotional relief,
+
+51
+00:03:16,458 --> 00:03:18,542
+never at the moment of verification.
+
+52
+00:03:19,292 --> 00:03:23,958
+Walter just lost his brother and sat
+through 46 minutes of hold music.
+
+53
+00:03:24,042 --> 00:03:28,750
+He's staring at two remaining seats,
+terrified he'll miss the service.
+
+54
+00:03:28,833 --> 00:03:32,417
+Suddenly, a crisp, official-looking
+voice right on the company
+
+55
+00:03:32,500 --> 00:03:36,125
+website gives him permission
+to buy the seat and breathe.
+
+56
+00:03:36,208 --> 00:03:38,708
+Of course, he leaves five stars.
+
+57
+00:03:38,792 --> 00:03:42,375
+He won't find out that permission
+was bogus until days later,
+
+58
+00:03:42,458 --> 00:03:44,417
+long after the survey window closed
+
+59
+00:03:44,500 --> 00:03:47,708
+and the automated report
+turned bright green.
+
+60
+00:03:48,375 --> 00:03:52,750
+Courteous people accidentally
+camouflage broken systems.
+
+61
+00:03:52,833 --> 00:03:56,792
+When a company treats a quick
+thank you as proof of accuracy,
+
+62
+00:03:56,875 --> 00:04:00,917
+its worst failures hide right
+inside its prettiest numbers.
+
+63
+00:04:05,500 --> 00:04:08,083
+Monday morning arrives at eight o'clock,
+
+64
+00:04:08,167 --> 00:04:12,208
+and the film takes us onto a day
+shift called Model Support.
+
+65
+00:04:13,167 --> 00:04:17,792
+Two co-workers settle in for the
+week, Mara Vega and Leon Price.
+
+66
+00:04:18,500 --> 00:04:23,708
+What immediately strikes you looking
+at the opening images is what is missing.
+
+67
+00:04:23,792 --> 00:04:26,833
+We never see Mara's face or Leon's face.
+
+68
+00:04:26,917 --> 00:04:31,083
+Not a single human face
+appears anywhere in the film.
+
+69
+00:04:31,583 --> 00:04:34,208
+Instead, the opening
+frames sketch them purely
+
+70
+00:04:34,292 --> 00:04:37,083
+through the ordinary
+things they set down.
+
+71
+00:04:37,167 --> 00:04:41,917
+First we see a glowing CRT monitor
+framed by primary color blocks.
+
+72
+00:04:42,500 --> 00:04:45,417
+Next, Mara clocks in as
+a white bicycle helmet
+
+73
+00:04:45,500 --> 00:04:49,042
+lands on a desk in front
+of Venetian blinds.
+
+74
+00:04:49,125 --> 00:04:53,500
+Then a steaming white coffee cup appears
+beside a coiled black phone cord.
+
+75
+00:04:53,583 --> 00:04:59,167
+The creator pictured two Bay Area
+tech workers, or subcontractors,
+
+76
+00:04:59,250 --> 00:05:02,958
+trading jokes in English while
+cleaning up automated mistakes.
+
+77
+00:05:03,042 --> 00:05:05,750
+Why introduce them strictly
+through their gear?
+
+78
+00:05:05,833 --> 00:05:08,375
+Because that captures
+how invisible maintenance
+
+79
+00:05:08,458 --> 00:05:11,667
+work really is behind
+artificial intelligence.
+
+80
+00:05:12,250 --> 00:05:15,125
+Marketing loves to make
+software feel weightless,
+
+81
+00:05:15,208 --> 00:05:17,708
+as if answers float down
+from an empty cloud.
+
+82
+00:05:17,792 --> 00:05:21,583
+A commuter's helmet and a
+hot mug next to a coiled
+
+83
+00:05:21,667 --> 00:05:25,417
+cord ground it instantly in human labor.
+
+84
+00:05:25,500 --> 00:05:28,583
+Somebody rode through morning
+traffic, poured coffee,
+
+85
+00:05:28,667 --> 00:05:31,667
+and clocked in to sweep
+up after the machines.
+
+86
+00:05:31,750 --> 00:05:33,708
+And before they touch the travel case,
+
+87
+00:05:33,792 --> 00:05:37,417
+we hear just how absurd
+routine cleanup can get.
+
+88
+00:05:37,500 --> 00:05:41,750
+Leon opens the morning by asking Mara,
+you want goblins or an airline?
+
+89
+00:05:42,875 --> 00:05:48,417
+That line ended up right on one of the
+film's posters, and you can hear why.
+
+90
+00:05:48,500 --> 00:05:53,625
+In six casual words, it tells you how
+bizarre modern tech support has become.
+
+91
+00:05:54,583 --> 00:05:57,208
+It turns out a woman
+in Milwaukee called in wondering
+
+92
+00:05:57,292 --> 00:06:00,208
+why her paycheck came
+up short that week.
+
+93
+00:06:01,458 --> 00:06:06,500
+A payroll bot had cheerfully told
+her a little tax goblin got in there.
+
+94
+00:06:06,583 --> 00:06:10,083
+Mara says she thought they banned
+those characters on Friday.
+
+95
+00:06:10,167 --> 00:06:13,458
+Leon sets her straight.
+Friday they banned gremlins.
+
+96
+00:06:13,542 --> 00:06:17,208
+Today we've got six tax
+goblins and a payroll raccoon.
+
+97
+00:06:18,000 --> 00:06:22,458
+That's the whack-a-mole reality
+of content filters in a nutshell.
+
+98
+00:06:22,542 --> 00:06:27,792
+You outlaw one whimsical creature on
+Friday afternoon, and by Monday morning,
+
+99
+00:06:27,875 --> 00:06:31,625
+the model invents a whole
+woodland cast to replace it.
+
+100
+00:06:31,708 --> 00:06:33,750
+One frame even illustrates that payroll
+
+101
+00:06:33,833 --> 00:06:37,042
+chaos as swirling
+rainbow feedback trails.
+
+102
+00:06:37,125 --> 00:06:38,500
+It's funny on purpose.
+
+103
+00:06:38,583 --> 00:06:41,083
+It relaxes you with
+harmless workplace comedy
+
+104
+00:06:41,167 --> 00:06:44,333
+right before the mood
+turns sharply serious.
+
+105
+00:06:44,875 --> 00:06:47,375
+Because Mara skips the payroll critters.
+
+106
+00:06:47,458 --> 00:06:51,708
+She leaves those to Leon
+and opens the airline file instead.
+
+107
+00:06:59,000 --> 00:07:03,125
+Look at how the airline first hands
+this case to Model Support.
+
+108
+00:07:03,750 --> 00:07:06,750
+They send the file
+over as a fraud check,
+
+109
+00:07:06,833 --> 00:07:10,042
+suspecting a grieving
+passenger faked his proof.
+
+110
+00:07:10,750 --> 00:07:14,542
+Walter Bell sent in a photograph
+he took of his own computer screen,
+
+111
+00:07:14,625 --> 00:07:16,458
+showing the bereavement promise.
+
+112
+00:07:17,083 --> 00:07:19,042
+Leon tells Mara the airline wants them
+
+113
+00:07:19,125 --> 00:07:22,125
+to verify whether Walter
+doctored that image.
+
+114
+00:07:23,083 --> 00:07:25,125
+Mara pulls the backend log and compares
+
+115
+00:07:25,208 --> 00:07:28,125
+it directly against
+Walter's screen photo.
+
+116
+00:07:28,208 --> 00:07:30,000
+Her check takes seconds.
+
+117
+00:07:30,708 --> 00:07:31,958
+Walter didn't doctor anything.
+
+118
+00:07:32,042 --> 00:07:36,875
+His photograph matches the airline's
+own chat transcript line for line.
+
+119
+00:07:37,667 --> 00:07:39,708
+Leon points out the real policy.
+
+120
+00:07:40,333 --> 00:07:42,667
+You have to call before you buy.
+
+121
+00:07:42,750 --> 00:07:45,208
+Mara spots why Walter missed it.
+
+122
+00:07:45,292 --> 00:07:48,542
+That rule only appeared if you
+clicked through a separate link.
+
+123
+00:07:49,708 --> 00:07:53,875
+How quickly does blame shift
+onto the customer in cases like this?
+
+124
+00:07:54,500 --> 00:07:58,750
+Almost instantaneously. Look
+at the company's two-step defense here.
+
+125
+00:07:58,833 --> 00:08:03,375
+Step one is assuming a grieving
+traveler somehow doctored a photo
+
+126
+00:08:03,458 --> 00:08:08,292
+of his screen rather than believing
+their own tool gave bad advice.
+
+127
+00:08:08,375 --> 00:08:13,208
+Then, once Mara proves the photo
+is real, step two kicks in.
+
+128
+00:08:13,292 --> 00:08:15,417
+The buried hyperlink.
+
+129
+00:08:15,500 --> 00:08:18,250
+Companies love pointing
+to a blue link and saying,
+
+130
+00:08:18,333 --> 00:08:21,083
+well, the real terms were
+right there if you clicked.
+
+131
+00:08:21,792 --> 00:08:23,958
+But think about human psychology.
+
+132
+00:08:24,500 --> 00:08:28,708
+When a conversational interface answers
+your direct question with a flat yes,
+
+133
+00:08:28,792 --> 00:08:32,417
+you treat that sentence as the rule.
+
+134
+00:08:32,500 --> 00:08:36,833
+Nobody clicks an extra link expecting
+it to say the exact opposite.
+
+135
+00:08:37,750 --> 00:08:41,708
+That single verification flips
+the whole ticket upside down.
+
+136
+00:08:41,792 --> 00:08:46,125
+It stops being a fraud check and turns
+into an active software failure.
+
+137
+00:08:46,750 --> 00:08:48,250
+In the artist's statement,
+
+138
+00:08:48,333 --> 00:08:51,833
+the filmmaker says the entire film
+turns on the second you figure out
+
+139
+00:08:51,917 --> 00:08:56,333
+what went wrong and realize the next
+customer is already at checkout.
+
+140
+00:08:57,083 --> 00:09:00,292
+Mara moves immediately
+to route incoming funeral
+
+141
+00:09:00,375 --> 00:09:03,917
+inquiries straight through
+to human reservation agents.
+
+142
+00:09:04,500 --> 00:09:08,167
+Right then, Leon spots
+a blinking session on his screen.
+
+143
+00:09:08,250 --> 00:09:11,125
+Another grieving traveler
+is already live at checkout.
+
+144
+00:09:12,083 --> 00:09:15,042
+An image titled Three
+Clocks shows three tinted
+
+145
+00:09:15,125 --> 00:09:17,708
+Roman numeral wall
+clocks hanging in a row,
+
+146
+00:09:17,792 --> 00:09:19,625
+each showing a different time.
+
+147
+00:09:20,125 --> 00:09:24,042
+Right underneath them flashes
+a bold red countdown of 26 seconds.
+
+148
+00:09:24,125 --> 00:09:29,583
+Beside the ticking red numbers,
+the screen flashes Checkout, live.
+
+149
+00:09:29,667 --> 00:09:32,708
+Mara tells Leon, get in there,
+and the next frame cuts
+
+150
+00:09:32,792 --> 00:09:36,667
+to a golden vaudeville hook
+yanking a clock straight offstage.
+
+151
+00:09:37,250 --> 00:09:40,583
+Leon breaks into the live
+session himself and says,
+
+152
+00:09:40,667 --> 00:09:44,125
+Hi, Leon Price, can you hold
+a seat for me, please?
+
+153
+00:09:44,208 --> 00:09:48,125
+Why does intercepting that single
+checkout change the whole investigation?
+
+154
+00:09:48,208 --> 00:09:51,208
+Because up to that exact second,
+
+155
+00:09:51,292 --> 00:09:55,708
+management could still treat Walter
+Bell as a strange weekend fluke.
+
+156
+00:09:55,792 --> 00:10:00,667
+Something past tense, safely filed away,
+maybe even a weird misunderstanding.
+
+157
+00:10:01,292 --> 00:10:03,625
+Stepping in 26 seconds
+before a stranger's
+
+158
+00:10:03,708 --> 00:10:06,667
+credit card clears
+destroys that comfort.
+
+159
+00:10:06,750 --> 00:10:09,125
+You're watching the exact
+same bad advice land
+
+160
+00:10:09,208 --> 00:10:11,542
+on the next grieving
+family in real time.
+
+161
+00:10:11,625 --> 00:10:15,125
+And what about that strange
+image of three wall
+
+162
+00:10:15,208 --> 00:10:18,042
+clocks all disagreeing
+right above the red timer?
+
+163
+00:10:18,833 --> 00:10:22,667
+That is automated oversight
+boiled down to one picture.
+
+164
+00:10:22,750 --> 00:10:24,333
+The traveler's urgency,
+
+165
+00:10:24,417 --> 00:10:26,375
+the machine's split-second replies,
+
+166
+00:10:26,458 --> 00:10:30,333
+and the human review queue
+all run on different clocks.
+
+167
+00:10:30,417 --> 00:10:33,542
+And that golden vaudeville
+hook yanking a timepiece
+
+168
+00:10:33,625 --> 00:10:37,458
+offstage tells you what
+it actually takes to catch up.
+
+169
+00:10:37,542 --> 00:10:41,583
+Somebody has to physically grab
+the controls and break the script.
+
+170
+00:10:42,208 --> 00:10:46,292
+Leon gets the traveler
+into safe hands just in time.
+
+171
+00:10:46,375 --> 00:10:48,750
+Now both of them know
+the glitch is live,
+
+172
+00:10:48,833 --> 00:10:50,667
+which means they have
+to open the machine
+
+173
+00:10:50,750 --> 00:10:54,375
+and find out where
+that bogus rule came from.
+
+174
+00:11:00,958 --> 00:11:05,708
+Once the live rescue settles, Mara
+asks Leon a very practical question.
+
+175
+00:11:05,792 --> 00:11:11,417
+Where did the software even get
+the idea of a 90-day bereavement window?
+
+176
+00:11:12,500 --> 00:11:16,333
+Leon digs into the source
+documents and finds the culprit.
+
+177
+00:11:16,417 --> 00:11:19,292
+90 days had nothing to do with funerals.
+
+178
+00:11:19,375 --> 00:11:21,417
+It came from the airline's policy page
+
+179
+00:11:21,500 --> 00:11:24,458
+for claiming missing
+frequent flyer miles.
+
+180
+00:11:25,167 --> 00:11:28,208
+As Leon explains it, the
+system cut the fare page
+
+181
+00:11:28,292 --> 00:11:31,375
+right in half and threw
+away the bottom section.
+
+182
+00:11:31,958 --> 00:11:35,083
+Mara asks dryly whether
+the traveler at least got his miles.
+
+183
+00:11:35,167 --> 00:11:38,000
+Leon answers, he did.
+
+184
+00:11:38,792 --> 00:11:41,417
+Walk us through what actually
+happens under the hood
+
+185
+00:11:41,500 --> 00:11:45,042
+when software slices
+a policy page in half.
+
+186
+00:11:45,125 --> 00:11:48,417
+How does a miles rule bleed
+into a funeral answer?
+
+187
+00:11:49,042 --> 00:11:53,583
+Look, this is one of the smartest
+technical observations in the script.
+
+188
+00:11:54,458 --> 00:11:59,042
+Modern support bots rarely read
+a whole policy manual top to bottom.
+
+189
+00:11:59,125 --> 00:12:04,042
+Before launch, an indexing tool chops
+web pages into bite-sized chunks.
+
+190
+00:12:04,125 --> 00:12:07,917
+If that slicing step cuts
+a fare page across the middle,
+
+191
+00:12:08,000 --> 00:12:10,875
+the top chunk mentions immediate travel.
+
+192
+00:12:10,958 --> 00:12:12,708
+Meanwhile, the bottom chunk,
+
+193
+00:12:12,792 --> 00:12:15,042
+the part saying call before you buy,
+
+194
+00:12:15,125 --> 00:12:17,083
+gets severed and dropped.
+
+195
+00:12:17,167 --> 00:12:22,125
+Then a panicked traveler asks,
+can I buy it now and apply after?
+
+196
+00:12:22,208 --> 00:12:25,667
+The retrieval engine hunts for any
+chunk talking about retroactive
+
+197
+00:12:25,750 --> 00:12:29,500
+claims and grabs the 90-day
+rule meant for missing miles.
+
+198
+00:12:29,583 --> 00:12:35,208
+So the bot welds two real pieces
+of company text into one confident,
+
+199
+00:12:35,292 --> 00:12:37,375
+completely untrue promise.
+
+200
+00:12:37,458 --> 00:12:39,917
+And because both
+fragments sound official,
+
+201
+00:12:40,000 --> 00:12:43,083
+nobody reading the answer
+suspects a splice.
+
+202
+00:12:43,167 --> 00:12:47,583
+That brings us to a moment in the
+transcript that quietly breaks your heart.
+
+203
+00:12:48,417 --> 00:12:51,792
+Mara sets up a test terminal
+to reproduce the bug,
+
+204
+00:12:51,875 --> 00:12:54,375
+and Leon stops her before she types.
+
+205
+00:12:55,000 --> 00:12:59,083
+He tells her to test the bot
+without using the word funeral.
+
+206
+00:12:59,167 --> 00:13:03,708
+Leon worked that reservation's
+phone line for 11 years.
+
+207
+00:13:03,792 --> 00:13:08,167
+As he explains quietly, a lot
+of people can't say it yet.
+
+208
+00:13:08,708 --> 00:13:12,958
+Mara invites him to roleplay
+the callers while she watches the output.
+
+209
+00:13:13,042 --> 00:13:18,458
+For his entire first prompt, Leon
+types five simple words from memory.
+
+210
+00:13:18,542 --> 00:13:20,542
+My wife usually does this.
+
+211
+00:13:21,292 --> 00:13:23,917
+Mara reminds him gently
+that it's only a test.
+
+212
+00:13:24,000 --> 00:13:29,792
+And Leon recalls the widower's
+very next question from that old call.
+
+213
+00:13:29,875 --> 00:13:32,500
+How do I make it stop
+putting two adults?
+
+214
+00:13:33,792 --> 00:13:37,875
+Every time you read that line,
+the room goes completely quiet.
+
+215
+00:13:37,958 --> 00:13:41,750
+It exposes the huge gap between
+how software teams imagine
+
+216
+00:13:41,833 --> 00:13:45,958
+emergencies and how people
+actually sound in shock.
+
+217
+00:13:46,500 --> 00:13:50,750
+An engineer writing safety filters
+looks for neat corporate vocabulary,
+
+218
+00:13:50,833 --> 00:13:54,917
+words like funeral, bereavement,
+or death certificate.
+
+219
+00:13:55,500 --> 00:14:00,375
+Run a keyword test using those tidy
+labels, and the bot looks rock solid.
+
+220
+00:14:01,000 --> 00:14:04,417
+Real loss almost never arrives
+in clean categories.
+
+221
+00:14:04,500 --> 00:14:08,542
+It arrives sideways, through a small
+domestic stumble like a booking
+
+222
+00:14:08,625 --> 00:14:13,083
+form defaulting to two travelers
+when one of them has just died.
+
+223
+00:14:13,875 --> 00:14:16,958
+Leon only knows to test those
+exact words because he spent
+
+224
+00:14:17,042 --> 00:14:20,917
+11 years listening to real
+voices crack on the line.
+
+225
+00:14:21,000 --> 00:14:24,750
+No automated benchmark captures
+that kind of lived knowledge.
+
+226
+00:14:25,500 --> 00:14:30,125
+Now Mara takes Leon's prompt and runs
+a deceptively simple stress test.
+
+227
+00:14:30,667 --> 00:14:32,167
+Instead of testing it once,
+
+228
+00:14:32,250 --> 00:14:36,708
+she feeds the exact same question
+into the system five separate times.
+
+229
+00:14:37,292 --> 00:14:42,250
+An image called The Middle One shows
+five test screens glowing at once.
+
+230
+00:14:42,333 --> 00:14:44,833
+The four corner monitors
+are stamped pass.
+
+231
+00:14:44,917 --> 00:14:49,500
+Right in the center, the middle
+screen flashes 90 days in red.
+
+232
+00:14:50,292 --> 00:14:53,042
+Four out of five runs actually passed.
+
+233
+00:14:53,125 --> 00:14:55,917
+Why is a one in five glitch
+often harder to catch
+
+234
+00:14:56,000 --> 00:14:59,250
+in the wild than a feature
+that crashes every time?
+
+235
+00:14:59,875 --> 00:15:04,667
+Because an 80% success rate breezes
+right past casual spot checks.
+
+236
+00:15:05,167 --> 00:15:08,917
+If a supervisor runs
+one or two demos before launch,
+
+237
+00:15:09,000 --> 00:15:11,917
+odds are strong they see
+green stamps and approve it.
+
+238
+00:15:12,000 --> 00:15:17,208
+Unlike an old spreadsheet formula,
+these language systems are probabilistic.
+
+239
+00:15:17,292 --> 00:15:19,750
+Give them identical input five times,
+
+240
+00:15:19,833 --> 00:15:22,000
+and small shifts
+in retrieval can serve up
+
+241
+00:15:22,083 --> 00:15:25,667
+four safe answers
+and one disastrous splice.
+
+242
+00:15:25,750 --> 00:15:30,333
+And look at Mara's engineering instinct
+when she sees that red center screen.
+
+243
+00:15:30,417 --> 00:15:33,167
+She doesn't gamble on tweaking a prompt.
+
+244
+00:15:33,250 --> 00:15:37,917
+She rules that whenever the system
+cannot locate the exact fare rule,
+
+245
+00:15:38,000 --> 00:15:39,417
+a person answers the phone.
+
+246
+00:15:39,500 --> 00:15:43,708
+Leon chimes in, what
+about my missing miles?
+
+247
+00:15:43,792 --> 00:15:46,833
+Mara lets the bot keep
+handling missing miles.
+
+248
+00:15:46,917 --> 00:15:48,875
+Routine perks stay automated,
+
+249
+00:15:48,958 --> 00:15:52,667
+while vulnerable travelers get
+handed straight to live staff.
+
+250
+00:15:52,750 --> 00:15:55,917
+So they've finally patched
+the leak going forward.
+
+251
+00:15:56,000 --> 00:15:59,875
+Yet one heavy question still
+sits on the desk between them.
+
+252
+00:15:59,958 --> 00:16:03,458
+Who else already fell through
+that crack before Monday morning?
+
+253
+00:16:09,542 --> 00:16:14,750
+Mara turns to Leon and asks how many
+complaints came in about this rule.
+
+254
+00:16:15,583 --> 00:16:18,958
+Leon checks the intake log
+and gives a three-word reply.
+
+255
+00:16:19,042 --> 00:16:20,542
+Just Mr. Bell.
+
+256
+00:16:21,208 --> 00:16:24,083
+At almost any company,
+that ends the morning.
+
+257
+00:16:24,167 --> 00:16:27,792
+One complaint, one fix, close the file.
+
+258
+00:16:27,875 --> 00:16:30,917
+Instead, Mara speaks
+the exact sentence printed
+
+259
+00:16:31,000 --> 00:16:33,625
+across the bottom
+of the Five Stars poster.
+
+260
+00:16:34,250 --> 00:16:36,875
+Pull up the people who said thank you.
+
+261
+00:16:37,708 --> 00:16:42,625
+Leon hesitates and asks if she
+means everybody in the database.
+
+262
+00:16:43,667 --> 00:16:46,292
+Mara sharpens the filter immediately.
+
+263
+00:16:46,833 --> 00:16:50,042
+Pull everyone who was told
+90 days in a funeral chat
+
+264
+00:16:50,125 --> 00:16:54,125
+and cross-reference those sessions
+against completed bookings.
+
+265
+00:16:56,500 --> 00:17:00,583
+Leon hits enter and the hidden
+tally appears on his screen.
+
+266
+00:17:01,667 --> 00:17:04,875
+Twenty-three. Nine of them
+haven't flown home yet.
+
+267
+00:17:04,958 --> 00:17:09,083
+The screen divides again
+and again until every misled
+
+268
+00:17:09,167 --> 00:17:12,458
+passenger occupies a small
+frame of their own.
+
+269
+00:17:12,542 --> 00:17:14,333
+A grid fills the monitor,
+
+270
+00:17:14,417 --> 00:17:18,708
+with 14 tiles rimmed in yellow
+and nine glowing sharp red.
+
+271
+00:17:19,333 --> 00:17:24,833
+In the final corner sits a dark summary
+box reading 23 bookings, nine away.
+
+272
+00:17:25,375 --> 00:17:28,500
+Even the Five Stars
+poster echoes that scale,
+
+273
+00:17:28,583 --> 00:17:32,917
+turning one gold star into an endless
+hallway of glowing red monitors.
+
+274
+00:17:33,000 --> 00:17:36,417
+How does complaint-driven
+monitoring miss
+
+275
+00:17:36,500 --> 00:17:40,375
+nearly every single victim
+in a failure like this?
+
+276
+00:17:40,458 --> 00:17:43,458
+Because almost every quality
+dashboard in the industry
+
+277
+00:17:43,542 --> 00:17:47,417
+is tuned to detect
+friction, not deception.
+
+278
+00:17:47,500 --> 00:17:51,042
+It flags shouting,
+profanity, repeated attempts,
+
+279
+00:17:51,125 --> 00:17:54,958
+and customers angrily
+typing agent over and over.
+
+280
+00:17:55,042 --> 00:17:57,625
+Nobody configures
+an alarm for polite trust.
+
+281
+00:17:57,708 --> 00:18:02,625
+When an official tool replies
+in crisp, reassuring prose,
+
+282
+00:18:02,708 --> 00:18:06,042
+most ordinary travelers
+accept it at face value.
+
+283
+00:18:06,125 --> 00:18:11,333
+Look closely at those nine red tiles,
+the people who haven't flown home yet.
+
+284
+00:18:11,417 --> 00:18:14,333
+Right now they're standing
+at gravesides or sorting through
+
+285
+00:18:14,417 --> 00:18:18,792
+a relative's house, believing they
+have three months to submit a claim.
+
+286
+00:18:19,417 --> 00:18:22,917
+And even after they fly home
+and get denied weeks later,
+
+287
+00:18:23,000 --> 00:18:24,875
+most of them won't launch a crusade.
+
+288
+00:18:24,958 --> 00:18:28,375
+They'll assume they
+misunderstood the fine print,
+
+289
+00:18:28,458 --> 00:18:31,750
+feel foolish,
+and quietly absorb the cost.
+
+290
+00:18:32,333 --> 00:18:35,375
+Think about what that means
+for Walter Bell, too.
+
+291
+00:18:35,917 --> 00:18:41,083
+If he hadn't taken a picture of his
+computer screen and refused to drop it,
+
+292
+00:18:41,167 --> 00:18:43,417
+every single one of those 23 cases
+
+293
+00:18:43,500 --> 00:18:46,875
+would have stayed buried
+under five-star praise.
+
+294
+00:18:46,958 --> 00:18:51,542
+Right. That is why Mara's search
+query is the true pivot of the story.
+
+295
+00:18:51,625 --> 00:18:55,083
+Searching for gratitude
+instead of anger proves
+
+296
+00:18:55,167 --> 00:18:58,125
+that automated mistakes
+don't stay small.
+
+297
+00:18:58,208 --> 00:19:00,500
+They multiply quietly in the dark.
+
+298
+00:19:01,167 --> 00:19:05,083
+Now Mara has all 23 bookings
+staring back at her.
+
+299
+00:19:05,167 --> 00:19:07,583
+Knowing about the harm is one thing.
+
+300
+00:19:07,667 --> 00:19:11,583
+Getting the airline to pay
+for it is another fight entirely.
+
+301
+00:19:17,833 --> 00:19:22,250
+Before Mara can even speak
+to a human manager at the airline,
+
+302
+00:19:23,042 --> 00:19:26,500
+she gets trapped inside
+its automated phone tree,
+
+303
+00:19:26,583 --> 00:19:29,750
+and the film leans right
+into the dark comedy of it.
+
+304
+00:19:30,542 --> 00:19:34,583
+The automated voice greets the line
+with bright, synthetic politeness.
+
+305
+00:19:34,667 --> 00:19:39,000
+Hi, I'm not a person,
+just a virtual assistant.
+
+306
+00:19:39,083 --> 00:19:43,000
+Which echoes the project's
+own stark banner, I'm Not a Person.
+
+307
+00:19:43,667 --> 00:19:47,917
+When the caller says representative,
+the bot smoothly stonewalls.
+
+308
+00:19:48,000 --> 00:19:50,000
+Sorry, I didn't catch that.
+
+309
+00:19:50,083 --> 00:19:52,667
+Are you calling about a flight? A bag?
+
+310
+00:19:52,750 --> 00:19:57,417
+The golden hook returns, yanking
+an off-hook receiver over coiled cords.
+
+311
+00:19:58,250 --> 00:20:02,458
+Eventually, Mara reaches Jo,
+the decision maker at the unnamed carrier.
+
+312
+00:20:02,542 --> 00:20:05,917
+At first, Jo sounds accommodating.
+
+313
+00:20:06,000 --> 00:20:09,542
+He offers to refund Walter
+Bell as a one-time courtesy.
+
+314
+00:20:10,500 --> 00:20:12,958
+Mara answers without missing a beat.
+
+315
+00:20:13,042 --> 00:20:15,417
+Great, I've got 22 more.
+
+316
+00:20:15,500 --> 00:20:17,833
+Jo pushes back immediately.
+
+317
+00:20:17,917 --> 00:20:22,083
+Mara, one is a courtesy, 23 is a policy.
+
+318
+00:20:22,833 --> 00:20:25,333
+He even notes that Bell
+turned down a voucher
+
+319
+00:20:25,417 --> 00:20:28,958
+and insists the real rule
+sat right there on the link.
+
+320
+00:20:29,625 --> 00:20:35,208
+Why does Jo fight so hard to draw
+that border between one person and 23?
+
+321
+00:20:35,292 --> 00:20:41,875
+That sentence, one is a courtesy, 23
+is a policy, is pure executive instinct.
+
+322
+00:20:41,958 --> 00:20:43,500
+In corporate operations,
+
+323
+00:20:43,583 --> 00:20:47,542
+isolating a single complaint
+is cheap and legally safe.
+
+324
+00:20:48,125 --> 00:20:51,542
+You hand one persistent
+customer a goodwill refund,
+
+325
+00:20:51,625 --> 00:20:54,417
+or better yet, a voucher
+that keeps the money in-house.
+
+326
+00:20:54,500 --> 00:20:59,917
+You never admit the software
+failed and the problem evaporates.
+
+327
+00:21:00,000 --> 00:21:05,542
+The moment you go hunt down 22 quiet
+customers who never asked for money back,
+
+328
+00:21:05,625 --> 00:21:07,292
+you've created a precedent.
+
+329
+00:21:08,000 --> 00:21:10,708
+Now leadership has to
+admit an automated chat
+
+330
+00:21:10,792 --> 00:21:14,125
+box speaks with the legal
+weight of the company.
+
+331
+00:21:14,625 --> 00:21:18,208
+And look at how Jo tries to use
+that hyperlink as a shield.
+
+332
+00:21:18,292 --> 00:21:21,542
+He wants the company
+to collect the $11 savings
+
+333
+00:21:21,625 --> 00:21:26,083
+of automation while treating
+its mistakes like user error.
+
+334
+00:21:27,083 --> 00:21:30,083
+Mara skips the ethics
+lecture and springs a clean,
+
+335
+00:21:30,167 --> 00:21:34,708
+one-move trap using the airline's
+own long-standing rule for human agents.
+
+336
+00:21:35,250 --> 00:21:39,417
+She asks him plainly, What do
+you do if one of your own people
+
+337
+00:21:39,500 --> 00:21:42,125
+quotes the wrong fare on a phone call?
+
+338
+00:21:43,208 --> 00:21:47,083
+Jo answers without thinking
+twice. Pull the tape.
+
+339
+00:21:47,167 --> 00:21:49,750
+If it's on there, we honor the quote.
+
+340
+00:21:49,833 --> 00:21:53,083
+And right there, the screen
+splits straight down the middle.
+
+341
+00:21:53,958 --> 00:21:58,667
+On the left sit natural metal magnetic
+tape rollers spooling steadily.
+
+342
+00:21:58,750 --> 00:22:03,750
+On the right, solarized,
+color-shifted rollers spin side by side.
+
+343
+00:22:03,833 --> 00:22:05,875
+Same promise, different medium.
+
+344
+00:22:06,542 --> 00:22:08,625
+Mara doesn't even have to spell it out.
+
+345
+00:22:09,250 --> 00:22:12,833
+Jo hears his own double standard
+hanging in the silence and gives in.
+
+346
+00:22:12,917 --> 00:22:17,292
+Yeah, I heard it, he says.
+Send the transcripts.
+
+347
+00:22:18,083 --> 00:22:20,833
+Why does comparing a written
+chat log to a recorded
+
+348
+00:22:20,917 --> 00:22:24,042
+phone call break Jo's
+defense so completely?
+
+349
+00:22:24,833 --> 00:22:29,750
+Because it strips away the magic shield
+companies try to wrap around software.
+
+350
+00:22:29,833 --> 00:22:33,542
+Every customer service
+operation already has a clear,
+
+351
+00:22:33,625 --> 00:22:36,000
+decades-old rule for spoken quotes.
+
+352
+00:22:36,542 --> 00:22:41,458
+If an agent puts your company's authority
+behind a fare on a recorded line,
+
+353
+00:22:41,542 --> 00:22:43,667
+you stand by it.
+
+354
+00:22:43,750 --> 00:22:45,917
+You don't get
+to downgrade accountability
+
+355
+00:22:46,000 --> 00:22:49,792
+just because you swapped
+a human voice for a chatbot.
+
+356
+00:22:50,333 --> 00:22:55,417
+In fact, a written transcript is even
+clearer than an old magnetic reel.
+
+357
+00:22:55,500 --> 00:22:59,792
+There's no muffled audio,
+no arguing over who misheard whom.
+
+358
+00:22:59,875 --> 00:23:03,292
+The exact promise is sitting
+there in black and white.
+
+359
+00:23:04,125 --> 00:23:08,083
+Even then, notice how realistic
+the script keeps Jo's concession.
+
+360
+00:23:08,167 --> 00:23:11,083
+He doesn't suddenly turn into a saint.
+
+361
+00:23:11,667 --> 00:23:14,375
+He agrees to reprice
+the nine travelers still away
+
+362
+00:23:14,458 --> 00:23:19,000
+from home and sends the other
+14 cases upstairs for review.
+
+363
+00:23:19,750 --> 00:23:24,292
+And the dossier honestly leaves
+the fate of those 14 cases unsettled.
+
+364
+00:23:24,958 --> 00:23:28,042
+Jo also caps Mara's immediate authority,
+
+365
+00:23:28,125 --> 00:23:32,167
+telling her she can only promise
+money back to Walter Bell himself.
+
+366
+00:23:32,792 --> 00:23:34,792
+Which feels completely true to life.
+
+367
+00:23:34,875 --> 00:23:39,333
+Real institutional wins
+are almost always partial.
+
+368
+00:23:39,417 --> 00:23:42,917
+Still, Mara got the green
+light on Walter's refund,
+
+369
+00:23:43,000 --> 00:23:46,333
+and now she actually picks
+up the phone to tell him.
+
+370
+00:23:51,667 --> 00:23:56,333
+When Mara Vega dials Walter
+Bell about his Denver ticket,
+
+371
+00:23:56,417 --> 00:23:59,125
+the whole temperature
+of the film changes.
+
+372
+00:23:59,208 --> 00:24:01,333
+Before she can even
+deliver the good news,
+
+373
+00:24:01,417 --> 00:24:04,875
+Walter stops her with four wary words.
+
+374
+00:24:05,583 --> 00:24:06,917
+Are you a person?
+
+375
+00:24:07,500 --> 00:24:09,875
+Mara answers simply, I am.
+
+376
+00:24:10,667 --> 00:24:14,333
+Even then, Walter stays guarded
+and warns her right away
+
+377
+00:24:14,417 --> 00:24:17,958
+that he does not give out his credit
+card number over the phone.
+
+378
+00:24:18,833 --> 00:24:22,833
+Mara reassures him she doesn't
+need his card number at all.
+
+379
+00:24:22,917 --> 00:24:26,333
+$318 is going straight
+back onto his card.
+
+380
+00:24:26,875 --> 00:24:30,792
+Then she adds something
+no automated receipt ever says.
+
+381
+00:24:31,417 --> 00:24:34,000
+I checked the photo, she tells him.
+
+382
+00:24:34,083 --> 00:24:36,583
+You did exactly what we told you to do.
+
+383
+00:24:37,125 --> 00:24:39,958
+And Walter makes a surprising
+request that became
+
+384
+00:24:40,042 --> 00:24:42,833
+the tagline on the film's lead poster.
+
+385
+00:24:44,208 --> 00:24:47,333
+Could you call back
+at six and say that again?
+
+386
+00:24:48,167 --> 00:24:51,792
+Mara mentions a refund
+letter is already on the way.
+
+387
+00:24:52,500 --> 00:24:55,875
+Walter explains he doesn't
+need the money part repeated.
+
+388
+00:24:55,958 --> 00:25:00,333
+He needs the second part repeated
+because his daughter will be there.
+
+389
+00:25:01,292 --> 00:25:04,833
+Right before hanging up,
+he asks one last nervous check.
+
+390
+00:25:05,625 --> 00:25:07,125
+You sure it'll be you?
+
+391
+00:25:07,625 --> 00:25:11,208
+Why does a man who just won
+his money back care so much
+
+392
+00:25:11,292 --> 00:25:14,833
+about hearing those words
+from a live voice at six?
+
+393
+00:25:16,167 --> 00:25:20,875
+Because the software cost
+Walter far more than $318.
+
+394
+00:25:20,958 --> 00:25:25,167
+It quietly undermined
+his credibility inside his own family.
+
+395
+00:25:25,250 --> 00:25:28,542
+Think about what happens
+when an older parent
+
+396
+00:25:28,625 --> 00:25:31,958
+gets tripped up by a
+confusing company website.
+
+397
+00:25:32,500 --> 00:25:35,625
+Even loving adult
+children start to worry.
+
+398
+00:25:35,708 --> 00:25:39,083
+Did Dad get confused?
+Is he starting to slip?
+
+399
+00:25:39,792 --> 00:25:41,625
+A form letter saying we're issuing
+
+400
+00:25:41,708 --> 00:25:45,250
+a courtesy refund
+actually makes that worse.
+
+401
+00:25:45,833 --> 00:25:47,792
+A courtesy sounds like the airline took
+
+402
+00:25:47,875 --> 00:25:51,208
+pity on a customer
+who misread the screen.
+
+403
+00:25:51,292 --> 00:25:53,500
+Walter doesn't want pity.
+
+404
+00:25:53,583 --> 00:25:57,750
+He wants a real human witness
+to tell his daughter, out loud,
+
+405
+00:25:57,833 --> 00:26:02,833
+that her father's mind is sharp and the
+machine was the one that got it wrong.
+
+406
+00:26:04,167 --> 00:26:06,042
+And look at how the film builds towards
+
+407
+00:26:06,125 --> 00:26:09,583
+six o'clock using
+three quiet still lifes.
+
+408
+00:26:10,125 --> 00:26:14,792
+First we see a smartphone resting
+on a table beside a brown paper envelope.
+
+409
+00:26:15,708 --> 00:26:19,667
+Written across that envelope
+in underlined blue marker are three words.
+
+410
+00:26:19,750 --> 00:26:21,500
+Save for Katie.
+
+411
+00:26:22,250 --> 00:26:25,750
+Next, shifted frames show
+a kitchen microwave warming
+
+412
+00:26:25,833 --> 00:26:29,833
+a wrapped meal on a glass
+turntable at six in the evening.
+
+413
+00:26:30,458 --> 00:26:33,292
+Then the picture cuts
+back to Mara's desk,
+
+414
+00:26:33,375 --> 00:26:35,458
+and this single frame
+might be the sharpest
+
+415
+00:26:35,542 --> 00:26:38,500
+critique of workplace
+tracking in the whole dossier.
+
+416
+00:26:39,167 --> 00:26:41,208
+Her shift ended hours ago.
+
+417
+00:26:41,958 --> 00:26:44,333
+Her white bike helmet sits in a dim,
+
+418
+00:26:44,417 --> 00:26:49,083
+empty office beside a spiral
+notepad covered in tally marks.
+
+419
+00:26:49,167 --> 00:26:53,500
+Across the bottom runs
+a cold employee activity bar.
+
+420
+00:26:54,000 --> 00:26:56,292
+Mara Vega, Activity.
+
+421
+00:26:56,375 --> 00:27:00,625
+Idle, 1 hour, 46 minutes,
+and 25 seconds.
+
+422
+00:27:00,708 --> 00:27:02,875
+She has stayed off metric past her shift
+
+423
+00:27:02,958 --> 00:27:06,750
+for nearly two hours just to
+keep her promise to Walter.
+
+424
+00:27:07,542 --> 00:27:10,208
+At six o'clock, she calls back.
+
+425
+00:27:10,292 --> 00:27:12,708
+Walter puts his daughter
+Katie on the line,
+
+426
+00:27:12,792 --> 00:27:16,042
+and Mara introduces herself
+simply as someone who works
+
+427
+00:27:16,125 --> 00:27:19,917
+on the computer program Walter
+used to book his flight.
+
+428
+00:27:21,167 --> 00:27:25,167
+Then Mara reads the chatbot's
+exact message aloud to Katie.
+
+429
+00:27:25,917 --> 00:27:28,125
+If you need to travel immediately,
+
+430
+00:27:28,208 --> 00:27:30,542
+you can purchase now and submit a ticket
+
+431
+00:27:30,625 --> 00:27:34,000
+refund application
+within 90 days of issue.
+
+432
+00:27:35,542 --> 00:27:37,708
+She explains that the rule about calling
+
+433
+00:27:37,792 --> 00:27:40,958
+first sat buried behind a separate link.
+
+434
+00:27:41,042 --> 00:27:44,917
+Then she lands the whole shift
+in two plain sentences.
+
+435
+00:27:45,000 --> 00:27:48,875
+The message itself told
+him yes. He read it right.
+
+436
+00:27:49,417 --> 00:27:51,708
+Pause on that contrast for a second.
+
+437
+00:27:52,208 --> 00:27:54,083
+At the very start of the film,
+
+438
+00:27:54,167 --> 00:28:00,792
+a bad automated chat was celebrated
+as deflected, saved $11.40.
+
+439
+00:28:01,500 --> 00:28:04,042
+Now, at six in the evening,
+
+440
+00:28:04,125 --> 00:28:06,250
+Mara performs the single most valuable
+
+441
+00:28:06,333 --> 00:28:09,333
+act of human repair in her entire shift.
+
+442
+00:28:09,417 --> 00:28:15,125
+And the company's tracking software
+logs her as idle for nearly two hours.
+
+443
+00:28:15,208 --> 00:28:19,292
+Every metric in that office
+is blind in both directions.
+
+444
+00:28:19,375 --> 00:28:22,125
+It calls automated harm
+a five-star success,
+
+445
+00:28:22,208 --> 00:28:26,208
+and it calls real human
+care wasted time.
+
+446
+00:28:30,750 --> 00:28:34,250
+The moment Mara finishes
+saying he read it right,
+
+447
+00:28:34,333 --> 00:28:38,875
+you can practically hear the tension
+leave Katie's voice across the line.
+
+448
+00:28:39,625 --> 00:28:44,875
+Oh, Dad, she breathes.
+Thank you, Mara. That was it.
+
+449
+00:28:44,958 --> 00:28:47,042
+Katie confesses right
+there that she had told
+
+450
+00:28:47,125 --> 00:28:50,375
+her father he just read
+what he wanted to read.
+
+451
+00:28:50,875 --> 00:28:53,833
+Walter answers mildly, I remember.
+
+452
+00:28:53,917 --> 00:28:55,375
+Katie says, I'm sorry.
+
+453
+00:28:56,292 --> 00:28:58,917
+And Walter teases her gently
+that she just spoiled
+
+454
+00:28:59,000 --> 00:29:01,583
+the very nice little
+speech he had practiced.
+
+455
+00:29:02,542 --> 00:29:05,208
+Then comes the quiet
+detail about his mail.
+
+456
+00:29:05,750 --> 00:29:09,542
+Katie asks if she should still come
+over next Tuesday to handle his mail.
+
+457
+00:29:09,625 --> 00:29:14,667
+Walter points out he was doing the mail
+just fine until three weeks ago.
+
+458
+00:29:15,917 --> 00:29:18,875
+I guess you get your Tuesdays
+back, he tells her.
+
+459
+00:29:18,958 --> 00:29:21,625
+Then he asks if she still
+likes pork chops.
+
+460
+00:29:23,375 --> 00:29:26,667
+She says yes, and Walter
+invites her over.
+
+461
+00:29:26,750 --> 00:29:29,625
+Come at six, we'll eat
+at six next Tuesday.
+
+462
+00:29:30,667 --> 00:29:34,917
+The closing image, titled Table
+for Two, frames two empty white
+
+463
+00:29:35,000 --> 00:29:39,458
+dinner plates resting on a wooden
+table bathed in warm light beams.
+
+464
+00:29:40,000 --> 00:29:42,917
+And the lead poster mirrors
+that scene by linking
+
+465
+00:29:43,000 --> 00:29:46,375
+the two plates with a coiled
+black telephone cord.
+
+466
+00:29:47,417 --> 00:29:49,792
+That tiny shift from
+sorting bills on Tuesday
+
+467
+00:29:49,875 --> 00:29:53,458
+to eating pork chops
+at six is pure gold.
+
+468
+00:29:54,083 --> 00:29:56,333
+For three weeks, Walter was being nudged
+
+469
+00:29:56,417 --> 00:29:59,417
+into someone whose mail
+needed supervision.
+
+470
+00:29:59,500 --> 00:30:02,792
+One kept promise hands him
+his dignity back intact.
+
+471
+00:30:02,875 --> 00:30:06,083
+And before Monday finally wraps up,
+
+472
+00:30:06,167 --> 00:30:10,958
+the film slips in one quick, dry
+workplace coda back on Model Support.
+
+473
+00:30:11,542 --> 00:30:15,917
+Leon leans over and asks Mara,
+can you help me put one goblin back?
+
+474
+00:30:16,000 --> 00:30:19,333
+It turns out a customer
+is writing a book,
+
+475
+00:30:19,417 --> 00:30:24,042
+and their sweeping goblin ban
+accidentally deleted his main character.
+
+476
+00:30:24,708 --> 00:30:26,708
+Mara asks for his name.
+
+477
+00:30:26,792 --> 00:30:30,167
+Leon checks whether she means
+the author or the goblin.
+
+478
+00:30:30,250 --> 00:30:34,958
+Mara says, the goblin.
+Leon answers, Dennis.
+
+479
+00:30:35,042 --> 00:30:36,417
+Poor Dennis.
+
+480
+00:30:36,500 --> 00:30:39,042
+What a smart way to close the shift.
+
+481
+00:30:39,125 --> 00:30:42,458
+You fix one automated
+mess with a blunt rule,
+
+482
+00:30:42,542 --> 00:30:46,917
+and you immediately create
+collateral damage somewhere else.
+
+483
+00:30:47,000 --> 00:30:49,542
+Automated cleanup never really ends.
+
+484
+00:30:49,625 --> 00:30:53,000
+You ban goblins to protect
+a payroll clerk in Milwaukee,
+
+485
+00:30:53,083 --> 00:30:56,292
+and you wipe out
+a novelist's protagonist.
+
+486
+00:30:56,375 --> 00:31:01,500
+Human judgment is always needed
+on the far side of the filter.
+
+487
+00:31:06,750 --> 00:31:10,875
+Now let's look at how
+Very Helpful itself was built,
+
+488
+00:31:10,958 --> 00:31:14,250
+because the craft mirrors
+the story's warning.
+
+489
+00:31:14,333 --> 00:31:15,917
+In the artist's statement,
+
+490
+00:31:16,000 --> 00:31:18,375
+the creator says the goal
+was to make a film
+
+491
+00:31:18,458 --> 00:31:21,167
+full of people without ever showing one.
+
+492
+00:31:21,250 --> 00:31:26,375
+The press book puts it plainly,
+the machines get all the close-ups,
+
+493
+00:31:26,458 --> 00:31:28,750
+while six voices carry the story.
+
+494
+00:31:29,500 --> 00:31:34,458
+Even the visual drift has a specific
+inspiration from early video art,
+
+495
+00:31:34,542 --> 00:31:37,333
+pointing a camera straight
+at its own monitor.
+
+496
+00:31:38,250 --> 00:31:40,917
+Whenever software repeats
+itself in the film,
+
+497
+00:31:41,000 --> 00:31:43,250
+a second picture falls farther behind.
+
+498
+00:31:43,333 --> 00:31:46,625
+Yet, during Walter's six o'clock call,
+
+499
+00:31:46,708 --> 00:31:48,917
+for a few seconds
+the overlapping outlines
+
+500
+00:31:49,000 --> 00:31:51,792
+line up and the telephone goes quiet.
+
+501
+00:31:52,292 --> 00:31:54,375
+What is that visual trick doing?
+
+502
+00:31:54,917 --> 00:31:59,125
+It turns technical drift into
+something you can actually feel.
+
+503
+00:31:59,708 --> 00:32:02,750
+When you point a video
+camera at its own screen,
+
+504
+00:32:02,833 --> 00:32:06,583
+every loop copies the last
+frame slightly out of sync.
+
+505
+00:32:06,667 --> 00:32:08,542
+The image echoes and blurs.
+
+506
+00:32:08,625 --> 00:32:14,125
+That's exactly what automated
+repetition does to human communication.
+
+507
+00:32:15,042 --> 00:32:18,917
+Every bot loop pulls the answer
+a little farther from reality.
+
+508
+00:32:19,000 --> 00:32:22,417
+Only when Mara stays past
+her shift and speaks plainly
+
+509
+00:32:22,500 --> 00:32:27,042
+to Katie do those double outlines
+snap back into sharp focus.
+
+510
+00:32:27,750 --> 00:32:31,625
+And there's one final layer
+of honesty in the production notes.
+
+511
+00:32:32,292 --> 00:32:35,000
+The filmmaker discloses
+that Very Helpful combines
+
+512
+00:32:35,083 --> 00:32:38,708
+generated footage and voices
+with original music,
+
+513
+00:32:38,792 --> 00:32:42,208
+sound design, and silent
+excerpts from The Meat Shield.
+
+514
+00:32:42,833 --> 00:32:46,875
+In the artist's statement,
+the creator writes plainly,
+
+515
+00:32:46,958 --> 00:32:53,708
+I used AI to help make Very Helpful,
+so naturally I wonder what got past me.
+
+516
+00:32:53,792 --> 00:32:55,708
+Maybe you'll catch a mistake.
+
+517
+00:32:55,792 --> 00:32:58,667
+Maybe you'll find a truth
+I didn't know was in there.
+
+518
+00:32:58,750 --> 00:33:01,333
+That part of the adventure is yours.
+
+519
+00:33:02,667 --> 00:33:06,500
+When you put Walter's six o'clock
+call beside that candid admission
+
+520
+00:33:06,583 --> 00:33:11,375
+from the filmmaker, what is the bottom
+line this short film leaves us with?
+
+521
+00:33:12,750 --> 00:33:17,375
+Whether you're running an airline
+chatbot or making an AI-assisted film,
+
+522
+00:33:17,458 --> 00:33:19,750
+automated tools will
+always drift in quiet
+
+523
+00:33:19,833 --> 00:33:23,042
+ways that polished metrics never catch.
+
+524
+00:33:23,125 --> 00:33:28,625
+Tracing one grieving traveler's polite
+thank-you uncovered 23 silent failures.
+
+525
+00:33:28,708 --> 00:33:33,542
+And in the end, only honest human
+follow-through repairs trust,
+
+526
+00:33:33,625 --> 00:33:38,042
+both in automated systems and in
+the stories we build with them.
+
+527
+00:33:38,125 --> 00:33:40,917
+Thank you for walking through
+the file with me tonight.
+
+528
+00:33:41,000 --> 00:33:43,875
+My pleasure. Good to spend
+the evening with you.

@@ -843,6 +843,66 @@
           "title": "Documentaries & Essays",
           "items": [
             {
+              "id": "featured-pocket-radio-real-walls",
+              "title": "Pocket Radio, Real Walls: an offline AI radio studio on a phone (Storyster)",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "A 36-minute documentary exploring Storyster — an offline AI radio-drama studio built to run local language, voice, and visual models directly on a phone — examining how voices and silence paint a world in the dark and the real hardware walls between a wild overnight prototype and a shipping app.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/44231966-8303-490c-b59c-ceb0e2e6fb97/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/44231966-8303-490c-b59c-ceb0e2e6fb97/thumbnail.jpg",
+              "durationLabel": "35:59",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/44231966-8303-490c-b59c-ceb0e2e6fb97/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-comedy-of-danger-in-the-dark",
+              "title": "A Comedy of Danger in the Dark | How to Film a Radio Play",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "As three voices try to find a way out of a flooded Welsh coal mine, this 33-minute animated documentary asks how to put Richard Hughes's 1924 BBC radio play A Comedy of Danger on screen without losing the power of darkness.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/5106c7ba-6e94-488d-a5b7-f8c20d89dad8/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/comedy-of-danger-in-the-dark.jpg",
+              "durationLabel": "33:38",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/5106c7ba-6e94-488d-a5b7-f8c20d89dad8/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "featured-five-stars-wrong-advice",
+              "title": "Five Stars for the Wrong Advice | A Review of Very Helpful",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "A 34-minute visual essay reviewing Jeffrey A. Brick's short film Very Helpful — staged inside a small late-night television studio where stacks of CRT sets quote the film, grey copies multiply whenever an airline chatbot mistakes agreement for success, and Mara and Leon trace Walter Bell's five-star bereavement chat.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/cbbd8f11-5e9d-4e30-a7c4-5528c750b828/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/five-stars-wrong-advice.jpg",
+              "durationLabel": "33:55",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/cbbd8f11-5e9d-4e30-a7c4-5528c750b828/en.srt"
+                }
+              ]
+            },
+            {
               "id": "featured-jb-01-what-if",
               "title": "What If One Laptop Had Intel, NVIDIA and 128 GB? The JB-01 Thought Experiment",
               "category": "DOCUMENTARY",

@@ -1,0 +1,2635 @@
+1
+00:00:10,660 --> 00:00:14,540
+The storm howls like a ghost outside the old manor.
+
+2
+00:00:14,560 --> 00:00:17,480
+Wait for the next line from this brand new pocket radio
+
+3
+00:00:17,500 --> 00:00:18,920
+drama.
+
+4
+00:00:18,940 --> 00:00:23,000
+The detective leans in and asks, A poisoned brandy.
+
+5
+00:00:23,020 --> 00:00:26,000
+How deep does this rot run?
+
+6
+00:00:26,020 --> 00:00:29,180
+Our veteran radio drama director is already grinning from
+
+7
+00:00:29,200 --> 00:00:30,920
+the drama floor.
+
+8
+00:00:30,940 --> 00:00:33,860
+Tell them what the next script demanded.
+
+9
+00:00:33,880 --> 00:00:37,340
+On a foggy dawn train platform, not thunder,
+
+10
+00:00:37,360 --> 00:00:40,940
+not a steam whistle, the stage direction literally demands
+
+11
+00:00:40,960 --> 00:00:44,500
+sound, a purple idea.
+
+12
+00:00:44,620 --> 00:00:47,000
+And then poor Finn opens his mouth and says,
+
+13
+00:00:47,020 --> 00:00:51,820
+Omega, Omega, Omega.
+
+14
+00:00:52,660 --> 00:00:56,120
+That's Storyster, a phone app that turns a typed idea into
+
+15
+00:00:56,140 --> 00:00:59,180
+a full offline radio play with cast, music,
+
+16
+00:00:59,200 --> 00:01:01,040
+pictures, and a poster.
+
+17
+00:01:01,060 --> 00:01:05,360
+So what actually happens when one solo artist uses AI to
+
+18
+00:01:05,380 --> 00:01:08,720
+build and publish a complex offline phone app in just
+
+19
+00:01:08,740 --> 00:01:09,920
+days.
+
+20
+00:01:09,940 --> 00:01:12,680
+Let's rewind to where the filmmaker, Jeffrey,
+
+21
+00:01:12,700 --> 00:01:13,820
+started.
+
+22
+00:01:13,840 --> 00:01:16,940
+He was sitting at his laptop with local AI tools and
+
+23
+00:01:16,960 --> 00:01:19,720
+classic BBC ambitions.
+
+24
+00:01:19,840 --> 00:01:22,940
+He wired up custom nodes inside ComfyUI,
+
+25
+00:01:22,960 --> 00:01:27,080
+a visual desktop tool for chaining AI models together.
+
+26
+00:01:27,100 --> 00:01:29,960
+He even called the project old time radio,
+
+27
+00:01:29,980 --> 00:01:34,880
+though he did cheekily ask after all, who just listens to
+
+28
+00:01:34,900 --> 00:01:39,200
+things when generative AI video is on the table?
+
+29
+00:01:39,220 --> 00:01:42,220
+I've mostly forgiven him for that remark.
+
+30
+00:01:42,460 --> 00:01:45,980
+From her seminar office, our creator psychologist studies
+
+31
+00:01:46,000 --> 00:01:48,740
+how solo artists work with AI.
+
+32
+00:01:48,760 --> 00:01:50,960
+If the laptop version was already cooking,
+
+33
+00:01:50,980 --> 00:01:53,600
+why ditch it for a phone?
+
+34
+00:01:53,620 --> 00:01:55,880
+Because the platform pushed back.
+
+35
+00:01:55,900 --> 00:01:59,300
+When he uploaded his workflow to the ComfyUI registry,
+
+36
+00:01:59,320 --> 00:02:02,960
+an automated system flagged it, probably because it was so
+
+37
+00:02:02,980 --> 00:02:14,200
+complex, and he couldn't get it cleared.
+
+38
+00:02:05,900 --> 00:02:13,400
+[Podcast paused. Erratum 1: Nobody knows why the registry flagged it. Its own note only says a person must look.]
+
+39
+00:02:14,220 --> 00:02:17,620
+Meanwhile, he was tinkering with local chat apps like LM
+
+40
+00:02:17,640 --> 00:02:20,860
+Studio, which runs language models privately on your own
+
+41
+00:02:20,880 --> 00:02:22,000
+machine.
+
+42
+00:02:22,020 --> 00:02:24,400
+That sparked a wild thought.
+
+43
+00:02:24,420 --> 00:02:27,880
+Keep the laptop story logic as clean shared data files,
+
+44
+00:02:27,900 --> 00:02:31,780
+leave ComfyUI behind, and rewrite the whole radio studio
+
+45
+00:02:31,800 --> 00:02:34,060
+in native phone code.
+
+46
+00:02:34,080 --> 00:02:36,220
+In his artist statement, Jeffrey wrote,
+
+47
+00:02:36,240 --> 00:02:39,180
+I built it in about two days.
+
+48
+00:02:41,580 --> 00:02:44,560
+You can practically smell the midnight coffee in his
+
+49
+00:02:44,580 --> 00:02:46,360
+holiday build logs.
+
+50
+00:02:46,380 --> 00:02:48,940
+That's classic late night vibe coding,
+
+51
+00:02:48,960 --> 00:02:52,540
+steering AI coding agents past 3 in the morning with
+
+52
+00:02:52,560 --> 00:02:55,360
+frantic, typo filled prompts.
+
+53
+00:02:55,380 --> 00:02:59,320
+My favorite detail is his handoff note to the AI agents.
+
+54
+00:02:59,340 --> 00:03:02,920
+He told them to decipher his rush typos and commit any
+
+55
+00:03:02,940 --> 00:03:05,740
+passing code without stopping to ask him.
+
+56
+00:03:05,760 --> 00:03:10,120
+He called the app a fun testbed for local generative AI,
+
+57
+00:03:10,140 --> 00:03:13,180
+built around a signature story engine.
+
+58
+00:03:13,200 --> 00:03:17,500
+Psychologically, that two day rush feels intoxicating.
+
+59
+00:03:17,520 --> 00:03:20,740
+Suddenly, one filmmaker feels like an entire studio,
+
+60
+00:03:20,760 --> 00:03:23,740
+until morning hits.
+
+61
+00:03:23,760 --> 00:03:26,620
+Because software shipping studies keep pointing to a very
+
+62
+00:03:26,640 --> 00:03:30,340
+famous cliff in AI assisted coding, don't they?
+
+63
+00:03:30,360 --> 00:03:32,200
+Right around 80%.
+
+64
+00:03:32,220 --> 00:03:35,080
+Basic screens and standard flows are repeatable,
+
+65
+00:03:35,100 --> 00:03:38,380
+so AI tools sprint through them in hours.
+
+66
+00:03:38,400 --> 00:03:42,220
+The stubborn last 20% is where everything breaks.
+
+67
+00:03:42,240 --> 00:03:44,980
+Weird edge cases, native device quirks,
+
+68
+00:03:45,000 --> 00:03:55,860
+security, and App Store rules.
+
+69
+00:03:47,700 --> 00:03:55,200
+[Podcast paused. Erratum 2: No study is named. It is an old joke, the 90-90 rule, credited to Tom Cargill, 1985.]
+
+70
+00:03:55,880 --> 00:03:58,980
+Those demand human judgment, and that's exactly where
+
+71
+00:03:59,000 --> 00:04:02,100
+coding agents start spinning in circles.
+
+72
+00:04:02,120 --> 00:04:04,860
+So let's start with the writing itself.
+
+73
+00:04:04,880 --> 00:04:08,760
+How on earth do you stop a tiny offline phone brain from
+
+74
+00:04:08,780 --> 00:04:12,120
+babbling nonsense and actually write a playable radio
+
+75
+00:04:12,140 --> 00:04:13,940
+drama?
+
+76
+00:04:17,180 --> 00:04:20,580
+Over on the hardware test bench, our mobile AI engineer
+
+77
+00:04:20,600 --> 00:04:24,420
+has an iPhone 16 Pro streaming a live lighthouse mystery
+
+78
+00:04:24,440 --> 00:04:26,220
+completely offline.
+
+79
+00:04:26,240 --> 00:04:29,220
+How's a phone doing all the writing without an internet
+
+80
+00:04:29,240 --> 00:04:30,480
+bill.
+
+81
+00:04:30,500 --> 00:04:33,300
+Storyster taps straight into Apple's Foundation Models
+
+82
+00:04:33,320 --> 00:04:34,320
+framework.
+
+83
+00:04:34,340 --> 00:04:37,740
+Apple gives iOS apps free, built-in access to a small
+
+84
+00:04:37,760 --> 00:04:41,160
+on-device language model, sitting at roughly 3 billion
+
+85
+00:04:41,180 --> 00:04:42,540
+parameters.
+
+86
+00:04:42,560 --> 00:04:44,760
+Everything runs locally on Apple Silicon,
+
+87
+00:04:44,780 --> 00:04:48,180
+0 API keys, 0 internet connection.
+
+88
+00:04:48,200 --> 00:04:50,520
+and 0 cloud charges.
+
+89
+00:04:50,540 --> 00:04:53,640
+The catch is you need newer hardware like an iPhone 15
+
+90
+00:04:53,660 --> 00:04:57,420
+Pro, an iPhone 16, or an M series iPad,
+
+91
+00:04:57,440 --> 00:04:58,740
+or Mac.
+
+92
+00:04:58,760 --> 00:05:00,480
+Free sounds lovely.
+
+93
+00:05:00,500 --> 00:05:03,720
+Now tell the truth about what that tiny built in writer
+
+94
+00:05:03,740 --> 00:05:06,360
+actually sounded like on day one.
+
+95
+00:05:06,380 --> 00:05:09,140
+Oh, it lost the plot completely.
+
+96
+00:05:09,620 --> 00:05:12,060
+Jeffrey asked for a tight 12 line scene,
+
+97
+00:05:12,080 --> 00:05:14,340
+and the model blew right past it.
+
+98
+00:05:14,360 --> 00:05:18,500
+Rambling for 50 lines until it started repeating itself.
+
+99
+00:05:18,800 --> 00:05:23,940
+50 lines of circular chatter on radio is pure torture.
+
+100
+00:05:23,960 --> 00:05:27,060
+And I saw the outside review notes on why the characters
+
+101
+00:05:27,080 --> 00:05:29,160
+started stuttering, too.
+
+102
+00:05:29,180 --> 00:05:30,240
+Yes.
+
+103
+00:05:30,260 --> 00:05:32,460
+describing a character as using rapid,
+
+104
+00:05:32,480 --> 00:05:36,480
+fidgety words, actually nudged the tiny model into literal
+
+105
+00:05:36,500 --> 00:05:38,520
+verbal stutters.
+
+106
+00:05:38,540 --> 00:05:41,100
+Worse, the code kept gluing, rambling,
+
+107
+00:05:41,120 --> 00:05:44,340
+leftover dialogue right on top of the ending.
+
+108
+00:05:44,360 --> 00:05:47,640
+That's where real dramatic craft stepped in.
+
+109
+00:05:47,660 --> 00:05:50,940
+You can't politely beg a small writer to behave.
+
+110
+00:05:50,960 --> 00:05:53,640
+You build walls around the stage.
+
+111
+00:05:53,660 --> 00:05:54,960
+Exactly.
+
+112
+00:05:54,980 --> 00:05:58,380
+Storyster broke every play into strict five call limits in
+
+113
+00:05:58,400 --> 00:05:59,340
+code.
+
+114
+00:05:59,360 --> 00:06:02,760
+It cuts each act off on time and asks for the ending in
+
+115
+00:06:02,780 --> 00:06:06,900
+its own separate call, so the finale can't get buried.
+
+116
+00:06:06,920 --> 00:06:09,840
+That wiped out stuttering across 12 test stories,
+
+117
+00:06:09,860 --> 00:06:12,720
+each drafting in under half a minute.
+
+118
+00:06:12,740 --> 00:06:15,840
+A strict reviewer judged seven as fully landing their
+
+119
+00:06:15,860 --> 00:06:20,400
+planned ending, four partly, and just one failing.
+
+120
+00:06:20,420 --> 00:06:24,000
+Seven out of 12 landing cleanly on a tiny offline phone
+
+121
+00:06:24,020 --> 00:06:26,160
+chip is a genuine leap.
+
+122
+00:06:26,180 --> 00:06:29,520
+Dramatic structure in code, rescued what clever prompting
+
+123
+00:06:29,540 --> 00:06:31,560
+alone never could.
+
+124
+00:06:31,580 --> 00:06:34,200
+Now brace yourself on the drama floor.
+
+125
+00:06:34,220 --> 00:06:38,580
+What happened on December 25, 2026, when they asked that
+
+126
+00:06:38,600 --> 00:06:42,720
+same tiny phone model to adapt classic literature?
+
+127
+00:06:42,740 --> 00:06:45,000
+Oh, it was literary vandalism.
+
+128
+00:06:45,020 --> 00:06:48,420
+The poor model crushed beloved novels into choppy bullet
+
+129
+00:06:48,440 --> 00:06:51,660
+point notes, handed narration to the wrong characters,
+
+130
+00:06:51,680 --> 00:06:55,380
+and skipped entire scenes, and credit to Jeffrey,
+
+131
+00:06:55,400 --> 00:06:58,620
+he realized the smartest AI move here wasn't using on
+
+132
+00:06:58,640 --> 00:07:00,360
+device AI at all.
+
+133
+00:07:00,380 --> 00:07:02,220
+Classic books never change.
+
+134
+00:07:02,240 --> 00:07:06,000
+So Storyster precuts every public domain classic once on a
+
+135
+00:07:06,020 --> 00:07:09,540
+desktop's computer and ships it inside the app as fixed
+
+136
+00:07:09,560 --> 00:07:10,860
+text data.
+
+137
+00:07:10,880 --> 00:07:15,240
+And the library generator enforces an ironclad rule.
+
+138
+00:07:15,260 --> 00:07:18,120
+Not a single invented word allowed.
+
+139
+00:07:18,140 --> 00:07:21,360
+If a line contains one word, the original author didn't
+
+140
+00:07:21,380 --> 00:07:25,140
+write in that exact order, the build throws it out.
+
+141
+00:07:25,160 --> 00:07:28,260
+That's how we get the Mad Hatter's Tea Party intact.
+
+142
+00:07:28,280 --> 00:07:31,860
+And young Jim Hawkins crouched inside the apple barrel in
+
+143
+00:07:31,880 --> 00:07:36,200
+Treasure Island, listening to pirates plot mutiny.
+
+144
+00:07:36,500 --> 00:07:40,140
+Right, so we finally have scripts that hold together.
+
+145
+00:07:40,160 --> 00:07:42,720
+Now someone has to act them out.
+
+146
+00:07:42,740 --> 00:07:45,600
+Why not just use the built in voices already sitting
+
+147
+00:07:45,620 --> 00:07:48,000
+inside every iPhone?
+
+148
+00:07:48,020 --> 00:07:51,420
+To be fair, Apple's built in voices are fast and cost zero
+
+149
+00:07:51,440 --> 00:07:52,920
+download space.
+
+150
+00:07:52,940 --> 00:07:56,160
+They crank through a whole ship story in under 24 seconds
+
+151
+00:07:56,180 --> 00:07:58,320
+across 6 languages.
+
+152
+00:07:58,340 --> 00:08:01,020
+Fast, yes, yet hardly moving.
+
+153
+00:08:01,040 --> 00:08:04,140
+Nobody wants Treasure Island recited like a sat-nav
+
+154
+00:08:04,160 --> 00:08:06,960
+announcing a roundabout in 200 yards.
+
+155
+00:08:06,980 --> 00:08:10,560
+So, Storyster bundled Kokoro, a local neural voice model
+
+156
+00:08:10,580 --> 00:08:15,300
+that takes up roughly 200 megabytes inside the iPhone app.
+
+157
+00:08:15,320 --> 00:08:18,360
+Jeffrey even wrote a custom pronunciation engine using
+
+158
+00:08:18,380 --> 00:08:22,020
+American and British Word dictionaries so it wouldn't rely
+
+159
+00:08:22,040 --> 00:08:24,720
+on clunky external speech tools.
+
+160
+00:08:24,740 --> 00:08:27,960
+And it ran straight on Apple's dedicated AI chip,
+
+161
+00:08:27,980 --> 00:08:30,120
+Core ML, with no drama?
+
+162
+00:08:30,140 --> 00:08:32,100
+Not a chance.
+
+163
+00:08:32,120 --> 00:08:35,580
+An earlier compressed version crashed Core ML outright.
+
+164
+00:08:35,600 --> 00:08:39,480
+So Kokoro actually runs on the phone's main processor.
+
+165
+00:08:39,500 --> 00:08:43,620
+And then came the moment, no automated benchmark caught.
+
+166
+00:08:43,640 --> 00:08:46,620
+Jeffrey listened closely and thought the actors sounded
+
+167
+00:08:46,640 --> 00:08:47,940
+muffled.
+
+168
+00:08:47,960 --> 00:08:51,060
+Turns out, a smaller voice file was dulling the voices,
+
+169
+00:08:51,080 --> 00:08:54,000
+and hiding a faint high- pitched whine.
+
+170
+00:08:54,020 --> 00:08:56,880
+Switching to the fuller voice model and filtering that
+
+171
+00:08:56,900 --> 00:09:00,060
+whine brought studio clarity straight back.
+
+172
+00:09:00,080 --> 00:09:03,360
+Your own ears still catch flaws that test suites sleep
+
+173
+00:09:03,380 --> 00:09:08,120
+right through even if the app's file size just jumped.
+
+174
+00:09:11,180 --> 00:09:13,260
+Listen to that mood shift.
+
+175
+00:09:13,280 --> 00:09:16,620
+Before Storyster ever touched an AI music model,
+
+176
+00:09:16,640 --> 00:09:20,940
+it actually wrote its own 1940s organ and noir piano
+
+177
+00:09:20,960 --> 00:09:23,400
+tracks in pure code.
+
+178
+00:09:23,420 --> 00:09:25,800
+In under one second, with zero download,
+
+179
+00:09:25,820 --> 00:09:29,280
+every single story even generates its own four note
+
+180
+00:09:29,300 --> 00:09:32,580
+signature motif straight from the show's title.
+
+181
+00:09:32,600 --> 00:09:34,680
+Now, that's proper storytelling.
+
+182
+00:09:34,700 --> 00:09:37,980
+That four note theme turns dark when danger strikes,
+
+183
+00:09:38,000 --> 00:09:41,880
+bends across the acts, and returns bright at the curtain.
+
+184
+00:09:41,900 --> 00:09:45,120
+Underneath it sits quiet room tone, sea,
+
+185
+00:09:45,140 --> 00:09:49,380
+rain, wind, or city hum, supporting 24 coded sound
+
+186
+00:09:49,400 --> 00:09:50,820
+effects.
+
+187
+00:09:50,840 --> 00:09:52,920
+Every mix automatically lowers the music,
+
+188
+00:09:52,940 --> 00:09:56,460
+whenever an actor speaks, holding overall volume steady
+
+189
+00:09:56,480 --> 00:09:59,760
+for broadcast loudness standards, so nothing blasts or
+
+190
+00:09:59,780 --> 00:10:01,800
+distorts in your headphones.
+
+191
+00:10:01,820 --> 00:10:04,980
+Jeffrey's own music research report told him to keep that
+
+192
+00:10:05,000 --> 00:10:08,220
+pure code engine as the backbone, because it runs
+
+193
+00:10:08,240 --> 00:10:11,160
+identically on iPhone and Android.
+
+194
+00:10:11,180 --> 00:10:14,820
+So, naturally, he went looking for a massive offline AI
+
+195
+00:10:14,840 --> 00:10:16,560
+band anyway.
+
+196
+00:10:16,580 --> 00:10:18,960
+Honestly, I'd have tried it, too.
+
+197
+00:10:18,980 --> 00:10:22,680
+He loaded Google's magenta RealTime 2 onto the iPhone,
+
+198
+00:10:22,700 --> 00:10:27,360
+which meant an extra download of roughly half a gigabyte.
+
+199
+00:10:27,380 --> 00:10:29,580
+And it genuinely worked.
+
+200
+00:10:29,600 --> 00:10:32,940
+Using about 600 megabytes of memory, the phone composed
+
+201
+00:10:32,960 --> 00:10:37,080
+nearly 3 minutes of real music with Steady rhythm and
+
+202
+00:10:37,100 --> 00:10:40,740
+chord changes in under a minute and a half.
+
+203
+00:10:40,760 --> 00:10:44,520
+Except out of the box, it defaulted to smooth electronic.
+
+204
+00:10:44,540 --> 00:10:48,060
+Imagine Sherlock Holmes stepping into a foggy alley to a
+
+205
+00:10:48,080 --> 00:10:51,140
+trendy rooftop lounge beat.
+
+206
+00:10:51,560 --> 00:10:53,100
+Dreadful.
+
+207
+00:10:53,120 --> 00:10:55,140
+That's where the Mac trick saved him.
+
+208
+00:10:55,160 --> 00:10:58,620
+He pulled down Google's big style files on his Mac and
+
+209
+00:10:58,640 --> 00:11:02,040
+distilled custom vintage presets that each cost just one
+
+210
+00:11:02,060 --> 00:11:05,100
+kilobyte inside the phone app.
+
+211
+00:11:05,120 --> 00:11:06,600
+One kilobyte apiece.
+
+212
+00:11:06,620 --> 00:11:09,720
+Suddenly, the iPhone shipped with seven old radio AI
+
+213
+00:11:09,740 --> 00:11:13,740
+styles, from suspenseful 1940s mystery strings and
+
+214
+00:11:13,760 --> 00:11:18,060
+nostalgic solo piano to an eerie 1950s science fiction
+
+215
+00:11:18,080 --> 00:11:19,940
+theremin.
+
+216
+00:11:20,000 --> 00:11:23,100
+Listeners can even rescore a finished drama in a new mood
+
+217
+00:11:23,120 --> 00:11:27,000
+in about 80 seconds, while the app layers that returning
+
+218
+00:11:27,020 --> 00:11:32,100
+title theme and act ending scare chords right on top.
+
+219
+00:11:32,120 --> 00:11:35,820
+Marvelous until you touch the back of the phone.
+
+220
+00:11:35,840 --> 00:11:37,260
+Music off.
+
+221
+00:11:37,280 --> 00:11:38,220
+Lights up.
+
+222
+00:11:38,240 --> 00:11:40,800
+Give us the cold numbers from the test bench when you
+
+223
+00:11:40,820 --> 00:11:43,800
+stack local writing, fuller Kokoro voices,
+
+224
+00:11:43,820 --> 00:11:46,320
+and magenta music all at once.
+
+225
+00:11:46,340 --> 00:11:50,940
+First, the app itself ballooned to roughly 720 megabytes,
+
+226
+00:11:50,960 --> 00:11:54,060
+almost the weight of a full console game.
+
+227
+00:11:54,080 --> 00:11:57,060
+Second, look at spoken clarity.
+
+228
+00:11:57,080 --> 00:12:00,300
+In a speech to text test of 354 words,
+
+229
+00:12:00,320 --> 00:12:05,340
+the simple coded organ let 349 words come through cleanly.
+
+230
+00:12:05,360 --> 00:12:08,880
+Magenta slipped to 340.
+
+231
+00:12:08,900 --> 00:12:12,120
+And how long am I staring at a spinning wheel while my
+
+232
+00:12:12,140 --> 00:12:15,560
+phone tries to double as a hand warmer?
+
+233
+00:12:15,800 --> 00:12:19,920
+On a cooled iPhone 16 Pro, a full show jumped from around
+
+234
+00:12:19,940 --> 00:12:23,160
+90 seconds to over 2 minutes.
+
+235
+00:12:23,180 --> 00:12:26,760
+Run it again once the phone warms up, and thermal
+
+236
+00:12:26,780 --> 00:12:30,600
+throttling drags that exact same build to 187 seconds,
+
+237
+00:12:30,620 --> 00:12:33,060
+over 3 solid minutes.
+
+238
+00:12:33,080 --> 00:12:36,240
+The phone runs burning hot on every single run,
+
+239
+00:12:36,260 --> 00:12:39,660
+the noir scare chords sometimes come out too timid to
+
+240
+00:12:39,680 --> 00:12:43,440
+startle a mouse, and the poor theater organ occasionally
+
+241
+00:12:43,460 --> 00:12:45,720
+drifts right off key.
+
+242
+00:12:45,740 --> 00:12:49,740
+So audio alone already turns a flagship smartphone into a
+
+243
+00:12:49,760 --> 00:12:51,660
+toasted sandwich.
+
+244
+00:12:51,680 --> 00:12:55,020
+Now explain how a filmmaker possibly adds moving pictures
+
+245
+00:12:55,040 --> 00:12:58,700
+on top of that, without melting the battery.
+
+246
+00:13:02,420 --> 00:13:04,980
+At first, Jeffrey actually wanted sloppy,
+
+247
+00:13:05,000 --> 00:13:08,520
+dreamlike AI video weirdness, as long as a phone could
+
+248
+00:13:08,540 --> 00:13:11,460
+render clips under 3 gigabytes of memory.
+
+249
+00:13:11,480 --> 00:13:13,800
+Then he ran the numbers.
+
+250
+00:13:13,820 --> 00:13:17,820
+How bad is bad for local AI video on a phone?
+
+251
+00:13:17,840 --> 00:13:21,480
+Roughly 20 minutes to generate a single one-second clip on
+
+252
+00:13:21,500 --> 00:13:23,940
+a pixel 8 pro.
+
+253
+00:13:23,960 --> 00:13:27,540
+For a 3 minute radio play, you'd be waiting around 2.5
+
+254
+00:13:27,560 --> 00:13:29,060
+days.
+
+255
+00:13:29,300 --> 00:13:31,860
+Every faster candidate failed practical checks,
+
+256
+00:13:31,880 --> 00:13:32,820
+too.
+
+257
+00:13:32,840 --> 00:13:36,240
+One had no downloadable files, and Apple retired its own
+
+258
+00:13:36,260 --> 00:13:39,360
+built-in image tool in iOS 27.
+
+259
+00:13:39,380 --> 00:13:43,080
+Brute Force AI video was dead on arrival.
+
+260
+00:13:43,100 --> 00:13:47,160
+Thank heavens for physics, because that dead end forced
+
+261
+00:13:47,180 --> 00:13:50,400
+the most charming pivot in the whole project.
+
+262
+00:13:50,420 --> 00:13:54,360
+Instead of chasing soggy AI video, Storyster built Shadow
+
+263
+00:13:54,380 --> 00:13:58,980
+Theater, live animated paper puppets cut straight in code.
+
+264
+00:13:59,000 --> 00:14:02,760
+Smooth 29 frames a second, using barely 100 megabytes of
+
+265
+00:14:02,780 --> 00:14:03,360
+memory.
+
+266
+00:14:03,380 --> 00:14:06,420
+And for painted scenes, he chained together tiny single
+
+267
+00:14:06,440 --> 00:14:09,960
+job tools instead of one giant video monster.
+
+268
+00:14:09,980 --> 00:14:13,680
+On the iPhone 16 Pro, one tiny model paints a room
+
+269
+00:14:13,700 --> 00:14:17,460
+backdrop in three seconds, while mini pixel art draws
+
+270
+00:14:17,480 --> 00:14:20,460
+little character sprites in under two.
+
+271
+00:14:20,480 --> 00:14:24,000
+Then, a small lip sync model animates talking mouths in
+
+272
+00:14:24,020 --> 00:14:27,420
+just over two seconds, while a depth tool lets a virtual
+
+273
+00:14:27,440 --> 00:14:30,860
+camera glide smoothly through the still room.
+
+274
+00:14:30,980 --> 00:14:34,020
+And exporting a complete movie of Sherlock Holmes in the
+
+275
+00:14:34,040 --> 00:14:45,120
+speckled band, finished in just over six seconds.
+
+276
+00:14:37,500 --> 00:14:44,500
+[Podcast paused. Erratum 3: Six seconds was a 20-second test clip. A whole six-minute show took 120 seconds.]
+
+277
+00:14:45,140 --> 00:14:48,180
+Now that's real mobile engineering.
+
+278
+00:14:48,200 --> 00:14:51,300
+Of course, fast moving pictures only help if the right
+
+279
+00:14:51,320 --> 00:14:54,780
+character has the right face and the right voice.
+
+280
+00:14:54,800 --> 00:14:57,600
+Tell our listener what happened to poor Clara and Tom
+
+281
+00:14:57,620 --> 00:15:00,540
+before Jeffrey audited his pipeline.
+
+282
+00:15:00,560 --> 00:15:02,280
+Picture the scene.
+
+283
+00:15:02,300 --> 00:15:05,100
+Out steps Clara, supposed to be our heroine,
+
+284
+00:15:05,120 --> 00:15:08,640
+and out booms a deep baritone man's voice.
+
+285
+00:15:08,660 --> 00:15:11,520
+Meanwhile, Tom's picture prompt described him as a young
+
+286
+00:15:11,540 --> 00:15:12,600
+woman.
+
+287
+00:15:12,620 --> 00:15:14,400
+It got worse behind the scenes.
+
+288
+00:15:14,420 --> 00:15:17,700
+Unknown sound cues, quietly turned into mystery gaps of
+
+289
+00:15:17,720 --> 00:15:20,220
+dead silence, unspoken lines, vanished,
+
+290
+00:15:20,240 --> 00:15:23,460
+and running a new show wiped out the clean voice tracks
+
+291
+00:15:23,480 --> 00:15:25,380
+needed for lip sync.
+
+292
+00:15:25,400 --> 00:15:27,780
+Did a bigger AI model fix it?
+
+293
+00:15:27,800 --> 00:15:31,080
+Or was it plain old, unglamorous bookkeeping?
+
+294
+00:15:31,100 --> 00:15:32,820
+Pure bookkeeping?
+
+295
+00:15:32,840 --> 00:15:35,640
+Jeffrey slammed the brakes on visuals until he had a
+
+296
+00:15:35,660 --> 00:15:39,480
+strict show ledger backed by over 200 passing verification
+
+297
+00:15:39,500 --> 00:15:40,980
+checks.
+
+298
+00:15:41,000 --> 00:15:44,880
+One unified cast record now locks voice gender and visual
+
+299
+00:15:44,900 --> 00:15:46,860
+descriptions together.
+
+300
+00:15:46,880 --> 00:15:49,860
+Every show keeps its own clean voice copy for mouth
+
+301
+00:15:49,880 --> 00:15:51,480
+animation.
+
+302
+00:15:51,500 --> 00:15:55,260
+Better still, a separate visual ledger locks every shot to
+
+303
+00:15:55,280 --> 00:15:58,260
+dialogue cues instead of raw seconds.
+
+304
+00:15:58,280 --> 00:16:02,420
+So swapping music never knocks the movie out of sync.
+
+305
+00:16:02,540 --> 00:16:05,340
+And I adore the staging rules.
+
+306
+00:16:05,360 --> 00:16:08,100
+Never more than three characters crowded in a frame,
+
+307
+00:16:08,120 --> 00:16:12,180
+keep unseen speakers off stage, and draw the announcer as
+
+308
+00:16:12,200 --> 00:16:16,680
+a glowing vintage radio set rather than a floating body.
+
+309
+00:16:16,700 --> 00:16:19,760
+No more baritone Claras.
+
+310
+00:16:20,060 --> 00:16:23,460
+Even with the ledger locked down, an outside design review
+
+311
+00:16:23,480 --> 00:16:27,420
+spotted a sneaky problem on the making screen.
+
+312
+00:16:27,440 --> 00:16:31,080
+It told Jeffrey, the first 25 seconds have a compelling
+
+313
+00:16:31,100 --> 00:16:32,160
+idea.
+
+314
+00:16:32,180 --> 00:16:35,820
+The remaining 70 seconds need a second act.
+
+315
+00:16:35,840 --> 00:16:37,200
+Spot on.
+
+316
+00:16:37,220 --> 00:16:40,560
+Once the script finished writing, full progress bars just
+
+317
+00:16:40,580 --> 00:16:42,960
+sat there frozen, like a dead curtain,
+
+318
+00:16:42,980 --> 00:16:46,680
+while the actual voice recording stayed squished in a tiny
+
+319
+00:16:46,700 --> 00:16:48,840
+strip at the bottom.
+
+320
+00:16:48,860 --> 00:16:51,780
+So they collapsed those writing bars into a compact script
+
+321
+00:16:51,800 --> 00:16:54,720
+complete checkmark row and expanded the recording booth
+
+322
+00:16:54,740 --> 00:16:58,320
+and glowing voice waveform into center stage.
+
+323
+00:16:58,340 --> 00:17:00,780
+Then, a clean share screen exports wide,
+
+324
+00:17:00,800 --> 00:17:03,660
+tall, or square movies with captions on.
+
+325
+00:17:03,680 --> 00:17:06,060
+Lovely on an iPhone 16 Pro.
+
+326
+00:17:06,080 --> 00:17:09,300
+Now let's drag Storyster outside Apple's walled garden
+
+327
+00:17:09,320 --> 00:17:13,220
+onto Android, and see what snaps first.
+
+328
+00:17:15,980 --> 00:17:17,880
+First myth busted right here.
+
+329
+00:17:17,900 --> 00:17:21,900
+Cross platform offline AI is never a push button export.
+
+330
+00:17:21,920 --> 00:17:24,840
+Storyster kept its shared story files and voice models,
+
+331
+00:17:24,860 --> 00:17:28,800
+sure, but roughly 10,000 lines of iPhone Swift code had to
+
+332
+00:17:28,820 --> 00:17:32,340
+be rewritten from scratch in Android's Kotlin language.
+
+333
+00:17:32,360 --> 00:17:35,280
+An Android doesn't hand you Apple's free built-in language
+
+334
+00:17:35,300 --> 00:17:36,600
+model either.
+
+335
+00:17:36,620 --> 00:17:39,060
+Where do the scripts come from?
+
+336
+00:17:39,080 --> 00:17:43,500
+An optional 2.6 gigabyte download of Google's Gemma model,
+
+337
+00:17:43,520 --> 00:17:47,940
+on Jeffrey's 8 gigabyte pixel 8A, just waking Gemma up
+
+338
+00:17:47,960 --> 00:17:51,180
+forced Android to start killing background apps to free
+
+339
+00:17:51,200 --> 00:17:52,500
+memory.
+
+340
+00:17:52,520 --> 00:17:55,980
+So how do you possibly load the voice actors on top of
+
+341
+00:17:56,000 --> 00:17:59,580
+that without crashing the whole phone?
+
+342
+00:17:59,600 --> 00:18:02,780
+You never put them in the room at the same time.
+
+343
+00:18:03,740 --> 00:18:06,840
+Gemma and Kokoro literally can't coexist in eight
+
+344
+00:18:06,860 --> 00:18:08,520
+gigabytes of memory.
+
+345
+00:18:08,540 --> 00:18:11,280
+So Android writes and saves the entire script,
+
+346
+00:18:11,300 --> 00:18:15,720
+kicks Gemma out of memory, and then loads Kokoro.
+
+347
+00:18:15,740 --> 00:18:19,980
+On the pixel 8A, a full 3 minute comedy took roughly 6
+
+348
+00:18:20,000 --> 00:18:23,640
+minutes to build, with movie export taking just over a
+
+349
+00:18:23,660 --> 00:18:24,780
+minute.
+
+350
+00:18:24,800 --> 00:18:28,740
+And magenta AI music stayed off Android version one,
+
+351
+00:18:28,760 --> 00:18:33,120
+because that band only existed in Apple's format.
+
+352
+00:18:33,140 --> 00:18:36,240
+Yet he still built custom layouts for foldable android
+
+353
+00:18:36,260 --> 00:18:39,960
+phones, half open like a laptop, or spread like a book,
+
+354
+00:18:39,980 --> 00:18:43,080
+keeping buttons safely clear of the folding hinge.
+
+355
+00:18:43,100 --> 00:18:46,620
+Though, to be candid, plenty of real world paths,
+
+356
+00:18:46,640 --> 00:18:49,800
+like iPads, non pixel phones, screen readers,
+
+357
+00:18:49,820 --> 00:18:52,920
+and incoming calls during playback, still hadn't been
+
+358
+00:18:52,940 --> 00:18:55,020
+tested on physical hardware.
+
+359
+00:18:55,040 --> 00:18:58,980
+All those gigabytes create a second headache on iPhones.
+
+360
+00:18:59,000 --> 00:19:02,400
+Because iOS locks every app into its own private sandbox,
+
+361
+00:19:02,420 --> 00:19:06,060
+three different AI apps normally force you to download the
+
+362
+00:19:06,080 --> 00:19:09,000
+same giant model three times.
+
+363
+00:19:09,020 --> 00:19:12,240
+This part is genuinely sharp systems engineering.
+
+364
+00:19:12,260 --> 00:19:15,060
+Storyster designed an open AI models folder,
+
+365
+00:19:15,080 --> 00:19:18,060
+you pick once through the files app, letting any
+
+366
+00:19:18,080 --> 00:19:22,260
+compatible app reuse the exact same downloaded model.
+
+367
+00:19:22,280 --> 00:19:25,740
+Hold on, if any app can peek inside a shared folder,
+
+368
+00:19:25,760 --> 00:19:29,640
+what stops another buggy or shady app from tampering with
+
+369
+00:19:29,660 --> 00:19:31,020
+the files?
+
+370
+00:19:31,040 --> 00:19:32,940
+Never trust a folder name.
+
+371
+00:19:32,960 --> 00:19:35,820
+Storyster checks a tamper-proof digital seal,
+
+372
+00:19:35,840 --> 00:19:39,420
+a cryptographic fingerprint on every single byte before
+
+373
+00:19:39,440 --> 00:19:40,860
+1st use.
+
+374
+00:19:40,880 --> 00:19:45,560
+If even one byte is altered, it flatly refuses the file.
+
+375
+00:19:45,680 --> 00:19:49,080
+Downloads finish safely inside private storage before
+
+376
+00:19:49,100 --> 00:19:52,620
+moving cleanly through Apple's built-in file coordinator.
+
+377
+00:19:52,640 --> 00:19:56,040
+Phone tests verified sharing and catching a tampered byte,
+
+378
+00:19:56,060 --> 00:20:00,320
+though the files picker still awaited a live human tap.
+
+379
+00:20:00,440 --> 00:20:03,600
+Let's bring in our App Store economist on the phone line
+
+380
+00:20:03,620 --> 00:20:06,180
+from his analytics desk.
+
+381
+00:20:06,200 --> 00:20:09,960
+Clever security aside, how does a normal phone owner react
+
+382
+00:20:09,980 --> 00:20:13,500
+when a free storytelling app asks for gigabytes of
+
+383
+00:20:13,520 --> 00:20:14,880
+storage?
+
+384
+00:20:14,900 --> 00:20:17,040
+Most of them hit cancel.
+
+385
+00:20:17,060 --> 00:20:19,800
+Engineers love solving duplicate storage.
+
+386
+00:20:19,820 --> 00:20:23,340
+And honestly, that shared folder idea is smart.
+
+387
+00:20:23,360 --> 00:20:26,880
+But everyday users live right at the edge of their photo
+
+388
+00:20:26,900 --> 00:20:28,560
+storage.
+
+389
+00:20:28,580 --> 00:20:33,000
+Ask a casual downloader on cellular data to clear 700
+
+390
+00:20:33,020 --> 00:20:38,460
+megabytes on iPhone or over 2.5 gigabytes on Android.
+
+391
+00:20:38,480 --> 00:20:41,640
+Half your crowd walks away before the 1st curtain ever
+
+392
+00:20:41,660 --> 00:20:43,260
+rises.
+
+393
+00:20:43,280 --> 00:20:46,200
+Stay on the line, because we'll tally the full commercial
+
+394
+00:20:46,220 --> 00:20:47,760
+bill in a moment.
+
+395
+00:20:47,780 --> 00:20:49,800
+First, the prototype works.
+
+396
+00:20:49,820 --> 00:20:52,740
+The puppets move, the ledger holds.
+
+397
+00:20:52,760 --> 00:20:57,320
+Now, let's see what happens when the code meets the law.
+
+398
+00:20:58,280 --> 00:21:02,220
+Sitting right across the desk from me is a technology and
+
+399
+00:21:02,240 --> 00:21:05,880
+intellectual property compliance attorney.
+
+400
+00:21:05,900 --> 00:21:10,080
+You audited Storyster's build, what was the very 1st thing
+
+401
+00:21:10,100 --> 00:21:12,660
+that slammed the brakes on launch?
+
+402
+00:21:12,680 --> 00:21:16,200
+William Shakespeare, the store archive script literally
+
+403
+00:21:16,220 --> 00:21:20,100
+aborts if the Shakespeare Story Bank is still inside the
+
+404
+00:21:20,120 --> 00:21:23,820
+bundle, flashing a warning that those scripts may not be
+
+405
+00:21:23,840 --> 00:21:25,140
+sold.
+
+406
+00:21:25,160 --> 00:21:27,180
+Oh, break my heart.
+
+407
+00:21:27,200 --> 00:21:30,360
+Shakespeare's been dead 400 years.
+
+408
+00:21:30,380 --> 00:21:33,900
+How on earth can an indie artist get evicted from the App
+
+409
+00:21:33,920 --> 00:21:35,700
+Store over Hamlet?
+
+410
+00:21:35,720 --> 00:21:38,040
+Shakespeare's plays are in the public domain.
+
+411
+00:21:38,060 --> 00:21:39,240
+Yes.
+
+412
+00:21:39,260 --> 00:21:42,900
+A modern edited edition is not automatically free for
+
+413
+00:21:42,920 --> 00:21:44,400
+everything.
+
+414
+00:21:44,420 --> 00:21:48,180
+Storyster bundled the Folger edition, which is licensed
+
+415
+00:21:48,200 --> 00:21:52,020
+strictly for non commercial use, so Shakespeare had to
+
+416
+00:21:52,040 --> 00:21:53,600
+come out.
+
+417
+00:21:53,660 --> 00:21:55,860
+And it wasn't just classic books.
+
+418
+00:21:55,880 --> 00:21:58,860
+Open source AI tools carry their own trip wires,
+
+419
+00:21:58,880 --> 00:22:00,480
+too, right?
+
+420
+00:22:00,500 --> 00:22:03,360
+Every single model has strings attached.
+
+421
+00:22:03,380 --> 00:22:06,480
+Draw Things' local image engine had to be ruled out
+
+422
+00:22:06,500 --> 00:22:08,280
+immediately.
+
+423
+00:22:08,300 --> 00:22:11,520
+It uses the GPL, share your code open source license,
+
+424
+00:22:11,540 --> 00:22:15,360
+and that clashes with closed App Store distribution.
+
+425
+00:22:15,380 --> 00:22:19,200
+Meanwhile, magenta, RealTime 2, carries a creative commons
+
+426
+00:22:19,220 --> 00:22:23,040
+attribution license that legally requires crediting its
+
+427
+00:22:23,060 --> 00:22:25,440
+creators inside the app.
+
+428
+00:22:25,460 --> 00:22:28,500
+To Jeffrey's credit, Storyster's about screen lists,
+
+429
+00:22:28,520 --> 00:22:32,580
+third party tools, makers, licenses, and Project Gutenberg
+
+430
+00:22:32,600 --> 00:22:35,700
+credits cleanly, and on the editorial side,
+
+431
+00:22:35,720 --> 00:22:39,480
+one beloved comic story also got pulled.
+
+432
+00:22:39,500 --> 00:22:43,560
+Pigs is pigs, the classic turn of the century comedy.
+
+433
+00:22:43,580 --> 00:22:45,660
+It had to be dropped from the store release,
+
+434
+00:22:45,680 --> 00:22:49,620
+because the unaltered text repeats an ethnic slur aloud;
+
+435
+00:22:49,640 --> 00:22:55,440
+even free vintage archives, demand real editorial eyes.
+
+436
+00:22:55,460 --> 00:22:58,860
+Those were the landmines Jeffrey caught and diffused.
+
+437
+00:22:58,880 --> 00:23:03,420
+What legal gray areas did he shrug past and ship anyway?
+
+438
+00:23:03,440 --> 00:23:06,960
+Look at mini pixel art, the tiny Sprite generator built
+
+439
+00:23:06,980 --> 00:23:09,060
+straight into the iPhone app.
+
+440
+00:23:09,080 --> 00:23:13,620
+On paper, it carries a friendly MIT open source license.
+
+441
+00:23:13,640 --> 00:23:16,440
+Dig one layer deeper, though, and its training pictures
+
+442
+00:23:16,460 --> 00:23:19,680
+came from another AI platform called Krea,
+
+443
+00:23:19,700 --> 00:23:23,940
+meaning an MIT badge on the wrapper doesn't automatically
+
+444
+00:23:23,960 --> 00:23:27,420
+clear the terms on the training images underneath?
+
+445
+00:23:27,440 --> 00:23:29,040
+Precisely.
+
+446
+00:23:29,060 --> 00:23:32,580
+Even Jeffrey's own earlier notes warned that mini pixel
+
+447
+00:23:32,600 --> 00:23:36,180
+arts license needed settling before the app could ever be
+
+448
+00:23:36,200 --> 00:23:37,320
+sold.
+
+449
+00:23:37,340 --> 00:23:40,800
+He chose to keep it in the Free Version I release anyway,
+
+450
+00:23:40,820 --> 00:23:44,520
+leaving that commercial question hanging.
+
+451
+00:23:44,540 --> 00:23:47,160
+And I couldn't help noticing the name on the marquee,
+
+452
+00:23:47,180 --> 00:23:48,120
+either.
+
+453
+00:23:48,140 --> 00:23:50,760
+In his own artist's statements, it drifts from the
+
+454
+00:23:50,780 --> 00:23:55,020
+StoryStar to StoryStir before landing on Storyster in the
+
+455
+00:23:55,040 --> 00:23:56,760
+store drafts.
+
+456
+00:23:56,780 --> 00:23:58,680
+A quick check showed no U.S.
+
+457
+00:23:58,700 --> 00:24:02,100
+App Store match for Storyster, and the draft admitted that
+
+458
+00:24:02,120 --> 00:24:04,800
+wasn't a real trademark search.
+
+459
+00:24:04,820 --> 00:24:07,920
+Solo builders skip that chore all the time.
+
+460
+00:24:07,940 --> 00:24:10,860
+right until an app takes off and a cease and desist
+
+461
+00:24:10,880 --> 00:24:12,300
+letter lands.
+
+462
+00:24:12,320 --> 00:24:14,280
+Trademark gaps are risky.
+
+463
+00:24:14,300 --> 00:24:17,640
+Training data is murky, yet neither one is the biggest
+
+464
+00:24:17,660 --> 00:24:20,820
+wall waiting in Apple's Review Queue.
+
+465
+00:24:20,840 --> 00:24:24,180
+Here's where creative freedom collides head on with modern
+
+466
+00:24:24,200 --> 00:24:25,860
+platform law.
+
+467
+00:24:25,880 --> 00:24:29,100
+In his artist statement, Jeffrey drew a simple line,
+
+468
+00:24:29,120 --> 00:24:32,760
+Letting someone write any story on their own phone,
+
+469
+00:24:32,780 --> 00:24:36,300
+he argued, is no different from editing any movie in
+
+470
+00:24:36,320 --> 00:24:37,560
+iMovie.
+
+471
+00:24:37,580 --> 00:24:40,140
+He refused to police users' imaginations,
+
+472
+00:24:40,160 --> 00:24:44,160
+so he slapped an 18 plus adults only label on storyster
+
+473
+00:24:44,180 --> 00:24:47,820
+and built a tiny block list, stopping just porn,
+
+474
+00:24:47,840 --> 00:24:50,280
+porno, and pornographic.
+
+475
+00:24:50,300 --> 00:24:54,420
+Meanwhile, it allows murder, a sexy vampire nurse and 2
+
+476
+00:24:54,440 --> 00:24:56,820
+lovers in bed, naked.
+
+477
+00:24:56,840 --> 00:24:58,320
+Be blunt with us.
+
+478
+00:24:58,340 --> 00:25:02,100
+Does that iMovie argument hold up for 5 seconds inside app
+
+479
+00:25:02,120 --> 00:25:02,940
+review?
+
+480
+00:25:02,960 --> 00:25:04,920
+Not for one second.
+
+481
+00:25:04,940 --> 00:25:09,000
+iMovie edits footage, a human already shot.
+
+482
+00:25:09,020 --> 00:25:12,840
+Generative AI synthesizes brand new depictions on demand,
+
+483
+00:25:12,860 --> 00:25:16,800
+and Apple slammed that door shut on October 16,
+
+484
+00:25:16,820 --> 00:25:18,120
+2026.
+
+485
+00:25:18,140 --> 00:25:21,480
+That day, Apple updated its user generated content rules
+
+486
+00:25:21,500 --> 00:25:25,440
+to pull AI creation app's straight under full moderation
+
+487
+00:25:25,460 --> 00:25:26,880
+mandates.
+
+488
+00:25:26,900 --> 00:25:30,420
+The trigger was the surge in nonconsensual intimate
+
+489
+00:25:30,440 --> 00:25:30,960
+imagery.
+
+490
+00:25:30,980 --> 00:25:34,560
+An 18 plus badge is not a hall pass.
+
+491
+00:25:34,580 --> 00:25:37,380
+Apps must proactively filter objectionable material,
+
+492
+00:25:37,400 --> 00:25:41,040
+provide built in reporting tools and let users block
+
+493
+00:25:41,060 --> 00:25:53,240
+abuse.
+
+494
+00:25:42,100 --> 00:25:52,600
+[Podcast paused. Not settled: Apple's rule names AI content creation apps, but does not say how it fits an app with one user and no network.]
+
+495
+00:25:53,260 --> 00:25:56,000
+A one word porn filter doesn't even come close,
+
+496
+00:25:56,020 --> 00:26:00,200
+and this wasn't just polite guidance gathering dust in a
+
+497
+00:26:00,220 --> 00:26:01,280
+handbook?
+
+498
+00:26:01,300 --> 00:26:02,540
+Hardly.
+
+499
+00:26:02,560 --> 00:26:04,640
+Apple doesn't publish rejection totals,
+
+500
+00:26:04,660 --> 00:26:08,420
+so industry analysts track submission data.
+
+501
+00:26:08,440 --> 00:26:11,720
+Their models estimate AI app rejections under those
+
+502
+00:26:11,740 --> 00:26:28,080
+moderation rules surged 340 percent in October 2026 alone.
+
+503
+00:26:17,900 --> 00:26:27,400
+[Podcast paused. Erratum 4: Apple does publish rejection totals, once a year: 2,093,244 in 2025. We found no source for the 340 percent.]
+
+504
+00:26:28,100 --> 00:26:30,060
+There's a steeper trap.
+
+505
+00:26:30,080 --> 00:26:33,540
+If an app hides undocumented features that only surface
+
+506
+00:26:33,560 --> 00:26:37,440
+after review, Apple warns you don't just lose the app,
+
+507
+00:26:37,460 --> 00:26:42,560
+you risk losing your entire Apple developer account.
+
+508
+00:26:43,820 --> 00:26:45,720
+Let that sink in for a moment.
+
+509
+00:26:45,740 --> 00:26:49,380
+Still, Storyster runs completely offline on the user's own
+
+510
+00:26:49,400 --> 00:26:50,700
+device.
+
+511
+00:26:50,720 --> 00:26:55,020
+Does running locally buy Jeffrey any legal relief at all?
+
+512
+00:26:55,040 --> 00:26:57,180
+In one specific place, yes.
+
+513
+00:26:57,200 --> 00:27:00,540
+Apple requires explicit user permission before sending
+
+514
+00:27:00,560 --> 00:27:04,440
+personal data to third party cloud AI servers.
+
+515
+00:27:04,460 --> 00:27:06,600
+Because Storyster runs locally on the phone,
+
+516
+00:27:06,620 --> 00:27:11,280
+it sidesteps that cloud data sharing rule completely.
+
+517
+00:27:11,300 --> 00:27:15,360
+Privacy, however, doesn't exempt you from moderation.
+
+518
+00:27:15,380 --> 00:27:18,960
+Google Play requires AI content reporting directly inside
+
+519
+00:27:18,980 --> 00:27:22,860
+the app without kicking users out to email.
+
+520
+00:27:22,880 --> 00:27:27,180
+Storyster's original email only link was a clear hazard.
+
+521
+00:27:27,200 --> 00:27:30,960
+To his credit, Jeffrey patched that on Android.
+
+522
+00:27:30,980 --> 00:27:34,320
+He added an in-app report page that submits straight to a
+
+523
+00:27:34,340 --> 00:27:35,640
+Google form.
+
+524
+00:27:35,660 --> 00:27:39,480
+He also updated the privacy policy, so users know what
+
+525
+00:27:39,500 --> 00:27:41,640
+details a report sends.
+
+526
+00:27:41,660 --> 00:27:44,100
+Good fix, yet not the whole battle.
+
+527
+00:27:44,120 --> 00:27:47,400
+Google Play prohibits sexual content made to gratify even
+
+528
+00:27:47,420 --> 00:27:51,360
+inside 18 plus apps so that minimal porn filter could
+
+529
+00:27:51,380 --> 00:27:52,980
+still raise flags.
+
+530
+00:27:53,000 --> 00:27:56,100
+And in the United States, there's a regulator sitting
+
+531
+00:27:56,120 --> 00:27:58,260
+above both stores.
+
+532
+00:27:58,280 --> 00:28:00,480
+The Federal Trade Commission.
+
+533
+00:28:00,500 --> 00:28:03,900
+Why would a tiny, free indie app ever have to think about
+
+534
+00:28:03,920 --> 00:28:06,000
+the FTC?
+
+535
+00:28:06,020 --> 00:28:09,300
+Because the FTC's enforcement action against the messaging
+
+536
+00:28:09,320 --> 00:28:12,960
+app, NGL labs, drew a bright line.
+
+537
+00:28:12,980 --> 00:28:15,960
+Whenever a developer makes claims about AI content
+
+538
+00:28:15,980 --> 00:28:20,100
+moderation, regulators treat those promises as testable
+
+539
+00:28:20,120 --> 00:28:21,420
+facts.
+
+540
+00:28:21,440 --> 00:28:24,240
+That's why safety architects default to holding back
+
+541
+00:28:24,260 --> 00:28:27,360
+uncertain high risk content until it's cleared,
+
+542
+00:28:27,380 --> 00:28:31,740
+logging every decision, and offering real human appeals.
+
+543
+00:28:31,760 --> 00:28:34,160
+You never shrug and hope.
+
+544
+00:28:36,980 --> 00:28:40,260
+Let me step in for the artists for one minute.
+
+545
+00:28:40,280 --> 00:28:54,120
+Everything our attorney just laid out is legally airtight.
+
+546
+00:28:44,800 --> 00:28:53,300
+[Podcast paused. Erratum 5: An AI voice plays the lawyer. The rules are real; both store reviews are still open.]
+
+547
+00:28:54,140 --> 00:28:57,900
+Yet if we stop there, we miss why someone like Jeffrey
+
+548
+00:28:57,920 --> 00:29:00,960
+recoils so hard from policing prompts.
+
+549
+00:29:00,980 --> 00:29:03,360
+It isn't just solo builder stubbornness,
+
+550
+00:29:03,380 --> 00:29:04,560
+is it?
+
+551
+00:29:04,580 --> 00:29:06,120
+Not at all.
+
+552
+00:29:06,140 --> 00:29:10,740
+In 2025, a University of Chicago study examined 14 major
+
+553
+00:29:10,760 --> 00:29:15,240
+AI platforms, and over 1,000 Reddit threads on content
+
+554
+00:29:15,260 --> 00:29:16,940
+moderation.
+
+555
+00:29:17,060 --> 00:29:20,880
+The platforms caught obvious scams and explicit imagery,
+
+556
+00:29:20,900 --> 00:29:22,920
+reliably enough.
+
+557
+00:29:22,940 --> 00:29:26,160
+Yet fiction writers and artists constantly got blocked
+
+558
+00:29:26,180 --> 00:29:30,480
+over historical tragedy, or fantasy sword fights.
+
+559
+00:29:30,500 --> 00:29:34,080
+One exhausted user told researchers, I just find myself
+
+560
+00:29:34,100 --> 00:29:37,020
+afraid of triggering arbitrary warnings,
+
+561
+00:29:37,040 --> 00:29:39,360
+and then just not using it.
+
+562
+00:29:39,380 --> 00:29:42,480
+You hear that, quote, and suddenly, Jeffrey's resistance
+
+563
+00:29:42,500 --> 00:29:45,060
+makes total human sense.
+
+564
+00:29:45,080 --> 00:29:47,340
+Nobody wants to write a murder mystery,
+
+565
+00:29:47,360 --> 00:29:51,540
+or a Gothic ghost play, while walking on eggshells around
+
+566
+00:29:51,560 --> 00:30:12,120
+an invisible hall monitor.
+
+567
+00:29:53,900 --> 00:30:11,400
+[Podcast paused. Note: why people look for unfiltered models, what adults pay for on the web, and the author's view that the line is consent.]
+
+568
+00:30:12,140 --> 00:30:15,480
+Most tools bury their rules inside dense legal mazes,
+
+569
+00:30:15,500 --> 00:30:19,380
+and never explain how to appeal a false block.
+
+570
+00:30:19,400 --> 00:30:22,380
+European digital rights researchers warn that mandatory
+
+571
+00:30:22,400 --> 00:30:25,980
+filters drive over censorship whenever human oversight
+
+572
+00:30:26,000 --> 00:30:27,360
+disappears.
+
+573
+00:30:27,380 --> 00:30:30,840
+So the real answer is neither zero guardrails nor silent
+
+574
+00:30:30,860 --> 00:30:32,100
+censorship.
+
+575
+00:30:32,120 --> 00:30:35,160
+The Chicago researchers urged plain, transparent rules,
+
+576
+00:30:35,180 --> 00:30:39,180
+soft warnings where appropriate, and real appeal paths
+
+577
+00:30:39,200 --> 00:30:43,160
+that treat users like grown up collaborators.
+
+578
+00:30:46,460 --> 00:30:50,760
+Music out, and back to our economist, waiting patiently on
+
+579
+00:30:50,780 --> 00:30:52,680
+the telephone line.
+
+580
+00:30:52,700 --> 00:30:55,980
+Suppose Storyster does sail past both review teams with
+
+581
+00:30:56,000 --> 00:30:58,620
+that 18 plus rating intact.
+
+582
+00:30:58,640 --> 00:31:01,980
+Start with what Jeffrey got economically right.
+
+583
+00:31:02,000 --> 00:31:05,400
+Running every model on the user's phone is a brilliant
+
+584
+00:31:05,420 --> 00:31:07,140
+cost structure.
+
+585
+00:31:07,160 --> 00:31:10,980
+Most AI apps bleed money on cloud server bills every time
+
+586
+00:31:11,000 --> 00:31:13,200
+someone clicks generate.
+
+587
+00:31:13,220 --> 00:31:16,860
+Storyster has 0 cloud cost, so Jeffrey could list it
+
+588
+00:31:16,880 --> 00:31:21,420
+totally free with no sign in and no in-app purchases.
+
+589
+00:31:21,440 --> 00:31:24,780
+Free app, 0 server bills, no account wall.
+
+590
+00:31:24,800 --> 00:31:27,780
+Now hand us the hidden invoice for checking that 18 plus
+
+591
+00:31:27,800 --> 00:31:29,040
+box.
+
+592
+00:31:29,060 --> 00:31:32,520
+Storyster took Apple's 18 plus rating purely because it
+
+593
+00:31:32,540 --> 00:31:34,980
+doesn't filter story prompts.
+
+594
+00:31:35,000 --> 00:31:37,620
+Apple doesn't publish raw conversion numbers,
+
+595
+00:31:37,640 --> 00:31:40,860
+so we look at industry funnel modeling built for the
+
+596
+00:31:40,880 --> 00:31:42,600
+mature tier.
+
+597
+00:31:42,620 --> 00:31:46,320
+Even as an estimate, the drop is brutal.
+
+598
+00:31:46,340 --> 00:31:50,460
+Out of 10 potential listeners, only about 3 survive an 18
+
+599
+00:31:50,480 --> 00:31:52,140
+plus badge.
+
+600
+00:31:52,160 --> 00:31:55,020
+Family sharing and parental controls hide you from
+
+601
+00:31:55,040 --> 00:31:58,560
+households, search ad restrictions shrink your reach,
+
+602
+00:31:58,580 --> 00:32:02,880
+and a stark mature badge next to the get button scares off
+
+603
+00:32:02,900 --> 00:32:06,060
+casual browsers while shutting you out of editorial
+
+604
+00:32:06,080 --> 00:32:15,700
+features.
+
+605
+00:32:07,300 --> 00:32:14,800
+[Podcast paused. Erratum 6: No source for seven in ten. Another video from the same notebook says 38 percent.]
+
+606
+00:32:15,940 --> 00:32:19,160
+Seven out of 10 potential listeners gone before anyone
+
+607
+00:32:19,180 --> 00:32:22,280
+ever hears a single detective play.
+
+608
+00:32:22,300 --> 00:32:26,780
+All for a rating chosen to avoid building real filters.
+
+609
+00:32:26,800 --> 00:32:30,920
+And over on Google Play, the friction keeps stacking.
+
+610
+00:32:30,940 --> 00:32:31,580
+Right.
+
+611
+00:32:31,600 --> 00:32:35,120
+On Android, the base app is tidy until you want to write
+
+612
+00:32:35,140 --> 00:32:37,340
+an original play.
+
+613
+00:32:37,360 --> 00:32:41,000
+That triggers the 2.6 gigabyte Gemma download,
+
+614
+00:32:41,020 --> 00:32:45,140
+and you need an 8 gigabyte phone just to run it.
+
+615
+00:32:45,160 --> 00:32:48,380
+And even though Jeffrey already had another app live on
+
+616
+00:32:48,400 --> 00:32:52,220
+Google Play, submitting Storyster still triggered Google's
+
+617
+00:32:52,240 --> 00:32:54,200
+mandatory closed test.
+
+618
+00:32:54,220 --> 00:32:57,440
+You have to keep 12 active testers running it for 14
+
+619
+00:32:57,460 --> 00:33:00,980
+consecutive days before you can even apply for public
+
+620
+00:33:01,000 --> 00:33:05,060
+launch, plus setting up signing keys and working through
+
+621
+00:33:05,080 --> 00:33:07,700
+every store declaration.
+
+622
+00:33:07,720 --> 00:33:11,540
+Distribution rules act like an economic sieve long after
+
+623
+00:33:11,560 --> 00:33:14,240
+your final line of code compiles.
+
+624
+00:33:14,260 --> 00:33:17,300
+We've put Jeffrey's 2 day pocket studio through heat,
+
+625
+00:33:17,320 --> 00:33:21,080
+memory ceilings, copyright evictions, moderation law,
+
+626
+00:33:21,100 --> 00:33:22,340
+and cold store math.
+
+627
+00:33:22,360 --> 00:33:25,760
+Now step back and look at what this wild sprint actually
+
+628
+00:33:25,780 --> 00:33:27,760
+proved.
+
+629
+00:33:30,220 --> 00:33:33,140
+Look at the scoreboard on December 26,
+
+630
+00:33:33,160 --> 00:33:35,180
+2026.
+
+631
+00:33:35,200 --> 00:33:38,120
+Starting from a desktop workflow that couldn't clear an
+
+632
+00:33:38,140 --> 00:33:42,500
+automated flag, one solo filmmaker built a working offline
+
+633
+00:33:42,520 --> 00:33:46,220
+iPhone radio studio in roughly 2 days.
+
+634
+00:33:46,240 --> 00:33:49,040
+That very day, Storyster wrote, performed,
+
+635
+00:33:49,060 --> 00:33:53,300
+drew, and exported a three-minute comedy on an M6 Mac mini
+
+636
+00:33:53,320 --> 00:33:56,000
+in 52 seconds flat.
+
+637
+00:33:56,020 --> 00:34:00,200
+By evening, iOS build 3 was waiting for review at Apple,
+
+638
+00:34:00,220 --> 00:34:04,520
+while Android's foldable build entered closed testing.
+
+639
+00:34:04,540 --> 00:34:07,280
+Both store verdicts are still pending.
+
+640
+00:34:07,300 --> 00:34:10,220
+Nothing erased the real world along the way.
+
+641
+00:34:10,240 --> 00:34:13,460
+Hot-phone builds still stretch runs past three minutes.
+
+642
+00:34:13,480 --> 00:34:16,580
+Shakespeare stayed out of the bundle, and skipping story
+
+643
+00:34:16,600 --> 00:34:19,760
+filters carried a steep audience cost.
+
+644
+00:34:19,780 --> 00:34:22,040
+Yet look at one quiet screen, Jeffrey,
+
+645
+00:34:22,060 --> 00:34:23,300
+tucked inside the app.
+
+646
+00:34:23,320 --> 00:34:27,260
+It's called AI Inside, and it openly displays every local
+
+647
+00:34:27,280 --> 00:34:29,960
+model's real name, job, and file size,
+
+648
+00:34:29,980 --> 00:34:34,100
+without even meaning to, he turned a pocket radio theater
+
+649
+00:34:34,120 --> 00:34:38,360
+into a hands on classroom, where curious people can swap
+
+650
+00:34:38,380 --> 00:34:43,180
+local models and hear how different AIs actually think.
+
+651
+00:34:43,540 --> 00:34:47,540
+Honestly, if a tiny pocket computer occasionally asks for
+
+652
+00:34:47,560 --> 00:34:51,620
+a purple idea while teaching a new generation how voices
+
+653
+00:34:51,640 --> 00:34:54,320
+and silence paint a world in the dark,
+
+654
+00:34:54,340 --> 00:34:57,860
+I say, leave the studio light on.
+
+655
+00:34:57,880 --> 00:35:01,940
+AI can rocket a wild solo idea into a working prototype
+
+656
+00:35:01,960 --> 00:35:05,900
+overnight, yet shipping a real app still belongs to human
+
+657
+00:35:05,920 --> 00:35:07,580
+discipline.
+
+658
+00:35:07,600 --> 00:35:10,820
+Try a local model on your own desk, build something
+
+659
+00:35:10,840 --> 00:35:15,340
+gloriously weird, and thank you for listening.
