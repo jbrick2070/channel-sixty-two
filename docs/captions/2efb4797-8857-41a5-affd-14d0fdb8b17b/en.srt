@@ -1,0 +1,2325 @@
+1
+00:00:03,220 --> 00:00:07,180
+Picture yourself on a packed
+dance floor just past midnight.
+
+2
+00:00:07,180 --> 00:00:12,340
+The bass shakes your shoes and behind
+the booth huge glowing screens pulse
+
+3
+00:00:12,340 --> 00:00:15,120
+in lockstep with every kick drum.
+
+4
+00:00:15,120 --> 00:00:20,100
+Most people figure those visuals are
+just a pre-recorded movie on a loop.
+
+5
+00:00:20,100 --> 00:00:24,560
+Actually, someone in the room
+is playing those pictures live.
+
+6
+00:00:24,560 --> 00:00:27,760
+And that brings us to a wild puzzle.
+
+7
+00:00:27,760 --> 00:00:32,800
+How does one hobbyist who isn't even
+a programmer build a free live club
+
+8
+00:00:32,800 --> 00:00:35,060
+tool driven by real science?
+
+9
+00:00:35,060 --> 00:00:39,580
+Across the table from me is a live
+visuals and creative technology
+
+10
+00:00:39,580 --> 00:00:43,780
+specialist who knows club
+visual booths inside out.
+
+11
+00:00:43,780 --> 00:00:46,460
+Set the scene for a total newcomer.
+
+12
+00:00:46,460 --> 00:00:48,380
+Who is running those screens?
+
+13
+00:00:48,380 --> 00:00:51,900
+Well, that performer is a
+VJ, short for video jockey.
+
+14
+00:00:51,900 --> 00:00:57,520
+Just like a DJ mixes records in real
+time, a VJ triggers and blends video
+
+15
+00:00:57,520 --> 00:00:59,460
+clips in time with the music.
+
+16
+00:00:59,460 --> 00:01:04,620
+A huge share of those club and concert
+rigs run software called Resolume.
+
+17
+00:01:04,620 --> 00:01:08,040
+It comes in two versions,
+Avenue and Arena.
+
+18
+00:01:08,040 --> 00:01:12,060
+And the free tool we're
+exploring is called 3Dster,
+
+19
+00:01:12,320 --> 00:01:14,060
+written with a capital D.
+
+20
+00:01:14,060 --> 00:01:18,420
+It runs right inside Resolume,
+though it isn't an official Resolume
+
+21
+00:01:18,420 --> 00:01:19,620
+product.
+
+22
+00:01:23,720 --> 00:01:28,340
+Hold on for a second, because we
+promised total newcomers no mystery
+
+23
+00:01:28,340 --> 00:01:32,160
+jargon, people keep
+calling 3Dster a plugin.
+
+24
+00:01:32,160 --> 00:01:36,000
+What does a plugin actually
+mean in everyday life?
+
+25
+00:01:36,000 --> 00:01:40,440
+Picture Resolume as your main kitchen
+mixer, and a plugin is a fresh
+
+26
+00:01:40,440 --> 00:01:42,720
+attachment you click right onto the front.
+
+27
+00:01:42,720 --> 00:01:47,420
+It's a small program that adds new
+features inside a larger host program.
+
+28
+00:01:47,420 --> 00:01:52,880
+Right, an attachment. Yeah, so you do
+need Resolume to run 3Dster during a
+
+29
+00:01:52,880 --> 00:01:57,980
+live show. It works on modern Windows
+and Mac computers running Resolume
+
+30
+00:01:57,980 --> 00:02:03,580
+Avenue or Arena. To keep things
+fair, the maker has tested it inside
+
+31
+00:02:03,580 --> 00:02:06,060
+Avenue, not yet in Arena.
+
+32
+00:02:06,060 --> 00:02:10,260
+They also haven't tested it on
+an older Intel processor Mac.
+
+33
+00:02:10,260 --> 00:02:15,080
+And 3Dster is neither the first nor
+the only 3D plugin for Resolume.
+
+34
+00:02:15,080 --> 00:02:20,100
+Paid and free third-party plugins were
+already out there doing solid work.
+
+35
+00:02:20,100 --> 00:02:26,260
+So, if other tools already existed,
+why did one anonymous hobbyist decide
+
+36
+00:02:26,260 --> 00:02:29,340
+to spend their own time
+building a brand new one?
+
+37
+00:02:29,340 --> 00:02:32,820
+In the written artist statement
+that ships with the project,
+
+38
+00:02:32,820 --> 00:02:36,580
+the maker opens with one
+disarmingly plain line.
+
+39
+00:02:36,580 --> 00:02:39,780
+I make video art as a hobby.
+
+40
+00:02:39,780 --> 00:02:42,440
+Just a hobbyist tinkering after hours?
+
+41
+00:02:42,440 --> 00:02:47,000
+Then they picked up Resolume and
+noticed it didn't seem to have an easy
+
+42
+00:02:47,000 --> 00:02:51,620
+built-in way to bring 3D objects
+in without buying paid add-ons.
+
+43
+00:02:51,620 --> 00:02:54,720
+Right. And that's where the past
+year of their life came in.
+
+44
+00:02:54,720 --> 00:02:59,100
+They'd spent a whole year practicing
+what people call vibe coding.
+
+45
+00:02:59,100 --> 00:03:04,260
+Basically, you describe what you want
+to an AI tool in plain language,
+
+46
+00:03:04,260 --> 00:03:07,140
+test what it builds,
+and steer it together.
+
+47
+00:03:07,140 --> 00:03:11,260
+So they thought, why not build a
+free plugin for the whole community?
+
+48
+00:03:11,260 --> 00:03:15,940
+Okay. 3Dster costs nothing
+and asks for zero signup.
+
+49
+00:03:15,940 --> 00:03:20,500
+It's released with all its open
+source code for both Windows and Mac.
+
+50
+00:03:20,500 --> 00:03:24,700
+And it wasn't just about spinning
+shiny shapes on a club screen.
+
+51
+00:03:24,700 --> 00:03:29,720
+In that same artist statement, the maker
+explains the deeper obsession they
+
+52
+00:03:29,720 --> 00:03:31,200
+wanted to tuck inside.
+
+53
+00:03:31,200 --> 00:03:35,980
+I also wanted to put in shaders
+that represent my interests.
+
+54
+00:03:35,980 --> 00:03:39,400
+Video art, science, nature and physics.
+
+55
+00:03:39,400 --> 00:03:44,780
+Quick note for anyone new to that
+word shaders, those are tiny live
+
+56
+00:03:44,780 --> 00:03:49,100
+programs running on your graphics card
+that paint moving pictures in real
+
+57
+00:03:49,100 --> 00:03:52,520
+time. And we're going to
+unpack them in a minute.
+
+58
+00:03:52,520 --> 00:03:55,300
+First though, let's crack open the box.
+
+59
+00:03:55,300 --> 00:04:00,640
+Once a VJ loads 3Dster inside
+Resolume, what actually lands on the
+
+60
+00:04:00,640 --> 00:04:01,840
+screen?
+
+61
+00:04:06,560 --> 00:04:11,260
+Honestly, the first neat surprise is
+that you get two separate plugins in
+
+62
+00:04:11,260 --> 00:04:14,780
+the package. VJs work in
+two really different ways,
+
+63
+00:04:14,780 --> 00:04:18,560
+so the main 3Dster
+plugin acts as a source.
+
+64
+00:04:18,560 --> 00:04:23,840
+Drop it onto an empty slot in Resolume,
+and a standalone 3D model appears
+
+65
+00:04:23,840 --> 00:04:25,360
+right out of thin air.
+
+66
+00:04:25,360 --> 00:04:30,760
+Then there's its sibling, 3Dster
+FX, which works as an effect.
+
+67
+00:04:30,940 --> 00:04:34,620
+Wait, how does a 3D object
+work as a video effect?
+
+68
+00:04:34,620 --> 00:04:39,240
+Does it just float in front of my
+clip like a sticker on a window?
+
+69
+00:04:39,240 --> 00:04:41,620
+Oh, way better than a flat sticker.
+
+70
+00:04:41,620 --> 00:04:46,900
+In FX mode, it places the 3D object
+right in front of whatever live video
+
+71
+00:04:46,900 --> 00:04:51,640
+clip is playing, and that footage
+actually interacts with the surface.
+
+72
+00:04:51,640 --> 00:04:56,480
+If the model is shiny metal, your
+live club video mirrors across every
+
+73
+00:04:56,480 --> 00:05:01,140
+curve. Flip it to glass and the video
+behind it bends right through the
+
+74
+00:05:01,140 --> 00:05:04,000
+shape like a thick crystal lens.
+
+75
+00:05:04,020 --> 00:05:08,540
+Okay, I can already see that warping
+a stage backdrop in real time.
+
+76
+00:05:08,540 --> 00:05:12,500
+Now suppose I've never sculpted
+a 3D object in my life.
+
+77
+00:05:12,500 --> 00:05:15,060
+What's sitting inside
+the box ready to play?
+
+78
+00:05:15,060 --> 00:05:19,880
+You start with 38 built-in models
+and the mix has real personality.
+
+79
+00:05:19,880 --> 00:05:23,820
+You've got studio and stage
+classics like a vintage microphone,
+
+80
+00:05:23,820 --> 00:05:27,800
+a turntable, an old television
+set, and a brass trumpet.
+
+81
+00:05:27,800 --> 00:05:32,420
+Right alongside those sit an
+astronaut, a fox, and even a spider.
+
+82
+00:05:32,420 --> 00:05:36,400
+Plus five real NASA
+spacecraft, including Voyager,
+
+83
+00:05:36,400 --> 00:05:39,240
+a lunar module, and a Mars rover.
+
+84
+00:05:39,240 --> 00:05:43,940
+Those spacecraft come straight
+from NASA's free 3D model library,
+
+85
+00:05:43,940 --> 00:05:47,920
+though of course NASA has no affiliation
+with 3Dster and doesn't endorse
+
+86
+00:05:47,920 --> 00:05:53,760
+it. Hmm, a Mars rover sharing a folder
+with a spider and a vinyl deck?
+
+87
+00:05:53,760 --> 00:05:58,200
+What if a club or a band wants their
+own logo spinning over the crowd
+
+88
+00:05:58,200 --> 00:06:01,820
+instead? You can drop your
+own 3D files right in.
+
+89
+00:06:01,820 --> 00:06:06,240
+It opens all the standard formats you'll
+find online or export from design
+
+90
+00:06:06,240 --> 00:06:09,460
+tools like OBJ or GLB files.
+
+91
+00:06:09,460 --> 00:06:13,480
+So your band's mascot, a 3D
+scan of your coffee mug,
+
+92
+00:06:13,480 --> 00:06:16,680
+or a sculpture you downloaded
+can go straight on screen.
+
+93
+00:06:16,680 --> 00:06:20,720
+And if you don't want to tweak
+lights and angles from scratch,
+
+94
+00:06:20,720 --> 00:06:24,740
+76 pre-made scenes give you a
+finished look, lighting setup,
+
+95
+00:06:24,740 --> 00:06:27,060
+and motion in a single press.
+
+96
+00:06:27,060 --> 00:06:32,400
+Okay, 76 one-press scenes gets a
+newcomer out of the gate fast.
+
+97
+00:06:32,400 --> 00:06:36,340
+Once you pick a model though, how
+do you stop that one astronaut from
+
+98
+00:06:36,340 --> 00:06:38,920
+looking the same 10 minutes into a set?
+
+99
+00:06:38,920 --> 00:06:42,880
+With one click, you can swap the
+entire physical material it's made of.
+
+100
+00:06:42,880 --> 00:06:47,400
+There are 11 built-in looks, from
+matte tactile surfaces like clay and
+
+101
+00:06:47,400 --> 00:06:51,300
+pearl to shiny metals like
+chrome, gold, and clear glass.
+
+102
+00:06:51,300 --> 00:06:54,680
+Or you can go totally graphic
+with glowing holograms,
+
+103
+00:06:54,680 --> 00:06:59,360
+architectural blueprints, wireframes,
+or constellations of floating points.
+
+104
+00:06:59,360 --> 00:07:03,780
+One tap transforms a polished chrome
+astronaut into a translucent blueprint
+
+105
+00:07:03,780 --> 00:07:07,600
+mid-song. That's already a lot
+of mileage out of one model.
+
+106
+00:07:07,600 --> 00:07:12,320
+Can you also wrap moving patterns
+straight onto those surfaces instead of
+
+107
+00:07:12,320 --> 00:07:14,440
+just solid gold or glass?
+
+108
+00:07:14,440 --> 00:07:19,080
+Yeah, and this is where the artist's
+science streak really starts to shine.
+
+109
+00:07:19,080 --> 00:07:23,260
+12 skins project living patterns pulled
+straight from physics right onto a
+
+110
+00:07:23,260 --> 00:07:26,900
+model surface. My favorite
+is the Chladni figure.
+
+111
+00:07:26,900 --> 00:07:31,360
+If you've ever seen fine sand
+sprinkled on a vibrating metal plate,
+
+112
+00:07:31,360 --> 00:07:36,100
+the sound waves shove the grains into
+crisp, symmetrical geometric webs.
+
+113
+00:07:36,100 --> 00:07:39,820
+Where the plate shakes hard,
+the sand bounces away.
+
+114
+00:07:39,820 --> 00:07:44,620
+Where the plate stays still, the
+grains settle into glowing ridges.
+
+115
+00:07:44,640 --> 00:07:48,760
+3Dster wraps that living Chladni sand
+pattern straight across the curved
+
+116
+00:07:48,760 --> 00:07:51,920
+metal mesh of a vintage 3D microphone.
+
+117
+00:07:52,440 --> 00:07:56,400
+Vibrating sand webs rippling
+across a giant glowing microphone.
+
+118
+00:07:56,400 --> 00:08:01,360
+That already looks wild standing still,
+so when a massive bassline drops,
+
+119
+00:08:01,360 --> 00:08:05,880
+how do you make all of this
+actually move to the music?
+
+120
+00:08:09,100 --> 00:08:12,040
+Because here is my
+nightmare as a beginner.
+
+121
+00:08:12,040 --> 00:08:17,000
+The DJ speeds up a track and suddenly
+I'm frantically tapping a spacebar
+
+122
+00:08:17,000 --> 00:08:22,420
+trying to type in the new tempo while
+my visuals drift completely offbeat.
+
+123
+00:08:22,960 --> 00:08:25,860
+Every VJ has had that exact panic.
+
+124
+00:08:26,040 --> 00:08:29,120
+3Dster skips manual
+tempo typing completely.
+
+125
+00:08:29,120 --> 00:08:31,740
+It listens straight to the
+live audio frequencies,
+
+126
+00:08:31,740 --> 00:08:36,320
+tracking the low bass, the mids,
+the crisp highs or the whole mix.
+
+127
+00:08:36,320 --> 00:08:41,160
+You can feed sound in from an external
+line straight off the club mixer or
+
+128
+00:08:41,160 --> 00:08:44,880
+pull audio from clips already
+playing inside Resolume.
+
+129
+00:08:44,880 --> 00:08:49,140
+As soon as the sound hits, the
+plugin responds automatically.
+
+130
+00:08:49,440 --> 00:08:53,980
+So the bass isn't just making an
+object bounce up and down like a
+
+131
+00:08:53,980 --> 00:08:58,220
+screensaver, you actually get
+characters who dance on the beat?
+
+132
+00:08:58,220 --> 00:09:00,280
+Yes, six built-in dancers.
+
+133
+00:09:00,280 --> 00:09:05,660
+You've got a robot, an alien, a fox, a
+moth, an astronaut and a wild waving
+
+134
+00:09:05,660 --> 00:09:10,140
+tentacle. Picture five gleaming
+white robots lining up across a dark
+
+135
+00:09:10,140 --> 00:09:14,640
+reflective stage floor. Instead of
+waiting for you to tap a button,
+
+136
+00:09:14,640 --> 00:09:17,980
+those dancers listen to the
+last 10 hits they heard.
+
+137
+00:09:17,980 --> 00:09:22,720
+They figure out where the beat lives
+and plant their steps right on it.
+
+138
+00:09:23,120 --> 00:09:27,540
+Wait, did the maker put on a motion
+capture suit in their living room to
+
+139
+00:09:27,540 --> 00:09:30,600
+record a dancing fox and a moth?
+
+140
+00:09:30,740 --> 00:09:34,240
+No living room spandex suit, I promise.
+
+141
+00:09:34,620 --> 00:09:39,620
+All six character dances were written
+by hand specifically for 3Dster,
+
+142
+00:09:39,620 --> 00:09:45,200
+with zero motion capture, so every limb
+swings cleanly with the live beat.
+
+143
+00:09:48,440 --> 00:09:52,980
+You just pictured five robots on stage,
+which makes me wonder how big this
+
+144
+00:09:52,980 --> 00:09:57,340
+scales. If I import one single
+band logo or one astronaut,
+
+145
+00:09:57,340 --> 00:10:01,220
+Can it actually fill a
+massive festival LED wall?
+
+146
+00:10:01,220 --> 00:10:06,440
+Easily. You can multiply any single
+model into up to 40 copies at once and
+
+147
+00:10:06,440 --> 00:10:08,220
+snap them into formations.
+
+148
+00:10:08,220 --> 00:10:11,780
+Put them in a tight ring, a
+straight row, a deep tunnel,
+
+149
+00:10:11,780 --> 00:10:13,500
+or a swirling swarm.
+
+150
+00:10:13,500 --> 00:10:18,100
+And on top of multiplying objects,
+you've got 7 live deformation effects
+
+151
+00:10:18,100 --> 00:10:21,060
+that reshape a model
+while the track plays.
+
+152
+00:10:21,060 --> 00:10:25,360
+You can twist and ripple it like
+rubber, or split and explode it into
+
+153
+00:10:25,360 --> 00:10:31,080
+floating shards. So one quiet vinyl
+turntable turns into a tunnel of 40
+
+154
+00:10:31,080 --> 00:10:35,640
+turntables, twisting and bursting into
+shards right when the snare hits.
+
+155
+00:10:35,640 --> 00:10:39,500
+Exactly. You tie those deformations
+straight to the live frequencies,
+
+156
+00:10:39,500 --> 00:10:43,800
+and suddenly one simple static model
+becomes a whole evolving stage
+
+157
+00:10:43,800 --> 00:10:45,560
+sculpture that breathes with the room.
+
+158
+00:10:45,560 --> 00:10:49,800
+Okay, if I'm twisting 40
+turntables in a dark club,
+
+159
+00:10:49,800 --> 00:10:52,620
+am I stuck clicking a tiny trackpad?
+
+160
+00:10:52,620 --> 00:10:57,080
+Or do newcomers have to buy one of
+those glowing button grids I always see
+
+161
+00:10:57,080 --> 00:11:00,200
+in VJ booths? Haha, not at all.
+
+162
+00:11:00,200 --> 00:11:04,060
+Your regular laptop, keyboard and
+mouse are plenty to get rolling.
+
+163
+00:11:04,060 --> 00:11:08,080
+That said, if you do love grabbing
+physical knobs in the dark,
+
+164
+00:11:08,080 --> 00:11:11,620
+there's an optional free add-on
+called the 3Dster Plus Pack.
+
+165
+00:11:11,620 --> 00:11:18,200
+It's built around a classic VJ
+controller called the Akai APC40 mkII.
+
+166
+00:11:18,200 --> 00:11:23,460
+You get a ready-made Resolume Avenue
+show with 28 decks and over 200
+
+167
+00:11:23,460 --> 00:11:26,500
+scenes, covering every shader and model.
+
+168
+00:11:26,500 --> 00:11:31,900
+Every pad, button, knob and fader already
+has a visual job right out of the
+
+169
+00:11:31,900 --> 00:11:34,700
+installer, so you just plug in and play.
+
+170
+00:11:34,700 --> 00:11:39,680
+There's one more detail in this toolkit
+that honestly surprised me in the
+
+171
+00:11:39,680 --> 00:11:45,020
+best way. Club visuals can turn
+into blinding strobes fast,
+
+172
+00:11:45,020 --> 00:11:49,820
+yet the maker built in a safeguard for
+people sensitive to flashing light.
+
+173
+00:11:49,820 --> 00:11:52,340
+Yeah, I really respect that.
+
+174
+00:11:52,340 --> 00:11:57,280
+3Dster is designed to stay under
+three flashes per second across more
+
+175
+00:11:57,280 --> 00:11:58,880
+than a quarter of the picture.
+
+176
+00:11:58,880 --> 00:12:02,840
+And the project is totally
+transparent about the limit,
+
+177
+00:12:02,840 --> 00:12:07,300
+too. They check it with the
+project's own built-in meter,
+
+178
+00:12:07,300 --> 00:12:09,380
+not a certified medical meter.
+
+179
+00:12:09,380 --> 00:12:14,660
+So it's a serious safety habit
+rather than a medical guarantee.
+
+180
+00:12:14,660 --> 00:12:19,000
+That kind of care tells you
+a lot about who made this.
+
+181
+00:12:19,000 --> 00:12:23,820
+Now, earlier we promised to
+unpack those live graphics card
+
+182
+00:12:23,820 --> 00:12:29,000
+programs called shaders. What is
+actually powering all those wild moving
+
+183
+00:12:29,000 --> 00:12:32,100
+backgrounds behind the 3D objects?
+
+184
+00:12:36,220 --> 00:12:40,820
+Why would a VJ bother with a shader
+instead of just downloading a cool
+
+185
+00:12:40,820 --> 00:12:45,400
+looping video clip? Here is the
+simplest way to picture it.
+
+186
+00:12:45,400 --> 00:12:50,880
+A shader is a tiny program running
+right on your computer's graphics card.
+
+187
+00:12:50,880 --> 00:12:56,580
+Many times, every single second, it
+calculates the exact color of every
+
+188
+00:12:56,580 --> 00:12:58,540
+single point on the screen.
+
+189
+00:12:58,540 --> 00:13:03,660
+A normal video clip is like playing
+a photograph flipbook that someone
+
+190
+00:13:03,660 --> 00:13:08,720
+already printed yesterday. A shader is
+a live painting that redraws itself
+
+191
+00:13:08,720 --> 00:13:13,440
+from scratch every split second, so
+live music bends the math as the
+
+192
+00:13:13,440 --> 00:13:16,720
+picture is born. Oh,
+that makes total sense.
+
+193
+00:13:16,720 --> 00:13:20,280
+You're not just speeding up a saved
+file, you're feeding music straight
+
+194
+00:13:20,280 --> 00:13:22,280
+into the engine drawing the image.
+
+195
+00:13:22,280 --> 00:13:28,500
+Right, and 3Dster packs 163 of these
+live shaders across 12 themed packs.
+
+196
+00:13:28,500 --> 00:13:30,580
+Think of them in three big buckets.
+
+197
+00:13:30,580 --> 00:13:34,300
+Broadcast and sound hardware,
+living biology and physics,
+
+198
+00:13:34,300 --> 00:13:36,000
+and space and time.
+
+199
+00:13:36,000 --> 00:13:40,620
+And the coolest design rule is that
+most of them don't just look like a
+
+200
+00:13:40,620 --> 00:13:45,540
+subject. They simulate how the real
+mechanism actually works while the
+
+201
+00:13:45,540 --> 00:13:49,340
+music drives it. Let's start with
+that broadcast hardware bucket,
+
+202
+00:13:49,340 --> 00:13:53,000
+because the biggest pack of
+all is simply called TV.
+
+203
+00:13:53,000 --> 00:13:57,540
+What happens when you feed a club beat
+into a vintage television shader?
+
+204
+00:13:57,540 --> 00:14:00,780
+It's a total love letter
+to broadcast engineering.
+
+205
+00:14:00,780 --> 00:14:06,060
+Take Video Tape. It writes the live
+music onto diagonal slanted tracks,
+
+206
+00:14:06,060 --> 00:14:10,540
+just like a magnetic home video recorder
+used to lay down on cassette tape.
+
+207
+00:14:10,540 --> 00:14:15,140
+As the beat shifts, those slanted
+magnetic bands ripple and shimmer across
+
+208
+00:14:15,140 --> 00:14:19,740
+the screen, showing you the hidden
+geometry inside an old VHS cassette.
+
+209
+00:14:19,740 --> 00:14:24,520
+Then there's Feedback, which recreates
+that iconic video art trick of
+
+210
+00:14:24,520 --> 00:14:28,700
+aiming a live camera straight at its
+own monitor until tunnels of light
+
+211
+00:14:28,700 --> 00:14:32,740
+spiral to infinity. Wait,
+if you grew up around big,
+
+212
+00:14:32,740 --> 00:14:37,060
+heavy cathode ray television sets, you
+remember what happened if somebody
+
+213
+00:14:37,060 --> 00:14:39,600
+held a magnet too close to the glass?
+
+214
+00:14:39,600 --> 00:14:41,720
+Did they put that in too?
+
+215
+00:14:41,720 --> 00:14:44,540
+They absolutely did. It's called Degauss.
+
+216
+00:14:44,540 --> 00:14:49,040
+A virtual magnetic field pulls all the
+picture tube colors into wild purple
+
+217
+00:14:49,040 --> 00:14:53,380
+and green rainbows, and then a virtual
+coil kicks in and snaps the screen
+
+218
+00:14:53,380 --> 00:14:57,540
+clean again. They even span from
+early mechanical television to modern
+
+219
+00:14:57,540 --> 00:15:02,060
+digital glitches, where a lost keyframe
+makes fresh movement smear old
+
+220
+00:15:02,060 --> 00:15:03,820
+paint right across the screen.
+
+221
+00:15:03,820 --> 00:15:08,040
+From spinning mechanical discs
+to smeared digital frames,
+
+222
+00:15:08,040 --> 00:15:09,620
+all dancing to the booth mix.
+
+223
+00:15:09,620 --> 00:15:14,540
+Now, what happens when they turn that
+exact same curiosity onto recording
+
+224
+00:15:14,540 --> 00:15:18,500
+history and how sound
+moves through a real room?
+
+225
+00:15:21,120 --> 00:15:25,680
+Oh, the sound and stage packs
+are pure joy for music lovers.
+
+226
+00:15:25,680 --> 00:15:28,460
+Start with a shader called Four Formats.
+
+227
+00:15:28,460 --> 00:15:32,200
+It takes whatever song is playing
+in the room and records it four
+
+228
+00:15:32,200 --> 00:15:33,840
+historical ways at once.
+
+229
+00:15:33,840 --> 00:15:39,520
+On one side of the screen, that live
+beat gets carved into an 1888 wax
+
+230
+00:15:39,520 --> 00:15:43,720
+cylinder and magnetized onto 1935 tape.
+
+231
+00:15:43,720 --> 00:15:48,780
+Right beside them, the exact same
+groove cuts into 1948 vinyl lacquer and
+
+232
+00:15:48,780 --> 00:15:52,300
+flashes as 1982 CD mirror pits.
+
+233
+00:15:52,300 --> 00:15:56,580
+Four eras of recording technology
+humming along to the same live house
+
+234
+00:15:56,580 --> 00:16:00,480
+track. And what about the
+DJ turntables themselves?
+
+235
+00:16:00,500 --> 00:16:04,520
+Strobe Platter shows those little
+silver dots around the rim of a DJ
+
+236
+00:16:04,520 --> 00:16:08,460
+turntable. At exactly 33
+and a third turns a minute,
+
+237
+00:16:08,460 --> 00:16:11,780
+the strobe freezes the
+dots completely still.
+
+238
+00:16:11,860 --> 00:16:16,960
+Then a heavy bass hit nudges the
+virtual motor and suddenly those silver
+
+239
+00:16:16,960 --> 00:16:19,520
+dots start walking around the platter.
+
+240
+00:16:19,520 --> 00:16:23,680
+And another shader, House Party,
+takes that sound physics out into an
+
+241
+00:16:23,680 --> 00:16:26,100
+entire building. House Party!
+
+242
+00:16:26,100 --> 00:16:31,120
+Wait, are we watching tiny animated
+people dancing or are we watching the
+
+243
+00:16:31,120 --> 00:16:34,620
+sound itself? You're
+watching the sound itself!
+
+244
+00:16:34,620 --> 00:16:38,560
+House Party looks straight down at
+a floor plan of a house from above,
+
+245
+00:16:38,560 --> 00:16:42,620
+running the real acoustic wave
+equation right through the rooms.
+
+246
+00:16:42,620 --> 00:16:46,080
+Glowing ripples spill
+straight out of the speakers.
+
+247
+00:16:46,100 --> 00:16:50,860
+Hard walls bounce the waves right back,
+the plush living room sofa swallows
+
+248
+00:16:50,860 --> 00:16:54,900
+them up, And you literally watch the
+low bass bend right around every
+
+249
+00:16:54,900 --> 00:16:57,060
+doorway corner into the hallway.
+
+250
+00:16:57,060 --> 00:17:01,640
+And right next to it sits Water Screen,
+which simulates a circular ring of
+
+251
+00:17:01,640 --> 00:17:06,980
+264 tiny valves printing the last
+second of live music straight into
+
+252
+00:17:06,980 --> 00:17:09,000
+falling curtains of water.
+
+253
+00:17:09,000 --> 00:17:14,040
+Seeing bass physically wrap around a
+living room doorway makes invisible
+
+254
+00:17:14,040 --> 00:17:16,540
+physics click in two seconds.
+
+255
+00:17:16,540 --> 00:17:21,240
+Alright, how far does this
+scientific streak actually go?
+
+256
+00:17:24,000 --> 00:17:27,420
+It goes all the way inside living bodies.
+
+257
+00:17:27,420 --> 00:17:32,740
+The Life pack has 25 shaders built
+straight from real biological mechanisms
+
+258
+00:17:32,740 --> 00:17:35,810
+and published peer-reviewed equations.
+
+259
+00:17:35,810 --> 00:17:39,300
+Peer-reviewed medical equations
+on a nightclub screen.
+
+260
+00:17:39,300 --> 00:17:40,867
+Okay, prove it to me.
+
+261
+00:17:41,367 --> 00:17:42,526
+HECKLER: Objection!
+
+262
+00:17:42,566 --> 00:17:45,752
+Some of the 25 use published
+equations. Not all.
+
+263
+00:17:45,792 --> 00:17:48,510
+The hawk moth, for one, has
+never published a thing.
+
+264
+00:17:48,550 --> 00:17:49,493
+Carry on.
+
+265
+00:17:49,607 --> 00:17:54,187
+When the music plays, what is the
+sound actually changing inside these
+
+266
+00:17:54,187 --> 00:17:57,607
+biological models? Look
+at Walking Motor first.
+
+267
+00:17:57,607 --> 00:18:03,067
+It shows kinesin, a real microscopic
+protein inside your cells that hauls
+
+268
+00:18:03,067 --> 00:18:07,787
+cargo by literally marching along an
+intracellular track on two tiny little
+
+269
+00:18:07,787 --> 00:18:10,947
+feet. A tiny protein marching to the beat.
+
+270
+00:18:10,947 --> 00:18:12,647
+And then you hit Heart.
+
+271
+00:18:12,647 --> 00:18:18,607
+Heart simulates living cardiac muscle
+using real 1996 electrophysiology
+
+272
+00:18:18,767 --> 00:18:23,427
+equations, with a bright green voltage
+trace running right below deep red
+
+273
+00:18:23,427 --> 00:18:27,607
+heart tissue. When the room is
+playing calm, gentle music,
+
+274
+00:18:27,607 --> 00:18:31,047
+glowing waves of voltage sweep
+across the tissue in steady,
+
+275
+00:18:31,047 --> 00:18:34,307
+even beats. Everything
+looks healthy and rhythmic.
+
+276
+00:18:34,307 --> 00:18:37,507
+Then crank the volume up
+into a roaring club peak,
+
+277
+00:18:37,507 --> 00:18:41,027
+and those electrical waves
+actually curl into tight,
+
+278
+00:18:41,027 --> 00:18:43,547
+churning spirals right across the screen.
+
+279
+00:18:43,547 --> 00:18:48,107
+You can literally watch the music push
+simulated heart tissue from a calm
+
+280
+00:18:48,107 --> 00:18:50,447
+rhythm into spiral waves.
+
+281
+00:18:50,447 --> 00:18:53,307
+That is not your average club visualizer.
+
+282
+00:18:53,307 --> 00:18:57,907
+Not even close. You've also got shaders
+where white blood cells hunt down
+
+283
+00:18:57,907 --> 00:19:02,947
+bacteria, or where two simulated
+substances feed and eat each other to fold
+
+284
+00:19:02,947 --> 00:19:06,267
+a ridge-covered brain coral
+right before your eyes.
+
+285
+00:19:06,267 --> 00:19:10,907
+Microscopic proteins, spiral heart
+waves, and folding brain coral on a
+
+286
+00:19:10,907 --> 00:19:14,907
+dance floor. And then, right
+after the microscopic world,
+
+287
+00:19:14,907 --> 00:19:19,047
+the artist zooms all the
+way out into deep space.
+
+288
+00:19:21,707 --> 00:19:26,147
+The space pack is built straight
+from real planetary missions and
+
+289
+00:19:26,147 --> 00:19:31,027
+spacecraft measurements from Mars and
+the Moon all the way out past Saturn,
+
+290
+00:19:31,027 --> 00:19:33,487
+Jupiter, and interstellar space.
+
+291
+00:19:33,487 --> 00:19:35,847
+Take one called Burnt Sienna.
+
+292
+00:19:35,847 --> 00:19:41,167
+Back in 1965, when the Mariner 4
+spacecraft sent back the first close-up
+
+293
+00:19:41,167 --> 00:19:45,527
+data from Mars, the numbers
+trickled in painfully slow.
+
+294
+00:19:45,527 --> 00:19:49,847
+Impatient engineers printed the
+raw digits onto long paper strips,
+
+295
+00:19:49,847 --> 00:19:53,667
+taped them on a wall and hand colored
+every number in burnt orange and
+
+296
+00:19:53,667 --> 00:19:58,347
+yellow pastels. Burnt Sienna recreates
+those hand colored Mars strips live
+
+297
+00:19:58,347 --> 00:20:03,527
+on screen. Paint by numbers Mars from
+1965 pulsing along with a techno
+
+298
+00:20:03,527 --> 00:20:06,767
+bassline. And there's a
+Voyager shader in here too,
+
+299
+00:20:06,767 --> 00:20:12,027
+right? Yes, it's called The Far Shore
+and it honestly gives me goosebumps.
+
+300
+00:20:12,027 --> 00:20:16,607
+It builds a glowing landscape
+out of actual Voyager 1 plasma
+
+301
+00:20:16,607 --> 00:20:21,467
+measurements collected between
+the stars in 2012 and 2013.
+
+302
+00:20:21,487 --> 00:20:26,507
+And if you watch the screen, there
+is a wide, dark gap running straight
+
+303
+00:20:26,507 --> 00:20:28,267
+down the middle of the terrain.
+
+304
+00:20:28,267 --> 00:20:31,187
+That isn't a stylistic flourish.
+
+305
+00:20:31,187 --> 00:20:36,467
+It directly represents a real gap
+in Voyager 1's recorded data.
+
+306
+00:20:36,467 --> 00:20:40,387
+Keeping the real missing data right
+in the middle of the artwork.
+
+307
+00:20:40,387 --> 00:20:44,547
+That shows how deeply they
+respect the actual science,
+
+308
+00:20:44,547 --> 00:20:47,047
+instead of smoothing it over.
+
+309
+00:20:47,187 --> 00:20:50,687
+Every mission in that pack
+has that same fidelity,
+
+310
+00:20:50,687 --> 00:20:53,787
+from Saturn's moon pulling
+scalloped waves in the rings,
+
+311
+00:20:53,787 --> 00:20:55,827
+to Jupiter's polar cyclones.
+
+312
+00:20:55,827 --> 00:21:00,587
+All built from public mission
+facts, with zero NASA endorsement.
+
+313
+00:21:03,967 --> 00:21:06,647
+And it doesn't even stop at space.
+
+314
+00:21:06,647 --> 00:21:11,007
+Before we get to how one person
+actually built all this,
+
+315
+00:21:11,007 --> 00:21:15,807
+give me just one more favorite shader
+that sums up their personality.
+
+316
+00:21:15,807 --> 00:21:20,967
+Easy. Water Clock recreates an 11th
+century water-powered clock tower,
+
+317
+00:21:20,967 --> 00:21:25,327
+except the live music acts as the
+water pouring into wooden buckets to
+
+318
+00:21:25,327 --> 00:21:26,887
+click the gear wheel forward.
+
+319
+00:21:26,887 --> 00:21:31,567
+And right beside that sits Wavefront,
+which calculates real double-slit
+
+320
+00:21:31,567 --> 00:21:33,607
+water physics, not drawn animation.
+
+321
+00:21:33,607 --> 00:21:38,567
+You literally watch the ripples go
+completely still wherever a wave crest
+
+322
+00:21:38,567 --> 00:21:43,927
+meets a trough. 11th century water
+clocks, double-slit ripple tanks,
+
+323
+00:21:43,927 --> 00:21:47,607
+and Voyager plasma. Stepping
+back from all of that,
+
+324
+00:21:47,607 --> 00:21:51,347
+one huge human question
+is staring right at us.
+
+325
+00:21:51,347 --> 00:21:56,807
+How on earth did one hobby artist without
+programming skills actually build
+
+326
+00:21:56,807 --> 00:21:58,367
+all of this?
+
+327
+00:22:02,427 --> 00:22:09,447
+When you hear that one person shipped
+38 models, 76 scenes and 163 shaders
+
+328
+00:22:09,447 --> 00:22:12,847
+over a holiday sprint,
+it sounds like magic.
+
+329
+00:22:12,847 --> 00:22:15,487
+Was it really an overnight miracle?
+
+330
+00:22:15,487 --> 00:22:17,247
+Not overnight at all.
+
+331
+00:22:17,247 --> 00:22:20,027
+And that's a crucial part of the story.
+
+332
+00:22:20,027 --> 00:22:25,347
+Before 3Dster even existed, the artist
+spent a full year practicing with AI
+
+333
+00:22:25,347 --> 00:22:28,907
+coding tools and building
+smaller Resolume plugins.
+
+334
+00:22:28,907 --> 00:22:33,827
+So, that holiday weekend was really
+a whole year of experimentation
+
+335
+00:22:33,827 --> 00:22:39,147
+clicking into focus. You can hear their
+genuine amazement in the artist's
+
+336
+00:22:39,147 --> 00:22:43,827
+statement. I never imagined I
+would be writing my own plugins,
+
+337
+00:22:43,957 --> 00:22:49,047
+but it is great that I can communicate
+my own requirements and see them
+
+338
+00:22:49,047 --> 00:22:53,587
+shine. Communicating your own
+requirements and watching them shine.
+
+339
+00:22:53,587 --> 00:22:56,927
+Now walk us through that
+December holiday sprint,
+
+340
+00:22:56,927 --> 00:23:00,127
+because the actual
+timestamps are jaw-dropping.
+
+341
+00:23:00,127 --> 00:23:05,007
+Picture the evening of December
+25, 2026, Pacific Time.
+
+342
+00:23:05,007 --> 00:23:08,927
+That's when the very first saved
+version of 3Dster appeared,
+
+343
+00:23:08,927 --> 00:23:12,207
+starting out with 29 models and 30 scenes.
+
+344
+00:23:12,207 --> 00:23:15,927
+Later that very same night,
+shader packs covering television,
+
+345
+00:23:15,927 --> 00:23:20,627
+sound, circuits, time and living things
+poured into the project one after
+
+346
+00:23:20,627 --> 00:23:25,407
+another. By 8.03 in the morning
+Pacific on December 26th,
+
+347
+00:23:25,407 --> 00:23:33,427
+version 1.0.0 went public with 38
+models, 163 shaders and 76 scenes.
+
+348
+00:23:33,427 --> 00:23:37,167
+The Mac version followed
+later that same day.
+
+349
+00:23:38,927 --> 00:23:41,767
+Okay, let's be completely honest here.
+
+350
+00:23:41,767 --> 00:23:46,527
+Without hype and without defensiveness,
+in a build moving that fast,
+
+351
+00:23:46,527 --> 00:23:50,967
+what did the human actually do
+and what did the AI models do?
+
+352
+00:23:50,967 --> 00:23:55,027
+The human was the creative
+director of a small studio team.
+
+353
+00:23:55,027 --> 00:23:59,067
+They decided what 3Dster
+should be, what made the cut,
+
+354
+00:23:59,067 --> 00:24:00,587
+and what got thrown out.
+
+355
+00:24:00,587 --> 00:24:04,407
+And they personally tested
+and approved every release.
+
+356
+00:24:04,407 --> 00:24:08,967
+Meanwhile, AI coding tools wrote most
+of the software's code under that
+
+357
+00:24:08,967 --> 00:24:12,947
+human direction. What I really
+appreciate is that the project puts the
+
+358
+00:24:12,947 --> 00:24:16,467
+exact credits right on the front
+page as part of the story.
+
+359
+00:24:16,467 --> 00:24:20,287
+They actually tallied up
+which AI wrote which shader.
+
+360
+00:24:20,287 --> 00:24:22,147
+How did they split the work?
+
+361
+00:24:22,147 --> 00:24:26,867
+All 163 shaders came from
+three AI coding partners.
+
+362
+00:24:26,867 --> 00:24:31,847
+78 came from a GPT model inside
+the coding workspace Codex,
+
+363
+00:24:31,847 --> 00:24:37,547
+73 came from Claude, and 12 came from
+a Gemini model inside Antigravity.
+
+364
+00:24:37,547 --> 00:24:40,787
+Same honesty for the 38 3D models.
+
+365
+00:24:40,787 --> 00:24:44,907
+Most were built by the project's own
+scripts or the artists themselves,
+
+366
+00:24:44,907 --> 00:24:48,207
+a few came from an AI
+modeling tool called Meshy,
+
+367
+00:24:48,207 --> 00:24:51,407
+and five came from NASA's free library.
+
+368
+00:24:51,407 --> 00:24:56,147
+Add those six handwritten character
+dances with zero motion capture and
+
+369
+00:24:56,147 --> 00:24:59,027
+you've got the entire team
+sheet right out in the open.
+
+370
+00:24:59,027 --> 00:25:01,847
+That kind of honesty is refreshing.
+
+371
+00:25:01,847 --> 00:25:07,687
+Now, version 1.0 goes live on
+the morning of December 26th.
+
+372
+00:25:07,687 --> 00:25:11,427
+You'd think the maker would
+finally close the laptop.
+
+373
+00:25:11,427 --> 00:25:15,607
+Instead, a single comment
+pops up on Facebook.
+
+374
+00:25:16,627 --> 00:25:23,287
+During the day on December 26th, 2026,
+one Resolume user leaves a comment
+
+375
+00:25:23,287 --> 00:25:25,027
+under the launch post.
+
+376
+00:25:25,027 --> 00:25:30,187
+They ask for two big features, letting
+each copied object spin on its own
+
+377
+00:25:30,187 --> 00:25:34,267
+axis and turning flat text into solid 3D.
+
+378
+00:25:34,267 --> 00:25:39,087
+And in the artist statement, the maker
+puts a bright underline under what
+
+379
+00:25:39,087 --> 00:25:40,847
+that one moment meant.
+
+380
+00:25:40,847 --> 00:25:43,027
+You can ask for things.
+
+381
+00:25:43,027 --> 00:25:46,667
+The biggest new features
+came from one comment.
+
+382
+00:25:46,847 --> 00:25:51,467
+Usually, a feature request like that
+sits on a software roadmap for six
+
+383
+00:25:51,467 --> 00:25:56,587
+months. Walk me slowly through what
+the maker actually did with that
+
+384
+00:25:56,587 --> 00:26:00,727
+Facebook comment. They ran a
+disciplined five-step loop.
+
+385
+00:26:00,727 --> 00:26:05,107
+Step one, they handed that exact
+Facebook comment to four different AI
+
+386
+00:26:05,107 --> 00:26:09,547
+models. Claude, Codex,
+Antigravity, and Gemini.
+
+387
+00:26:09,547 --> 00:26:13,127
+Each model proposed its
+own way to solve it.
+
+388
+00:26:13,127 --> 00:26:18,767
+Step 2. The artist compared the four
+pitches and merged the best ideas into
+
+389
+00:26:18,767 --> 00:26:22,927
+one clean design. Every new
+knob had to start at rest,
+
+390
+00:26:22,927 --> 00:26:27,307
+so nobody's older saved shows
+would suddenly break or change.
+
+391
+00:26:27,307 --> 00:26:30,027
+That's huge for anyone using it live.
+
+392
+00:26:30,027 --> 00:26:33,827
+You can't update a plugin before a
+gig and watch your whole show look
+
+393
+00:26:33,827 --> 00:26:36,207
+different. What was step three?
+
+394
+00:26:36,207 --> 00:26:41,427
+Step three, they built the update on
+both Windows and Mac and tested it
+
+395
+00:26:41,427 --> 00:26:45,107
+live inside Resolume
+Avenue on both systems.
+
+396
+00:26:45,107 --> 00:26:50,107
+And then comes step four, which is
+the secret sauce most people skip.
+
+397
+00:26:50,107 --> 00:26:53,727
+They didn't trust one AI
+to grade its own homework.
+
+398
+00:26:53,727 --> 00:26:58,567
+They asked other AI models to review
+the finished code and texts from
+
+399
+00:26:58,567 --> 00:27:02,527
+scratch. And that cross-check
+caught real faults before launch.
+
+400
+00:27:02,527 --> 00:27:07,807
+During that testing and review, the
+team caught a real Windows bug where
+
+401
+00:27:07,807 --> 00:27:13,087
+typed text in Arabic, Hebrew, Thai,
+and Hindi came out scrambled.
+
+402
+00:27:13,087 --> 00:27:15,127
+They fixed it right on the spot.
+
+403
+00:27:15,127 --> 00:27:20,807
+And by step 5, at 5.42 in the
+afternoon Pacific on December 26th,
+
+404
+00:27:20,807 --> 00:27:26,227
+roughly half a day after launch, version
+1.1 went public with both of that
+
+405
+00:27:26,227 --> 00:27:28,747
+user's wishes working cleanly.
+
+406
+00:27:28,947 --> 00:27:32,687
+From a single Facebook
+comment to a cross-checked,
+
+407
+00:27:32,687 --> 00:27:37,307
+two-platform release fixing Arabic,
+Hebrew, Thai and Hindi text,
+
+408
+00:27:37,307 --> 00:27:39,047
+all in half a day.
+
+409
+00:27:39,047 --> 00:27:43,267
+Let's see what actually
+landed inside version 1.1.
+
+410
+00:27:46,647 --> 00:27:49,627
+First up, how the models spin.
+
+411
+00:27:49,627 --> 00:27:52,947
+Ordinary scene rotation turns
+a whole group together,
+
+412
+00:27:52,947 --> 00:27:55,127
+like people riding around on a carousel.
+
+413
+00:27:55,127 --> 00:28:00,607
+The new controls let every single
+copy pirouette on its own axis.
+
+414
+00:28:00,607 --> 00:28:05,467
+Add copy step and each copy rotates
+slightly further than the one beside
+
+415
+00:28:05,467 --> 00:28:09,587
+it, sending a smooth wave rippling
+straight down a row alongside face
+
+416
+00:28:09,587 --> 00:28:11,167
+camera and solo modes.
+
+417
+00:28:11,167 --> 00:28:14,287
+40 spinning astronauts
+doing the wave in sync.
+
+418
+00:28:14,287 --> 00:28:17,287
+And what about the solid
+3D words and shapes?
+
+419
+00:28:17,287 --> 00:28:19,687
+The feature is called Your Words.
+
+420
+00:28:19,687 --> 00:28:24,247
+You type any phrase in any font on
+your computer and it extrudes straight
+
+421
+00:28:24,247 --> 00:28:28,707
+into solid 3D, with live shaders
+playing right across the faces of the
+
+422
+00:28:28,707 --> 00:28:32,667
+letters. You can even link the
+depth knob straight to the bass,
+
+423
+00:28:32,667 --> 00:28:36,667
+so the letters physically
+thicken on every kick drum.
+
+424
+00:28:36,667 --> 00:28:42,247
+It also turns flat vector drawings
+like .svg files into solid 3D,
+
+425
+00:28:42,247 --> 00:28:45,467
+alongside seven built-in
+shapes like stars, hearts,
+
+426
+00:28:45,467 --> 00:28:49,187
+and rings. Plus, there's an optional
+once-a-day GitHub check for new
+
+427
+00:28:49,187 --> 00:28:53,667
+releases. That check only sends the
+version number and switches off with
+
+428
+00:28:53,667 --> 00:28:58,107
+one button, though GitHub sees your
+IP address just like visiting any web
+
+429
+00:28:58,107 --> 00:29:05,087
+page. And folks on version 1.0
+just install 1.1 right over it.
+
+430
+00:29:05,087 --> 00:29:09,867
+And instead of writing a boring
+release note for version 1.1,
+
+431
+00:29:09,867 --> 00:29:14,367
+how did they actually show off all
+those spinning models and solid words?
+
+432
+00:29:14,367 --> 00:29:18,927
+With a 5 minute and 40 second music
+film whose lyrics actually explain the
+
+433
+00:29:18,927 --> 00:29:22,767
+plugin while 3Dster draws
+every single frame itself.
+
+434
+00:29:22,767 --> 00:29:27,507
+Looping around the screen is a 30-stop
+circular train map styled like a
+
+435
+00:29:27,507 --> 00:29:32,407
+Tokyo Loop Line, lighting up each
+station to show exactly which feature is
+
+436
+00:29:32,407 --> 00:29:34,007
+firing live.
+
+437
+00:29:36,767 --> 00:29:41,887
+A 30-stop Tokyo Loop Line map guiding
+you through spinning astronauts and
+
+438
+00:29:41,887 --> 00:29:45,807
+solid words. Now, for someone
+listening right now who thinks,
+
+439
+00:29:45,807 --> 00:29:50,187
+hey, I want to try this tonight,
+What are the rules and the practical
+
+440
+00:29:50,187 --> 00:29:55,307
+gotchas? The whole project is open
+source under the MIT license.
+
+441
+00:29:55,307 --> 00:29:59,627
+Anyone can use it, change it, share
+it, or even sell derivatives.
+
+442
+00:29:59,627 --> 00:30:03,787
+You just keep the license text
+and copyright notice intact.
+
+443
+00:30:03,947 --> 00:30:07,647
+Like most open source tools,
+it comes without a warranty,
+
+444
+00:30:07,647 --> 00:30:11,707
+third-party pieces keep their own
+licenses, and those five NASA spacecraft
+
+445
+00:30:11,707 --> 00:30:16,867
+follow NASA's guidelines. On Mac, the
+installer is signed and checked by
+
+446
+00:30:16,867 --> 00:30:20,607
+Apple. On Windows, because
+the installer isn't signed,
+
+447
+00:30:20,607 --> 00:30:24,747
+you'll see a blue warning screen, which
+you clear by clicking More Info and
+
+448
+00:30:24,747 --> 00:30:29,407
+Run anyway. There's also a short
+built-in guide in 13 languages,
+
+449
+00:30:29,407 --> 00:30:32,747
+though native speakers haven't
+checked those translations yet.
+
+450
+00:30:32,747 --> 00:30:37,487
+Good to know ahead of time so nobody
+panics at a blue Windows box.
+
+451
+00:30:37,487 --> 00:30:41,847
+Once it's installed, how deep
+can a newcomer actually go?
+
+452
+00:30:41,847 --> 00:30:44,467
+Think of it as three easy levels.
+
+453
+00:30:44,467 --> 00:30:46,227
+Level 1 takes zero code.
+
+454
+00:30:46,227 --> 00:30:50,827
+drag 3Dster onto a Resolume
+clip, press next scene,
+
+455
+00:30:50,827 --> 00:30:55,947
+next model and next shader, type a
+friend's name or drop in a logo.
+
+456
+00:30:55,947 --> 00:31:00,747
+Level 2 is simply posting a stage
+wish on the project's GitHub page.
+
+457
+00:31:00,747 --> 00:31:05,767
+Remember, literally saying, I want
+each object to turn on its own axis,
+
+458
+00:31:05,767 --> 00:31:08,627
+was enough to kick off version 1.1.
+
+459
+00:31:08,627 --> 00:31:13,167
+And level 3 is making your own
+copy on GitHub, called a fork,
+
+460
+00:31:13,167 --> 00:31:18,487
+to remix the underlying plugin code
+or the live visual shader code.
+
+461
+00:31:18,487 --> 00:31:22,807
+The download page even includes a
+standalone player so you can preview
+
+462
+00:31:22,807 --> 00:31:26,783
+visuals without Resolume, plus the
+fault checker and flash meter.
+
+463
+00:31:27,283 --> 00:31:28,447
+HECKLER: Objection!
+
+464
+00:31:28,487 --> 00:31:32,143
+The standalone player is in the source
+code, not on the download page.
+
+465
+00:31:32,183 --> 00:31:33,226
+We looked. Twice.
+
+466
+00:31:33,266 --> 00:31:34,210
+Carry on.
+
+467
+00:31:34,333 --> 00:31:38,873
+You can literally point an AI at the
+project's instruction file and say,
+
+468
+00:31:38,873 --> 00:31:43,553
+build me a brand new shader pack about
+cooking or football or my hometown
+
+469
+00:31:43,553 --> 00:31:46,033
+and keep it under the three-flash limit.
+
+470
+00:31:46,033 --> 00:31:50,033
+A football or hometown shader
+pack built straight off a fork.
+
+471
+00:31:50,033 --> 00:31:53,553
+That's the exact spirit the
+artist hopes catches on.
+
+472
+00:31:53,553 --> 00:31:59,453
+I hope this inspires people to make
+something fun and to keep creating and
+
+473
+00:31:59,453 --> 00:32:03,333
+elaborating. Keep
+creating and elaborating.
+
+474
+00:32:03,333 --> 00:32:07,913
+That feels like the whole ethos
+of live club visuals right there.
+
+475
+00:32:07,913 --> 00:32:13,573
+Passing the baton so the next person
+takes it somewhere you never pictured.
+
+476
+00:32:14,833 --> 00:32:19,433
+And there is one last line from that
+artist statement that really stays
+
+477
+00:32:19,433 --> 00:32:24,033
+with me. especially for anyone listening
+who thinks building software is
+
+478
+00:32:24,033 --> 00:32:29,313
+only for engineers. You don't
+have to be a programmer to start.
+
+479
+00:32:29,313 --> 00:32:35,293
+Knowing what you want and saying it
+clearly is a big part of the work.
+
+480
+00:32:35,313 --> 00:32:39,813
+Looking at everything we've unpacked
+today, what's your real bottom line
+
+481
+00:32:39,813 --> 00:32:44,173
+for anyone curious to try
+building their own creative tool?
+
+482
+00:32:44,173 --> 00:32:48,573
+When you steer AI coding tools
+with clear visual direction,
+
+483
+00:32:48,573 --> 00:32:53,173
+early testing and honest cross-checking,
+one hobbyist without a software
+
+484
+00:32:53,173 --> 00:32:57,153
+degree can turn live music
+and real science into a free,
+
+485
+00:32:57,153 --> 00:33:00,853
+open-source 3D instrument
+anyone can play and remix.
+
+486
+00:33:00,853 --> 00:33:05,433
+Thank you so much for guiding us from
+the club floor all the way out to
+
+487
+00:33:05,433 --> 00:33:09,053
+Voyager and back. And
+thank you for listening.

@@ -4816,6 +4816,46 @@
           "title": "VJ & OBS Broadcast Tools",
           "items": [
             {
+              "id": "demo-3dster-talk",
+              "title": "Music, Science, and the Club Screen: the story of 3Dster, a free 3D plugin for Resolume",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "Drop in a 3D model and it plays along with your music. The story of 3Dster, a free, open-source plugin for Resolume Avenue and Arena on Windows and Mac: what it does, the science inside its shaders, and how one hobby video artist made it with AI tools. Every model, shader and solid word on screen was drawn by 3Dster itself. Get 3Dster: https://jbrick2070.github.io/resolume-cowork-helper-mcp-automation/3dster/ | Source: https://github.com/jbrick2070/resolume-cowork-helper-mcp-automation | 6-minute explainer: https://iframe.mediadelivery.net/play/825880/4215f31c-c644-4faf-978f-bf7ab6d5ae4d",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/2efb4797-8857-41a5-affd-14d0fdb8b17b/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/3dster-talk.jpg",
+              "durationLabel": "33:20",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/2efb4797-8857-41a5-affd-14d0fdb8b17b/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "demo-3dster-explainer",
+              "title": "3Dster explained in 6 minutes: 3D models that play your music in Resolume",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "What 3Dster is, how it works and how it was made, in six minutes. 3Dster is a free, open-source plugin for Resolume Avenue and Arena on Windows and Mac. Drop in a 3D model and it plays along with your music. Get 3Dster: https://jbrick2070.github.io/resolume-cowork-helper-mcp-automation/3dster/ | Source: https://github.com/jbrick2070/resolume-cowork-helper-mcp-automation | Full 33-minute talk: https://iframe.mediadelivery.net/play/825880/2efb4797-8857-41a5-affd-14d0fdb8b17b",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4215f31c-c644-4faf-978f-bf7ab6d5ae4d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/4215f31c-c644-4faf-978f-bf7ab6d5ae4d/thumbnail.jpg",
+              "durationLabel": "6:06",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4215f31c-c644-4faf-978f-bf7ab6d5ae4d/en.srt"
+                }
+              ]
+            },
+            {
               "id": "demo-3dster-1-1-0",
               "title": "3Dster 1.1.0: turn every object, make words solid",
               "category": "APP DEMOS",

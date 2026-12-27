@@ -1,0 +1,488 @@
+1
+00:00:00,000 --> 00:00:05,320
+Looking over this crowd, the visual
+energy is controlled live by VJs,
+
+2
+00:00:05,320 --> 00:00:09,640
+artists who manipulate video clips
+in real time to match the music.
+
+3
+00:00:09,640 --> 00:00:13,840
+This interface belongs to Resolume,
+the industry-standard software these
+
+4
+00:00:13,840 --> 00:00:15,700
+artists use to build their shows.
+
+5
+00:00:15,700 --> 00:00:20,200
+But for a long time, VJs
+faced a specific roadblock.
+
+6
+00:00:20,200 --> 00:00:24,180
+Bringing 3D objects into this
+environment was surprisingly difficult,
+
+7
+00:00:24,180 --> 00:00:26,900
+and third-party tools cost money.
+
+8
+00:00:27,400 --> 00:00:28,564
+HECKLER: Objection!
+
+9
+00:00:28,604 --> 00:00:30,246
+Some of those tools are free.
+
+10
+00:00:30,286 --> 00:00:32,248
+And they were here before us. Awkward.
+
+11
+00:00:32,288 --> 00:00:33,227
+Carry on.
+
+12
+00:00:33,627 --> 00:00:37,867
+That frustrated one hobbyist video
+artist who had a clear creative vision,
+
+13
+00:00:37,867 --> 00:00:41,647
+but lacked the traditional programming
+skills to build a custom solution
+
+14
+00:00:41,647 --> 00:00:46,767
+from scratch. So they spent a year
+practicing something called vibe coding.
+
+15
+00:00:46,767 --> 00:00:50,647
+Instead of writing syntax, they learned
+how to build software simply by
+
+16
+00:00:50,647 --> 00:00:54,967
+describing what they wanted to an
+artificial intelligence in plain English.
+
+17
+00:00:54,967 --> 00:00:58,447
+This text shows the result
+of that year of work.
+
+18
+00:00:58,447 --> 00:01:03,127
+3Dster. It's a completely free and open
+source tool built directly for the
+
+19
+00:01:03,127 --> 00:01:06,487
+VJ community. To use it, you
+just load it as a plugin,
+
+20
+00:01:06,487 --> 00:01:10,227
+which is simply a small program
+that works inside a larger one.
+
+21
+00:01:10,227 --> 00:01:14,587
+It also relies heavily on shaders,
+small programs running on your graphics
+
+22
+00:01:14,587 --> 00:01:18,187
+card that calculate the color of
+every single point of a picture live.
+
+23
+00:01:18,187 --> 00:01:23,447
+By pairing a clear artistic intent
+with a plain English conversation,
+
+24
+00:01:23,447 --> 00:01:28,367
+a solo hobbyist bypassed traditional
+financial and technical hurdles to
+
+25
+00:01:28,367 --> 00:01:31,227
+create a fully functional
+piece of software.
+
+26
+00:01:31,227 --> 00:01:35,867
+This grid displays the 38 built-in
+models you can use in 3D Manster,
+
+27
+00:01:36,467 --> 00:01:37,630
+HECKLER: Objection!
+
+28
+00:01:37,670 --> 00:01:39,276
+It is called 3Dster.
+
+29
+00:01:39,316 --> 00:01:43,856
+The Manster is a horror film from
+1959. Two heads, zero shaders.
+
+30
+00:01:43,896 --> 00:01:44,827
+Carry on.
+
+31
+00:01:44,867 --> 00:01:47,327
+though you can drop in
+any 3D file you want.
+
+32
+00:01:47,327 --> 00:01:51,467
+Once loaded, the software automatically
+makes the object move to the
+
+33
+00:01:51,467 --> 00:01:53,747
+specific frequencies of your live music.
+
+34
+00:01:53,747 --> 00:01:59,967
+This wall of thumbnails represents
+the 163 included shaders.
+
+35
+00:01:59,967 --> 00:02:03,267
+Because they run live on the graphics
+card, rather than playing back
+
+36
+00:02:03,267 --> 00:02:08,087
+standard video files, real scientific
+equations and audio frequencies act
+
+37
+00:02:08,087 --> 00:02:11,667
+as the direct physical mechanisms,
+driving every pattern.
+
+38
+00:02:12,167 --> 00:02:13,330
+HECKLER: Objection!
+
+39
+00:02:13,370 --> 00:02:15,721
+Some of the shaders use real equations.
+
+40
+00:02:15,761 --> 00:02:17,854
+The others are just very good looking.
+
+41
+00:02:17,894 --> 00:02:18,827
+Carry on.
+
+42
+00:02:19,007 --> 00:02:22,707
+These glowing blue fibers show
+the Nerve shader in action.
+
+43
+00:02:22,707 --> 00:02:27,147
+It simulates saltatory conduction,
+a biological process where visual
+
+44
+00:02:27,147 --> 00:02:30,027
+signals jump from gap to
+gap along a nerve fiber,
+
+45
+00:02:30,027 --> 00:02:32,027
+all triggered by the beat.
+
+46
+00:02:32,027 --> 00:02:36,387
+These numbered data strips build up a
+colored landscape in the burnt sienna
+
+47
+00:02:36,387 --> 00:02:42,507
+shader. It mathematically recreates
+how NASA's 1965 Mariner 4 team had to
+
+48
+00:02:42,507 --> 00:02:46,707
+hand color printed numbers on paper
+to see the first close-up images of
+
+49
+00:02:46,707 --> 00:02:51,127
+Mars. There's also a House Party
+shader that takes the actual wave
+
+50
+00:02:51,127 --> 00:02:55,387
+equations of sound to visually
+calculate how low bass frequencies bend
+
+51
+00:02:55,387 --> 00:02:57,767
+around the physical corners of a room.
+
+52
+00:02:57,767 --> 00:03:01,507
+This illustrated mechanism belongs
+to the Water Clock shader.
+
+53
+00:03:01,507 --> 00:03:05,067
+It replicates an 11th
+century engineering design.
+
+54
+00:03:05,067 --> 00:03:08,367
+But instead of using flowing
+water to drive the gears,
+
+55
+00:03:08,367 --> 00:03:11,307
+it uses the live frequencies of the music.
+
+56
+00:03:11,307 --> 00:03:17,007
+The Dreamed Hands shader visualizes a
+surreal AI hallucination of a crowd.
+
+57
+00:03:17,007 --> 00:03:20,847
+Individual pieces look correct at a
+glance, But if you stop and count the
+
+58
+00:03:20,847 --> 00:03:23,707
+fingers, the math is entirely wrong.
+
+59
+00:03:23,707 --> 00:03:27,747
+These tools take invisible
+biological laws and complex physics,
+
+60
+00:03:27,747 --> 00:03:31,507
+translating them directly into
+interactive art for the dance floor.
+
+61
+00:03:31,507 --> 00:03:35,687
+What stands out about 3Dster is the
+speed of its development cycle.
+
+62
+00:03:35,687 --> 00:03:40,227
+On the exact day version 1.0 launched,
+a user left a comment on Facebook
+
+63
+00:03:40,227 --> 00:03:42,207
+with two specific feature requests.
+
+64
+00:03:42,207 --> 00:03:46,307
+The user wanted objects to rotate
+on their own independent axes,
+
+65
+00:03:46,307 --> 00:03:48,147
+rather than just spinning
+the entire scene.
+
+66
+00:03:48,147 --> 00:03:53,607
+and they wanted a way to type flat
+text and turn it into solid 3D shapes.
+
+67
+00:03:53,607 --> 00:03:57,827
+This flowchart shows how the artist
+fed that single text comment into four
+
+68
+00:03:57,827 --> 00:04:00,267
+separate AI models simultaneously.
+
+69
+00:04:00,307 --> 00:04:03,787
+Claude, Codex, Antigravity, and Gemini.
+
+70
+00:04:03,787 --> 00:04:06,427
+Each AI proposed a different
+way to write the code.
+
+71
+00:04:06,427 --> 00:04:10,747
+The artist evaluated the four distinct
+outputs, picked the most efficient
+
+72
+00:04:10,747 --> 00:04:14,267
+elements, and merged them into
+a single functional design.
+
+73
+00:04:14,267 --> 00:04:18,007
+Just half a day later,
+version 1.1.0 was built,
+
+74
+00:04:18,007 --> 00:04:23,467
+tested, and released. These multiple
+astronaut copies show how every
+
+75
+00:04:23,467 --> 00:04:26,947
+individual object can now
+rotate on its own axis,
+
+76
+00:04:26,947 --> 00:04:29,507
+independent of the overall scene.
+
+77
+00:04:29,507 --> 00:04:33,887
+These metallic letters confirm the
+second request was also fulfilled.
+
+78
+00:04:33,887 --> 00:04:38,367
+VJs can now type out plain words
+and instantly render them as thick,
+
+79
+00:04:38,367 --> 00:04:40,527
+audio-reactive 3D models.
+
+80
+00:04:40,527 --> 00:04:44,467
+Vibe coding effectively collapses
+the distance between a community's
+
+81
+00:04:44,467 --> 00:04:47,367
+wishlist and a finished, shipped product.
+
+82
+00:04:47,367 --> 00:04:50,607
+This workflow naturally raises a question.
+
+83
+00:04:50,607 --> 00:04:54,087
+If four different AI models
+wrote the majority of the code,
+
+84
+00:04:54,087 --> 00:04:56,887
+who actually created the software?
+
+85
+00:04:56,887 --> 00:05:01,647
+These distinct robot poses show how the
+human artist acted as the essential
+
+86
+00:05:01,647 --> 00:05:04,967
+director. They made all the
+final interface decisions,
+
+87
+00:05:04,967 --> 00:05:09,167
+managed the AI team, and even wrote
+the character dance moves entirely by
+
+88
+00:05:09,167 --> 00:05:10,767
+hand, without motion capture.
+
+89
+00:05:11,267 --> 00:05:12,431
+HECKLER: Objection!
+
+90
+00:05:12,471 --> 00:05:15,063
+The dances are code,
+written with AI tools.
+
+91
+00:05:15,103 --> 00:05:17,989
+The human brought the taste.
+No leotards were involved.
+
+92
+00:05:18,029 --> 00:05:18,960
+Carry on.
+
+93
+00:05:19,160 --> 00:05:22,660
+The artist also prioritized
+the existing user base,
+
+94
+00:05:22,660 --> 00:05:26,760
+meticulously engineering the new update
+so that all new knobs started at
+
+95
+00:05:26,760 --> 00:05:30,000
+rest, ensuring it would
+never break a VJ’s older,
+
+96
+00:05:30,000 --> 00:05:33,560
+saved shows. It is a strictly
+independent project.
+
+97
+00:05:33,560 --> 00:05:37,560
+While it runs inside Resolume and
+features public domain spacecraft models
+
+98
+00:05:37,560 --> 00:05:41,920
+from NASA, neither organization is
+affiliated with or endorses the plugin.
+
+99
+00:05:41,920 --> 00:05:46,680
+Since the code is open source,
+anyone is invited to download it,
+
+100
+00:05:46,680 --> 00:05:51,500
+drop in their own logos, request new
+features, or tear the code apart to
+
+101
+00:05:51,500 --> 00:05:53,600
+build completely new tools.
+
+102
+00:05:53,600 --> 00:05:57,640
+You no longer need to be a programmer
+to build complex software.
+
+103
+00:05:57,640 --> 00:06:01,960
+You simply need to know exactly what
+you want to see and describe it
+
+104
+00:06:01,960 --> 00:06:03,160
+clearly.
