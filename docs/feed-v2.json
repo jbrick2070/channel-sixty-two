@@ -830,6 +830,26 @@
           "title": "Documentaries & Essays",
           "items": [
             {
+              "id": "featured-the-kernel-and-the-ledger",
+              "title": "The Kernel and the Ledger",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "A 17-chapter visual documentary tracing 10,000 years of grain, ledgers, and power — from ancient clay records and medieval manuscripts to industrial elevators and modern computer vision — asking how turning physical wheat into paper claims shifted control from those handling grain to those counting it.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/d6507709-7674-40c3-ae89-c0d44c6f290d/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/d6507709-7674-40c3-ae89-c0d44c6f290d/thumbnail.jpg",
+              "durationLabel": "32:46",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/d6507709-7674-40c3-ae89-c0d44c6f290d/en.srt"
+                }
+              ]
+            },
+            {
               "id": "featured-band-aid-24-hour-miracle",
               "title": "The 24-Hour Miracle: Band Aid & \"Do They Know It's Christmas?\"",
               "language": "English",
