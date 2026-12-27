@@ -843,6 +843,26 @@
           "title": "Documentaries & Essays",
           "items": [
             {
+              "id": "featured-jb-01-what-if",
+              "title": "What If One Laptop Had Intel, NVIDIA and 128 GB? The JB-01 Thought Experiment",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "What if one laptop board held a fast Intel processor and an NVIDIA RTX Spark with 128 GB of its own memory? JB-01 is a thought experiment. No such board exists. Two AI hosts put the drawing through seven tests — fit, power, boot, PCIe, bridge, display, and Windows drivers — followed by why draw it at all: 24 GB laptops, a train with no roof, and hacking your own.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4dac71cf-b112-49c2-86e2-9d7ea0da66fa/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/jb-01-what-if.jpg",
+              "durationLabel": "22:11",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4dac71cf-b112-49c2-86e2-9d7ea0da66fa/en.srt"
+                }
+              ]
+            },
+            {
               "id": "featured-the-kernel-and-the-ledger",
               "title": "The Kernel and the Ledger",
               "category": "DOCUMENTARY",
