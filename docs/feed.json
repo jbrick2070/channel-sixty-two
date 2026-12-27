@@ -4796,6 +4796,32 @@
           "title": "VJ & OBS Broadcast Tools",
           "items": [
             {
+              "id": "demo-3dster-1-1-0",
+              "title": "3Dster 1.1.0: turn every object, make words solid",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "New in the free 3D plugin for Resolume Avenue and Arena: every object turns on its own axis, and words, shapes and SVG logos become solid 3D. Release: https://github.com/jbrick2070/resolume-cowork-helper-mcp-automation/releases/tag/3dster-1.1.0 | Site: https://jbrick2070.github.io/resolume-cowork-helper-mcp-automation/3dster/",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/244c6ac3-ad91-41d7-96b9-8bc28d0c9bcd/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/244c6ac3-ad91-41d7-96b9-8bc28d0c9bcd/thumbnail.jpg",
+              "durationLabel": "5:40",
+              "isLive": false
+            },
+            {
+              "id": "demo-3dster-1-0-0",
+              "title": "3Dster 1.0.0: 3D models that play your music",
+              "category": "APP DEMOS",
+              "language": "English",
+              "description": "The first release: 38 models, 163 shaders and 76 scenes that move with your music. Release: https://github.com/jbrick2070/resolume-cowork-helper-mcp-automation/releases/tag/3dster-1.0.0 | Site: https://jbrick2070.github.io/resolume-cowork-helper-mcp-automation/3dster/",
+              "mediaType": "short-form",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7c9f8a97-06b3-489e-982c-61da641b8470/playlist.m3u8",
+              "posterUrl": "https://vz-7a3163dd-09e.b-cdn.net/7c9f8a97-06b3-489e-982c-61da641b8470/thumbnail.jpg",
+              "durationLabel": "0:41",
+              "isLive": false
+            },
+            {
               "id": "demo-stageforge-xr-crowd-teaser",
               "title": "StageForge XR Crowd Teaser (16x9 1080p)",
               "category": "APP DEMOS",
