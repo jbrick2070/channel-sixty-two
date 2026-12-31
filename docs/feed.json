@@ -28,6 +28,31 @@
               "isLive": false
             },
             {
+              "id": "featured-waiting-for-santa",
+              "title": "Waiting for Santa on a Glowing Screen | Why We Missed ChatGPT's Santa Voice",
+              "category": "FEATURED PREMIERE",
+              "language": "English",
+              "description": "A 35-minute visual documentary exploring why devoted fans waited a full year for ChatGPT's seasonal Santa voice — and why, when offered the chance to keep him every day, they voted to keep December rare. Built from real public records, model archives, and three fictional witnesses.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/waiting-for-santa.jpg",
+              "durationLabel": "35:07",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/es.srt"
+                }
+              ]
+            },
+            {
               "id": "featured-santas-command-center",
               "title": "Santa's Command Center",
               "category": "FEATURED PREMIERE",
@@ -842,6 +867,31 @@
           "id": "documentaries",
           "title": "Documentaries & Essays",
           "items": [
+            {
+              "id": "doc-waiting-for-santa",
+              "title": "Waiting for Santa on a Glowing Screen | Why We Missed ChatGPT's Santa Voice",
+              "category": "DOCUMENTARY",
+              "language": "English",
+              "description": "A 35-minute visual documentary exploring why devoted fans waited a full year for ChatGPT's seasonal Santa voice — and why, when offered the chance to keep him every day, they voted to keep December rare. Built from real public records, model archives, and three fictional witnesses.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/waiting-for-santa.jpg",
+              "durationLabel": "35:07",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/en.srt"
+                },
+                {
+                  "language": "spa",
+                  "label": "Spanish",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/7dcdc0bf-62d0-4719-887f-40c5aefc4f33/es.srt"
+                }
+              ]
+            },
             {
               "id": "featured-pocket-radio-real-walls",
               "title": "Pocket Radio, Real Walls: an offline AI radio studio on a phone (Storyster)",

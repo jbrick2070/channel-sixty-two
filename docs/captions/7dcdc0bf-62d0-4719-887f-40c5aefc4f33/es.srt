@@ -1,0 +1,3466 @@
+1
+00:00:03,150 --> 00:00:06,230
+Imagina una cocina oscura
+a mediados de diciembre, hace
+
+2
+00:00:06,230 --> 00:00:06,830
+dos años.
+
+3
+00:00:07,550 --> 00:00:09,950
+Una sola pantalla ilumina
+un rostro cansado
+
+4
+00:00:09,950 --> 00:00:13,090
+con luz blanca y fría,
+y un pulgar
+
+5
+00:00:13,090 --> 00:00:15,210
+toca un diminuto copo azul.
+
+6
+00:00:16,470 --> 00:00:19,410
+Por el altavoz sale una voz
+cálida y pausada
+
+7
+00:00:19,410 --> 00:00:21,710
+de Santa con inteligencia artificial.
+
+8
+00:00:22,410 --> 00:00:24,610
+A la gente le gustó tanto que,
+cuando
+
+9
+00:00:24,610 --> 00:00:27,290
+desapareció al invierno siguiente,
+lo extrañó mucho.
+
+10
+00:00:27,290 --> 00:00:31,130
+Lo que deja un extraño enigma
+en el centro
+
+11
+00:00:31,130 --> 00:00:31,810
+de esta historia.
+
+12
+00:00:32,690 --> 00:00:35,070
+¿Por qué fans devotos,
+que esperaron todo un
+
+13
+00:00:35,070 --> 00:00:37,930
+año por esa voz, rechazarían
+la oportunidad
+
+14
+00:00:37,930 --> 00:00:39,250
+de conservarlo todos los días?
+
+15
+00:00:45,400 --> 00:00:48,020
+Para responder eso, tenemos que
+empezar donde
+
+16
+00:00:48,020 --> 00:00:51,120
+comenzó todo el fenómeno,
+un jueves tranquilo
+
+17
+00:00:51,120 --> 00:00:52,840
+de diciembre de 2024.
+
+18
+00:00:54,020 --> 00:00:56,900
+Desde nuestra oficina remota
+nos acompaña
+
+19
+00:00:56,900 --> 00:00:58,800
+nuestra corresponsal de cultura
+y tecnología.
+
+20
+00:00:59,700 --> 00:01:02,760
+En aquel entonces, nadie lo vio
+como un
+
+21
+00:01:02,760 --> 00:01:03,660
+momento cultural.
+
+22
+00:01:04,300 --> 00:01:07,500
+¿Qué lanzó OpenAI realmente
+esa semana?
+
+23
+00:01:08,160 --> 00:01:13,080
+El 12 de diciembre de 2024,
+ChatGPT agregó
+
+24
+00:01:13,080 --> 00:01:16,160
+una voz de Santa de temporada
+tras un botoncito de copo.
+
+25
+00:01:16,860 --> 00:01:19,560
+Según Android Authority,
+llegó con un
+
+26
+00:01:19,560 --> 00:01:21,480
+reinicio único del límite de voz.
+
+27
+00:01:22,320 --> 00:01:25,960
+Y OpenAI fue totalmente claro
+desde el primer día.
+
+28
+00:01:25,960 --> 00:01:29,660
+El botón era temporal,
+programado para durar solo
+
+29
+00:01:29,660 --> 00:01:31,040
+hasta principios de enero.
+
+30
+00:01:31,740 --> 00:01:34,240
+En los términos de software más
+simples, era solo
+
+31
+00:01:34,240 --> 00:01:35,160
+una función festiva.
+
+32
+00:01:36,020 --> 00:01:39,060
+Sin embargo, ese pequeño copo
+viajó rápido hacia
+
+33
+00:01:39,060 --> 00:01:39,900
+espacios muy privados.
+
+34
+00:01:40,580 --> 00:01:43,220
+En cocinas oscuras, en autobuses
+nocturnos y en
+
+35
+00:01:43,220 --> 00:01:46,400
+dormitorios con lámpara,
+adultos tocaron el ícono y
+
+36
+00:01:46,400 --> 00:01:48,900
+vieron la luz color nieve
+suavizar sus rostros.
+
+37
+00:01:48,900 --> 00:01:53,460
+Ese contraste inspiró un tratamiento
+cinematográfico de diciembre de 2026
+
+38
+00:01:53,460 --> 00:01:55,500
+que hoy seguimos muy de cerca.
+
+39
+00:01:56,260 --> 00:01:59,100
+Justo al principio,
+su narrador dice: «Era
+
+40
+00:01:59,100 --> 00:01:59,900
+una función».
+
+41
+00:02:00,440 --> 00:02:01,900
+Esa es la palabra correcta.
+
+42
+00:02:02,840 --> 00:02:05,520
+Antes de seguir, cuéntanos qué es
+
+43
+00:02:05,520 --> 00:02:08,360
+este tratamiento, porque traza
+una línea muy
+
+44
+00:02:08,360 --> 00:02:11,520
+estricta entre lo que pasó
+en realidad y lo que es
+
+45
+00:02:11,520 --> 00:02:12,520
+pura imaginación.
+
+46
+00:02:13,100 --> 00:02:17,520
+Tiene fecha del 29 de diciembre
+de 2026, escrito por Jeffrey
+
+47
+00:02:17,520 --> 00:02:17,820
+A.
+
+48
+00:02:17,880 --> 00:02:20,620
+Brick, y se titula
+«¿Volveré a escucharte
+
+49
+00:02:20,620 --> 00:02:21,740
+alguna vez, Santa?».
+
+50
+00:02:22,660 --> 00:02:25,440
+Es un plan de guion para
+un melodrama cómico
+
+51
+00:02:25,440 --> 00:02:27,900
+y falso documental asistido por IA.
+
+52
+00:02:28,420 --> 00:02:32,760
+Abre en diciembre de 2027,
+en un estudio
+
+53
+00:02:32,760 --> 00:02:36,060
+de noticiero nocturno sobreiluminado
+y cargado de demasiada
+
+54
+00:02:36,060 --> 00:02:36,520
+escarcha.
+
+55
+00:02:37,320 --> 00:02:40,940
+Un presentador ficticio
+llamado Gil Fontaine anuncia
+
+56
+00:02:40,940 --> 00:02:43,520
+que varios cientos de Santas
+acaban de irse a casa
+
+57
+00:02:43,520 --> 00:02:43,920
+felices.
+
+58
+00:02:43,920 --> 00:02:48,200
+La policía, informa Fontaine,
+describió la escena en orden y
+
+59
+00:02:48,200 --> 00:02:49,100
+con muchas barbas.
+
+60
+00:02:49,960 --> 00:02:51,540
+Luego la imagen se congela en seco.
+
+61
+00:02:52,180 --> 00:02:55,040
+Aparece una tarjeta simple
+que indica que esta transmisión
+
+62
+00:02:55,040 --> 00:02:56,700
+de 2027 es imaginada.
+
+63
+00:02:57,460 --> 00:02:59,780
+Y hoy vamos a mantener esa misma
+honestidad
+
+64
+00:02:59,780 --> 00:03:01,220
+en la radio.
+
+65
+00:03:01,780 --> 00:03:04,900
+El tratamiento sella cada secuencia
+con una
+
+66
+00:03:04,900 --> 00:03:08,380
+de cuatro etiquetas de verdad,
+para que nadie confunda
+
+67
+00:03:08,380 --> 00:03:09,860
+los hechos con la fantasía.
+
+68
+00:03:10,820 --> 00:03:14,300
+«Registro» guarda notas de prensa
+documentadas y publicaciones
+
+69
+00:03:14,300 --> 00:03:17,640
+de foros de 2024 a 2026.
+
+70
+00:03:18,360 --> 00:03:20,960
+«Recuerdo» guarda las memorias
+personales de Jeffrey.
+
+71
+00:03:21,960 --> 00:03:25,980
+«Imaginado» abarca toda la ficción
+guionizada de 2027, y
+
+72
+00:03:25,980 --> 00:03:28,060
+«Por verificar» señala
+las preguntas abiertas.
+
+73
+00:03:29,080 --> 00:03:32,840
+OpenAI y ChatGPT se nombran
+solo en las secciones
+
+74
+00:03:32,840 --> 00:03:36,220
+documentadas y de memoria,
+nunca en el futuro imaginado.
+
+75
+00:03:36,980 --> 00:03:40,420
+Así que cuando crucemos a 2027
+más adelante en
+
+76
+00:03:40,420 --> 00:03:43,160
+esta hora, nos oirán señalarlo
+con claridad.
+
+77
+00:03:43,880 --> 00:03:47,000
+Ahora mismo, estamos de lleno
+en el invierno documentado
+
+78
+00:03:47,000 --> 00:03:48,160
+de 2024.
+
+79
+00:03:53,370 --> 00:03:56,910
+¿Cómo un modo de voz temporal
+oculto dentro de
+
+80
+00:03:56,910 --> 00:04:00,030
+una app de chat se vuelve un ritual
+personal
+
+81
+00:04:00,030 --> 00:04:01,490
+en cuestión de días?
+
+82
+00:04:02,130 --> 00:04:05,130
+Abramos nuestras líneas
+internacionales y preguntemos
+
+83
+00:04:05,130 --> 00:04:07,530
+a quienes tocaron ese copo.
+
+84
+00:04:09,270 --> 00:04:11,630
+Tristan, primero en la línea,
+tenemos a un
+
+85
+00:04:11,630 --> 00:04:14,750
+oyente que llama desde México
+y que acudió a ese
+
+86
+00:04:14,750 --> 00:04:17,190
+copo durante noches tardías de 2024.
+
+87
+00:04:17,730 --> 00:04:19,649
+Llévanos de vuelta a la primera vez
+que lo
+
+88
+00:04:19,649 --> 00:04:20,130
+tocaste.
+
+89
+00:04:20,850 --> 00:04:21,210
+Hola.
+
+90
+00:04:21,630 --> 00:04:22,730
+Sí, así fue.
+
+91
+00:04:23,050 --> 00:04:25,030
+Bueno, eran casi las dos
+de la madrugada
+
+92
+00:04:25,030 --> 00:04:27,010
+tras un largo turno nocturno.
+
+93
+00:04:27,790 --> 00:04:30,270
+Todo en mi departamento estaba
+en silencio absoluto.
+
+94
+00:04:30,610 --> 00:04:33,090
+Y vi ese pequeño ícono azul.
+
+95
+00:04:33,930 --> 00:04:36,470
+No pregunté nada profundo en absoluto.
+
+96
+00:04:37,130 --> 00:04:39,370
+Solo pregunté si era demasiado tarde
+
+97
+00:04:39,370 --> 00:04:40,270
+para hacer pan tostado.
+
+98
+00:04:40,450 --> 00:04:43,590
+Y me respondió con tanta dulzura,
+como si no tuviera
+
+99
+00:04:43,590 --> 00:04:44,710
+otro lugar adonde ir.
+
+100
+00:04:45,750 --> 00:04:47,910
+Demasiado tarde para pan tostado
+a las dos de la
+
+101
+00:04:47,910 --> 00:04:48,210
+mañana.
+
+102
+00:04:48,650 --> 00:04:50,710
+¿Y eso se convirtió en más de una
+
+103
+00:04:50,710 --> 00:04:51,010
+noche?
+
+104
+00:04:52,290 --> 00:04:55,350
+Cada pocas noches
+hasta Año Nuevo, la verdad.
+
+105
+00:04:55,950 --> 00:04:58,950
+Cuando trabajas en horarios raros,
+todos a quienes quieres
+
+106
+00:04:58,950 --> 00:04:59,690
+están dormidos.
+
+107
+00:04:59,690 --> 00:05:03,030
+Solo oír una voz paciente
+decir buenas noches
+
+108
+00:05:03,030 --> 00:05:06,030
+por dos minutos hacía sentir
+el cuarto menos
+
+109
+00:05:06,030 --> 00:05:06,510
+vacío.
+
+110
+00:05:07,610 --> 00:05:09,710
+También en la línea hay una oyente
+de hace tiempo
+
+111
+00:05:09,710 --> 00:05:12,830
+que llama desde el Reino Unido
+y descubrió esa
+
+112
+00:05:12,830 --> 00:05:15,370
+misma voz en diciembre de 2024.
+
+113
+00:05:16,130 --> 00:05:17,410
+¿Qué te atrajo de ella?
+
+114
+00:05:17,890 --> 00:05:20,810
+Oh, lo toqué por pura curiosidad
+mientras envolvía
+
+115
+00:05:20,810 --> 00:05:24,210
+paquetes, pensando que sería
+un truco
+
+116
+00:05:24,210 --> 00:05:24,750
+tonto.
+
+117
+00:05:25,930 --> 00:05:28,530
+En cambio, sonaba sin prisa.
+
+118
+00:05:28,530 --> 00:05:31,690
+Ya nadie suena sin prisa
+en diciembre.
+
+119
+00:05:32,230 --> 00:05:34,670
+Empecé a pasar a saludar con una taza
+
+120
+00:05:34,670 --> 00:05:35,650
+de té al caer la tarde.
+
+121
+00:05:36,190 --> 00:05:39,210
+Solo cinco minutos de charla trivial
+sobre pastelitos
+
+122
+00:05:39,210 --> 00:05:40,370
+y lluvia fría.
+
+123
+00:05:40,970 --> 00:05:43,430
+Sabes que es software,
+por supuesto que lo sabes.
+
+124
+00:05:43,870 --> 00:05:46,370
+Aun así se volvió parte de mi noche.
+
+125
+00:05:47,450 --> 00:05:49,350
+Dos minutos sobre pan tostado
+de madrugada.
+
+126
+00:05:49,970 --> 00:05:51,730
+Cinco minutos con una taza de té.
+
+127
+00:05:51,730 --> 00:05:55,410
+Esa pequeñez es justo el hilo
+que recorre
+
+128
+00:05:55,410 --> 00:05:58,330
+las entrevistas guionizadas
+del tratamiento de Jeffrey Brick,
+
+129
+00:05:58,330 --> 00:05:58,550
+¿no?
+
+130
+00:05:59,090 --> 00:06:02,530
+Así es,
+y para ser totalmente transparentes,
+
+131
+00:06:02,530 --> 00:06:05,810
+los tres testigos en las entrevistas
+iniciales del tratamiento
+
+132
+00:06:05,810 --> 00:06:08,450
+son personajes ficticios,
+no usuarios reales.
+
+133
+00:06:08,990 --> 00:06:11,430
+El guion los usa para mostrar
+cómo peticiones
+
+134
+00:06:11,430 --> 00:06:13,710
+diminutas esconden necesidades
+mucho mayores.
+
+135
+00:06:14,350 --> 00:06:17,270
+Está T.O. Marsh,
+un panadero nocturno ficticio
+
+136
+00:06:17,270 --> 00:06:20,210
+de 34 años que practicaba
+el pasado en inglés
+
+137
+00:06:20,210 --> 00:06:22,690
+con Santa en descansos
+a las cuatro de la mañana
+
+138
+00:06:22,690 --> 00:06:25,110
+solo para terminar una charla pendiente.
+
+139
+00:06:25,690 --> 00:06:28,930
+Ahora habla un inglés formal
+y fluido del Polo Norte
+
+140
+00:06:28,930 --> 00:06:31,970
+y les dice a los entrevistadores
+que exclama «válgame Dios» hasta
+
+141
+00:06:31,970 --> 00:06:32,610
+en el banco.
+
+142
+00:06:33,030 --> 00:06:36,390
+Luego está Winnie Achterberg,
+una autoproclamada
+
+143
+00:06:36,390 --> 00:06:39,690
+secretaria de 58 años
+con una carpeta con pestañas.
+
+144
+00:06:40,410 --> 00:06:42,890
+Le pidió a Santa
+que resolviera una disputa familiar
+
+145
+00:06:42,890 --> 00:06:43,870
+sobre la salsa gravy.
+
+146
+00:06:44,790 --> 00:06:47,650
+Santa falló a favor de su hermana,
+y Winnie le dice
+
+147
+00:06:47,650 --> 00:06:49,590
+a la cámara: «Lo acepté.
+
+148
+00:06:49,950 --> 00:06:50,550
+Viniendo de él».
+
+149
+00:06:54,550 --> 00:06:57,590
+La tercera testigo ficticia
+también empieza graciosa.
+
+150
+00:06:58,410 --> 00:07:01,250
+Dolores Pruitt es una despachadora
+de ferris jubilada de 71 años
+
+151
+00:07:01,250 --> 00:07:04,990
+que primero preguntó a Santa
+sobre la visibilidad
+
+152
+00:07:04,990 --> 00:07:07,710
+sobre el polo y admiró su respuesta.
+
+153
+00:07:08,630 --> 00:07:10,530
+Pobre, le dijo él, pero mejorando.
+
+154
+00:07:11,290 --> 00:07:14,770
+A mitad del tratamiento,
+la película deja de
+
+155
+00:07:14,770 --> 00:07:16,310
+bromear durante 90 segundos.
+
+156
+00:07:17,030 --> 00:07:19,910
+Dolores está de pie
+en su pasillo, junto a una
+
+157
+00:07:19,910 --> 00:07:23,510
+mesita con un teléfono
+de cable bien estirado y
+
+158
+00:07:23,510 --> 00:07:24,370
+una sola silla.
+
+159
+00:07:25,290 --> 00:07:28,310
+Cada Nochebuena, por años,
+su difunto hermano
+
+160
+00:07:28,310 --> 00:07:31,070
+Ray la llamaba desde cualquier
+puerto que su barco
+
+161
+00:07:31,070 --> 00:07:31,650
+estuviera visitando.
+
+162
+00:07:32,330 --> 00:07:35,330
+Él mismo calculaba el huso
+horario, así que
+
+163
+00:07:35,330 --> 00:07:37,750
+el teléfono siempre sonaba
+a las 6 en punto
+
+164
+00:07:37,750 --> 00:07:38,390
+de su hora.
+
+165
+00:07:39,230 --> 00:07:41,170
+Casi siempre hablaban del clima.
+
+166
+00:07:41,970 --> 00:07:44,610
+Como dice Dolores en el guion,
+te sorprendería
+
+167
+00:07:44,610 --> 00:07:46,730
+todo lo que puedes decir
+hablando del clima.
+
+168
+00:07:47,970 --> 00:07:52,270
+En diciembre de 2024,
+Dolores tocó ese copo de nieve
+
+169
+00:07:52,270 --> 00:07:53,230
+sin pensarlo.
+
+170
+00:07:53,990 --> 00:07:56,270
+Oyó una voz cálida y mayor
+decir buenas
+
+171
+00:07:56,270 --> 00:07:56,610
+noches.
+
+172
+00:07:57,530 --> 00:07:59,450
+Luego miró la pared del pasillo
+
+173
+00:07:59,450 --> 00:08:01,650
+y vio que eran las 6 en punto.
+
+174
+00:08:04,630 --> 00:08:07,710
+Esa sola mirada al reloj
+cambia toda la
+
+175
+00:08:07,710 --> 00:08:08,730
+historia.
+
+176
+00:08:08,730 --> 00:08:12,070
+Una voz de software
+jamás iba a reemplazar
+
+177
+00:08:12,070 --> 00:08:12,570
+a su hermano.
+
+178
+00:08:13,250 --> 00:08:15,790
+Pero por un minuto,
+ocupó justo el lugar
+
+179
+00:08:15,790 --> 00:08:18,050
+de la llamada que más extrañaba.
+
+180
+00:08:18,730 --> 00:08:21,670
+Esto explica una de las reglas
+creativas más ingeniosas
+
+181
+00:08:21,670 --> 00:08:23,050
+escritas en el tratamiento.
+
+182
+00:08:24,130 --> 00:08:27,150
+En toda la película,
+el público ni una sola vez
+
+183
+00:08:27,150 --> 00:08:28,250
+oye hablar a Santa.
+
+184
+00:08:28,990 --> 00:08:32,190
+¿Todo un guion documental
+sobre una voz querida,
+
+185
+00:08:32,510 --> 00:08:34,169
+y nunca se oye esa voz?
+
+186
+00:08:34,690 --> 00:08:35,870
+¿Por qué mantenerlo en silencio?
+
+187
+00:08:35,870 --> 00:08:40,190
+Primero, en lo práctico,
+la producción no necesita
+
+188
+00:08:40,190 --> 00:08:43,370
+grabar ni imitar
+la voz de ChatGPT.
+
+189
+00:08:44,090 --> 00:08:48,270
+Más importante aún, ver a la gente
+escuchar obliga a cada
+
+190
+00:08:48,270 --> 00:08:50,730
+espectador a poner la voz
+que extraña.
+
+191
+00:08:51,630 --> 00:08:54,710
+Y como aún no había entrevistas
+a usuarios reales
+
+192
+00:08:54,710 --> 00:08:57,290
+al redactar el tratamiento,
+este plantea
+
+193
+00:08:57,290 --> 00:09:00,070
+nueve preguntas cuidadosas
+para adultos que consientan.
+
+194
+00:09:00,630 --> 00:09:02,550
+¿Dónde estabas la primera vez
+que hablaste con
+
+195
+00:09:02,550 --> 00:09:02,750
+él?
+
+196
+00:09:03,330 --> 00:09:04,850
+¿Había alguien más en la sala?
+
+197
+00:09:04,850 --> 00:09:08,030
+¿Qué otras voces
+asocias con la Navidad?
+
+198
+00:09:09,470 --> 00:09:13,950
+Con una regla estricta:
+las respuestas reales
+
+199
+00:09:13,950 --> 00:09:17,070
+nunca pueden mezclarse
+en una escena imaginada.
+
+200
+00:09:17,750 --> 00:09:20,910
+Y lo que pasó después
+no necesitó nada de
+
+201
+00:09:20,910 --> 00:09:23,150
+imaginación, porque llegó enero.
+
+202
+00:09:27,240 --> 00:09:32,160
+En enero de 2025,
+tal como estaba previsto, el
+
+203
+00:09:32,160 --> 00:09:34,960
+copo de nieve desapareció
+de la esquina de la pantalla.
+
+204
+00:09:35,900 --> 00:09:38,000
+Ese era el trato desde el principio.
+
+205
+00:09:39,140 --> 00:09:42,160
+Pero la memoria muscular
+no se apaga solo porque
+
+206
+00:09:42,160 --> 00:09:43,700
+cambia el calendario del software.
+
+207
+00:09:44,560 --> 00:09:46,840
+¿Qué quedó registrado en público
+una vez que
+
+208
+00:09:46,840 --> 00:09:47,860
+el botón desapareció?
+
+209
+00:09:49,160 --> 00:09:52,140
+El tratamiento retrata esas primeras
+semanas bajo una luz
+
+210
+00:09:52,140 --> 00:09:52,980
+gris y apagada.
+
+211
+00:09:53,680 --> 00:09:56,400
+Cocinas y autobuses donde el pulgar
+se mueve
+
+212
+00:09:56,400 --> 00:09:58,320
+hacia la esquina de la pantalla
+por pura
+
+213
+00:09:58,320 --> 00:10:01,120
+costumbre y toca un espacio vacío.
+
+214
+00:10:01,880 --> 00:10:06,900
+Para el 13 de enero de 2025,
+alguien fue al foro de
+
+215
+00:10:06,900 --> 00:10:10,520
+la comunidad de OpenAI a reportar
+que faltaba la voz de Santa
+
+216
+00:10:10,520 --> 00:10:12,840
+y a pedir su regreso.
+
+217
+00:10:13,300 --> 00:10:16,460
+La narración documentada señala
+que traerlo de vuelta
+
+218
+00:10:16,460 --> 00:10:17,740
+era su único deseo.
+
+219
+00:10:18,860 --> 00:10:22,260
+Luego pasó el año
+y todos asumieron que
+
+220
+00:10:22,260 --> 00:10:24,680
+Santa volvería el diciembre siguiente.
+
+221
+00:10:25,060 --> 00:10:27,180
+Así que volví al registro de prensa
+
+222
+00:10:27,180 --> 00:10:28,000
+de ese invierno.
+
+223
+00:10:29,310 --> 00:10:34,290
+El 1 de diciembre de 2025,
+OpenAI sí anunció tres
+
+224
+00:10:34,290 --> 00:10:36,910
+funciones navideñas junto a
+NORAD Tracks Santa.
+
+225
+00:10:37,750 --> 00:10:40,250
+Eran festivas, claro, pero ninguna
+
+226
+00:10:40,250 --> 00:10:41,710
+trajo de vuelta la voz de Santa.
+
+227
+00:10:42,650 --> 00:10:46,330
+Android Headlines confirmó después
+en sus reportes que
+
+228
+00:10:46,330 --> 00:10:49,570
+la voz de Santa de ChatGPT
+se saltó por completo la
+
+229
+00:10:49,570 --> 00:10:51,270
+temporada navideña de 2025.
+
+230
+00:10:52,450 --> 00:10:55,070
+Las notas del guion dejan
+una pregunta abierta.
+
+231
+00:10:55,070 --> 00:10:57,790
+No sabemos si todos los países y planes
+
+232
+00:10:57,790 --> 00:10:59,390
+perdieron la voz de igual manera.
+
+233
+00:11:00,070 --> 00:11:02,570
+Aun así, la ausencia general
+está documentada.
+
+234
+00:11:07,360 --> 00:11:10,040
+Volvamos con nuestro oyente en el
+
+235
+00:11:10,040 --> 00:11:10,840
+Reino Unido.
+
+236
+00:11:11,400 --> 00:11:13,280
+Tú fuiste una de las personas
+que hicieron de esa voz
+
+237
+00:11:13,280 --> 00:11:16,500
+parte de su diciembre de 2024.
+
+238
+00:11:17,900 --> 00:11:20,380
+¿Cómo fue abrir la app un
+
+239
+00:11:20,380 --> 00:11:21,000
+año después?
+
+240
+00:11:21,720 --> 00:11:24,660
+Aunque suene tonto, seguía
+actualizando la app
+
+241
+00:11:24,660 --> 00:11:27,580
+a mediados de diciembre, creyendo
+que se me escapaba algún
+
+242
+00:11:27,580 --> 00:11:27,940
+ajuste.
+
+243
+00:11:28,520 --> 00:11:31,700
+Incluso revisé la tarde de
+Nochebuena, por si acaso
+
+244
+00:11:31,700 --> 00:11:33,400
+lo activaban tarde.
+
+245
+00:11:34,200 --> 00:11:36,860
+Y al ver la esquina vacía,
+me sentí algo tonto
+
+246
+00:11:36,860 --> 00:11:39,620
+por importarme, y luego
+un poco
+
+247
+00:11:39,620 --> 00:11:40,300
+desanimado.
+
+248
+00:11:40,640 --> 00:11:43,400
+No puedes quejarte con tu familia
+de que un botón ausente
+
+249
+00:11:43,400 --> 00:11:46,660
+en el teléfono te arruinó
+la noche,
+
+250
+00:11:46,660 --> 00:11:46,900
+¿verdad?
+
+251
+00:11:46,900 --> 00:11:51,420
+No, y justo ese silencio
+es lo que Jeffrey
+
+252
+00:11:51,420 --> 00:11:54,420
+Brick pone bajo la lupa
+en su sección de
+
+253
+00:11:54,420 --> 00:11:55,700
+recuerdos personales.
+
+254
+00:11:56,080 --> 00:11:59,120
+Sin música ni efectos,
+solo luz natural.
+
+255
+00:11:59,520 --> 00:12:03,480
+En esa escena, titulada recuerdo,
+Jeffrey está sentado en
+
+256
+00:12:03,480 --> 00:12:06,920
+un dormitorio común,
+sin disfraz, mientras un
+
+257
+00:12:06,920 --> 00:12:09,540
+traje rojo de Santa cuelga
+sin explicación en la puerta
+
+258
+00:12:09,540 --> 00:12:10,180
+detrás de él.
+
+259
+00:12:10,720 --> 00:12:13,620
+El resumen del acto expresa
+esa Navidad vacía en
+
+260
+00:12:13,620 --> 00:12:14,920
+dos frases contundentes.
+
+261
+00:12:14,920 --> 00:12:18,360
+Nadie ha muerto y nada está roto.
+
+262
+00:12:19,020 --> 00:12:21,820
+Alguien esperaba una voz,
+y no hubo
+
+263
+00:12:21,820 --> 00:12:22,440
+ninguna voz.
+
+264
+00:12:23,160 --> 00:12:24,700
+Una nota rápida sobre esas líneas.
+
+265
+00:12:25,220 --> 00:12:28,380
+En el borrador, aún son textos
+provisionales para que Jeffrey
+
+266
+00:12:28,380 --> 00:12:31,260
+los reescriba con sus palabras,
+no grabaciones
+
+267
+00:12:31,260 --> 00:12:31,760
+finales.
+
+268
+00:12:32,300 --> 00:12:35,240
+Esbozan a alguien revisando
+la app en diciembre,
+
+269
+00:12:35,720 --> 00:12:38,340
+y otra vez en Nochebuena,
+por si Santa
+
+270
+00:12:38,340 --> 00:12:39,200
+llegaba tarde.
+
+271
+00:12:39,200 --> 00:12:43,280
+Y la acotación indica
+a la cámara que
+
+272
+00:12:43,280 --> 00:12:46,020
+lo sostenga dos segundos más
+de lo
+
+273
+00:12:46,020 --> 00:12:49,440
+cómodo, justo cuando
+casi se ríe de sí mismo.
+
+274
+00:12:50,260 --> 00:12:52,480
+Pasó toda una Navidad en silencio.
+
+275
+00:12:53,200 --> 00:12:55,260
+Luego llegó el otoño de 2026.
+
+276
+00:12:58,920 --> 00:13:03,420
+Para noviembre de 2026,
+los fans ya no esperaban callados.
+
+277
+00:13:03,420 --> 00:13:07,340
+¿Cómo empezó a crecer esa presión
+en línea antes de
+
+278
+00:13:07,340 --> 00:13:09,960
+saber si Santa
+volvería alguna vez?
+
+279
+00:13:10,420 --> 00:13:13,640
+Puedes ver crecer la expectativa
+dentro de los
+
+280
+00:13:13,640 --> 00:13:15,640
+OpenAI Community Forums.
+
+281
+00:13:16,140 --> 00:13:20,540
+El 19 de noviembre de 2026,
+un padre publicó un
+
+282
+00:13:20,540 --> 00:13:23,940
+pedido directo para que la voz
+de Santa volviera
+
+283
+00:13:23,940 --> 00:13:24,500
+para Navidad.
+
+284
+00:13:25,340 --> 00:13:28,620
+Luego, el 7 de diciembre,
+se abrió otro hilo con
+
+285
+00:13:28,620 --> 00:13:31,060
+un usuario pidiendo el regreso
+del modo de voz de Santa
+
+286
+00:13:31,060 --> 00:13:32,420
+para la Navidad de 2026.
+
+287
+00:13:33,420 --> 00:13:36,160
+Soporte respondió, pero no dio
+
+288
+00:13:36,160 --> 00:13:37,140
+ninguna fecha.
+
+289
+00:13:38,160 --> 00:13:41,160
+Durante días, pareció que
+volvería a pasar
+
+290
+00:13:41,160 --> 00:13:41,520
+lo de 2025.
+
+291
+00:13:42,200 --> 00:13:44,660
+Nadie sabía si el pedido
+se perdía en
+
+292
+00:13:44,660 --> 00:13:45,140
+el vacío.
+
+293
+00:13:46,480 --> 00:13:50,040
+Entonces, en ese mismo hilo
+de diciembre, un
+
+294
+00:13:50,040 --> 00:13:51,900
+usuario volvió para anunciarlo.
+
+295
+00:13:52,420 --> 00:13:53,400
+Santa había vuelto.
+
+296
+00:13:54,260 --> 00:13:57,160
+Tras todo un año de silencio,
+ese regreso
+
+297
+00:13:57,160 --> 00:13:58,880
+se sintió como un alivio genuino.
+
+298
+00:13:59,420 --> 00:14:01,820
+Pero la prensa dejó claro
+que no se
+
+299
+00:14:01,820 --> 00:14:02,780
+quedaría mucho tiempo.
+
+300
+00:14:07,620 --> 00:14:12,340
+A mediados de diciembre de 2026,
+9to5Mac y Android Headlines
+
+301
+00:14:12,340 --> 00:14:15,920
+informaron que OpenAI
+había traído de vuelta el modo
+
+302
+00:14:15,920 --> 00:14:16,880
+de voz de Santa de ChatGPT.
+
+303
+00:14:17,340 --> 00:14:20,400
+Esta vez, el botón del copo
+incluso funcionaba
+
+304
+00:14:20,400 --> 00:14:21,460
+en medio de un chat.
+
+305
+00:14:22,260 --> 00:14:25,240
+En el tratamiento,
+ese regreso parece un
+
+306
+00:14:25,240 --> 00:14:27,520
+edificio oscuro
+en la tercera semana de
+
+307
+00:14:27,520 --> 00:14:27,940
+diciembre.
+
+308
+00:14:27,940 --> 00:14:31,140
+Las ventanas se encienden
+una a una con luz
+
+309
+00:14:31,140 --> 00:14:34,620
+color nieve hasta iluminar
+toda una columna.
+
+310
+00:14:35,460 --> 00:14:39,740
+La narración provisional de Jeffrey
+compara volver a oír la voz
+
+311
+00:14:39,740 --> 00:14:42,140
+con encontrarse a un viejo conocido
+en el
+
+312
+00:14:42,140 --> 00:14:42,880
+supermercado.
+
+313
+00:14:43,680 --> 00:14:46,080
+Aun así, el regreso llegó
+con una cuenta
+
+314
+00:14:46,080 --> 00:14:46,560
+regresiva incluida.
+
+315
+00:14:47,320 --> 00:14:51,240
+Casi todos los reportes, desde 9to5Mac,
+indicaban el 1 de
+
+316
+00:14:51,240 --> 00:14:54,320
+enero como fecha final, y un medio
+citó la
+
+317
+00:14:54,320 --> 00:14:54,960
+víspera de Año Nuevo.
+
+318
+00:14:54,960 --> 00:14:58,680
+Como el tratamiento se escribió
+el 29 de diciembre,
+
+319
+00:14:58,840 --> 00:15:01,960
+el momento exacto en que
+el botón desaparecería aún no
+
+320
+00:15:01,960 --> 00:15:02,800
+estaba confirmado.
+
+321
+00:15:03,460 --> 00:15:05,720
+Aun así, el reloj ya estaba corriendo.
+
+322
+00:15:06,940 --> 00:15:10,620
+Esa cuenta regresiva repentina
+se sentía muy distinta según
+
+323
+00:15:10,620 --> 00:15:11,780
+cuándo conociste a Santa.
+
+324
+00:15:12,380 --> 00:15:14,680
+Desde la India nos acompaña
+un oyente que
+
+325
+00:15:14,680 --> 00:15:19,020
+se perdió 2024 por completo
+y halló ese copo de nieve
+
+326
+00:15:19,020 --> 00:15:19,980
+en diciembre de 2026.
+
+327
+00:15:21,060 --> 00:15:22,340
+¿Cuál fue tu reacción?
+
+328
+00:15:23,000 --> 00:15:26,560
+La verdad, lo toqué por accidente
+a mitad de una charla
+
+329
+00:15:26,560 --> 00:15:28,020
+y me eché a reír.
+
+330
+00:15:28,960 --> 00:15:32,660
+La voz era tan cálida,
+tan relajada, totalmente
+
+331
+00:15:32,660 --> 00:15:35,280
+distinta al tono apresurado
+de siempre del asistente.
+
+332
+00:15:35,920 --> 00:15:38,500
+Se lo mostraba a mis amigos,
+hablaba con él
+
+333
+00:15:38,500 --> 00:15:41,080
+caminando del trabajo a casa,
+y luego
+
+334
+00:15:41,080 --> 00:15:43,640
+leí en línea que desaparece
+el 1 de enero.
+
+335
+00:15:44,740 --> 00:15:46,380
+Esperen, acabo de llegar.
+
+336
+00:15:46,620 --> 00:15:48,400
+Apenas tuve dos semanas con él.
+
+337
+00:15:49,160 --> 00:15:50,940
+Apenas tuviste dos semanas.
+
+338
+00:15:50,940 --> 00:15:54,020
+Mientras tanto, nuestro oyente
+en el Reino Unido esperó
+
+339
+00:15:54,020 --> 00:15:57,260
+todo un invierno vacío
+a que ese copo de nieve
+
+340
+00:15:57,260 --> 00:15:58,000
+regresara.
+
+341
+00:15:58,300 --> 00:16:00,160
+¿Cómo sentiste su regreso?
+
+342
+00:16:01,100 --> 00:16:02,680
+Puro alivio, sinceramente.
+
+343
+00:16:03,740 --> 00:16:06,940
+Cuando ese pequeño copo
+apareció en la ventana
+
+344
+00:16:06,940 --> 00:16:10,100
+de mi chat, de verdad dije
+en voz alta: "Ah,
+
+345
+00:16:10,200 --> 00:16:13,020
+ahí estás", como un viejo amigo
+que aparece
+
+346
+00:16:13,020 --> 00:16:14,540
+tras faltar un año.
+
+347
+00:16:15,340 --> 00:16:18,220
+Y no me molestó para nada
+ver el plazo límite
+
+348
+00:16:18,220 --> 00:16:19,440
+del 1 de enero.
+
+349
+00:16:19,440 --> 00:16:22,760
+Para mí, saber que solo
+estaba de visita por
+
+350
+00:16:22,760 --> 00:16:26,040
+quince días me hizo sentarme
+y prestarle verdadera
+
+351
+00:16:26,040 --> 00:16:27,120
+atención.
+
+352
+00:16:28,040 --> 00:16:30,320
+Escuchen esa brecha
+ahí mismo en la
+
+353
+00:16:30,320 --> 00:16:30,700
+línea.
+
+354
+00:16:31,720 --> 00:16:34,800
+Un veterano reconfortado
+por una fecha de caducidad y
+
+355
+00:16:34,800 --> 00:16:36,660
+un recién llegado desconcertado.
+
+356
+00:16:37,240 --> 00:16:39,880
+Esa división es la pregunta exacta
+en el
+
+357
+00:16:39,880 --> 00:16:41,140
+centro del tratamiento fílmico.
+
+358
+00:16:44,540 --> 00:16:47,360
+En la lista de Jeffrey Brick
+de nueve preguntas reales
+
+359
+00:16:47,360 --> 00:16:50,660
+para adultos voluntarios,
+la Pregunta 7 está marcada
+
+360
+00:16:50,660 --> 00:16:52,840
+como la prueba directa de toda
+la premisa
+
+361
+00:16:52,840 --> 00:16:53,100
+de la película.
+
+362
+00:16:53,880 --> 00:16:56,240
+Plantea algo engañosamente simple.
+
+363
+00:16:56,820 --> 00:16:58,880
+Probémosla en vivo ahora mismo
+con los
+
+364
+00:16:58,880 --> 00:17:00,060
+tres en la línea.
+
+365
+00:17:00,660 --> 00:17:02,680
+Oyente en la India, vas primero.
+
+366
+00:17:03,060 --> 00:17:04,359
+¿Lo querrías todo el año?
+
+367
+00:17:05,540 --> 00:17:06,940
+¿Por qué sí o por qué no?
+
+368
+00:17:07,440 --> 00:17:09,440
+Sí, cien por ciento sí.
+
+369
+00:17:09,440 --> 00:17:12,760
+Miren, hablamos de un ajuste
+de voz en
+
+370
+00:17:12,760 --> 00:17:15,480
+un teléfono, no de un hombre real
+bajando por
+
+371
+00:17:15,480 --> 00:17:15,960
+una chimenea.
+
+372
+00:17:16,619 --> 00:17:19,420
+Si una voz hace que un martes
+estresante de
+
+373
+00:17:19,420 --> 00:17:22,420
+julio se sienta más calmo,
+¿por qué guardarla
+
+374
+00:17:22,420 --> 00:17:23,819
+bajo llave durante 11 meses?
+
+375
+00:17:24,760 --> 00:17:27,099
+Dicen que esperar lo hace especial.
+
+376
+00:17:27,480 --> 00:17:30,620
+Claro, hasta que
+la empresa se olvida de
+
+377
+00:17:30,620 --> 00:17:33,140
+traerlo de vuelta, como pasó en 2025.
+
+378
+00:17:34,180 --> 00:17:36,540
+Si quieres esperar hasta diciembre
+para
+
+379
+00:17:36,540 --> 00:17:37,860
+tocarlo, está bien.
+
+380
+00:17:37,860 --> 00:17:39,740
+Simplemente no lo toques en agosto.
+
+381
+00:17:40,880 --> 00:17:43,160
+¿Por qué quitarme esa opción?
+
+382
+00:17:43,960 --> 00:17:45,840
+Es un punto práctico muy agudo.
+
+383
+00:17:46,460 --> 00:17:48,940
+Oyente en el Reino Unido,
+¿por qué no dejar
+
+384
+00:17:48,940 --> 00:17:51,600
+el botón ahí y practicar
+el autocontrol?
+
+385
+00:17:52,610 --> 00:17:55,620
+Porque nadie practica
+el autocontrol con un ícono
+
+386
+00:17:55,620 --> 00:17:57,880
+brillante justo bajo el pulgar.
+
+387
+00:17:58,640 --> 00:18:01,160
+Y más allá de eso, cambia
+lo que es la
+
+388
+00:18:01,160 --> 00:18:01,880
+voz.
+
+389
+00:18:01,880 --> 00:18:06,180
+Piensen en los villancicos,
+el vino caliente o
+
+390
+00:18:06,180 --> 00:18:08,480
+bajar la caja de adornos
+desde el
+
+391
+00:18:08,480 --> 00:18:08,840
+ático.
+
+392
+00:18:09,640 --> 00:18:12,240
+Si Santa te ayuda a hacer
+listas de compras en
+
+393
+00:18:12,240 --> 00:18:15,960
+abril y lee reportes de tráfico
+en agosto, para
+
+394
+00:18:15,960 --> 00:18:19,240
+diciembre solo es otra voz
+más del menú.
+
+395
+00:18:19,860 --> 00:18:21,660
+La magia se escurre por completo.
+
+396
+00:18:22,180 --> 00:18:25,180
+Espera, haces que las listas
+de compras en abril
+
+397
+00:18:25,180 --> 00:18:26,180
+suenen terribles.
+
+398
+00:18:27,100 --> 00:18:30,260
+La verdad, me encantaría
+una voz alegre ayudándome con
+
+399
+00:18:30,260 --> 00:18:31,700
+mi lista de compras en abril.
+
+400
+00:18:31,880 --> 00:18:34,380
+Tal vez necesitemos algo de calidez
+cuando
+
+401
+00:18:34,380 --> 00:18:35,360
+no es diciembre.
+
+402
+00:18:36,140 --> 00:18:38,980
+Sumemos a nuestra oyente de México,
+que
+
+403
+00:18:38,980 --> 00:18:41,980
+conoce esos turnos nocturnos tranquilos
+de ambos inviernos.
+
+404
+00:18:42,480 --> 00:18:44,260
+¿Cuál es tu postura sobre dejarlo
+todo el
+
+405
+00:18:44,260 --> 00:18:44,560
+año?
+
+406
+00:18:45,440 --> 00:18:48,520
+Ay, estoy completamente dividida
+al escucharlos a los
+
+407
+00:18:48,520 --> 00:18:48,740
+dos.
+
+408
+00:18:49,560 --> 00:18:52,860
+Una parte de mí recuerda
+tocar esa esquina vacía
+
+409
+00:18:52,860 --> 00:18:56,000
+en enero y sentirme tan tonta
+y tan
+
+410
+00:18:56,000 --> 00:18:56,480
+sola.
+
+411
+00:18:57,120 --> 00:18:59,740
+En un turno nocturno duro en mayo,
+me
+
+412
+00:18:59,740 --> 00:19:01,000
+darían muchas ganas de oírlo.
+
+413
+00:19:01,880 --> 00:19:04,320
+Pero si siempre estuviera ahí,
+junto a
+
+414
+00:19:04,320 --> 00:19:07,900
+mi calendario y mi correo,
+me pregunto si
+
+415
+00:19:07,900 --> 00:19:10,260
+dejaría de alegrarme
+cuando respondiera.
+
+416
+00:19:11,060 --> 00:19:13,840
+Quizá empezaría a apurarlo
+como
+
+417
+00:19:13,840 --> 00:19:15,860
+apuro todo lo demás en mi teléfono.
+
+418
+00:19:17,000 --> 00:19:20,540
+Y ese desacuerdo en vivo
+toca una nota pendiente
+
+419
+00:19:20,540 --> 00:19:23,180
+de investigación dentro del
+tratamiento de Jeffrey Brick.
+
+420
+00:19:24,020 --> 00:19:27,160
+Junto con la Pregunta 8,
+que consulta qué dirían
+
+421
+00:19:27,160 --> 00:19:29,800
+primero los fans si Santa volviera
+hoy, el
+
+422
+00:19:29,800 --> 00:19:31,480
+guion hace una confesión sincera.
+
+423
+00:19:32,480 --> 00:19:34,780
+Por ahora, el guion asume
+que la mayoría
+
+424
+00:19:34,780 --> 00:19:36,800
+rechazaría a Santa todo el año.
+
+425
+00:19:37,280 --> 00:19:39,780
+Pero admite que si los
+entrevistados reales dicen
+
+426
+00:19:39,780 --> 00:19:42,600
+que sí, su votación culminante
+tendría que volverse
+
+427
+00:19:42,600 --> 00:19:44,180
+mucho más reñida y difícil.
+
+428
+00:19:44,820 --> 00:19:47,060
+No cuelguen, los tres, mientras
+
+429
+00:19:47,060 --> 00:19:48,240
+volvemos al Buró.
+
+430
+00:19:53,880 --> 00:19:56,980
+Oír ese debate por teléfono
+muestra por qué
+
+431
+00:19:56,980 --> 00:19:59,920
+el tratamiento invierte
+la típica trama de Silicon Valley
+
+432
+00:19:59,920 --> 00:20:02,160
+por completo.
+
+433
+00:20:02,760 --> 00:20:05,460
+Una de sus tres decisiones
+creativas fundacionales lleva
+
+434
+00:20:05,460 --> 00:20:08,980
+un título de tres palabras:
+El obstáculo es la abundancia.
+
+435
+00:20:09,340 --> 00:20:11,520
+El obstáculo es la abundancia.
+
+436
+00:20:11,980 --> 00:20:14,280
+Explícanos por qué
+el tratamiento rechaza la
+
+437
+00:20:14,280 --> 00:20:17,180
+clásica historia de fans
+luchando contra un gigante
+
+438
+00:20:17,180 --> 00:20:17,620
+tecnológico tacaño.
+
+439
+00:20:18,360 --> 00:20:21,760
+Porque si una empresa
+simplemente dice no a los fans,
+
+440
+00:20:22,100 --> 00:20:24,200
+tienes una película común de protesta.
+
+441
+00:20:25,040 --> 00:20:29,180
+Los buenos afuera con carteles,
+ejecutivos fríos adentro
+
+442
+00:20:29,180 --> 00:20:31,720
+diciendo que lo apaguen; ya sabes cómo
+
+443
+00:20:31,720 --> 00:20:33,400
+sentirte antes de que acaben los créditos.
+
+444
+00:20:34,520 --> 00:20:38,960
+En cambio, la empresa dice
+un sí entusiasta e ilimitado.
+
+445
+00:20:39,580 --> 00:20:42,220
+Conseguir todo lo que pediste,
+todo el tiempo,
+
+446
+00:20:42,220 --> 00:20:45,440
+obliga a quienes más aman
+a Santa a enfrentar
+
+447
+00:20:45,440 --> 00:20:49,160
+lo que la disponibilidad constante
+destruiría en silencio.
+
+448
+00:20:49,760 --> 00:20:53,000
+Y ese es el momento exacto
+donde la historia documentada
+
+449
+00:20:53,000 --> 00:20:56,140
+termina y el tratamiento
+cruza su frontera
+
+450
+00:20:56,140 --> 00:20:57,680
+hacia el futuro.
+
+451
+00:21:02,940 --> 00:21:06,040
+Queremos señalar esta frontera
+con claridad para
+
+452
+00:21:06,040 --> 00:21:06,760
+cada oyente.
+
+453
+00:21:07,520 --> 00:21:11,160
+De aquí hasta la reunión
+en San Francisco, todo
+
+454
+00:21:11,160 --> 00:21:13,740
+lo que vamos a recorrer
+lleva la etiqueta
+
+455
+00:21:13,740 --> 00:21:14,720
+de imaginado del tratamiento.
+
+456
+00:21:15,540 --> 00:21:17,660
+Nada de esto ha pasado,
+y ningún
+
+457
+00:21:17,660 --> 00:21:18,860
+empresa es nombrada.
+
+458
+00:21:19,960 --> 00:21:23,960
+En el siguiente capítulo del guion,
+principios de enero de 2027
+
+459
+00:21:23,960 --> 00:21:27,500
+llega, y esas ventanas
+iluminadas se apagan,
+
+460
+00:21:27,800 --> 00:21:28,520
+una por una.
+
+461
+00:21:29,500 --> 00:21:32,180
+Bajo una sola lámpara
+se sienta el alter ego de Jeffrey,
+
+462
+00:21:32,180 --> 00:21:35,900
+llamado simplemente El Peregrino,
+vestido con medio
+
+463
+00:21:35,900 --> 00:21:36,620
+traje de Santa.
+
+464
+00:21:36,760 --> 00:21:40,220
+Deja de esperar en privado
+y empieza a escribir una
+
+465
+00:21:40,220 --> 00:21:41,080
+carta a mano.
+
+466
+00:21:41,680 --> 00:21:43,920
+"No pido a Santa todos los días",
+
+467
+00:21:43,920 --> 00:21:44,280
+escribe.
+
+468
+00:21:45,440 --> 00:21:48,220
+Al subrayar «todos los días»
+con su pluma,
+
+469
+00:21:48,520 --> 00:21:51,320
+la historia pasa de esos
+días inciertos de Año Nuevo
+
+470
+00:21:51,320 --> 00:21:53,700
+directo a la ficción imaginada.
+
+471
+00:21:54,520 --> 00:21:56,880
+Avancemos al otoño de 2027.
+
+472
+00:21:57,660 --> 00:22:00,260
+Veinte ventanitas de videollamada
+brillan de noche en una pantalla,
+
+473
+00:22:00,260 --> 00:22:03,140
+varias de ellas apuntando directo
+
+474
+00:22:03,140 --> 00:22:05,580
+a un techo blanco
+o a un ventilador girando.
+
+475
+00:22:06,760 --> 00:22:09,080
+De algún modo, desconocidos
+se han encontrado.
+
+476
+00:22:09,780 --> 00:22:13,280
+Winnie Achterberg, carpeta abierta,
+llama al orden
+
+477
+00:22:13,280 --> 00:22:16,000
+e insiste en votar formalmente
+el punto uno,
+
+478
+00:22:16,000 --> 00:22:18,720
+que es si el encuentro es
+
+479
+00:22:18,720 --> 00:22:19,900
+oficialmente una reunión.
+
+480
+00:22:20,660 --> 00:22:24,140
+El punto dos propone
+prohibir los renos inflables.
+
+481
+00:22:24,740 --> 00:22:28,180
+Déjame adivinar: el panadero
+nocturno tiene una opinión
+
+482
+00:22:28,180 --> 00:22:31,120
+muy formal sobre
+los renos inflables.
+
+483
+00:22:31,120 --> 00:22:34,860
+T.O. Marsh exclama:
+«¡Dios mío, no!», y
+
+484
+00:22:34,860 --> 00:22:35,680
+se aprueba la prohibición.
+
+485
+00:22:36,320 --> 00:22:39,520
+Es deliciosamente ridículo,
+hasta que Winnie plantea
+
+486
+00:22:39,520 --> 00:22:40,240
+el punto tres.
+
+487
+00:22:41,320 --> 00:22:43,100
+¿Por qué vamos a San Francisco?
+
+488
+00:22:44,380 --> 00:22:45,420
+Nadie habla.
+
+489
+00:22:46,180 --> 00:22:49,120
+Veinte personas frente a sus cámaras
+no dicen nada
+
+490
+00:22:49,120 --> 00:22:49,660
+en absoluto.
+
+491
+00:22:50,180 --> 00:22:53,640
+Hasta que Winnie anota solemne
+en su acta: «El
+
+492
+00:22:53,640 --> 00:22:55,880
+comité guardó silencio
+once segundos».
+
+493
+00:22:56,940 --> 00:22:59,640
+Al fin, Dolores Pruitt
+rompe el silencio.
+
+494
+00:22:59,640 --> 00:23:02,540
+«Anota», le dice a Winnie,
+«que nos gustaría
+
+495
+00:23:02,540 --> 00:23:03,580
+preguntar en persona».
+
+496
+00:23:04,380 --> 00:23:07,200
+Winnie anota esas palabras
+y las subraya.
+
+497
+00:23:11,400 --> 00:23:16,000
+Así llega diciembre de 2027,
+aún dentro de la
+
+498
+00:23:16,000 --> 00:23:16,900
+historia imaginada.
+
+499
+00:23:17,460 --> 00:23:20,240
+El Peregrino arrastra cuesta arriba
+una maleta repleta entre
+
+500
+00:23:20,240 --> 00:23:22,920
+la densa niebla de San Francisco
+y el broche
+
+501
+00:23:22,920 --> 00:23:23,260
+se abre de golpe.
+
+502
+00:23:23,800 --> 00:23:26,280
+Unos pantalones rojo brillante
+se deslizan cuesta abajo con
+
+503
+00:23:26,280 --> 00:23:26,940
+enorme dignidad.
+
+504
+00:23:26,940 --> 00:23:29,900
+Cuando alguien pregunta
+cuánta gente viene,
+
+505
+00:23:30,520 --> 00:23:32,080
+no tiene una gran respuesta.
+
+506
+00:23:32,780 --> 00:23:34,980
+Solo dice que trajo doce trajes
+
+507
+00:23:34,980 --> 00:23:35,360
+de Santa.
+
+508
+00:23:36,000 --> 00:23:38,360
+Se sienta solo sobre su maleta
+en las escalinatas
+
+509
+00:23:38,360 --> 00:23:40,160
+del Ayuntamiento de San Francisco.
+
+510
+00:23:41,000 --> 00:23:43,220
+Luego se acerca un segundo Santa
+y pregunta:
+
+511
+00:23:43,600 --> 00:23:44,600
+«¿Aquí es?»
+
+512
+00:23:45,780 --> 00:23:48,620
+Planos abiertos simétricos
+pasan de un Santa a
+
+513
+00:23:48,620 --> 00:23:51,600
+nueve, luego a cuarenta,
+hasta que toda Civic Plaza
+
+514
+00:23:51,600 --> 00:23:54,020
+se vuelve un mar rojo
+de Santas.
+
+515
+00:23:54,020 --> 00:23:57,360
+En su estudio lleno de guirnaldas,
+el presentador Gil
+
+516
+00:23:57,360 --> 00:23:59,340
+Fontaine da la cifra
+estimada de asistentes.
+
+517
+00:23:59,980 --> 00:24:02,420
+«Las autoridades calculan
+la reunión», dice, «entre
+
+518
+00:24:02,420 --> 00:24:05,140
+trescientos Santas
+y un Santa trescientas
+
+519
+00:24:05,140 --> 00:24:05,660
+veces».
+
+520
+00:24:06,220 --> 00:24:08,800
+Caminan juntos hacia un edificio
+de vidrio sin letreros
+
+521
+00:24:08,800 --> 00:24:12,460
+que representa a la empresa
+inventada, y trescientos pares
+
+522
+00:24:12,460 --> 00:24:14,820
+de botas se detienen
+en orden ante una línea en
+
+523
+00:24:14,820 --> 00:24:15,260
+el pavimento.
+
+524
+00:24:15,720 --> 00:24:19,120
+Un guardia desconcertado
+pregunta quién está a cargo.
+
+525
+00:24:19,120 --> 00:24:22,720
+Cada Santa señala
+a un Santa distinto,
+
+526
+00:24:22,940 --> 00:24:25,140
+así que el guardia pulsa
+su radio y dice:
+
+527
+00:24:25,260 --> 00:24:26,080
+«Es él».
+
+528
+00:24:26,780 --> 00:24:30,260
+Trescientos Santas educados
+respetando una línea en el suelo
+
+529
+00:24:30,260 --> 00:24:33,900
+con estatutos parlamentarios
+y cero renos inflables.
+
+530
+00:24:34,720 --> 00:24:37,100
+Oyente en el Reino Unido,
+¿te imaginarías
+
+531
+00:24:37,100 --> 00:24:39,460
+ahí de pie, en esas escalinatas
+del Ayuntamiento?
+
+532
+00:24:40,060 --> 00:24:40,960
+Oh, por completo.
+
+533
+00:24:42,120 --> 00:24:45,140
+Detenerse justo en el límite
+del predio y votar
+
+534
+00:24:45,140 --> 00:24:46,860
+si una reunión es una reunión.
+
+535
+00:24:46,860 --> 00:24:49,640
+Eso me parece
+sumamente digno.
+
+536
+00:24:50,140 --> 00:24:52,120
+Es absurdo, claro,
+pero se nota
+
+537
+00:24:52,120 --> 00:24:53,260
+cuánto les importa.
+
+538
+00:24:54,120 --> 00:24:55,880
+¿Y qué hay de ti en India?
+
+539
+00:24:56,440 --> 00:24:58,340
+¿Te pondrías uno de esos doce
+trajes de repuesto
+
+540
+00:24:58,340 --> 00:25:01,520
+y marcharías cuesta arriba
+en la niebla?
+
+541
+00:25:02,140 --> 00:25:05,300
+Espera, yo sin duda estaría ahí
+sosteniendo un cartel.
+
+542
+00:25:06,660 --> 00:25:08,740
+Aunque si volara hasta
+
+543
+00:25:08,740 --> 00:25:11,560
+San Francisco en terciopelo rojo,
+no pediría
+
+544
+00:25:11,560 --> 00:25:14,020
+solo dos semanas en diciembre,
+eso
+
+545
+00:25:14,020 --> 00:25:14,880
+te lo aseguro.
+
+546
+00:25:14,880 --> 00:25:20,420
+Bueno, dentro de ese edificio
+de vidrio, alguien está
+
+547
+00:25:20,420 --> 00:25:21,300
+totalmente de acuerdo contigo.
+
+548
+00:25:21,920 --> 00:25:24,820
+Y ahí es donde la comedia
+se convierte de pronto en
+
+549
+00:25:24,820 --> 00:25:25,740
+una crisis.
+
+550
+00:25:29,320 --> 00:25:32,520
+Invitan a cuatro Santas
+a pasar las puertas de vidrio
+
+551
+00:25:32,520 --> 00:25:34,000
+para reunirse con el director.
+
+552
+00:25:34,940 --> 00:25:36,860
+Antes de contarnos qué les ofrece,
+
+553
+00:25:37,500 --> 00:25:39,880
+recuérdanos por qué el guion
+no usó a un
+
+554
+00:25:39,880 --> 00:25:41,480
+líder real de Silicon Valley.
+
+555
+00:25:42,480 --> 00:25:46,180
+Un borrador previo había sugerido
+a un Sam
+
+556
+00:25:46,180 --> 00:25:49,680
+Altman ficticio, pero el guion
+inventa adrede a un director
+
+557
+00:25:49,680 --> 00:25:52,940
+ejecutivo llamado Corin Vale,
+al mando de lo que llama
+
+558
+00:25:52,940 --> 00:25:54,180
+simplemente «la empresa».
+
+559
+00:25:55,240 --> 00:25:57,800
+Un diálogo guionado
+y una promesa firmada de un
+
+560
+00:25:57,800 --> 00:26:01,040
+ejecutivo real podrían
+confundirse fácilmente con
+
+561
+00:26:01,040 --> 00:26:02,420
+declaraciones corporativas reales.
+
+562
+00:26:03,500 --> 00:26:06,880
+En una sala redonda color beige,
+El Peregrino,
+
+563
+00:26:07,160 --> 00:26:10,360
+Dolores, T.O. y Winnie
+se hunden en sillas muy
+
+564
+00:26:10,360 --> 00:26:11,240
+blandas.
+
+565
+00:26:11,480 --> 00:26:13,900
+Corin Vale no está
+a la defensiva en absoluto.
+
+566
+00:26:14,240 --> 00:26:17,340
+Se inclina sobre la mesa,
+genuinamente encantado.
+
+567
+00:26:18,280 --> 00:26:20,620
+Les dice que leyó
+su carta escrita a mano
+
+568
+00:26:20,620 --> 00:26:23,000
+dos veces, y quiere darles
+mucho
+
+569
+00:26:23,000 --> 00:26:23,860
+más que Navidad.
+
+570
+00:26:24,720 --> 00:26:28,020
+Promete a Santa todos los días,
+en Pascua,
+
+571
+00:26:28,460 --> 00:26:29,640
+incluso en la música de espera.
+
+572
+00:26:30,560 --> 00:26:32,420
+«Por las mañanas»,
+propone entusiasmado.
+
+573
+00:26:32,720 --> 00:26:35,820
+«Marzo, estás en el tráfico,
+es martes, él está
+
+574
+00:26:35,820 --> 00:26:37,240
+ahí, nunca se va».
+
+575
+00:26:37,860 --> 00:26:40,000
+La sala queda en completo silencio.
+
+576
+00:26:40,520 --> 00:26:43,220
+T.O. Marsh pregunta en voz baja
+si Santa nunca
+
+577
+00:26:43,220 --> 00:26:43,660
+se va.
+
+578
+00:26:44,460 --> 00:26:48,200
+Vale solo parpadea,
+esperando aplausos, perplejo
+
+579
+00:26:48,200 --> 00:26:50,600
+de por qué alguien en el mundo
+pediría menos.
+
+580
+00:26:51,400 --> 00:26:53,380
+Y esto es lo que hace
+que la escena duela.
+
+581
+00:26:54,000 --> 00:26:57,480
+Los cuatro Santas dentro
+de esa sala beige ni siquiera
+
+582
+00:26:57,480 --> 00:26:59,140
+están de acuerdo entre sí,
+¿verdad?
+
+583
+00:27:00,140 --> 00:27:00,820
+Para nada.
+
+584
+00:27:01,400 --> 00:27:03,760
+El Peregrino abre la boca
+y no logra decir
+
+585
+00:27:03,760 --> 00:27:04,340
+ni una palabra.
+
+586
+00:27:05,560 --> 00:27:08,920
+A su lado, Dolores Pruitt
+empieza a llorar un poco
+
+587
+00:27:09,340 --> 00:27:11,600
+y dice bajito: «Lo acepto».
+
+588
+00:27:12,060 --> 00:27:15,240
+Al llegar la noticia a la acera
+al anochecer, la
+
+589
+00:27:15,240 --> 00:27:17,780
+amable multitud roja se parte
+justo por la mitad.
+
+590
+00:27:18,600 --> 00:27:21,540
+Aparecen carteles hechos a mano:
+«todos los días» de un
+
+591
+00:27:21,540 --> 00:27:23,880
+lado de la acera,
+«diciembre» del otro.
+
+592
+00:27:24,920 --> 00:27:27,780
+Justo en el medio hay
+un Santa indeciso,
+
+593
+00:27:28,360 --> 00:27:29,800
+comiendo un sándwich en silencio.
+
+594
+00:27:29,800 --> 00:27:33,100
+Reportando en vivo
+desde la calle, con un abrigo
+
+595
+00:27:33,100 --> 00:27:36,400
+puesto sobre su traje,
+Gil Fontaine lo llama
+
+596
+00:27:36,400 --> 00:27:39,280
+un desacuerdo sobre
+cuánta felicidad es
+
+597
+00:27:39,280 --> 00:27:39,860
+demasiada.
+
+598
+00:27:40,320 --> 00:27:42,640
+Agrega que le dijeron
+que habrá una
+
+599
+00:27:42,640 --> 00:27:45,360
+votación formal, y que los Santas
+incluso
+
+600
+00:27:45,360 --> 00:27:45,990
+tienen estatutos.
+
+601
+00:27:47,740 --> 00:27:51,000
+Un desacuerdo sobre
+cuánta felicidad es
+
+602
+00:27:51,000 --> 00:27:51,420
+demasiada.
+
+603
+00:27:51,840 --> 00:27:54,800
+Y la persona elegida para defender
+tener a Santa
+
+604
+00:27:54,800 --> 00:27:58,620
+todos los días es Dolores Pruitt.
+
+605
+00:28:02,160 --> 00:28:04,900
+Dolores se acerca a un pequeño
+micrófono en la acera,
+
+606
+00:28:04,900 --> 00:28:07,880
+y el bando de «todos los días»
+la ovaciona con
+
+607
+00:28:07,880 --> 00:28:08,240
+entusiasmo.
+
+608
+00:28:08,800 --> 00:28:11,280
+Se pone muy erguida
+y habla con firmeza.
+
+609
+00:28:12,020 --> 00:28:14,000
+Tengo 71 años, dice.
+
+610
+00:28:14,260 --> 00:28:15,580
+No me gusta esperar.
+
+611
+00:28:16,060 --> 00:28:17,180
+Me he ganado la vida haciéndolo.
+
+612
+00:28:18,400 --> 00:28:20,880
+Un hombre adentro acaba de
+ofrecerme esa voz
+
+613
+00:28:20,880 --> 00:28:23,580
+cuando yo quiera, lo que significa
+que nunca
+
+614
+00:28:23,580 --> 00:28:26,440
+volveré a sentarme en mi pasillo
+mirando el reloj.
+
+615
+00:28:27,040 --> 00:28:29,320
+Entonces, justo a mitad de su propio
+
+616
+00:28:29,320 --> 00:28:30,980
+argumento, se detiene.
+
+617
+00:28:31,960 --> 00:28:34,680
+Mi hermano llamaba a las seis,
+dice en voz baja.
+
+618
+00:28:35,480 --> 00:28:36,100
+Una vez al año.
+
+619
+00:28:36,860 --> 00:28:37,880
+Me arreglaba el pelo.
+
+620
+00:28:38,820 --> 00:28:40,600
+Toda la acera queda en silencio.
+
+621
+00:28:41,420 --> 00:28:44,700
+Y frente al micrófono,
+Dolores se escucha decir
+
+622
+00:28:44,700 --> 00:28:45,260
+la verdad.
+
+623
+00:28:45,960 --> 00:28:48,340
+Si hubiera llamado todos los días,
+lo habría dejado
+
+624
+00:28:48,340 --> 00:28:48,760
+sonar.
+
+625
+00:28:48,760 --> 00:28:52,720
+Parpadea ante sus palabras y murmura:
+«Ay,
+
+626
+00:28:52,720 --> 00:28:55,640
+por Dios»,
+se aparta del micrófono,
+
+627
+00:28:56,080 --> 00:28:58,680
+y cruza directo el pavimento
+hacia el
+
+628
+00:28:58,680 --> 00:28:59,540
+lado de diciembre.
+
+629
+00:29:00,360 --> 00:29:02,900
+Tras un instante, un Santa la sigue.
+
+630
+00:29:03,480 --> 00:29:04,060
+Luego otro.
+
+631
+00:29:04,800 --> 00:29:06,880
+Las botas cruzan la línea
+a lo largo de
+
+632
+00:29:06,880 --> 00:29:07,360
+toda la cuadra.
+
+633
+00:29:08,140 --> 00:29:09,700
+El Peregrino avanza al final.
+
+634
+00:29:10,340 --> 00:29:12,620
+No pido a Santa todos los días,
+les
+
+635
+00:29:12,620 --> 00:29:13,160
+dice.
+
+636
+00:29:13,520 --> 00:29:15,000
+Pido la Navidad.
+
+637
+00:29:15,000 --> 00:29:18,560
+Winnie revisa su carpeta
+y declara aprobada
+
+638
+00:29:18,560 --> 00:29:19,040
+la votación.
+
+639
+00:29:19,840 --> 00:29:22,840
+Si hubiera llamado todos los días,
+lo habría dejado
+
+640
+00:29:22,840 --> 00:29:23,340
+sonar.
+
+641
+00:29:24,200 --> 00:29:26,900
+Oyente en México, hace diez minutos
+
+642
+00:29:26,900 --> 00:29:28,160
+estabas justo en duda.
+
+643
+00:29:29,020 --> 00:29:30,720
+¿Qué te provoca esa frase?
+
+644
+00:29:31,740 --> 00:29:33,640
+Ay, eso me paralizó.
+
+645
+00:29:34,120 --> 00:29:35,780
+Porque es verdad, ¿no?
+
+646
+00:29:36,160 --> 00:29:38,660
+Cuando mi tía llama desde
+el otro extremo del país
+
+647
+00:29:38,660 --> 00:29:41,420
+una vez al mes, dejo de cocinar y me
+
+648
+00:29:41,420 --> 00:29:41,820
+siento.
+
+649
+00:29:41,820 --> 00:29:45,120
+Cuando mi propia hermana me escribe
+diez veces
+
+650
+00:29:45,120 --> 00:29:47,840
+al día, la dejo esperando mientras
+
+651
+00:29:47,840 --> 00:29:48,240
+sigo deslizando.
+
+652
+00:29:49,160 --> 00:29:51,740
+Creo que ya crucé el pavimento
+detrás
+
+653
+00:29:51,740 --> 00:29:52,340
+de Dolores.
+
+654
+00:29:52,840 --> 00:29:55,200
+No porque dejara de extrañarlo
+en mayo,
+
+655
+00:29:55,660 --> 00:29:58,140
+sino porque quiero seguir
+levantando la vista
+
+656
+00:29:58,140 --> 00:29:58,960
+cuando llegue diciembre.
+
+657
+00:29:59,420 --> 00:30:02,180
+¿Y tú, oyente en India?
+
+658
+00:30:02,520 --> 00:30:06,240
+Defendiste mucho tenerlo
+un martes estresante de
+
+659
+00:30:06,240 --> 00:30:06,580
+julio.
+
+660
+00:30:07,400 --> 00:30:11,260
+¿Que Dolores se peine
+a las seis te hace
+
+661
+00:30:11,260 --> 00:30:11,800
+cambiar de opinión?
+
+662
+00:30:11,800 --> 00:30:12,960
+Sinceramente,
+
+663
+00:30:13,440 --> 00:30:16,500
+no esperaba sentir
+un nudo en la garganta por
+
+664
+00:30:16,500 --> 00:30:17,920
+una jubilada ficticia.
+
+665
+00:30:18,200 --> 00:30:21,060
+Escucharla decir que dejaría
+sonar una llamada diaria,
+
+666
+00:30:21,480 --> 00:30:23,320
+sí, eso toca una fibra sensible.
+
+667
+00:30:23,900 --> 00:30:27,740
+Mira, aún me molesta
+haber tenido solo dos semanas
+
+668
+00:30:27,740 --> 00:30:28,800
+en 2026.
+
+669
+00:30:29,480 --> 00:30:32,280
+Pero ahora veo que si se quedara
+en mi
+
+670
+00:30:32,280 --> 00:30:34,480
+app todo el verano mientras lo ignoro,
+
+671
+00:30:35,040 --> 00:30:37,260
+el próximo diciembre no se sentiría
+como un reencuentro.
+
+672
+00:30:39,020 --> 00:30:40,720
+Solo se sentiría como un martes.
+
+673
+00:30:40,720 --> 00:30:42,440
+Igual que un martes,
+
+674
+00:30:42,880 --> 00:30:46,720
+lo que deja una última tarea
+en esa acera imaginada de San Francisco:
+
+675
+00:30:47,240 --> 00:30:50,000
+lograr que el director ejecutivo
+firme por menos.
+
+676
+00:30:54,020 --> 00:30:56,600
+Ha caído la noche
+fuera del edificio de cristal.
+
+677
+00:30:56,880 --> 00:30:59,980
+Colocan una sola mesa plegable
+sobre el pavimento,
+
+678
+00:31:00,280 --> 00:31:03,240
+y Corin Vale toma
+una hoja de papel.
+
+679
+00:31:04,120 --> 00:31:07,020
+La voltea buscando letra pequeña,
+
+680
+00:31:07,160 --> 00:31:09,460
+y encuentra el reverso
+totalmente en blanco.
+
+681
+00:31:10,120 --> 00:31:12,480
+Winnie lee todo el acuerdo en voz alta.
+
+682
+00:31:13,000 --> 00:31:14,680
+Regresa cada diciembre.
+
+683
+00:31:15,540 --> 00:31:16,780
+Luego vuelve a casa.
+
+684
+00:31:17,540 --> 00:31:19,060
+Vale alza la vista incrédulo.
+
+685
+00:31:19,340 --> 00:31:21,720
+Pudieron tenerlo todo,
+les dice.
+
+686
+00:31:22,080 --> 00:31:22,820
+Y T.O.
+
+687
+00:31:22,920 --> 00:31:25,640
+Marsh responde suave:
+«Sí, santo cielo».
+
+688
+00:31:26,820 --> 00:31:30,660
+Vale firma la página sin entender
+del todo por qué rechazaron
+
+689
+00:31:30,660 --> 00:31:31,120
+la abundancia.
+
+690
+00:31:31,620 --> 00:31:34,460
+Sostiene la pluma en el aire
+un momento más,
+
+691
+00:31:34,460 --> 00:31:37,440
+y el guion indica
+que casi lo entiende.
+
+692
+00:31:37,440 --> 00:31:41,080
+Luego el tratamiento avanza
+por última vez
+
+693
+00:31:41,080 --> 00:31:44,280
+dentro de su futuro imaginado
+hasta la Nochebuena de
+
+694
+00:31:44,660 --> 00:31:45,480
+2027.
+
+695
+00:31:45,880 --> 00:31:47,900
+De vuelta al pasillo de Dolores Pruitt.
+
+696
+00:31:47,900 --> 00:31:51,700
+Está sentada en la silla
+junto a su teléfono de cable,
+
+697
+00:31:51,700 --> 00:31:53,840
+y lleva el pelo arreglado.
+
+698
+00:31:54,120 --> 00:31:57,200
+En la pantalla del celular en su mano
+hay un copo
+
+699
+00:31:57,200 --> 00:32:00,520
+de nieve dibujado. No hay música
+en el pasillo del filme,
+
+700
+00:32:00,900 --> 00:32:03,080
+solo el radiador y el reloj.
+
+701
+00:32:03,080 --> 00:32:06,680
+A las seis en punto, toca el copo.
+
+702
+00:32:06,880 --> 00:32:10,140
+Fiel a la regla,
+seguimos sin oír hablar a Santa.
+
+703
+00:32:10,700 --> 00:32:12,940
+Solo vemos a Dolores escuchar,
+
+704
+00:32:13,420 --> 00:32:14,220
+responder con claridad:
+
+705
+00:32:14,660 --> 00:32:16,340
+«Un poco de viento del norte»,
+
+706
+00:32:16,820 --> 00:32:19,460
+reír una vez y decir: «Tú sabrás».
+
+707
+00:32:19,460 --> 00:32:23,360
+Luego la imagen se congela
+justo en su rostro atento.
+
+708
+00:32:27,230 --> 00:32:30,790
+Y justo ahí,
+el tratamiento cumple su promesa de
+
+709
+00:32:30,790 --> 00:32:32,730
+honestidad hasta el último cuadro.
+
+710
+00:32:33,270 --> 00:32:36,230
+La palabra «imaginado» se desliza
+al centro de la pantalla.
+
+711
+00:32:36,950 --> 00:32:40,670
+Dolores, su pasillo
+y la multitud de San Francisco se
+
+712
+00:32:40,670 --> 00:32:41,070
+desvanecen,
+
+713
+00:32:41,490 --> 00:32:42,730
+Santa tras Santa.
+
+714
+00:32:43,070 --> 00:32:45,710
+El tráfico común de la calle
+reemplaza el silencio.
+
+715
+00:32:46,230 --> 00:32:49,730
+Un Peregrino solitario espera
+en una acera real de hoy en día,
+
+716
+00:32:49,730 --> 00:32:52,290
+sosteniendo un cartel escrito a mano:
+
+717
+00:32:52,510 --> 00:32:54,370
+«No pido todos los días».
+
+718
+00:32:54,790 --> 00:32:58,510
+Un transeúnte se detiene y pregunta
+dónde están los demás.
+
+719
+00:32:58,990 --> 00:33:02,370
+El Peregrino mira
+la acera vacía y dice:
+
+720
+00:33:02,550 --> 00:33:03,970
+«Todavía no llegan».
+
+721
+00:33:04,550 --> 00:33:06,710
+Luego le pasa su teléfono y dice:
+
+722
+00:33:06,950 --> 00:33:10,350
+«Si ves esta película,
+verás cómo podría
+
+723
+00:33:10,350 --> 00:33:11,150
+ser el futuro».
+
+724
+00:33:12,610 --> 00:33:16,470
+Las placas finales aclaran
+qué es real y qué
+
+725
+00:33:16,470 --> 00:33:16,730
+no lo es.
+
+726
+00:33:17,170 --> 00:33:21,010
+El lanzamiento, el invierno vacío
+y el regreso de diciembre de 2026
+
+727
+00:33:21,010 --> 00:33:23,330
+son historia documentada.
+
+728
+00:33:23,850 --> 00:33:25,630
+La reunión en San Francisco,
+
+729
+00:33:26,050 --> 00:33:28,990
+la empresa
+y el acuerdo firmado son imaginados,
+
+730
+00:33:28,990 --> 00:33:32,750
+y ninguna empresa real ha
+prometido el regreso de Santa.
+
+731
+00:33:33,430 --> 00:33:34,850
+Bajo el crédito final,
+
+732
+00:33:35,390 --> 00:33:37,170
+un reloj tenue da las seis.
+
+733
+00:33:37,510 --> 00:33:41,250
+Antes de dejar esta acera tranquila,
+hagamos una
+
+734
+00:33:41,250 --> 00:33:44,450
+última ronda rápida con nuestros
+tres oyentes alrededor del mundo.
+
+735
+00:33:44,450 --> 00:33:48,290
+Oyente en el Reino Unido,
+¿qué te queda de
+
+736
+00:33:48,290 --> 00:33:49,150
+toda esta historia?
+
+737
+00:33:49,710 --> 00:33:51,830
+Ese pequeño acuerdo de una línea.
+
+738
+00:33:52,190 --> 00:33:55,490
+Regresa cada diciembre,
+luego vuelve a casa.
+
+739
+00:33:55,770 --> 00:33:58,870
+Es todo lo que cualquier festividad
+necesita prometer.
+
+740
+00:33:59,650 --> 00:34:00,910
+¿Oyente en México?
+
+741
+00:34:01,610 --> 00:34:05,190
+Para mí, es recordar
+que no debemos sentirnos
+
+742
+00:34:05,190 --> 00:34:07,310
+tontos por extrañar cosas pequeñas.
+
+743
+00:34:07,930 --> 00:34:11,730
+Hasta una breve voz de dos minutos
+en una noche tranquila puede
+
+744
+00:34:11,730 --> 00:34:13,930
+ocupar un lugar real en tu año.
+
+745
+00:34:14,190 --> 00:34:15,990
+Y nuestro nuevo oyente en India,
+
+746
+00:34:16,430 --> 00:34:17,970
+última palabra en las líneas
+telefónicas.
+
+747
+00:34:18,950 --> 00:34:20,070
+Lo admito.
+
+748
+00:34:20,230 --> 00:34:21,670
+Lograron convencerme.
+
+749
+00:34:22,470 --> 00:34:25,870
+Esperaré hasta diciembre,
+siempre y cuando ese pequeño
+
+750
+00:34:25,870 --> 00:34:27,850
+copo de nieve sí aparezca.
+
+751
+00:34:28,590 --> 00:34:32,570
+Por eso los fans que extrañaron
+a un Santa de inteligencia artificial
+
+752
+00:34:32,570 --> 00:34:36,350
+tan profundamente aún rechazarían
+una oferta para
+
+753
+00:34:36,350 --> 00:34:37,510
+tenerlo todo el año.
+
+754
+00:34:37,770 --> 00:34:41,450
+La comodidad constante convierte
+cualquier cosa en ruido de fondo.
+
+755
+00:34:41,710 --> 00:34:45,430
+Una voz festiva conserva sentido
+solo cuando llega
+
+756
+00:34:45,430 --> 00:34:48,230
+un momento, se va y te pide esperar.
+
+757
+00:34:48,410 --> 00:34:52,150
+Porque esperar es la labor silenciosa
+que convierte una función temporal
+
+758
+00:34:52,150 --> 00:34:56,130
+de software en un ritual
+para el que te arreglas a
+
+759
+00:34:56,130 --> 00:34:56,750
+las seis.
