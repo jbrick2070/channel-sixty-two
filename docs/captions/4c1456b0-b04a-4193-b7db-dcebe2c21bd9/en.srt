@@ -1,0 +1,326 @@
+1
+00:00:01,580 --> 00:00:03,550
+MARY: Hello! What’s happened?
+
+2
+00:00:03,780 --> 00:00:05,630
+JACK: The lights have gone out!
+
+3
+00:00:05,760 --> 00:00:06,890
+MARY: Where are you?
+
+4
+00:00:06,940 --> 00:00:07,960
+JACK: Here.
+
+5
+00:00:08,000 --> 00:00:09,620
+[Stumbling steps]
+
+6
+00:00:09,660 --> 00:00:11,850
+MARY: Where? I can’t find you.
+
+7
+00:00:11,940 --> 00:00:14,390
+JACK: Here. I’m holding my hand out.
+
+8
+00:00:15,640 --> 00:00:17,870
+BAX: Call this a coal-mine!
+
+9
+00:00:17,920 --> 00:00:19,690
+MARY: It’s Mr. Bax. Hallo!
+
+10
+00:00:19,800 --> 00:00:21,490
+MARY: I love thrills!
+
+11
+00:00:21,580 --> 00:00:25,690
+Let’s pretend the roof has fallen
+in, and they can’t get at us.
+
+12
+00:00:25,740 --> 00:00:28,420
+JACK: Here we are, my dear, buried alive!
+
+13
+00:00:28,460 --> 00:00:31,840
+JACK: There’ll be articles
+in all the newspapers.
+
+14
+00:00:31,880 --> 00:00:34,450
+MARY: Oooh! I wish I could read them!
+
+15
+00:00:34,980 --> 00:00:38,550
+BAX: You can’t have your funeral
+and watch it, young lady.
+
+16
+00:00:39,200 --> 00:00:41,960
+[A distant explosion, with a long echo]
+
+17
+00:00:42,000 --> 00:00:43,680
+[A nearer explosion,
+then the hiss of water]
+
+18
+00:00:43,720 --> 00:00:45,230
+MARY: What’s that roaring?
+
+19
+00:00:45,660 --> 00:00:47,630
+JACK: It’s only the echo.
+
+20
+00:00:47,980 --> 00:00:49,460
+MARY: Why, listen! that must be them!
+
+21
+00:00:49,500 --> 00:00:52,640
+[Men singing “Ar hyd y Nos”]
+
+22
+00:00:52,680 --> 00:00:54,450
+MARY: That must be the others.
+
+23
+00:00:54,920 --> 00:00:58,660
+BAX: Sound carries a long
+way in a tunnel. But listen.
+
+24
+00:00:58,700 --> 00:01:00,680
+[More singing]
+
+25
+00:01:00,720 --> 00:01:02,890
+BAX: Gad! those chaps have courage.
+
+26
+00:01:03,540 --> 00:01:07,100
+MARY: The echo’s getting louder!
+Oh, Jack, it isn’t an echo!
+
+27
+00:01:07,140 --> 00:01:10,460
+It’s water! The mine’s
+flooding! We’ll be drowned!
+
+28
+00:01:10,500 --> 00:01:14,520
+[Men singing “Aberystwyth”]
+
+29
+00:01:14,560 --> 00:01:17,620
+BAX: I wish I had the
+faith of those chaps, sir.
+
+30
+00:01:17,660 --> 00:01:18,880
+It’d make dying easy.
+
+31
+00:01:18,920 --> 00:01:25,550
+JACK: It’s all very well to be stoical
+about death at your age, but we’re young!
+
+32
+00:01:25,760 --> 00:01:28,830
+BAX: I tell you it’s harder, sir, harder!
+
+33
+00:01:29,020 --> 00:01:34,890
+BAX: Life is like a trusted friend, he
+grows more precious as the years go by.
+
+34
+00:01:35,920 --> 00:01:39,410
+BAX: What’s your life
+to mine? A shadow, sir!
+
+35
+00:01:39,740 --> 00:01:44,270
+JACK: What’s your life worth to
+the world? Who’s dependent on you?
+
+36
+00:01:44,360 --> 00:01:45,880
+What good are you to anyone?
+
+37
+00:01:45,920 --> 00:01:48,630
+BAX: And what good are you, young man?
+
+38
+00:01:48,940 --> 00:01:51,970
+JACK: One person is
+dependent on me, anyway.
+
+39
+00:01:52,720 --> 00:01:55,870
+MARY: Oh, the dark! I do hate the dark!
+
+40
+00:01:56,140 --> 00:02:01,310
+I think I could go more easily if I could
+see light just once before it happened.
+
+41
+00:02:01,840 --> 00:02:05,130
+MARY: Oh, Jack, the water’s
+coming! It’s over my feet!
+
+42
+00:02:06,220 --> 00:02:07,450
+JACK: Courage, darling.
+
+43
+00:02:08,220 --> 00:02:09,750
+MARY: Oh, it’s up to my knees!
+
+44
+00:02:10,240 --> 00:02:13,180
+BAX: Help! help! I can’t die, I won’t die!
+
+45
+00:02:13,220 --> 00:02:15,330
+JACK: Hold yourself in, you old coward!
+
+46
+00:02:15,920 --> 00:02:21,270
+MARY: Poor Mr. Bax! I’m quite calm
+now; I don’t mind dying a bit.
+
+47
+00:02:22,800 --> 00:02:25,080
+[Tapping]
+
+48
+00:02:25,120 --> 00:02:26,560
+JACK: What’s that? Listen.
+
+49
+00:02:26,600 --> 00:02:28,100
+[Tap, tap]
+
+50
+00:02:28,140 --> 00:02:31,090
+MARY: It’s up to my waist now, Jack.
+
+51
+00:02:31,580 --> 00:02:35,560
+JACK: My God! it’s someone
+tapping. We’re here! Farther along!
+
+52
+00:02:35,600 --> 00:02:38,330
+MARY: Oh, Jack, it’s
+up to my chin! Help me!
+
+53
+00:02:38,420 --> 00:02:41,460
+BAX: Look! There’s a
+light! A hole in the roof!
+
+54
+00:02:41,500 --> 00:02:43,280
+[Strong blows, coal falling, cheers]
+
+55
+00:02:43,320 --> 00:02:46,100
+VOICES ABOVE: Quick, below
+there! Catch on to the rope!
+
+56
+00:02:46,140 --> 00:02:48,360
+BAX: Quick! I’m an old man!
+
+57
+00:02:48,400 --> 00:02:50,140
+JACK: There’s a girl here!
+
+58
+00:02:50,180 --> 00:02:53,580
+BAX: By Gad, Jack, a near shave!
+
+59
+00:02:53,620 --> 00:02:56,740
+BAX: Come along, young
+lady: I’ve got the rope.
+
+60
+00:02:56,780 --> 00:02:58,000
+JACK: She’s fainted.
+
+61
+00:02:58,040 --> 00:03:00,920
+BAX: Never mind; pass her
+up—she’ll be all right.
+
+62
+00:03:00,960 --> 00:03:04,360
+BAX: Well, she’s had the
+thrill she wanted, all right!
+
+63
+00:03:04,400 --> 00:03:07,380
+JACK: Up you go, quick, Mr. Bax.
+
+64
+00:03:07,420 --> 00:03:09,950
+JACK: The water’s still rising!
+
+65
+00:03:10,450 --> 00:03:15,420
+BAX: No, my boy, after you; you’re
+more value in the world than I am.
+
+66
+00:03:15,460 --> 00:03:17,380
+JACK: Nonsense, sir! After you.
+
+67
+00:03:17,420 --> 00:03:19,350
+JACK: You’re an older man than I am.
+
+68
+00:03:19,440 --> 00:03:21,510
+Quick, sir, or there won’t be time!
+
+69
+00:03:21,580 --> 00:03:26,700
+BAX: You’ve got Mary to think
+of—now, Jack. Haul away above there!
+
+70
+00:03:26,740 --> 00:03:28,680
+JACK: No, no! Lower me!
+
+71
+00:03:28,720 --> 00:03:31,990
+It’s me you’re hauling up,
+and it ought to be Bax!
+
+72
+00:03:32,660 --> 00:03:36,580
+JACK: Lower away again.
+Below there, Bax! Catch hold.
+
+73
+00:03:36,620 --> 00:03:37,720
+Have you got it?
+
+74
+00:03:39,700 --> 00:03:40,800
+JACK: Hi!
+
+75
+00:03:42,520 --> 00:03:45,610
+JACK: Bax! Bax! Good God, he’s gone!

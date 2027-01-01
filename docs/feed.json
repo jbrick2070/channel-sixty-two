@@ -1585,6 +1585,46 @@
           "title": "Feature-Length & Reimagined Radio",
           "items": [
             {
+              "id": "a-comedy-of-danger",
+              "title": "A Comedy of Danger",
+              "category": "RADIO DRAMAS REBORN",
+              "language": "English",
+              "description": "A Welsh coal mine, 1924. The lights go out and the water rises. Richard Hughes's play for the ear becomes a film that keeps going back to the printed page.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/4c1456b0-b04a-4193-b7db-dcebe2c21bd9/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/a-comedy-of-danger.jpg",
+              "durationLabel": "3:57",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/4c1456b0-b04a-4193-b7db-dcebe2c21bd9/en.srt"
+                }
+              ]
+            },
+            {
+              "id": "the-case-of-the-missing-dark",
+              "title": "The Case of the Missing Dark",
+              "category": "BEHIND THE BROADCAST",
+              "language": "English",
+              "description": "How do you film a play whose whole point is seeing nothing? The making of A Comedy of Danger: real prompts, real mistakes, and the one bad shot that stayed in. AI-generated hosts and music.",
+              "mediaType": "movie",
+              "streamFormat": "hls",
+              "streamUrl": "https://vz-7a3163dd-09e.b-cdn.net/e6401517-5436-40ee-a16a-5e4ac8e4f9e2/playlist.m3u8",
+              "posterUrl": "https://jbrick2070.github.io/channel-sixty-two/media/the-case-of-the-missing-dark.jpg",
+              "durationLabel": "10:54",
+              "isLive": false,
+              "subtitleTracks": [
+                {
+                  "language": "eng",
+                  "label": "English",
+                  "url": "https://jbrick2070.github.io/channel-sixty-two/captions/e6401517-5436-40ee-a16a-5e4ac8e4f9e2/en.srt"
+                }
+              ]
+            },
+            {
               "id": "radio-who-flagged-otr",
               "title": "Who Flagged Old-Time Radio?",
               "category": "BEHIND THE BROADCAST",

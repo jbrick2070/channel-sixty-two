@@ -1,0 +1,734 @@
+1
+00:00:03,140 --> 00:00:04,240
+“Hello!
+
+2
+00:00:04,380 --> 00:00:05,610
+What’s happened?”
+
+3
+00:00:05,800 --> 00:00:07,670
+“The lights have gone out!”
+
+4
+00:00:08,260 --> 00:00:10,580
+Those are the opening lines of Danger,
+
+5
+00:00:10,600 --> 00:00:14,590
+written in 1924 for the
+British Broadcasting Company.
+
+6
+00:00:14,840 --> 00:00:18,600
+Young Mary, Jack and
+older Mr. Bax are trapped
+
+7
+00:00:18,620 --> 00:00:22,590
+in pitch darkness inside a
+flooding Welsh coal mine.
+
+8
+00:00:22,840 --> 00:00:26,940
+Richard Hughes’s own book calls
+it the first listening play.
+
+9
+00:00:26,960 --> 00:00:29,180
+Across from me in the studio sits
+
+10
+00:00:29,200 --> 00:00:34,210
+a radio drama sound designer who
+guards that dark tradition closely.
+
+11
+00:00:34,380 --> 00:00:38,180
+A century later,
+filmmaker Jeffrey Brick adapted
+
+12
+00:00:38,200 --> 00:00:41,700
+that sound-only script
+into A Comedy of Danger,
+
+13
+00:00:41,720 --> 00:00:44,400
+a film just under four minutes long.
+
+14
+00:00:44,420 --> 00:00:48,630
+I dug into Brick’s production
+records to answer one question.
+
+15
+00:00:48,700 --> 00:00:54,110
+How do you turn an old script into
+something engaging in a digital format?
+
+16
+00:00:59,960 --> 00:01:04,730
+The first surprise in Brick’s log
+was everything he refused to do.
+
+17
+00:01:04,960 --> 00:01:09,270
+Most digital remakes reach
+straight for a fast novelty trick.
+
+18
+00:01:09,360 --> 00:01:12,090
+When someone hears digital adaptation,
+
+19
+00:01:12,300 --> 00:01:15,450
+they usually picture a
+quick cartoon remix.
+
+20
+00:01:15,640 --> 00:01:17,420
+Did he at least test that route?
+
+21
+00:01:17,440 --> 00:01:19,530
+He shut it down right away.
+
+22
+00:01:19,620 --> 00:01:22,960
+Here is his own note on archival tape.
+
+23
+00:01:22,980 --> 00:01:27,050
+“I could have just said,
+make a remix of cartoons.
+
+24
+00:01:27,080 --> 00:01:29,810
+As an artist, I didn’t want that.”
+
+25
+00:01:31,660 --> 00:01:36,870
+Someone also suggested keeping every
+character human from start to finish.
+
+26
+00:01:37,180 --> 00:01:41,910
+Brick turned that down too, saying,
+“We would lose the breadth and the fun.”
+
+27
+00:01:42,760 --> 00:01:44,840
+Alright, then the music.
+
+28
+00:01:44,860 --> 00:01:48,330
+Did he let AI generate a
+quick score underneath?
+
+29
+00:01:48,820 --> 00:01:51,100
+He threw out stand-in AI music
+
+30
+00:01:51,120 --> 00:01:54,020
+and pulled real recordings
+from history instead:
+
+31
+00:01:54,040 --> 00:01:58,220
+an early quartet,
+a vintage Welsh male choir,
+
+32
+00:01:58,240 --> 00:02:00,930
+and Charlie Chaplin’s City Lights.
+
+33
+00:02:01,340 --> 00:02:03,440
+Still, Hughes’s book states
+
+34
+00:02:03,460 --> 00:02:06,830
+that live performance should
+happen in pitch darkness.
+
+35
+00:02:07,040 --> 00:02:09,780
+We asked a lifelong audio drama listener
+
+36
+00:02:09,800 --> 00:02:12,710
+on our phone line about adding visuals.
+
+37
+00:02:12,740 --> 00:02:14,850
+It was written for the dark,
+
+38
+00:02:15,280 --> 00:02:20,090
+put pictures on top of it and you
+crowd out the listener’s own mind.
+
+39
+00:02:20,200 --> 00:02:22,670
+Why add visuals at all?
+
+40
+00:02:24,040 --> 00:02:26,230
+I am completely with him.
+
+41
+00:02:26,360 --> 00:02:30,310
+How do you film a play whose
+whole point is seeing nothing?
+
+42
+00:02:30,940 --> 00:02:35,550
+Brick turned the scanned pages of
+Hughes’s book into the living stage.
+
+43
+00:02:35,900 --> 00:02:38,176
+He kept Hughes’s lines in order.
+
+44
+00:02:38,196 --> 00:02:42,096
+Text to speech voiced them
+without imitating anyone,
+
+45
+00:02:42,116 --> 00:02:45,746
+and speech recognition
+timed every spoken word.
+
+46
+00:02:45,996 --> 00:02:49,846
+Code, written with an AI
+coding tool called Claude,
+
+47
+00:02:49,876 --> 00:02:51,936
+linked those timings to a page map,
+
+48
+00:02:51,956 --> 00:02:56,506
+lighting up each printed line at
+the exact instant you hear it.
+
+49
+00:02:56,716 --> 00:03:00,716
+The characters hide inside giant
+letters cut from the old print,
+
+50
+00:03:00,736 --> 00:03:07,036
+words like Danger, echo, dark, hole and
+Bax, while ink water climbs the paper.
+
+51
+00:03:07,056 --> 00:03:11,876
+To keep the visual style playful, the
+three trapped visitors shift from humans
+
+52
+00:03:11,896 --> 00:03:14,816
+to beavers to old Oz book figures,
+
+53
+00:03:14,836 --> 00:03:19,436
+anchored by Mary’s yellow neckerchief
+and Mr. Bax’s single red glove.
+
+54
+00:03:19,456 --> 00:03:25,476
+And at 2 minutes and 21 seconds,
+Brick honored the book’s strictest rule.
+
+55
+00:03:25,496 --> 00:03:30,956
+The screen cuts completely black,
+leaving only water and tapping sounds.
+
+56
+00:03:30,976 --> 00:03:35,386
+Giving total blackness back the
+floor in the middle of a film.
+
+57
+00:03:35,456 --> 00:03:38,136
+All right, I have to respect that.
+
+58
+00:03:38,156 --> 00:03:41,466
+That builds the stage, not the movement.
+
+59
+00:03:41,636 --> 00:03:45,856
+On our second phone line is an
+anxious American trying AI filmmaking
+
+60
+00:03:45,876 --> 00:03:47,886
+for the very first time.
+
+61
+00:03:48,756 --> 00:03:54,696
+Okay, everyone talks in big ideas and
+I am staring at a blank box here.
+
+62
+00:03:54,716 --> 00:03:57,906
+What do you actually
+type to get real motion?
+
+63
+00:03:58,836 --> 00:04:01,486
+Brick put it plainly in his notes.
+
+64
+00:04:01,776 --> 00:04:05,926
+“AI tools made a lot of this
+film and I directed them.”
+
+65
+00:04:06,496 --> 00:04:10,276
+Every continuous clip
+followed four plain steps.
+
+66
+00:04:10,296 --> 00:04:14,126
+Draw a still picture,
+write a timed camera move,
+
+67
+00:04:14,276 --> 00:04:19,006
+animate it with a video tool called
+HappyWan, and assemble the edit.
+
+68
+00:04:19,456 --> 00:04:25,406
+Here is his actual written prompt for
+the opening shot, read verbatim on tape.
+
+69
+00:04:25,436 --> 00:04:29,516
+“Keep the pale ink hatching,
+crisp black outlines,
+
+70
+00:04:29,536 --> 00:04:33,216
+brightness and contrast of the
+opening frame in every frame.
+
+71
+00:04:33,236 --> 00:04:36,046
+Never smooth, never painterly,
+
+72
+00:04:36,116 --> 00:04:40,216
+never photorealistic,
+never darker than the opening frame.
+
+73
+00:04:40,236 --> 00:04:46,596
+0.0 to 3.0 seconds: From the full
+word, the camera pushes in low,
+
+74
+00:04:46,616 --> 00:04:51,636
+then trucks briskly to the right,
+close along the row of letters.
+
+75
+00:04:51,656 --> 00:04:55,526
+3.0 to 7.0 seconds:
+
+76
+00:04:55,756 --> 00:04:56,716
+Turning point,
+
+77
+00:04:56,736 --> 00:05:01,166
+their two hands come around the
+same letter from opposite sides.”
+
+78
+00:05:03,256 --> 00:05:08,276
+That reads like a theater stage direction
+timed to the tenth of a second,
+
+79
+00:05:08,296 --> 00:05:11,596
+orbiting the gap as Mary
+misses Jack’s hand.
+
+80
+00:05:11,616 --> 00:05:14,576
+It does, which raises the real test.
+
+81
+00:05:14,596 --> 00:05:18,686
+What happened once those
+digital tools stopped obeying?
+
+82
+00:05:23,336 --> 00:05:28,066
+Even with strict rules,
+the video tool still broke continuity.
+
+83
+00:05:28,236 --> 00:05:31,886
+Instead of paying to
+regenerate every flawed clip,
+
+84
+00:05:32,076 --> 00:05:34,866
+Brick rescued usable takes in the edit.
+
+85
+00:05:35,176 --> 00:05:39,536
+In one clip, his written instruction
+asked for one red glove,
+
+86
+00:05:39,556 --> 00:05:44,146
+yet Mr. Bax suddenly wore two
+red gloves for a single second.
+
+87
+00:05:44,596 --> 00:05:49,106
+Because the rest worked, Brick simply
+stepped over that stray second.
+
+88
+00:05:49,356 --> 00:05:51,066
+In another clip,
+
+89
+00:05:51,116 --> 00:05:55,846
+Brick asked for a slow camera push
+toward Mary inside the word dark.
+
+90
+00:05:56,096 --> 00:05:58,616
+Here is that written prompt on tape.
+
+91
+00:05:58,636 --> 00:06:03,026
+“One long slow push toward
+Mary in the bowl of the D.”
+
+92
+00:06:04,756 --> 00:06:08,536
+Instead of moving,
+the word dark dissolved twice.
+
+93
+00:06:08,556 --> 00:06:11,596
+Brick hid the first fade
+with a zoom in the edit
+
+94
+00:06:11,616 --> 00:06:17,086
+and covered the second with a straight
+cut on Jack’s line, “Courage, darling.”
+
+95
+00:06:17,996 --> 00:06:23,386
+That is real editing. Did any clip
+just break down completely mid-shot?
+
+96
+00:06:23,416 --> 00:06:28,696
+One clip dropped to a brief black gap
+right beside the planned blackout,
+
+97
+00:06:28,716 --> 00:06:31,346
+so the edit just resumed after it.
+
+98
+00:06:31,536 --> 00:06:36,626
+And in three earlier rescue rope shots,
+where the rope looked like a hanging,
+
+99
+00:06:36,916 --> 00:06:41,596
+Brick cut those seconds or cropped
+above the hands to protect the story.
+
+100
+00:06:41,616 --> 00:06:46,066
+One problem needed solving
+before animation even started.
+
+101
+00:06:46,476 --> 00:06:51,426
+For three complex endings, words alone
+could not lock where everyone stood.
+
+102
+00:06:51,596 --> 00:06:54,606
+Listen to the landing
+note he gave HappyWan.
+
+103
+00:06:55,356 --> 00:07:01,426
+“The clip arrives gently and
+exactly on the last frame.”
+
+104
+00:07:03,016 --> 00:07:08,206
+How do you force a video model
+onto an exact theatrical mark?
+
+105
+00:07:08,576 --> 00:07:12,316
+Brick stepped outside AI
+completely and opened Blender,
+
+106
+00:07:12,336 --> 00:07:17,366
+a non-AI 3D program,
+to pose three plain gray dolls.
+
+107
+00:07:17,536 --> 00:07:21,366
+One gray doll wore a yellow
+ring for Mary’s neckerchief.
+
+108
+00:07:21,576 --> 00:07:25,166
+Another had a red hand to
+mark Mr. Bax’s red glove.
+
+109
+00:07:25,376 --> 00:07:28,376
+An image tool then redrew
+that Blender layout
+
+110
+00:07:28,396 --> 00:07:33,606
+in ink and HappyWan brought the motion
+straight home onto that locked frame.
+
+111
+00:07:34,096 --> 00:07:37,656
+Old-fashioned staging decides
+where everyone stands.
+
+112
+00:07:37,676 --> 00:07:40,826
+The digital tool only draws the ink.
+
+113
+00:07:41,036 --> 00:07:44,246
+There is one strange
+survivor left in the log.
+
+114
+00:07:44,636 --> 00:07:48,856
+Brick’s worst rejected test shot
+is still inside the finished film.
+
+115
+00:07:48,876 --> 00:07:53,466
+He rejected it because it looked like
+the work of a cheap movie maker.
+
+116
+00:07:54,836 --> 00:07:58,836
+Then he had it made to look even
+cheaper and dropped it in at
+
+117
+00:07:58,856 --> 00:08:04,786
+29 seconds during Jack’s line about
+newspaper articles with this gag caption.
+
+118
+00:08:05,516 --> 00:08:07,036
+“Newspaper re-enactment.
+
+119
+00:08:07,056 --> 00:08:09,646
+Real danger costs extra.”
+
+120
+00:08:10,936 --> 00:08:12,946
+Oh, that is brilliant.
+
+121
+00:08:13,636 --> 00:08:16,806
+Early viewers must have
+told him to cut that out.
+
+122
+00:08:17,296 --> 00:08:18,646
+They did.
+
+123
+00:08:18,816 --> 00:08:20,196
+Brick kept it anyway,
+
+124
+00:08:20,216 --> 00:08:23,946
+as the only joke in the film
+not written by Richard Hughes.
+
+125
+00:08:29,356 --> 00:08:31,236
+Our third caller is
+
+126
+00:08:31,256 --> 00:08:35,556
+a Welsh drama teacher thinking
+about her students next week.
+
+127
+00:08:35,576 --> 00:08:41,246
+I love bringing old scripts alive for a
+class without drowning in tech jargon.
+
+128
+00:08:41,376 --> 00:08:44,146
+Where do I actually
+start on Monday morning?
+
+129
+00:08:44,236 --> 00:08:47,406
+Brick’s records leave five crisp steps.
+
+130
+00:08:47,496 --> 00:08:50,136
+First, pick one unbreakable rule,
+
+131
+00:08:50,156 --> 00:08:52,476
+like speaking only the
+original author’s words.
+
+132
+00:08:52,496 --> 00:08:57,276
+Second, find what the old
+medium did best and protect it.
+
+133
+00:08:57,296 --> 00:08:59,166
+Here, that was the dark.
+
+134
+00:08:59,536 --> 00:09:04,786
+Third, give each character one clear
+mark that survives every shift in style.
+
+135
+00:09:05,396 --> 00:09:08,036
+Fourth, make the still picture first,
+
+136
+00:09:08,056 --> 00:09:11,066
+then write the camera
+move second by second.
+
+137
+00:09:11,396 --> 00:09:15,296
+Fifth, keep a log,
+fix small mistakes in the edit,
+
+138
+00:09:15,316 --> 00:09:18,206
+and keep the one mistake
+that makes you laugh.
+
+139
+00:09:22,496 --> 00:09:25,486
+There is one last entry at
+the bottom of the file.
+
+140
+00:09:25,516 --> 00:09:28,046
+It is about old Mr. Bax.
+
+141
+00:09:29,276 --> 00:09:33,636
+Earlier in the flood,
+Mr. Bax panics. “Help! help!
+
+142
+00:09:33,656 --> 00:09:35,766
+I can’t die, I won’t die!”
+
+143
+00:09:35,936 --> 00:09:38,186
+Jack snaps back, “you old coward!”
+
+144
+00:09:38,916 --> 00:09:41,756
+After an earlier,
+shorter cut, Brick restored
+
+145
+00:09:41,776 --> 00:09:46,596
+a dozen of Hughes’s lines because
+that quarrel and terror needed room.
+
+146
+00:09:46,616 --> 00:09:50,496
+Because when a rescue rope finally
+drops through the mine roof,
+
+147
+00:09:50,516 --> 00:09:52,206
+everything turns.
+
+148
+00:09:52,496 --> 00:09:55,336
+Mr. Bax sends fainted Mary up first.
+
+149
+00:09:55,356 --> 00:10:00,046
+Then he turns to Jack and insists,
+“No, my boy, after you.”
+
+150
+00:10:00,816 --> 00:10:02,096
+Hauled to safety,
+
+151
+00:10:02,116 --> 00:10:07,056
+Jack lowers the rope back down and
+shouts into the shaft, “Bax! Bax!
+
+152
+00:10:07,076 --> 00:10:08,526
+Good God, he’s gone!”
+
+153
+00:10:09,296 --> 00:10:10,746
+Nothing answers.
+
+154
+00:10:11,096 --> 00:10:15,136
+Near the end, full work light
+rises on an empty yellow rope ring
+
+155
+00:10:15,156 --> 00:10:20,246
+on still black water, followed
+by 11 completely silent seconds.
+
+156
+00:10:22,176 --> 00:10:27,006
+In 1924, Richard Hughes made a
+play of sound with no pictures.
+
+157
+00:10:27,356 --> 00:10:32,626
+A century later, Jeffrey Brick ended
+it as a picture with no sound.
+
+158
+00:10:33,200 --> 00:10:36,200
+[Silence]
